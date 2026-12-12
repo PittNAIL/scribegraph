@@ -1,0 +1,126 @@
+{
+ "source": "Paper Figure 3 (fig:cost-coverage), scribegraph-main.tex",
+ "note": "Coverage: MedCon recall of the graph text against the reference note. Faithfulness: share of graph items supported by their cited turns (Llama-3.3-70B judge). LLM calls and tokens: totals to build all graphs of the dataset.",
+ "rows": [
+  {
+   "data": "ACI-Bench",
+   "model": "Qwen2.5-32B",
+   "coverage": {
+    "kosmos": 51.7,
+    "scribegraph": 62.7
+   },
+   "faithfulness": {
+    "kosmos": 68,
+    "scribegraph": 84
+   },
+   "calls": {
+    "kosmos": 2038,
+    "scribegraph": 657
+   },
+   "tokens_m": {
+    "kosmos": 28.4,
+    "scribegraph": 1.38
+   }
+  },
+  {
+   "data": "ACI-Bench",
+   "model": "Qwen2.5-72B",
+   "coverage": {
+    "kosmos": 58.3,
+    "scribegraph": 62.5
+   },
+   "faithfulness": {
+    "kosmos": 67,
+    "scribegraph": 85
+   },
+   "calls": {
+    "kosmos": 2768,
+    "scribegraph": 647
+   },
+   "tokens_m": {
+    "kosmos": 42.5,
+    "scribegraph": 1.42
+   }
+  },
+  {
+   "data": "ACI-Bench",
+   "model": "Qwen3-235B",
+   "coverage": {
+    "kosmos": 58.4,
+    "scribegraph": 65.3
+   },
+   "faithfulness": {
+    "kosmos": 68,
+    "scribegraph": 80
+   },
+   "calls": {
+    "kosmos": 3023,
+    "scribegraph": 644
+   },
+   "tokens_m": {
+    "kosmos": 45.8,
+    "scribegraph": 1.47
+   }
+  },
+  {
+   "data": "Pitt-Bench",
+   "model": "Qwen2.5-32B",
+   "coverage": {
+    "kosmos": 16.6,
+    "scribegraph": 36.8
+   },
+   "faithfulness": {
+    "kosmos": 60,
+    "scribegraph": 82
+   },
+   "calls": {
+    "kosmos": 1412,
+    "scribegraph": 1207
+   },
+   "tokens_m": {
+    "kosmos": 14.0,
+    "scribegraph": 2.44
+   }
+  },
+  {
+   "data": "Pitt-Bench",
+   "model": "Qwen2.5-72B",
+   "coverage": {
+    "kosmos": 25.7,
+    "scribegraph": 37.6
+   },
+   "faithfulness": {
+    "kosmos": 62,
+    "scribegraph": 82
+   },
+   "calls": {
+    "kosmos": 3130,
+    "scribegraph": 1244
+   },
+   "tokens_m": {
+    "kosmos": 43.4,
+    "scribegraph": 2.53
+   }
+  },
+  {
+   "data": "Pitt-Bench",
+   "model": "Qwen3-235B",
+   "coverage": {
+    "kosmos": 26.1,
+    "scribegraph": 41.8
+   },
+   "faithfulness": {
+    "kosmos": 49,
+    "scribegraph": 76
+   },
+   "calls": {
+    "kosmos": 2951,
+    "scribegraph": 1126
+   },
+   "tokens_m": {
+    "kosmos": 39.9,
+    "scribegraph": 2.65
+   }
+  }
+ ]
+}

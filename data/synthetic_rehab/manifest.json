@@ -1,0 +1,13 @@
+{
+ "what": "four made-up therapy sessions: PT hip, OT stroke, SLP cognition, PT balance",
+ "no_reference_notes": true,
+ "graphs": {
+  "ScribeGraph": "ScribeGraph graph (rehab clinical-statement prompt)",
+  "KOSMOS": "KOSMOS graph (Qwen2.5-32B)"
+ },
+ "notes": {
+  "scribegraph_rels / scribegraph_nodes": "note from the ScribeGraph graph, with / without relations",
+  "kosmos_rels / kosmos_nodes": "note from the KOSMOS graph, with / without relations"
+ },
+ "turns": "KOSMOS turn preprocessing; both systems use the same turns, so turn IDs match"
+}

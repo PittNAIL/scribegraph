@@ -1,0 +1,2108 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "wayne",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "wayne"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "foot",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "right",
+    "note": "wound not healing"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0004",
+    "t0007",
+    "t0008",
+    "t0011",
+    "t0014"
+   ],
+   "mentions": [
+    "foot"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "sore",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "foot",
+    "note": "not healing"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "sore"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "wound",
+   "type": "PROBLEM",
+   "attributes": {
+    "onset": "couple of weeks",
+    "duration": "two to three weeks",
+    "location": "right foot",
+    "note": "not healing",
+    "measured_item": "wound",
+    "value": "one by two inch circular wound"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0006",
+    "t0008",
+    "t0010",
+    "t0014",
+    "t0031"
+   ],
+   "mentions": [
+    "wound"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "pcp",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "referred to current clinician"
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "pcp"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "podiatrist",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "previously seen"
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "podiatrist"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "neuropathy",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "did not feel shoes were too tight"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "neuropathy"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "blister",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "initially formed"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "blister"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "antibiotics",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "past",
+    "note": "finished course"
+   },
+   "turn_ids": [
+    "t0009",
+    "t0010",
+    "t0033"
+   ],
+   "mentions": [
+    "antibiotics"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "fever",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "no"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "fever"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "chills",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "no"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "chills"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "drainage",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "no"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "drainage"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "hoka's",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "shoes",
+    "note": "caused wound"
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "hoka's"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "rei",
+   "type": "OTHER",
+   "attributes": {
+    "note": "place where shoes were purchased"
+   },
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "rei"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "couple of years",
+   "type": "TIME",
+   "attributes": {
+    "note": "time since seeing podiatrist, time since purchasing shoes"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0022"
+   ],
+   "mentions": [
+    "couple of years"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "P",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032"
+   ],
+   "mentions": [
+    "D",
+    "P"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "diabetes",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "hgb a1c was a little over eight"
+   },
+   "turn_ids": [
+    "t0029",
+    "t0030",
+    "t0035"
+   ],
+   "mentions": [
+    "diabetes"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "temperature",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "temperature",
+    "value": "ninety eight . one",
+    "unit": "degrees Fahrenheit"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "temperature"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "heart rate",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "heart rate",
+    "value": "seventy two",
+    "unit": "beats per minute"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "heart rate"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "respirations",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "respirations",
+    "value": "sixteen",
+    "unit": "breaths per minute"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "respirations"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "blood pressure",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "blood pressure",
+    "value": "one ten over sixty five",
+    "unit": "mmHg"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "blood pressure"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "yellow slough",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "yellow slough",
+    "note": "present with minimal granulation tissue"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "yellow slough"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "erythema",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "erythema",
+    "value": "no",
+    "note": "surrounding"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "erythema"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "cellulitis",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "cellulitis",
+    "value": "no"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "cellulitis"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "fluid collection",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "fluid collection",
+    "value": "no"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "fluid collection"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "necrosis",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "necrosis",
+    "value": "no"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "necrosis"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "odor",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "odor",
+    "value": "no"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "odor"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "bony exposure",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "bony exposure",
+    "value": "no"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "bony exposure"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "dp pulses",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "femoral pulses",
+    "value": "palpable",
+    "note": "bilateral"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "dp pulses",
+    "femoral pulses",
+    "popliteal pulses",
+    "pt pulses"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "doppler signs",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "doppler signs",
+    "value": "present"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "doppler signs"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "right foot",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "right",
+    "note": "foot"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "right foot"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "right fifth mtp joint",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "right",
+    "note": "fifth mtp joint"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "right fifth mtp joint"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "right foot x-ray",
+   "type": "LAB_TEST",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "right foot x-ray"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "osteomyelitis",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "no evidence of bone infection"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "osteomyelitis"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "diabetic foot ulcer",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "first problem"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "diabetic foot ulcer"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "ankle brachial index",
+   "type": "LAB_TEST",
+   "attributes": {
+    "note": "to determine blood supply to foot"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "ankle brachial index"
+   ]
+  },
+  {
+   "id": "n0037",
+   "name": "debridement",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "debridement",
+    "status": "planned",
+    "note": "to take off some of the dead tissue"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "debridement"
+   ]
+  },
+  {
+   "id": "n0038",
+   "name": "collagenase ointment",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "prescribed",
+    "dose": "once daily",
+    "route": "applied to the wound",
+    "note": "cover with a dry sterile dressing"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "collagenase ointment"
+   ]
+  },
+  {
+   "id": "n0039",
+   "name": "surgical shoe",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "take pressure off of the area",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "surgical shoe"
+   ]
+  },
+  {
+   "id": "n0040",
+   "name": "two weeks",
+   "type": "TIME",
+   "attributes": {
+    "note": "next appointment"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "two weeks"
+   ]
+  },
+  {
+   "id": "n0041",
+   "name": "vascular specialist",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "referral if ABI indicates poor blood supply"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "vascular specialist"
+   ]
+  },
+  {
+   "id": "n0042",
+   "name": "hemoglobin a1c",
+   "type": "LAB_TEST",
+   "attributes": {
+    "note": "to bring down to a better level"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "hemoglobin a1c"
+   ]
+  },
+  {
+   "id": "n0043",
+   "name": "diabetic consult",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "consult",
+    "status": "planned",
+    "note": "to go over ways to modify diet"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "diabetic consult"
+   ]
+  },
+  {
+   "id": "n0044",
+   "name": "patient",
+   "type": "PERSON_PATIENT"
+  },
+  {
+   "id": "n0045",
+   "name": "Patient has a wound on the right foot for about two to three weeks.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004",
+    "t0006"
+   ],
+   "mentions": [
+    "Patient has a wound on the right foot for about two to three weeks."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "wound"
+    ]
+   }
+  },
+  {
+   "id": "n0046",
+   "name": "The wound started as a blister due to tight-fitting shoes.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "The wound started as a blister due to tight-fitting shoes."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blister",
+     "foot"
+    ]
+   }
+  },
+  {
+   "id": "n0047",
+   "name": "Patient has neuropathy which prevented feeling the tightness of the shoes initially.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "Patient has neuropathy which prevented feeling the tightness of the shoes initially."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neuropathy"
+    ]
+   }
+  },
+  {
+   "id": "n0048",
+   "name": "Patient was prescribed antibiotics by their PCP, which were completed the previous day.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient was prescribed antibiotics by their PCP, which were completed the previous day."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "antibiotics"
+    ]
+   }
+  },
+  {
+   "id": "n0049",
+   "name": "Patient cannot feel the wound due to neuropathy.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Patient cannot feel the wound due to neuropathy."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "wound",
+     "neuropathy"
+    ]
+   }
+  },
+  {
+   "id": "n0050",
+   "name": "Wound occasionally sticks to the bandage when removing socks.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Wound occasionally sticks to the bandage when removing socks."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "wound"
+    ]
+   }
+  },
+  {
+   "id": "n0051",
+   "name": "No fever, chills, or drainage from the wound.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "No fever, chills, or drainage from the wound."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fever",
+     "chills",
+     "drainage"
+    ]
+   }
+  },
+  {
+   "id": "n0052",
+   "name": "Patient is no longer wearing the shoes that caused the problem.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "Patient is no longer wearing the shoes that caused the problem."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "shoes"
+    ]
+   }
+  },
+  {
+   "id": "n0053",
+   "name": "Patient finds their current devices comfortable and easy to use.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Patient finds their current devices comfortable and easy to use."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "devices"
+    ]
+   }
+  },
+  {
+   "id": "n0054",
+   "name": "Patient has experienced issues with stability.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "Patient has experienced issues with stability."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "stability"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "Patient's HbA1c level is slightly above 8.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "Patient's HbA1c level is slightly above 8."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "HbA1c"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "Patient's temperature is 98.1°F.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Patient's temperature is 98.1°F."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "temperature"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "Patient's heart rate is 72 bpm.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Patient's heart rate is 72 bpm."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart rate"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "Patient's respiratory rate is 16 breaths per minute.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Patient's respiratory rate is 16 breaths per minute."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "respirations"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "Patient's blood pressure is 110/65 mmHg.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Patient's blood pressure is 110/65 mmHg."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "There is a 1x2 inch circular wound on the dorsal aspect of the lateral right foot.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "There is a 1x2 inch circular wound on the dorsal aspect of the lateral right foot."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "wound"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "The wound is proximal to the right fifth MTP joint.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "The wound is proximal to the right fifth MTP joint."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "wound",
+     "right fifth mtp joint"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "The wound has some yellow slough and minimal granulation tissue.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "The wound has some yellow slough and minimal granulation tissue."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "wound",
+     "yellow slough",
+     "granulation tissue"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "There is no surrounding erythema or cellulitis on the wound.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "There is no surrounding erythema or cellulitis on the wound."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "wound",
+     "erythema",
+     "cellulitis"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "There is no evidence of fluid collection or necrosis on the wound.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "There is no evidence of fluid collection or necrosis on the wound."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "wound",
+     "fluid collection",
+     "necrosis"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "There is no odor from the wound.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "There is no odor from the wound."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "wound",
+     "odor"
+    ]
+   }
+  },
+  {
+   "id": "n0066",
+   "name": "No bony exposure is noted on the wound.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "No bony exposure is noted on the wound."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "wound",
+     "bony exposure"
+    ]
+   }
+  },
+  {
+   "id": "n0067",
+   "name": "Femoral and popliteal pulses are palpable bilaterally.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Femoral and popliteal pulses are palpable bilaterally."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "femoral pulses",
+     "popliteal pulses"
+    ]
+   }
+  },
+  {
+   "id": "n0068",
+   "name": "DP and PT pulses are not palpable but Doppler signals are present.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "DP and PT pulses are not palpable but Doppler signals are present."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "dp pulses",
+     "pt pulses",
+     "doppler signs"
+    ]
+   }
+  },
+  {
+   "id": "n0069",
+   "name": "The wound does not hurt when touched.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "The wound does not hurt when touched."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "wound"
+    ]
+   }
+  },
+  {
+   "id": "n0070",
+   "name": "Right foot x-ray shows no evidence of osteomyelitis.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Right foot x-ray shows no evidence of osteomyelitis."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "right foot x-ray",
+     "osteomyelitis"
+    ]
+   }
+  },
+  {
+   "id": "n0071",
+   "name": "Patient has a diabetic foot ulcer.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Patient has a diabetic foot ulcer."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "diabetic foot ulcer"
+    ]
+   }
+  },
+  {
+   "id": "n0072",
+   "name": "Clinician plans to order an ankle brachial index (ABI) to assess blood supply to the foot.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Clinician plans to order an ankle brachial index (ABI) to assess blood supply to the foot."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ankle brachial index"
+    ]
+   }
+  },
+  {
+   "id": "n0073",
+   "name": "Clinician will perform a debridement to remove dead tissue from the wound.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Clinician will perform a debridement to remove dead tissue from the wound."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "debridement"
+    ]
+   }
+  },
+  {
+   "id": "n0074",
+   "name": "Clinician prescribes collagenase ointment to be applied once daily to the wound.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Clinician prescribes collagenase ointment to be applied once daily to the wound."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "collagenase ointment"
+    ]
+   }
+  },
+  {
+   "id": "n0075",
+   "name": "Patient is instructed to wear a surgical shoe to reduce pressure on the affected area.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Patient is instructed to wear a surgical shoe to reduce pressure on the affected area."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "surgical shoe"
+    ]
+   }
+  },
+  {
+   "id": "n0076",
+   "name": "No additional antibiotics are needed at this time.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "No additional antibiotics are needed at this time."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "antibiotics"
+    ]
+   }
+  },
+  {
+   "id": "n0077",
+   "name": "Clinician plans to see the patient again in two weeks.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Clinician plans to see the patient again in two weeks."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "two weeks"
+    ]
+   }
+  },
+  {
+   "id": "n0078",
+   "name": "If ABI indicates poor blood supply, referral to a vascular specialist may be necessary.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "If ABI indicates poor blood supply, referral to a vascular specialist may be necessary."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "vascular specialist",
+     "ankle brachial index"
+    ]
+   }
+  },
+  {
+   "id": "n0079",
+   "name": "Clinician emphasizes the importance of controlling diabetes to promote wound healing.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "Clinician emphasizes the importance of controlling diabetes to promote wound healing."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "diabetes"
+    ]
+   }
+  },
+  {
+   "id": "n0080",
+   "name": "Clinician considers obtaining a diabetic consult to help manage diet and lower hemoglobin A1C levels.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "Clinician considers obtaining a diabetic consult to help manage diet and lower hemoglobin A1C levels."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hemoglobin a1c",
+     "diabetic consult"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0003",
+   "source_name": "wayne",
+   "target_name": "sore",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "wayne",
+   "target_name": "wound",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0007",
+   "source_name": "wayne",
+   "target_name": "neuropathy",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0009",
+   "source_name": "wayne",
+   "target_name": "antibiotics",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0005",
+   "target": "n0001",
+   "source_name": "pcp",
+   "target_name": "wayne",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0006",
+   "target": "n0001",
+   "source_name": "podiatrist",
+   "target_name": "wayne",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0006",
+   "target": "n0001",
+   "source_name": "podiatrist",
+   "target_name": "wayne",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0009",
+   "target": "n0016",
+   "source_name": "antibiotics",
+   "target_name": "P",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0009",
+   "target": "n0001",
+   "source_name": "antibiotics",
+   "target_name": "wayne",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0013",
+   "target": "n0008",
+   "source_name": "hoka's",
+   "target_name": "blister",
+   "relation": "causes",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0013",
+   "target": "n0001",
+   "source_name": "hoka's",
+   "target_name": "wayne",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0017",
+   "source_name": "P",
+   "target_name": "diabetes",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0018",
+   "source_name": "P",
+   "target_name": "temperature",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0019",
+   "source_name": "P",
+   "target_name": "heart rate",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0020",
+   "source_name": "P",
+   "target_name": "respirations",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0021",
+   "source_name": "P",
+   "target_name": "blood pressure",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0004",
+   "source_name": "P",
+   "target_name": "wound",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0022",
+   "source_name": "P",
+   "target_name": "yellow slough",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0023",
+   "source_name": "P",
+   "target_name": "erythema",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0024",
+   "source_name": "P",
+   "target_name": "cellulitis",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0025",
+   "source_name": "P",
+   "target_name": "fluid collection",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0026",
+   "source_name": "P",
+   "target_name": "necrosis",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0027",
+   "source_name": "P",
+   "target_name": "odor",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0028",
+   "source_name": "P",
+   "target_name": "bony exposure",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0029",
+   "source_name": "P",
+   "target_name": "dp pulses",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0029",
+   "source_name": "P",
+   "target_name": "dp pulses",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0030",
+   "source_name": "P",
+   "target_name": "doppler signs",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0033",
+   "target": "n0034",
+   "source_name": "right foot x-ray",
+   "target_name": "osteomyelitis",
+   "relation": "rules_out",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0035",
+   "source_name": "patient",
+   "target_name": "diabetic foot ulcer",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0036",
+   "source_name": "P",
+   "target_name": "ankle brachial index",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0038",
+   "source_name": "P",
+   "target_name": "collagenase ointment",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0039",
+   "source_name": "P",
+   "target_name": "surgical shoe",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0009",
+   "source_name": "P",
+   "target_name": "antibiotics",
+   "relation": "denies_condition",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0017",
+   "source_name": "patient",
+   "target_name": "diabetes",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0042",
+   "source_name": "P",
+   "target_name": "hemoglobin a1c",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0043",
+   "source_name": "P",
+   "target_name": "diabetic consult",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0041",
+   "source_name": "P",
+   "target_name": "vascular specialist",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 3,
+  "n_entities_pre_merge": 48,
+  "n_nodes": 80,
+  "n_relations": 37,
+  "seconds": 164.6,
+  "n_findings": 36,
+  "n_findings_raw": 36,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0045",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0046",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0046",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0048",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0049",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0050",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0051",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0051",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0056",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0067",
+   "target": "n0029",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0029",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0030",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0070",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0070",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0071",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0072",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0037",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0038",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0075",
+   "target": "n0039",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0076",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0077",
+   "target": "n0040",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0078",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0078",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0079",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0080",
+   "target": "n0042",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0080",
+   "target": "n0043",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  }
+ ]
+}

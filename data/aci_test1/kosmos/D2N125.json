@@ -1,0 +1,963 @@
+{
+ "nodes": [
+  {
+   "id": "test1_37_n0001",
+   "name": "Mr. Edwards",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Mr. Edwards",
+    "age": "54 years",
+    "gender": "male",
+    "role": "patient"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0022"
+   ],
+   "mentions": [
+    "54-year-old",
+    "Miss Edwards",
+    "Mr. Edwards",
+    "male",
+    "patient"
+   ]
+  },
+  {
+   "id": "test1_37_n0002",
+   "name": "Dr. Cruz",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Cruz",
+    "role": "clinician"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0050"
+   ],
+   "mentions": [
+    "Dr. Cruz"
+   ]
+  },
+  {
+   "id": "test1_37_n0003",
+   "name": "facial pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "about a couple of months ago",
+    "severity": "severe",
+    "temporality": "intermittent",
+    "body_site": "face",
+    "duration": "past few months",
+    "impact": "wakes me up at night"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0006",
+    "t0010",
+    "t0015",
+    "t0021",
+    "t0022"
+   ],
+   "mentions": [
+    "facial pain",
+    "severe pain",
+    "shooting pain",
+    "shooting stabbing kind of a pain",
+    "stabbing"
+   ]
+  },
+  {
+   "id": "test1_37_n0004",
+   "name": "sensory loss",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true",
+    "body_site": "face"
+   },
+   "turn_ids": [
+    "t0008",
+    "t0030",
+    "t0031"
+   ],
+   "mentions": [
+    "cotton tape",
+    "numb",
+    "numbness",
+    "sensory loss",
+    "tingling"
+   ]
+  },
+  {
+   "id": "test1_37_n0005",
+   "name": "numbness assessment",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "numbness assessment",
+    "value_text": "a little bit numb on the right side",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0022",
+    "t0030",
+    "t0031"
+   ],
+   "mentions": [
+    "cotton tape",
+    "numb",
+    "ten"
+   ]
+  },
+  {
+   "id": "test1_37_n0006",
+   "name": "facial pain duration",
+   "type": "TIME",
+   "class": "Time",
+   "attributes": {
+    "time_text": "two or three months",
+    "time_kind": "duration",
+    "time_normalized": "P2M3",
+    "time_granularity": "month",
+    "time_value": "2 or 3",
+    "time_unit": "months"
+   },
+   "turn_ids": [
+    "t0006",
+    "t0009"
+   ],
+   "mentions": [
+    "left side",
+    "right side",
+    "two or three months"
+   ]
+  },
+  {
+   "id": "test1_37_n0007",
+   "name": "facial pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "about two or three months ago",
+    "severity": "severe",
+    "temporality": "episodic",
+    "body_site": "face",
+    "impact": "stops me from exercising",
+    "notes": "Pain described as stabbing and excruciating, triggered by certain temperatures."
+   },
+   "turn_ids": [
+    "t0006",
+    "t0010",
+    "t0015",
+    "t0021",
+    "t0022"
+   ],
+   "mentions": [
+    "facial pain",
+    "right cheek bone",
+    "right face area",
+    "severe pain"
+   ]
+  },
+  {
+   "id": "test1_37_n0008",
+   "name": "physical exam findings",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "numbness",
+    "value_text": "numb on the right side",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0024",
+    "t0030",
+    "t0031"
+   ],
+   "mentions": [
+    "cotton tape",
+    "finger",
+    "numb",
+    "teeth"
+   ]
+  },
+  {
+   "id": "test1_37_n0009",
+   "name": "trigeminal neuralgia",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "severity": "severe",
+    "temporality": "intermittent",
+    "body_site": "face",
+    "reaction": "shooting electrical pain",
+    "notes": "Caused by compression of the blood vessel against the trigeminal nerve."
+   },
+   "turn_ids": [
+    "t0036",
+    "t0038",
+    "t0043"
+   ],
+   "mentions": [
+    "compression of the blood vessel against the trigeminal nerve",
+    "nerve compression",
+    "shooting electrical pain",
+    "trigeminal neuralgia"
+   ]
+  },
+  {
+   "id": "test1_37_n0010",
+   "name": "tegretol (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "indication": "for reducing the excitability of the trigeminal nerve",
+    "medication_status": "about to start"
+   },
+   "turn_ids": [
+    "t0040",
+    "t0044",
+    "t0047",
+    "t0049",
+    "t0050"
+   ],
+   "mentions": [
+    "tegretol"
+   ]
+  },
+  {
+   "id": "test1_37_n0011",
+   "name": "family doctor",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "primary care doctor",
+    "name": "family doctor"
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "family doctor"
+   ]
+  },
+  {
+   "id": "test1_37_n0012",
+   "name": "weakness",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "face",
+    "negation": "Not really",
+    "impact": "Doesn't affect smiling or eye movement"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "weakness"
+   ]
+  },
+  {
+   "id": "test1_37_n0013",
+   "name": "stinging",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "face",
+    "severity": "severe",
+    "temporality": "intermittent",
+    "impact": "Doesn't affect smiling or eye movement"
+   },
+   "turn_ids": [
+    "t0010",
+    "t0015"
+   ],
+   "mentions": [
+    "stinging"
+   ]
+  },
+  {
+   "id": "test1_37_n0014",
+   "name": "ibuprofen (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "used to take",
+    "indication": "facial pain"
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "ibuprofen"
+   ]
+  },
+  {
+   "id": "test1_37_n0015",
+   "name": "motrin (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "used to take",
+    "indication": "facial pain"
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "motrin"
+   ]
+  },
+  {
+   "id": "test1_37_n0016",
+   "name": "tiger balm",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "route": "topical",
+    "medication_status": "used to take",
+    "notes": "Did not help with facial pain"
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "tiger balm"
+   ]
+  },
+  {
+   "id": "test1_37_n0017",
+   "name": "family doctor",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "primary care doctor",
+    "notes": "Suggested seeing a neurosurgeon",
+    "name": "family doctor"
+   },
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "family doctor"
+   ]
+  },
+  {
+   "id": "test1_37_n0018",
+   "name": "neurosurgeon",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "specialist",
+    "notes": "Recommended by the family doctor",
+    "name": "neurosurgeon"
+   },
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "neurosurgeon"
+   ]
+  },
+  {
+   "id": "test1_37_n0019",
+   "name": "multiple sclerosis",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no",
+    "notes": "Asked about as part of the medical history"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "multiple sclerosis"
+   ]
+  },
+  {
+   "id": "test1_37_n0020",
+   "name": "brain tumors",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no",
+    "notes": "Asked about as part of the medical history"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "brain tumors"
+   ]
+  },
+  {
+   "id": "test1_37_n0021",
+   "name": "headache",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "temporality": "intermittent",
+    "negation": "true",
+    "notes": "This is a different type of headache compared to usual ones."
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "headache"
+   ]
+  },
+  {
+   "id": "test1_37_n0022",
+   "name": "migraines",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "migraines"
+   ]
+  },
+  {
+   "id": "test1_37_n0023",
+   "name": "MRI",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "resolved",
+    "notes": "MRI shows a small blood vessel abutting and possibly pinching the trigeminal nerve."
+   },
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "MRI"
+   ],
+   "cui": "C0024485"
+  },
+  {
+   "id": "test1_37_n0024",
+   "name": "anatomical structures and functions",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "small blood vessel abutting and pinching the trigeminal nerve",
+    "value_text": "abutting and perhaps even pinching the trigeminal nerve",
+    "context": "MRI findings"
+   },
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "brainstem",
+    "face",
+    "sensory inflammation",
+    "small blood vessel",
+    "trigeminal nerve"
+   ]
+  },
+  {
+   "id": "test1_37_n0025",
+   "name": "gabapentin (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "indication": "reduce the excitability of the trigeminal nerve",
+    "medication_status": "about to start"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "gabapentin"
+   ]
+  },
+  {
+   "id": "test1_37_n0026",
+   "name": "surgery",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_intent": "pain relief"
+   },
+   "turn_ids": [
+    "t0042"
+   ],
+   "mentions": [
+    "surgery"
+   ]
+  },
+  {
+   "id": "test1_37_n0027",
+   "name": "surgery to decompress the trigeminal nerve",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "surgery to decompress the trigeminal nerve",
+    "procedure_body_site": "trigeminal nerve",
+    "procedure_intent": "pain relief"
+   },
+   "turn_ids": [
+    "t0043"
+   ],
+   "mentions": [
+    "decompress the trigeminal nerve",
+    "surgery"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_37_n0001",
+   "target": "test1_37_n0002",
+   "source_name": "Mr. Edwards",
+   "target_name": "Dr. Cruz",
+   "relation": "has_provider",
+   "explanation": "Mr. Edwards is the patient and Dr. Cruz is his provider.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0002"
+   ]
+  },
+  {
+   "source": "test1_37_n0001",
+   "target": "test1_37_n0003",
+   "source_name": "Mr. Edwards",
+   "target_name": "facial pain",
+   "relation": "has_symptom",
+   "explanation": "Mr. Edwards reports experiencing facial pain.",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0006",
+    "t0010",
+    "t0015",
+    "t0021",
+    "t0022"
+   ]
+  },
+  {
+   "source": "test1_37_n0001",
+   "target": "test1_37_n0005",
+   "source_name": "Mr. Edwards",
+   "target_name": "numbness assessment",
+   "relation": "has_observation",
+   "explanation": "During the visit, Mr. Edwards reports numbness on the right side of his face.",
+   "evidence_turn_ids": [
+    "t0030",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_37_n0001",
+   "target": "test1_37_n0007",
+   "source_name": "Mr. Edwards",
+   "target_name": "facial pain",
+   "relation": "has_symptom",
+   "explanation": "Mr. Edwards reports experiencing facial pain.",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0006",
+    "t0010",
+    "t0015",
+    "t0021",
+    "t0022"
+   ]
+  },
+  {
+   "source": "test1_37_n0002",
+   "target": "test1_37_n0010",
+   "source_name": "Dr. Cruz",
+   "target_name": "tegretol (new)",
+   "relation": "prescribed",
+   "explanation": "Dr. Cruz prescribes tegretol to Mr. Edwards.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_37_n0014",
+   "target": "test1_37_n0007",
+   "source_name": "ibuprofen (current)",
+   "target_name": "facial pain",
+   "relation": "indicated_for",
+   "explanation": "The patient used to take ibuprofen for facial pain, indicating it was intended to treat the condition.",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "test1_37_n0015",
+   "target": "test1_37_n0007",
+   "source_name": "motrin (current)",
+   "target_name": "facial pain",
+   "relation": "indicated_for",
+   "explanation": "The patient used to take motrin for facial pain, indicating it was intended to treat the condition.",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "test1_37_n0010",
+   "target": "test1_37_n0009",
+   "source_name": "tegretol (new)",
+   "target_name": "trigeminal neuralgia",
+   "relation": "indicated_for",
+   "explanation": "Tegretol is indicated for reducing the excitability of the trigeminal nerve, which is associated with trigeminal neuralgia.",
+   "evidence_turn_ids": [
+    "t0040",
+    "t0044"
+   ]
+  },
+  {
+   "source": "test1_37_n0023",
+   "target": "test1_37_n0009",
+   "source_name": "MRI",
+   "target_name": "trigeminal neuralgia",
+   "relation": "supports_diagnosis_of",
+   "explanation": "The MRI findings support the diagnosis of trigeminal neuralgia.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_37_n0025",
+   "target": "test1_37_n0009",
+   "source_name": "gabapentin (new)",
+   "target_name": "trigeminal neuralgia",
+   "relation": "treats",
+   "explanation": "Surgery is a treatment option for trigeminal neuralgia.",
+   "evidence_turn_ids": [
+    "t0042",
+    "t0043"
+   ]
+  },
+  {
+   "source": "test1_37_n0001",
+   "target": "test1_37_n0004",
+   "source_name": "Mr. Edwards",
+   "target_name": "sensory loss",
+   "relation": "has_symptom",
+   "explanation": "The patient reports sensory loss in the face.",
+   "evidence_turn_ids": [
+    "t0008",
+    "t0030",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_37_n0001",
+   "target": "test1_37_n0008",
+   "source_name": "Mr. Edwards",
+   "target_name": "physical exam findings",
+   "relation": "has_observation",
+   "explanation": "Mr. Edwards reports numbness on the right side of his face during the physical exam.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_37_n0001",
+   "target": "test1_37_n0009",
+   "source_name": "Mr. Edwards",
+   "target_name": "trigeminal neuralgia",
+   "relation": "has_condition",
+   "explanation": "Dr. Cruz suggests that Mr. Edwards may have trigeminal neuralgia based on the MRI findings and symptoms described.",
+   "evidence_turn_ids": [
+    "t0036",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_37_n0001",
+   "target": "test1_37_n0010",
+   "source_name": "Mr. Edwards",
+   "target_name": "tegretol (new)",
+   "relation": "has_medication",
+   "explanation": "Mr. Edwards mentions that he has tried ibuprofen for his facial pain, indicating he used to take it.",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "test1_37_n0001",
+   "target": "test1_37_n0012",
+   "source_name": "Mr. Edwards",
+   "target_name": "weakness",
+   "relation": "denies_condition",
+   "explanation": "Mr. Edwards denies any weakness on the side of his face during the examination.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_37_n0001",
+   "target": "test1_37_n0013",
+   "source_name": "Mr. Edwards",
+   "target_name": "stinging",
+   "relation": "denies_condition",
+   "explanation": "Mr. Edwards denies any stinging sensation on the side of his face during the examination.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_37_n0001",
+   "target": "test1_37_n0014",
+   "source_name": "Mr. Edwards",
+   "target_name": "ibuprofen (current)",
+   "relation": "has_medication",
+   "explanation": "Mr. Edwards mentions that he has tried tiger balm for his facial pain, indicating he used to take it.",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "test1_37_n0001",
+   "target": "test1_37_n0021",
+   "source_name": "Mr. Edwards",
+   "target_name": "headache",
+   "relation": "denies_condition",
+   "explanation": "Mr. Edwards explicitly states that he does not have a history of migraines or similar headache symptoms.",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_37_n0001",
+   "target": "test1_37_n0022",
+   "source_name": "Mr. Edwards",
+   "target_name": "migraines",
+   "relation": "denies_condition",
+   "explanation": "Mr. Edwards explicitly states that he does not have a history of migraines.",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_37_n0001",
+   "target": "test1_37_n0023",
+   "source_name": "Mr. Edwards",
+   "target_name": "MRI",
+   "relation": "has_lab_test",
+   "explanation": "Mr. Edwards' MRI findings are discussed, indicating he has undergone this lab test.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_37_n0001",
+   "target": "test1_37_n0024",
+   "source_name": "Mr. Edwards",
+   "target_name": "anatomical structures and functions",
+   "relation": "has_observation",
+   "explanation": "Mr. Edwards' anatomical structures and functions, specifically the small blood vessel abutting and pinching the trigeminal nerve, are noted as observations.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_37_n0001",
+   "target": "test1_37_n0025",
+   "source_name": "Mr. Edwards",
+   "target_name": "gabapentin (new)",
+   "relation": "has_medication",
+   "explanation": "Mr. Edwards is about to start taking gabapentin as prescribed by Dr. Cruz.",
+   "evidence_turn_ids": [
+    "t0039",
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_37_n0001",
+   "target": "test1_37_n0026",
+   "source_name": "Mr. Edwards",
+   "target_name": "surgery",
+   "relation": "has_procedure",
+   "explanation": "Surgery to decompress the trigeminal nerve is considered as a potential future procedure for Mr. Edwards.",
+   "evidence_turn_ids": [
+    "t0043"
+   ]
+  },
+  {
+   "source": "test1_37_n0005",
+   "target": "test1_37_n0002",
+   "source_name": "numbness assessment",
+   "target_name": "Dr. Cruz",
+   "relation": "documented_by",
+   "explanation": "Dr. Cruz documents the patient's numbness assessment during the visit.",
+   "evidence_turn_ids": [
+    "t0030",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_37_n0007",
+   "target": "test1_37_n0002",
+   "source_name": "facial pain",
+   "target_name": "Dr. Cruz",
+   "relation": "documented_by",
+   "explanation": "Dr. Cruz documents the patient's facial pain during the visit.",
+   "evidence_turn_ids": [
+    "t0006",
+    "t0010",
+    "t0015",
+    "t0021",
+    "t0022"
+   ]
+  },
+  {
+   "source": "test1_37_n0002",
+   "target": "test1_37_n0008",
+   "source_name": "Dr. Cruz",
+   "target_name": "physical exam findings",
+   "relation": "has_observation",
+   "explanation": "Dr. Cruz notes the physical exam findings, including numbness on the right side of the face.",
+   "evidence_turn_ids": [
+    "t0024",
+    "t0030",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_37_n0002",
+   "target": "test1_37_n0009",
+   "source_name": "Dr. Cruz",
+   "target_name": "trigeminal neuralgia",
+   "relation": "diagnosed",
+   "explanation": "Dr. Cruz suggests that the patient may have trigeminal neuralgia based on the MRI findings and the description of the facial pain.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_37_n0023",
+   "target": "test1_37_n0002",
+   "source_name": "MRI",
+   "target_name": "Dr. Cruz",
+   "relation": "documented_by",
+   "explanation": "Dr. Cruz documented the MRI findings.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_37_n0002",
+   "target": "test1_37_n0024",
+   "source_name": "Dr. Cruz",
+   "target_name": "anatomical structures and functions",
+   "relation": "has_observation",
+   "explanation": "Dr. Cruz noted the anatomical structures and functions during the examination.",
+   "evidence_turn_ids": [
+    "t0036",
+    "t0030",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_37_n0002",
+   "target": "test1_37_n0025",
+   "source_name": "Dr. Cruz",
+   "target_name": "gabapentin (new)",
+   "relation": "prescribed",
+   "explanation": "Dr. Cruz prescribed tegretol for the patient.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_37_n0002",
+   "target": "test1_37_n0027",
+   "source_name": "Dr. Cruz",
+   "target_name": "surgery to decompress the trigeminal nerve",
+   "relation": "recommended",
+   "explanation": "Dr. Cruz recommended surgery to decompress the trigeminal nerve.",
+   "evidence_turn_ids": [
+    "t0043"
+   ]
+  },
+  {
+   "source": "test1_37_n0018",
+   "target": "test1_37_n0005",
+   "source_name": "neurosurgeon",
+   "target_name": "numbness assessment",
+   "relation": "has_observation",
+   "explanation": "The neurosurgeon assesses the patient's numbness during the visit.",
+   "evidence_turn_ids": [
+    "t0030",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_37_n0018",
+   "target": "test1_37_n0008",
+   "source_name": "neurosurgeon",
+   "target_name": "physical exam findings",
+   "relation": "has_observation",
+   "explanation": "The neurosurgeon performs a physical exam and finds numbness on the right side of the face.",
+   "evidence_turn_ids": [
+    "t0024",
+    "t0030",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_37_n0018",
+   "target": "test1_37_n0010",
+   "source_name": "neurosurgeon",
+   "target_name": "tegretol (new)",
+   "relation": "prescribed",
+   "explanation": "The neurosurgeon prescribes tegretol for the patient.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_37_n0023",
+   "target": "test1_37_n0018",
+   "source_name": "MRI",
+   "target_name": "neurosurgeon",
+   "relation": "documented_by",
+   "explanation": "The neurosurgeon documents the MRI findings.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_37_n0018",
+   "target": "test1_37_n0025",
+   "source_name": "neurosurgeon",
+   "target_name": "gabapentin (new)",
+   "relation": "recommended",
+   "explanation": "The neurosurgeon discusses surgery as a potential option for the patient.",
+   "evidence_turn_ids": [
+    "t0042"
+   ]
+  },
+  {
+   "source": "test1_37_n0018",
+   "target": "test1_37_n0026",
+   "source_name": "neurosurgeon",
+   "target_name": "surgery",
+   "relation": "recommended",
+   "explanation": "The neurosurgeon discusses surgery to decompress the trigeminal nerve as a potential option for the patient.",
+   "evidence_turn_ids": [
+    "t0043"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1005 @@
+{
+ "nodes": [
+  {
+   "id": "test1_9_n0001",
+   "name": "Elizabeth",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Elizabeth",
+    "age": "66 years",
+    "gender": "female",
+    "role": "patient",
+    "hobbies": "seeing grandkids, attending birthday parties",
+    "notes": "Annual exam, manages blood pressure well, uses blood pressure cuff daily"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0005",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0038",
+    "t0039",
+    "t0040",
+    "t0041"
+   ],
+   "mentions": [
+    "66-year-old",
+    "elizabeth",
+    "female",
+    "once a week",
+    "past year",
+    "patient",
+    "therapy",
+    "virtually"
+   ]
+  },
+  {
+   "id": "test1_9_n0002",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "primary care doctor"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0003",
+    "t0009",
+    "t0017",
+    "t0021",
+    "t0023",
+    "t0029",
+    "t0031"
+   ],
+   "mentions": [
+    "dr. rafael gomez",
+    "lisinopril",
+    "nurse"
+   ]
+  },
+  {
+   "id": "test1_9_n0003",
+   "name": "depression",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "persistent",
+    "course": "stable",
+    "impact": "does not require medication at this time, managed through therapy"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0009",
+    "t0027"
+   ],
+   "mentions": [
+    "depression"
+   ]
+  },
+  {
+   "id": "test1_9_n0004",
+   "name": "hypertension",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "persistent",
+    "course": "stable",
+    "impact": "managed with lisinopril, 20 mg daily"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0029"
+   ],
+   "mentions": [
+    "high blood pressure",
+    "hypertension"
+   ]
+  },
+  {
+   "id": "test1_9_n0005",
+   "name": "Blood Pressure",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "persistent",
+    "course": "stable",
+    "impact": "monitored with blood pressure cuff, no significant changes noted"
+   },
+   "turn_ids": [
+    "t0013",
+    "t0015",
+    "t0016",
+    "t0023",
+    "t0025",
+    "t0029"
+   ],
+   "mentions": [
+    "2/6 systolic ejection murmur",
+    "blood pressure",
+    "blood pressures",
+    "heart",
+    "heart rate"
+   ]
+  },
+  {
+   "id": "test1_9_n0006",
+   "name": "lisinopril",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "20",
+    "dose_unit": "milligrams",
+    "dose_raw": "20 milligrams a day",
+    "frequency_text": "once a day",
+    "route": "oral",
+    "indication": "high blood pressure",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0029",
+    "t0034",
+    "t0035"
+   ],
+   "mentions": [
+    "20 milligrams",
+    "cuff",
+    "day",
+    "lisinopril",
+    "medication",
+    "medicine",
+    "once a day"
+   ]
+  },
+  {
+   "id": "test1_9_n0007",
+   "name": "physical exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "physical exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "diagnostic",
+    "procedure_location": "outpatient clinic"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0021"
+   ],
+   "mentions": [
+    "annual exam",
+    "physical exam"
+   ]
+  },
+  {
+   "id": "test1_9_n0008",
+   "name": "review of systems sheet",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "review of systems sheet",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "screening",
+    "procedure_performer": "nurse",
+    "procedure_location": "outpatient clinic"
+   },
+   "turn_ids": [
+    "t0010",
+    "t0019"
+   ],
+   "mentions": [
+    "in-person",
+    "review of systems sheet"
+   ]
+  },
+  {
+   "id": "test1_9_n0009",
+   "name": "annual exam maintenance",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "yearly",
+    "temporality": "persistent",
+    "notes": "due for a mammogram"
+   },
+   "turn_ids": [
+    "t0019",
+    "t0031"
+   ],
+   "mentions": [
+    "annual exam maintenance",
+    "shortness of breath"
+   ]
+  },
+  {
+   "id": "test1_9_n0010",
+   "name": "Follow-up Visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "follow-up visit",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "follow-up visit"
+   ]
+  },
+  {
+   "id": "test1_9_n0011",
+   "name": "Dax",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "person known to Elizabeth",
+    "context": "during visit",
+    "notes": "Dr. Rafael Gomez intends to share information about Elizabeth with Dax"
+   },
+   "turn_ids": [
+    "t0003"
+   ],
+   "mentions": [
+    "dax"
+   ]
+  },
+  {
+   "id": "test1_9_n0012",
+   "name": "Grandkids",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "seeing grandkids",
+    "activity_status": "current",
+    "notes": "Elizbeth has been able to see her grandkids after getting vaccinated"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "grandkids"
+   ]
+  },
+  {
+   "id": "test1_9_n0013",
+   "name": "Birthday Parties",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "attending birthday parties",
+    "activity_status": "current",
+    "notes": "Elizbeth has been attending more birthday parties after getting vaccinated"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "birthday parties"
+   ]
+  },
+  {
+   "id": "test1_9_n0014",
+   "name": "Husband",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "relationship": "spouse",
+    "notes": "part of Elizabeth's support system at home",
+    "name": "Husband"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "husband"
+   ]
+  },
+  {
+   "id": "test1_9_n0015",
+   "name": "Kids",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "relationship": "children",
+    "location": "right down the street from Elizabeth",
+    "notes": "part of Elizabeth's support system at home",
+    "name": "Kids"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "kids"
+   ]
+  },
+  {
+   "id": "test1_9_n0016",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "prescribing physician"
+   },
+   "turn_ids": [
+    "t0017",
+    "t0019"
+   ],
+   "mentions": [
+    "dr. rafael gomez"
+   ]
+  },
+  {
+   "id": "test1_9_n0017",
+   "name": "nurse",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "nurse",
+    "role": "performed review of systems sheet"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "nurse"
+   ]
+  },
+  {
+   "id": "test1_9_n0018",
+   "name": "nasal congestion",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "body_site": "nose"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "nasal congestion"
+   ]
+  },
+  {
+   "id": "test1_9_n0019",
+   "name": "chest pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "chest pain"
+   ]
+  },
+  {
+   "id": "test1_9_n0020",
+   "name": "abdominal pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "abdominal pain"
+   ]
+  },
+  {
+   "id": "test1_9_n0021",
+   "name": "nausea",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "nausea"
+   ]
+  },
+  {
+   "id": "test1_9_n0022",
+   "name": "vomiting",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "vomiting"
+   ]
+  },
+  {
+   "id": "test1_9_n0023",
+   "name": "blood pressure",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "blood pressure reading",
+    "value_text": "looks really good",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "blood pressure"
+   ]
+  },
+  {
+   "id": "test1_9_n0024",
+   "name": "carotid bruits",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "carotid bruits"
+   ]
+  },
+  {
+   "id": "test1_9_n0025",
+   "name": "lower extremity edema",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "severity": "mild",
+    "body_site": "lower extremity",
+    "course": "stable",
+    "notes": "trace lower extremity edema bilaterally"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "lower extremity edema"
+   ]
+  },
+  {
+   "id": "test1_9_n0026",
+   "name": "ekg",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "interpretation": "normal",
+    "notes": "done before elizabeth came in"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "ekg"
+   ]
+  },
+  {
+   "id": "test1_9_n0027",
+   "name": "medication (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "none"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "medication"
+   ]
+  },
+  {
+   "id": "test1_9_n0028",
+   "name": "mammogram",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_status": "planned",
+    "procedure_intent": "screening",
+    "procedure_body_site": "breast",
+    "procedure_subject": "the patient",
+    "notes": "due for an annual exam maintenance"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "mammogram"
+   ]
+  },
+  {
+   "id": "test1_9_n0029",
+   "name": "alarm",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "reminder for medication",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "alarm"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_9_n0001",
+   "target": "test1_9_n0002",
+   "source_name": "Elizabeth",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "has_provider",
+   "explanation": "Dr. Rafael Gomez is the clinician providing care to Elizabeth.",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0009"
+   ]
+  },
+  {
+   "source": "test1_9_n0001",
+   "target": "test1_9_n0003",
+   "source_name": "Elizabeth",
+   "target_name": "depression",
+   "relation": "has_condition",
+   "explanation": "Elizabeth has a past medical history of depression.",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "test1_9_n0001",
+   "target": "test1_9_n0004",
+   "source_name": "Elizabeth",
+   "target_name": "hypertension",
+   "relation": "has_condition",
+   "explanation": "Elizabeth has a past medical history of hypertension.",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "test1_9_n0001",
+   "target": "test1_9_n0005",
+   "source_name": "Elizabeth",
+   "target_name": "Blood Pressure",
+   "relation": "has_symptom",
+   "explanation": "Elizabeth has been monitoring her blood pressure with a cuff.",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "test1_9_n0001",
+   "target": "test1_9_n0006",
+   "source_name": "Elizabeth",
+   "target_name": "lisinopril",
+   "relation": "has_medication",
+   "explanation": "Elizabeth is currently taking lisinopril for her high blood pressure.",
+   "evidence_turn_ids": [
+    "t0017",
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_9_n0001",
+   "target": "test1_9_n0012",
+   "source_name": "Elizabeth",
+   "target_name": "Grandkids",
+   "relation": "has_activity",
+   "explanation": "Elizabeth has been attending more birthday parties.",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "test1_9_n0001",
+   "target": "test1_9_n0016",
+   "source_name": "Elizabeth",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "has_provider",
+   "explanation": "Dr. Rafael Gomez is treating Elizabeth, indicating he is her provider.",
+   "evidence_turn_ids": [
+    "t0017",
+    "t0029",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_9_n0001",
+   "target": "test1_9_n0023",
+   "source_name": "Elizabeth",
+   "target_name": "blood pressure",
+   "relation": "has_observation",
+   "explanation": "Elizabeth's blood pressure is noted as looking really good during the visit.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_9_n0001",
+   "target": "test1_9_n0028",
+   "source_name": "Elizabeth",
+   "target_name": "mammogram",
+   "relation": "has_procedure",
+   "explanation": "Dr. Rafael Gomez plans to schedule a mammogram for Elizabeth.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_9_n0001",
+   "target": "test1_9_n0029",
+   "source_name": "Elizabeth",
+   "target_name": "alarm",
+   "relation": "has_observation",
+   "explanation": "Elizabeth can set an alarm to remind her to take her medication.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_9_n0002",
+   "target": "test1_9_n0006",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "lisinopril",
+   "relation": "prescribed",
+   "explanation": "Dr. Rafael Gomez continues Elizabeth on lisinopril for her high blood pressure.",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_9_n0007",
+   "target": "test1_9_n0002",
+   "source_name": "physical exam",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents the physical exam findings.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_9_n0008",
+   "target": "test1_9_n0002",
+   "source_name": "review of systems sheet",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents the review of systems sheet completed by the nurse.",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "test1_9_n0009",
+   "target": "test1_9_n0002",
+   "source_name": "annual exam maintenance",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents the annual exam maintenance.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_9_n0002",
+   "target": "test1_9_n0023",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "blood pressure",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez notes that Elizabeth's blood pressure looks really good during the visit.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_9_n0002",
+   "target": "test1_9_n0028",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "mammogram",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends that Elizabeth should get a mammogram.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_9_n0006",
+   "target": "test1_9_n0004",
+   "source_name": "lisinopril",
+   "target_name": "hypertension",
+   "relation": "treats",
+   "explanation": "Lisinopril is used to treat hypertension.",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_9_n0016",
+   "target": "test1_9_n0006",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "lisinopril",
+   "relation": "prescribed",
+   "explanation": "Dr. Rafael Gomez prescribed Lisinopril.",
+   "evidence_turn_ids": [
+    "t0017",
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_9_n0018",
+   "target": "test1_9_n0017",
+   "source_name": "nasal congestion",
+   "target_name": "nurse",
+   "relation": "reported_by",
+   "explanation": "The nurse performed the review of systems sheet which included nasal congestion.",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "test1_9_n0001",
+   "target": "test1_9_n0024",
+   "source_name": "Elizabeth",
+   "target_name": "carotid bruits",
+   "relation": "denies_condition",
+   "explanation": "The patient denies having carotid bruits.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_9_n0001",
+   "target": "test1_9_n0026",
+   "source_name": "Elizabeth",
+   "target_name": "ekg",
+   "relation": "has_lab_test",
+   "explanation": "The patient has an EKG.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_9_n0001",
+   "target": "test1_9_n0027",
+   "source_name": "Elizabeth",
+   "target_name": "medication (current)",
+   "relation": "has_medication",
+   "explanation": "The patient is taking lisinopril.",
+   "evidence_turn_ids": [
+    "t0017",
+    "t0018"
+   ]
+  },
+  {
+   "source": "test1_9_n0027",
+   "target": "test1_9_n0002",
+   "source_name": "medication (current)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the suggestion of setting an alarm to remind Elizabeth to take her medication.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_9_n0014",
+   "target": "test1_9_n0019",
+   "source_name": "Husband",
+   "target_name": "chest pain",
+   "relation": "denies_condition",
+   "explanation": "The clinician asked about several symptoms including chest pain, and the patient responded 'no' to all of them.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_9_n0014",
+   "target": "test1_9_n0020",
+   "source_name": "Husband",
+   "target_name": "abdominal pain",
+   "relation": "denies_condition",
+   "explanation": "The clinician asked about several symptoms including abdominal pain, and the patient responded 'no' to all of them.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_9_n0014",
+   "target": "test1_9_n0021",
+   "source_name": "Husband",
+   "target_name": "nausea",
+   "relation": "denies_condition",
+   "explanation": "The clinician asked about several symptoms including nausea, and the patient responded 'no' to all of them.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_9_n0014",
+   "target": "test1_9_n0022",
+   "source_name": "Husband",
+   "target_name": "vomiting",
+   "relation": "denies_condition",
+   "explanation": "The clinician asked about several symptoms including vomiting, and the patient responded 'no' to all of them.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_9_n0015",
+   "target": "test1_9_n0019",
+   "source_name": "Kids",
+   "target_name": "chest pain",
+   "relation": "denies_condition",
+   "explanation": "The patient denied having chest pain when asked by the clinician.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_9_n0015",
+   "target": "test1_9_n0020",
+   "source_name": "Kids",
+   "target_name": "abdominal pain",
+   "relation": "denies_condition",
+   "explanation": "The patient denied having abdominal pain when asked by the clinician.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_9_n0015",
+   "target": "test1_9_n0021",
+   "source_name": "Kids",
+   "target_name": "nausea",
+   "relation": "denies_condition",
+   "explanation": "The patient denied having nausea when asked by the clinician.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_9_n0015",
+   "target": "test1_9_n0022",
+   "source_name": "Kids",
+   "target_name": "vomiting",
+   "relation": "denies_condition",
+   "explanation": "The patient denied having vomiting when asked by the clinician.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_9_n0004",
+   "target": "test1_9_n0016",
+   "source_name": "hypertension",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that Elizabeth has hypertension.",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_9_n0016",
+   "target": "test1_9_n0007",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "physical exam",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends a physical exam for Elizabeth.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_9_n0016",
+   "target": "test1_9_n0023",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "blood pressure",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez noted that the patient's blood pressure looks really good during the visit.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_9_n0026",
+   "target": "test1_9_n0016",
+   "source_name": "ekg",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the EKG result as normal.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_9_n0016",
+   "target": "test1_9_n0028",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "mammogram",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommended scheduling a mammogram for the patient.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_9_n0016",
+   "target": "test1_9_n0029",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "alarm",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez suggested setting an alarm to remind the patient to take medication.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  }
+ ]
+}

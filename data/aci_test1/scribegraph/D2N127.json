@@ -1,0 +1,2507 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "brandon",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "brandon"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "neck",
+   "type": "PROBLEM",
+   "attributes": {
+    "onset": "after the third crash",
+    "note": "hurting after recent car crash",
+    "status": "current",
+    "severity": "terrible",
+    "location": "neck",
+    "side": "middle, side"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0006",
+    "t0007",
+    "t0010",
+    "t0012",
+    "t0019",
+    "t0044",
+    "t0049",
+    "t0053",
+    "t0061",
+    "t0073"
+   ],
+   "mentions": [
+    "neck",
+    "neck pain",
+    "neck sprain"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "car crash",
+   "type": "PROCEDURE",
+   "attributes": {
+    "status": "past",
+    "intent": "unintentional",
+    "note": "multiple incidents, recent one in February",
+    "procedure_type": "car crash"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0004",
+    "t0005",
+    "t0008",
+    "t0010",
+    "t0012",
+    "t0013",
+    "t0019",
+    "t0058",
+    "t0068",
+    "t0070"
+   ],
+   "mentions": [
+    "accident",
+    "car crash"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "therapist",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "therapist"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "mother",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "note": "advised patient to see therapist"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "mother"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "lawyer",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "note": "recommended MRI"
+   },
+   "turn_ids": [
+    "t0006",
+    "t0048",
+    "t0072"
+   ],
+   "mentions": [
+    "lawyer"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "therapy",
+   "type": "PROCEDURE",
+   "attributes": {
+    "duration": "few months",
+    "note": "after second crash",
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0010",
+    "t0075"
+   ],
+   "mentions": [
+    "physical therapy",
+    "therapy"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "surgery",
+   "type": "PROCEDURE",
+   "attributes": {
+    "status": "past",
+    "note": "after third crash"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "surgery"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "february",
+   "type": "TIME",
+   "attributes": {
+    "note": "most recent car crash"
+   },
+   "turn_ids": [
+    "t0012",
+    "t0013",
+    "t0019"
+   ],
+   "mentions": [
+    "February",
+    "february"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "pain clinic",
+   "type": "PROCEDURE",
+   "attributes": {
+    "note": "visited due to neck and back pain"
+   },
+   "turn_ids": [
+    "t0012",
+    "t0023"
+   ],
+   "mentions": [
+    "pain clinic"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "mentioned alongside neck pain",
+    "location": "neck",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0012",
+    "t0051",
+    "t0052",
+    "t0054",
+    "t0060",
+    "t0064",
+    "t0065"
+   ],
+   "mentions": [
+    "back hurt",
+    "pain"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "scale of one to ten",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "pain",
+    "value": "ten",
+    "unit": "scale",
+    "note": "severe pain"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "scale of one to ten"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "twelve",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "pain",
+    "value": "twelve",
+    "unit": "scale",
+    "note": "beyond severe"
+   },
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "twelve"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "fentanyl",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "past",
+    "note": "prescribed recently"
+   },
+   "turn_ids": [
+    "t0024",
+    "t0073",
+    "t0074",
+    "t0075"
+   ],
+   "mentions": [
+    "Fentanyl",
+    "fentanyl"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "several weeks",
+   "type": "TIME",
+   "attributes": {
+    "note": "time since last prescription"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "several weeks"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "stiffness",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "experienced before taking medication"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "stiffness"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "sharp",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "incapacitating pain"
+   },
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "sharp"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "headaches",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "present"
+   },
+   "turn_ids": [
+    "t0031",
+    "t0032"
+   ],
+   "mentions": [
+    "headaches"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "dizziness",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "occasional"
+   },
+   "turn_ids": [
+    "t0033",
+    "t0034"
+   ],
+   "mentions": [
+    "dizziness"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "numbness",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "location": "left arm, right leg",
+    "note": "present"
+   },
+   "turn_ids": [
+    "t0037",
+    "t0038"
+   ],
+   "mentions": [
+    "numbness"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "spasms",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "present"
+   },
+   "turn_ids": [
+    "t0041",
+    "t0042"
+   ],
+   "mentions": [
+    "spasms"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "pamela",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "note": "mentioned by patient"
+   },
+   "turn_ids": [
+    "t0046",
+    "t0070",
+    "t0071"
+   ],
+   "mentions": [
+    "Pamela",
+    "pamela"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "doctor collins",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0046"
+   ],
+   "mentions": [
+    "doctor collins"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "bruising",
+   "type": "PROBLEM",
+   "attributes": {
+    "measured_item": "neck",
+    "value": "sometimes",
+    "status": "current",
+    "note": "seen by patient"
+   },
+   "turn_ids": [
+    "t0055",
+    "t0056",
+    "t0073"
+   ],
+   "mentions": [
+    "bruises",
+    "bruising"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "swelling",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "neck",
+    "value": "no",
+    "status": "current",
+    "note": "seen by patient"
+   },
+   "turn_ids": [
+    "t0055",
+    "t0073"
+   ],
+   "mentions": [
+    "swelling"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "laceration",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "neck",
+    "value": "no"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "laceration"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "fatigue",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "new",
+    "note": "asked about after the accident"
+   },
+   "turn_ids": [
+    "t0057"
+   ],
+   "mentions": [
+    "fatigue"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "MRI",
+   "type": "LAB_TEST",
+   "attributes": {
+    "result": "no fracture",
+    "note": "done before the visit",
+    "status": "planned",
+    "procedure_type": "imaging"
+   },
+   "turn_ids": [
+    "t0059",
+    "t0071",
+    "t0072",
+    "t0075",
+    "t0077"
+   ],
+   "mentions": [
+    "CT",
+    "MRI",
+    "mri",
+    "x-ray"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "heart",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "to be imaged"
+   },
+   "turn_ids": [
+    "t0071"
+   ],
+   "mentions": [
+    "heart"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "soft tissues",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "to be imaged"
+   },
+   "turn_ids": [
+    "t0071"
+   ],
+   "mentions": [
+    "soft tissues"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "ice",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "reduce swelling",
+    "status": "planned",
+    "note": "apply when experiencing swelling"
+   },
+   "turn_ids": [
+    "t0073",
+    "t0075"
+   ],
+   "mentions": [
+    "biofreeze",
+    "ice",
+    "icyhot"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "Robaxin",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "planned",
+    "note": "start with Robaxin instead of Fentanyl",
+    "dose": "fifteen hundred milligrams",
+    "unit": "milligrams",
+    "frequency": "every six to eight hours"
+   },
+   "turn_ids": [
+    "t0073",
+    "t0075"
+   ],
+   "mentions": [
+    "Robaxin",
+    "robaxin"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "exercises",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "physical therapy",
+    "status": "planned",
+    "context": "morning routine",
+    "note": "given on sheet"
+   },
+   "turn_ids": [
+    "t0073"
+   ],
+   "mentions": [
+    "exercises"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "heat pad",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "help with pain",
+    "note": "alternative if robaxin doesn't help"
+   },
+   "turn_ids": [
+    "t0075"
+   ],
+   "mentions": [
+    "heat pad"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "local injections",
+   "type": "PROCEDURE",
+   "attributes": {
+    "status": "planned",
+    "note": "to help with pain"
+   },
+   "turn_ids": [
+    "t0075",
+    "t0077"
+   ],
+   "mentions": [
+    "local injections"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "pain medicine",
+   "type": "PROCEDURE",
+   "attributes": {
+    "status": "planned",
+    "note": "referral for complex pain management"
+   },
+   "turn_ids": [
+    "t0075"
+   ],
+   "mentions": [
+    "pain medicine"
+   ]
+  },
+  {
+   "id": "n0037",
+   "name": "work",
+   "type": "ACTIVITY",
+   "attributes": {
+    "status": "stopped",
+    "note": "due to pain"
+   },
+   "turn_ids": [
+    "t0076",
+    "t0077"
+   ],
+   "mentions": [
+    "work"
+   ]
+  },
+  {
+   "id": "n0038",
+   "name": "patient",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "note": "experiencing severe pain"
+   },
+   "turn_ids": [
+    "t0074",
+    "t0076",
+    "t0078"
+   ],
+   "mentions": [
+    "patient"
+   ]
+  },
+  {
+   "id": "n0039",
+   "name": "clinician",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "providing treatment options"
+   },
+   "turn_ids": [
+    "t0075",
+    "t0077",
+    "t0079",
+    "t0081"
+   ],
+   "mentions": [
+    "clinician"
+   ]
+  },
+  {
+   "id": "n0040",
+   "name": "Patient reports neck pain",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "Patient reports neck pain"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neck pain"
+    ]
+   }
+  },
+  {
+   "id": "n0041",
+   "name": "Patient was involved in a car crash",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "Patient was involved in a car crash"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "car crash"
+    ]
+   }
+  },
+  {
+   "id": "n0042",
+   "name": "Patient has been in multiple car crashes",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004",
+    "t0009"
+   ],
+   "mentions": [
+    "Patient has been in multiple car crashes"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "car crash"
+    ]
+   }
+  },
+  {
+   "id": "n0043",
+   "name": "Patient was in therapy for a few months after the second car crash",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient was in therapy for a few months after the second car crash"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "therapy",
+     "car crash"
+    ]
+   }
+  },
+  {
+   "id": "n0044",
+   "name": "Patient had surgery after the third car crash",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient had surgery after the third car crash"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "surgery",
+     "car crash"
+    ]
+   }
+  },
+  {
+   "id": "n0045",
+   "name": "Most recent car crash occurred in February",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Most recent car crash occurred in February"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "car crash",
+     "february"
+    ]
+   }
+  },
+  {
+   "id": "n0046",
+   "name": "Patient visited the pain clinic before the most recent car crash due to neck and back pain",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Patient visited the pain clinic before the most recent car crash due to neck and back pain"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain clinic",
+     "neck pain",
+     "back hurt"
+    ]
+   }
+  },
+  {
+   "id": "n0047",
+   "name": "Patient experienced a car crash in February of this year.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "Patient experienced a car crash in February of this year."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "car crash"
+    ]
+   }
+  },
+  {
+   "id": "n0048",
+   "name": "Patient has been experiencing neck pain since the car crash in February.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "Patient has been experiencing neck pain since the car crash in February."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neck pain"
+    ]
+   }
+  },
+  {
+   "id": "n0049",
+   "name": "Patient rates their pain as twelve out of ten.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "Patient rates their pain as twelve out of ten."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0050",
+   "name": "Patient was previously prescribed fentanyl.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Patient was previously prescribed fentanyl."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fentanyl"
+    ]
+   }
+  },
+  {
+   "id": "n0051",
+   "name": "Patient has not received a fentanyl prescription for several weeks.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Patient has not received a fentanyl prescription for several weeks."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fentanyl"
+    ]
+   }
+  },
+  {
+   "id": "n0052",
+   "name": "Patient experiences stiffness along with pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027",
+    "t0028"
+   ],
+   "mentions": [
+    "Patient experiences stiffness along with pain."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "stiffness",
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0053",
+   "name": "Patient describes the pain as sharp and incapacitating.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "Patient describes the pain as sharp and incapacitating."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0054",
+   "name": "Patient experiences headaches.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "Patient experiences headaches."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "headaches"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "Patient experiences occasional dizziness.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "Patient experiences occasional dizziness."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "dizziness"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "Patient experiences numbness in the left arm and right leg.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0040"
+   ],
+   "mentions": [
+    "Patient experiences numbness in the left arm and right leg."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "numbness"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "Patient experiences spasms throughout the body.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0044"
+   ],
+   "mentions": [
+    "Patient experiences spasms throughout the body."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "spasms"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "Patient reports pain in the neck upon palpation of both the bony process and the muscle.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0050",
+    "t0052"
+   ],
+   "mentions": [
+    "Patient reports pain in the neck upon palpation of both the bony process and the muscle."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neck",
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "Patient experiences pain when bending the neck forward and backward.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0054"
+   ],
+   "mentions": [
+    "Patient experiences pain when bending the neck forward and backward."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neck",
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "Patient has moderate range of motion in the neck.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "Patient has moderate range of motion in the neck."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neck"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "No bruising, swelling, or lacerations are observed during the examination.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "No bruising, swelling, or lacerations are observed during the examination."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "bruising",
+     "swelling",
+     "laceration"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "Patient mentions occasional bruising on the neck.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0056"
+   ],
+   "mentions": [
+    "Patient mentions occasional bruising on the neck."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "bruising",
+     "neck"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "Patient reports occasional bruising",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0056"
+   ],
+   "mentions": [
+    "Patient reports occasional bruising"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "bruises"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Patient has experienced fatigue since the accident",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0058"
+   ],
+   "mentions": [
+    "Patient has experienced fatigue since the accident"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fatigue",
+     "accident"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "X-ray did not show any fractures",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0059"
+   ],
+   "mentions": [
+    "X-ray did not show any fractures"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "x-ray",
+     "fracture"
+    ]
+   }
+  },
+  {
+   "id": "n0066",
+   "name": "Patient reports significant pain",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0060",
+    "t0064"
+   ],
+   "mentions": [
+    "Patient reports significant pain"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0067",
+   "name": "Clinician assesses the patient has a neck sprain",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Clinician assesses the patient has a neck sprain"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neck sprain"
+    ]
+   }
+  },
+  {
+   "id": "n0068",
+   "name": "Clinician plans to treat the condition conservatively",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0067"
+   ],
+   "mentions": [
+    "Clinician plans to treat the condition conservatively"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neck sprain"
+    ]
+   }
+  },
+  {
+   "id": "n0069",
+   "name": "Clinician orders an MRI to further evaluate the neck and soft tissues",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0071"
+   ],
+   "mentions": [
+    "Clinician orders an MRI to further evaluate the neck and soft tissues"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "MRI",
+     "neck",
+     "soft tissues"
+    ]
+   }
+  },
+  {
+   "id": "n0070",
+   "name": "Patient needs an MRI as recommended by a lawyer.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0072"
+   ],
+   "mentions": [
+    "Patient needs an MRI as recommended by a lawyer."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "MRI",
+     "lawyer"
+    ]
+   }
+  },
+  {
+   "id": "n0071",
+   "name": "Patient has experienced bruising and swelling.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0073"
+   ],
+   "mentions": [
+    "Patient has experienced bruising and swelling."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "bruising",
+     "swelling"
+    ]
+   }
+  },
+  {
+   "id": "n0072",
+   "name": "Patient is instructed to apply ice for bruising and swelling.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0073"
+   ],
+   "mentions": [
+    "Patient is instructed to apply ice for bruising and swelling."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ice",
+     "bruising",
+     "swelling"
+    ]
+   }
+  },
+  {
+   "id": "n0073",
+   "name": "Patient is advised to perform exercises every morning to improve neck movement.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0073"
+   ],
+   "mentions": [
+    "Patient is advised to perform exercises every morning to improve neck movement."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "exercises",
+     "neck"
+    ]
+   }
+  },
+  {
+   "id": "n0074",
+   "name": "Clinician plans to prescribe Robaxin instead of Fentanyl.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0073"
+   ],
+   "mentions": [
+    "Clinician plans to prescribe Robaxin instead of Fentanyl."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Robaxin",
+     "Fentanyl"
+    ]
+   }
+  },
+  {
+   "id": "n0075",
+   "name": "Patient reports significant pain without Fentanyl.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0074"
+   ],
+   "mentions": [
+    "Patient reports significant pain without Fentanyl."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Fentanyl",
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0076",
+   "name": "Patient reports severe pain when not receiving fentanyl.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0074"
+   ],
+   "mentions": [
+    "Patient reports severe pain when not receiving fentanyl."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain",
+     "fentanyl"
+    ]
+   }
+  },
+  {
+   "id": "n0077",
+   "name": "Clinician plans to prescribe 1500 mg of robaxin every 6 to 8 hours.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0075"
+   ],
+   "mentions": [
+    "Clinician plans to prescribe 1500 mg of robaxin every 6 to 8 hours."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "robaxin"
+    ]
+   }
+  },
+  {
+   "id": "n0078",
+   "name": "If robaxin does not help, the patient may use heat pads or biofreeze.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0075"
+   ],
+   "mentions": [
+    "If robaxin does not help, the patient may use heat pads or biofreeze."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heat pad",
+     "biofreeze"
+    ]
+   }
+  },
+  {
+   "id": "n0079",
+   "name": "Clinician recommends referring the patient to physical therapy.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0075"
+   ],
+   "mentions": [
+    "Clinician recommends referring the patient to physical therapy."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "physical therapy"
+    ]
+   }
+  },
+  {
+   "id": "n0080",
+   "name": "MRI is scheduled to evaluate further treatment options.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0075",
+    "t0077"
+   ],
+   "mentions": [
+    "MRI is scheduled to evaluate further treatment options."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "mri"
+    ]
+   }
+  },
+  {
+   "id": "n0081",
+   "name": "Clinician considers local injections as a potential treatment option.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0075"
+   ],
+   "mentions": [
+    "Clinician considers local injections as a potential treatment option."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "local injections"
+    ]
+   }
+  },
+  {
+   "id": "n0082",
+   "name": "Clinician suggests referring the patient to pain medicine.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0075"
+   ],
+   "mentions": [
+    "Clinician suggests referring the patient to pain medicine."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain medicine"
+    ]
+   }
+  },
+  {
+   "id": "n0083",
+   "name": "Patient cannot work due to pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0076"
+   ],
+   "mentions": [
+    "Patient cannot work due to pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "work"
+    ]
+   }
+  },
+  {
+   "id": "n0084",
+   "name": "Clinician provides a note for the patient to take time off work.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "Clinician provides a note for the patient to take time off work."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "work"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "brandon",
+   "target_name": "neck",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0007",
+   "source_name": "brandon",
+   "target_name": "therapy",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0008",
+   "source_name": "brandon",
+   "target_name": "surgery",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0003",
+   "source_name": "brandon",
+   "target_name": "car crash",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0011",
+   "source_name": "brandon",
+   "target_name": "pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0010",
+   "source_name": "brandon",
+   "target_name": "pain clinic",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "brandon",
+   "target_name": "therapist",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0005",
+   "target": "n0007",
+   "source_name": "mother",
+   "target_name": "therapy",
+   "relation": "reported",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0001",
+   "source_name": "therapist",
+   "target_name": "brandon",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0006",
+   "source_name": "therapist",
+   "target_name": "lawyer",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0003",
+   "source_name": "patient",
+   "target_name": "car crash",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0002",
+   "source_name": "patient",
+   "target_name": "neck",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0044"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0014",
+   "source_name": "patient",
+   "target_name": "fentanyl",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0024",
+    "t0074"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0016",
+   "source_name": "patient",
+   "target_name": "stiffness",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0017",
+   "source_name": "patient",
+   "target_name": "sharp",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0018",
+   "source_name": "patient",
+   "target_name": "headaches",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0019",
+   "source_name": "patient",
+   "target_name": "dizziness",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0020",
+   "source_name": "patient",
+   "target_name": "numbness",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0037",
+    "t0040"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0021",
+   "source_name": "patient",
+   "target_name": "spasms",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0041",
+    "t0044"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0023",
+   "source_name": "pamela",
+   "target_name": "doctor collins",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0046"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0011",
+   "source_name": "patient",
+   "target_name": "pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0050",
+    "t0052",
+    "t0054",
+    "t0060",
+    "t0064"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0024",
+   "source_name": "patient",
+   "target_name": "bruising",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0056"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0025",
+   "source_name": "patient",
+   "target_name": "swelling",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0026",
+   "source_name": "patient",
+   "target_name": "laceration",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0024",
+   "source_name": "patient",
+   "target_name": "bruising",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0056"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0027",
+   "source_name": "patient",
+   "target_name": "fatigue",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0003",
+   "source_name": "patient",
+   "target_name": "car crash",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0058"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0028",
+   "source_name": "patient",
+   "target_name": "MRI",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0059"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0003",
+   "source_name": "pamela",
+   "target_name": "car crash",
+   "relation": "reported",
+   "evidence_turn_ids": [
+    "t0070"
+   ]
+  },
+  {
+   "source": "n0028",
+   "target": "n0002",
+   "source_name": "MRI",
+   "target_name": "neck",
+   "relation": "monitors",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0024",
+   "source_name": "pamela",
+   "target_name": "bruising",
+   "relation": "reported",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0025",
+   "source_name": "pamela",
+   "target_name": "swelling",
+   "relation": "reported",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0033",
+   "source_name": "pamela",
+   "target_name": "exercises",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0014",
+   "source_name": "pamela",
+   "target_name": "fentanyl",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0037",
+   "source_name": "patient",
+   "target_name": "work",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0076"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0032",
+   "source_name": "clinician",
+   "target_name": "Robaxin",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0034",
+   "source_name": "clinician",
+   "target_name": "heat pad",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0031",
+   "source_name": "clinician",
+   "target_name": "ice",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0007",
+   "source_name": "clinician",
+   "target_name": "therapy",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0028",
+   "source_name": "clinician",
+   "target_name": "MRI",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0035",
+   "source_name": "clinician",
+   "target_name": "local injections",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0036",
+   "source_name": "clinician",
+   "target_name": "pain medicine",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0037",
+   "source_name": "patient",
+   "target_name": "work",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0076"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0038",
+   "source_name": "clinician",
+   "target_name": "patient",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 6,
+  "n_entities_pre_merge": 49,
+  "n_nodes": 84,
+  "n_relations": 44,
+  "seconds": 195.4,
+  "n_findings": 45,
+  "n_findings_raw": 45,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0040",
+   "target": "n0002",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0042",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0043",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0043",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0045",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0045",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0046",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0046",
+   "target": "n0002",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0046",
+   "target": "n0011",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0048",
+   "target": "n0002",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0050",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0052",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0053",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0054",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0057",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0058",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0058",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0052"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0059",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0054"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0056"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0063",
+   "target": "n0024",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0056"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0064",
+   "target": "n0003",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0058"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0028",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0059"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0060",
+    "t0064"
+   ]
+  },
+  {
+   "source": "n0067",
+   "target": "n0002",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0002",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0069",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0069",
+   "target": "n0030",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  },
+  {
+   "source": "n0070",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0072"
+   ]
+  },
+  {
+   "source": "n0070",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0072"
+   ]
+  },
+  {
+   "source": "n0071",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0071",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0072",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0072",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0072",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0075",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0074"
+   ]
+  },
+  {
+   "source": "n0075",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0076",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0076",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0074"
+   ]
+  },
+  {
+   "source": "n0077",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "n0078",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "n0078",
+   "target": "n0031",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "n0079",
+   "target": "n0007",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "n0080",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0075",
+    "t0077"
+   ]
+  },
+  {
+   "source": "n0081",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "n0082",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "n0083",
+   "target": "n0037",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0076"
+   ]
+  },
+  {
+   "source": "n0084",
+   "target": "n0037",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  }
+ ]
+}

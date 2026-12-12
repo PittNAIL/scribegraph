@@ -1,0 +1,1884 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "Kayla Ward",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0003",
+    "t0007",
+    "t0009",
+    "t0010",
+    "t0012",
+    "t0013",
+    "t0015",
+    "t0017",
+    "t0019",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0025",
+    "t0027",
+    "t0029"
+   ],
+   "mentions": [
+    "Kayla Ward"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "mother",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "note": "accompanying Kayla Ward"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0027",
+    "t0029"
+   ],
+   "mentions": [
+    "mother"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "acne",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "face",
+    "onset": "about two years ago",
+    "duration": "most every day",
+    "status": "current",
+    "note": "flares with sweating"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0003",
+    "t0013",
+    "t0015",
+    "t0021",
+    "t0022",
+    "t0023"
+   ],
+   "mentions": [
+    "acne"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "face",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "location of acne"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "face"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "two years ago",
+   "type": "TIME",
+   "attributes": {
+    "note": "onset of acne"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "two years ago"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "Persa-Gel",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "somewhat helpful",
+    "purpose": "treating acne"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0003",
+    "t0010",
+    "t0023"
+   ],
+   "mentions": [
+    "Clean & Clear Persa-Gel",
+    "Persa-Gel"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "washing regularly",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "somewhat helpful"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "washing regularly"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "itching",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "no associated symptoms"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "itching"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "bleeding",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "no associated symptoms"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "bleeding"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "no associated symptoms"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "pain"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "parents",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "parents"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "sister",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "sister"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "dog",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "dog"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "bird",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "bird"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "bunnies",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "bunnies"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "7th grade",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "7th grade"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "basketball",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "sport"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "basketball"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "volleyball",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "sport"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "volleyball"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "tap",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "dance"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "tap"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "sunscreen",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "protection",
+    "status": "current",
+    "note": "SPF 30 or higher"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0023"
+   ],
+   "mentions": [
+    "sunscreen"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "SPF 30",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "sun protection factor",
+    "value": "30"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "SPF 30"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "Dr. Juan Price",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0001",
+    "t0015",
+    "t0027",
+    "t0030"
+   ],
+   "mentions": [
+    "Dr. Juan Price"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "chest",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "not too bad"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0003",
+    "t0021"
+   ],
+   "mentions": [
+    "chest"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "back",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "not too bad"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0003",
+    "t0021"
+   ],
+   "mentions": [
+    "back"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "ELF facial cleanser",
+   "type": "MEDICATION",
+   "turn_ids": [
+    "t0010",
+    "t0012"
+   ],
+   "mentions": [
+    "ELF facial cleanser"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "Super Clarity Cleanser",
+   "type": "MEDICATION",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Super Clarity Cleanser"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "toner",
+   "type": "MEDICATION",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "toner"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "morning",
+   "type": "TIME",
+   "turn_ids": [
+    "t0009",
+    "t0010",
+    "t0011"
+   ],
+   "mentions": [
+    "morning"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "night",
+   "type": "TIME",
+   "turn_ids": [
+    "t0009",
+    "t0010"
+   ],
+   "mentions": [
+    "night"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "today",
+   "type": "TIME",
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "today"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "periods",
+   "type": "PROBLEM",
+   "attributes": {
+    "duration": "about two years",
+    "note": "regular"
+   },
+   "turn_ids": [
+    "t0015",
+    "t0017",
+    "t0019"
+   ],
+   "mentions": [
+    "periods"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "school sports",
+   "type": "ACTIVITY",
+   "attributes": {
+    "context": "fall",
+    "note": "causes sweating"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "school sports"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "facial care regimen",
+   "type": "PROCEDURE",
+   "attributes": {
+    "note": "doesn't help as much as desired"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "facial care regimen"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "full exam",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "physical exam",
+    "note": "except for under the underwear and under the bra"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "full exam"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "benign nevi",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "skin lesions",
+    "note": "on trunk and extremities",
+    "location": "arms, legs, back, abdomen"
+   },
+   "turn_ids": [
+    "t0021",
+    "t0025"
+   ],
+   "mentions": [
+    "benign moles",
+    "benign nevi"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "papules",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "skin lesions",
+    "note": "scattered, skin-colored"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "papules"
+   ]
+  },
+  {
+   "id": "n0037",
+   "name": "open and closed comedones",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "skin lesions"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "open and closed comedones"
+   ]
+  },
+  {
+   "id": "n0038",
+   "name": "erythematous papules",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "skin lesions",
+    "note": "on face, primarily on forehead and central cheeks and chin"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "erythematous papules"
+   ]
+  },
+  {
+   "id": "n0039",
+   "name": "forehead",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "erythematous papules"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "forehead"
+   ]
+  },
+  {
+   "id": "n0040",
+   "name": "central cheeks",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "erythematous papules"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "central cheeks"
+   ]
+  },
+  {
+   "id": "n0041",
+   "name": "chin",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "erythematous papules"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "chin"
+   ]
+  },
+  {
+   "id": "n0042",
+   "name": "mild to moderate acne",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "mostly comodonal with a small inflammatory component"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "mild to moderate acne"
+   ]
+  },
+  {
+   "id": "n0043",
+   "name": "mild cleanser",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "washing face",
+    "note": "used in morning and evening"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "mild cleanser"
+   ]
+  },
+  {
+   "id": "n0044",
+   "name": "moisturizer",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "applying after cleansing",
+    "note": "noncomedogenic, with SPF 30 or higher"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "moisturizer"
+   ]
+  },
+  {
+   "id": "n0045",
+   "name": "Adapalene",
+   "type": "MEDICATION",
+   "attributes": {
+    "dose": "0.1%",
+    "form": "cream",
+    "route": "topical",
+    "frequency": "few nights a week, then nightly",
+    "note": "may cause sensitivity, dryness, or irritation"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Adapalene"
+   ]
+  },
+  {
+   "id": "n0046",
+   "name": "six months",
+   "type": "TIME",
+   "attributes": {
+    "note": "follow-up period"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "six months"
+   ]
+  },
+  {
+   "id": "n0047",
+   "name": "next visit",
+   "type": "TIME",
+   "attributes": {
+    "note": "future appointment"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "next visit"
+   ]
+  },
+  {
+   "id": "n0048",
+   "name": "Patient reports acne on the face for two years.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "Patient reports acne on the face for two years."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "acne"
+    ]
+   }
+  },
+  {
+   "id": "n0049",
+   "name": "Patient uses Persa-Gel and washing regularly for acne.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "Patient uses Persa-Gel and washing regularly for acne."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Persa-Gel",
+     "washing regularly"
+    ]
+   }
+  },
+  {
+   "id": "n0050",
+   "name": "Patient reports no associated symptoms such as itching, bleeding, or pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "Patient reports no associated symptoms such as itching, bleeding, or pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "itching",
+     "bleeding",
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0051",
+   "name": "Patient reports acne on the chest and back is not too bad.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002",
+    "t0003"
+   ],
+   "mentions": [
+    "Patient reports acne on the chest and back is not too bad."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chest",
+     "back"
+    ]
+   }
+  },
+  {
+   "id": "n0052",
+   "name": "Patient's current skincare routine includes wiping face with water and washcloth in the morning.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010",
+    "t0012"
+   ],
+   "mentions": [
+    "Patient's current skincare routine includes wiping face with water and washcloth in the morning."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "morning"
+    ]
+   }
+  },
+  {
+   "id": "n0053",
+   "name": "Patient uses ELF Super Clarity Cleanser, toner, and Persa-Gel at night.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient uses ELF Super Clarity Cleanser, toner, and Persa-Gel at night."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ELF facial cleanser",
+     "toner",
+     "night"
+    ]
+   }
+  },
+  {
+   "id": "n0054",
+   "name": "Patient occasionally uses ELF cleanser in the morning if feeling greasy.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Patient occasionally uses ELF cleanser in the morning if feeling greasy."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ELF facial cleanser",
+     "morning"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "Patient reports today as a good day for Kayla Ward",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient reports today as a good day for Kayla Ward"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Kayla Ward"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "Kayla Ward's acne does not flare with her periods",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "Kayla Ward's acne does not flare with her periods"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "acne",
+     "periods"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "Kayla Ward has been getting a regular period for about two years",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "Kayla Ward has been getting a regular period for about two years"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "periods"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "Kayla Ward's acne flared when she started school sports in the fall",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "Kayla Ward's acne flared when she started school sports in the fall"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "acne",
+     "school sports"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "Facial care regimen has not helped Kayla Ward's acne as much as desired",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "Facial care regimen has not helped Kayla Ward's acne as much as desired"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "facial care regimen",
+     "acne"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "Full exam performed today shows multiple benign nevi on the trunk and extremities",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "Full exam performed today shows multiple benign nevi on the trunk and extremities"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "full exam",
+     "benign nevi"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "Scattered skin-colored papules present on Kayla Ward's face",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "Scattered skin-colored papules present on Kayla Ward's face"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "papules"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "Open and closed comedones present on Kayla Ward's face",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "Open and closed comedones present on Kayla Ward's face"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "open and closed comedones"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "Erythematous papules present on Kayla Ward's forehead, central cheeks, and chin",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "Erythematous papules present on Kayla Ward's forehead, central cheeks, and chin"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "erythematous papules",
+     "forehead",
+     "central cheeks",
+     "chin"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Chest and back are relatively spared from Kayla Ward's acne",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "Chest and back are relatively spared from Kayla Ward's acne"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chest",
+     "back",
+     "acne"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "Kayla Ward's acne is diagnosed as mild to moderate, mostly comodonal with a small inflammatory component",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "Kayla Ward's acne is diagnosed as mild to moderate, mostly comodonal with a small inflammatory component"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "mild to moderate acne"
+    ]
+   }
+  },
+  {
+   "id": "n0066",
+   "name": "Patient reports concern about Kayla Ward's acne.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "Patient reports concern about Kayla Ward's acne."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "acne"
+    ]
+   }
+  },
+  {
+   "id": "n0067",
+   "name": "Kayla Ward will use a mild cleanser daily.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Kayla Ward will use a mild cleanser daily."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "mild cleanser"
+    ]
+   }
+  },
+  {
+   "id": "n0068",
+   "name": "Kayla Ward will use a noncomedogenic moisturizer with SPF 30 or higher in the morning.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Kayla Ward will use a noncomedogenic moisturizer with SPF 30 or higher in the morning."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "moisturizer",
+     "sunscreen"
+    ]
+   }
+  },
+  {
+   "id": "n0069",
+   "name": "Kayla Ward will apply Adapalene, 0.1% cream, a few nights a week initially and increase to nightly use.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Kayla Ward will apply Adapalene, 0.1% cream, a few nights a week initially and increase to nightly use."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Adapalene"
+    ]
+   }
+  },
+  {
+   "id": "n0070",
+   "name": "Kayla Ward can use Clean & Clear Persa-Gel as an alternative to Adapalene.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Kayla Ward can use Clean & Clear Persa-Gel as an alternative to Adapalene."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Clean & Clear Persa-Gel"
+    ]
+   }
+  },
+  {
+   "id": "n0071",
+   "name": "Kayla Ward has multiple benign moles on her arms, legs, back, and abdomen.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Kayla Ward has multiple benign moles on her arms, legs, back, and abdomen."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "benign moles"
+    ]
+   }
+  },
+  {
+   "id": "n0072",
+   "name": "Kayla Ward will be followed up in six months.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Kayla Ward will be followed up in six months."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "follow-up"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0003",
+   "source_name": "Kayla Ward",
+   "target_name": "acne",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0007",
+   "source_name": "Kayla Ward",
+   "target_name": "washing regularly",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "Kayla Ward",
+   "target_name": "Persa-Gel",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0025",
+   "source_name": "Kayla Ward",
+   "target_name": "ELF facial cleanser",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0026",
+   "source_name": "Kayla Ward",
+   "target_name": "Super Clarity Cleanser",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0027",
+   "source_name": "Kayla Ward",
+   "target_name": "toner",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0022",
+   "source_name": "Kayla Ward",
+   "target_name": "Dr. Juan Price",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0003",
+    "t0022",
+    "t0023",
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0003",
+   "source_name": "Dr. Juan Price",
+   "target_name": "acne",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0007",
+   "source_name": "Dr. Juan Price",
+   "target_name": "washing regularly",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0006",
+   "source_name": "Dr. Juan Price",
+   "target_name": "Persa-Gel",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0008",
+   "source_name": "Dr. Juan Price",
+   "target_name": "itching",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0009",
+   "source_name": "Dr. Juan Price",
+   "target_name": "bleeding",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0010",
+   "source_name": "Dr. Juan Price",
+   "target_name": "pain",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0011",
+   "source_name": "Dr. Juan Price",
+   "target_name": "parents",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0012",
+   "source_name": "Dr. Juan Price",
+   "target_name": "sister",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0013",
+   "source_name": "Dr. Juan Price",
+   "target_name": "dog",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0014",
+   "source_name": "Dr. Juan Price",
+   "target_name": "bird",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0015",
+   "source_name": "Dr. Juan Price",
+   "target_name": "bunnies",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0016",
+   "source_name": "Dr. Juan Price",
+   "target_name": "7th grade",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0025",
+   "source_name": "Dr. Juan Price",
+   "target_name": "ELF facial cleanser",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0026",
+   "source_name": "Dr. Juan Price",
+   "target_name": "Super Clarity Cleanser",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0027",
+   "source_name": "Dr. Juan Price",
+   "target_name": "toner",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0032",
+   "source_name": "Kayla Ward",
+   "target_name": "school sports",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0033",
+   "source_name": "Kayla Ward",
+   "target_name": "facial care regimen",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0034",
+   "source_name": "Kayla Ward",
+   "target_name": "full exam",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0035",
+   "source_name": "Kayla Ward",
+   "target_name": "benign nevi",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0021",
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0036",
+   "source_name": "Kayla Ward",
+   "target_name": "papules",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0037",
+   "source_name": "Kayla Ward",
+   "target_name": "open and closed comedones",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0038",
+   "source_name": "Kayla Ward",
+   "target_name": "erythematous papules",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0042",
+   "source_name": "Kayla Ward",
+   "target_name": "mild to moderate acne",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0022",
+   "source_name": "Kayla Ward",
+   "target_name": "Dr. Juan Price",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0015",
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0038",
+   "source_name": "acne",
+   "target_name": "erythematous papules",
+   "relation": "causes",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0037",
+   "source_name": "acne",
+   "target_name": "open and closed comedones",
+   "relation": "causes",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0033",
+   "target": "n0003",
+   "source_name": "facial care regimen",
+   "target_name": "acne",
+   "relation": "worsens",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0045",
+   "source_name": "Dr. Juan Price",
+   "target_name": "Adapalene",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0022",
+   "source_name": "acne",
+   "target_name": "Dr. Juan Price",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0022",
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0035",
+   "target": "n0022",
+   "source_name": "benign nevi",
+   "target_name": "Dr. Juan Price",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 3,
+  "n_entities_pre_merge": 49,
+  "n_nodes": 72,
+  "n_relations": 37,
+  "seconds": 165.4,
+  "n_findings": 25,
+  "n_findings_raw": 25,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0048",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0003"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0003"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0029",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0055",
+   "target": "n0001",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0056",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0056",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0057",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0058",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0037",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0038",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0039",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0040",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0042",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0067",
+   "target": "n0043",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0044",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0045",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0070",
+   "target": "n0006",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0071",
+   "target": "n0035",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  }
+ ]
+}

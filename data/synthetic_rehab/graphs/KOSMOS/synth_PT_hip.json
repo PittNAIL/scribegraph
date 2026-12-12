@@ -1,0 +1,483 @@
+{
+ "nodes": [
+  {
+   "id": "synth_rehab_0_n0001",
+   "name": "patient",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "patient_agreement": "will follow up in 2 weeks or sooner if symptoms worsen",
+    "name": "patient"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0007",
+    "t0009",
+    "t0013",
+    "t0015",
+    "t0016",
+    "t0019",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0025",
+    "t0026"
+   ],
+   "mentions": [
+    "daughter",
+    "patient"
+   ]
+  },
+  {
+   "id": "synth_rehab_0_n0002",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "clinician"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0009",
+    "t0011",
+    "t0021"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez",
+    "clinician"
+   ]
+  },
+  {
+   "id": "synth_rehab_0_n0003",
+   "name": "Hip pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "severity": "moderate",
+    "temporality": "intermittent",
+    "body_site": "hip",
+    "impact": "wakes me up at night"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0007",
+    "t0017"
+   ],
+   "mentions": [
+    "Bad leg",
+    "aching",
+    "hip"
+   ],
+   "cui": "C0019559"
+  },
+  {
+   "id": "synth_rehab_0_n0004",
+   "name": "Follow-up visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "follow-up visit",
+    "procedure_status": "completed",
+    "procedure_date": "today"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "follow-up visit"
+   ],
+   "cui": "C0589121"
+  },
+  {
+   "id": "synth_rehab_0_n0005",
+   "name": "Tylenol",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "Tylenol",
+    "three"
+   ],
+   "cui": "C0699142"
+  },
+  {
+   "id": "synth_rehab_0_n0006",
+   "name": "hip precautions",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "bending past ninety, crossing the patient's legs",
+    "activity_status": "current",
+    "notes": "Avoid turning the patient's foot in."
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "bending",
+    "crossing"
+   ]
+  },
+  {
+   "id": "synth_rehab_0_n0007",
+   "name": "foot position",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "foot position",
+    "value_text": "don't turn the patient's foot in",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "foot"
+   ]
+  },
+  {
+   "id": "synth_rehab_0_n0008",
+   "name": "Belt",
+   "type": "OTHER",
+   "class": "Observation",
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "belt"
+   ],
+   "cui": "C0452227"
+  },
+  {
+   "id": "synth_rehab_0_n0009",
+   "name": "Left leg",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "left leg movement",
+    "value_text": "lead with the patient's left leg",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "left leg"
+   ],
+   "cui": "C0230443"
+  },
+  {
+   "id": "synth_rehab_0_n0010",
+   "name": "Hand",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "hand usage",
+    "value_text": "push down with the patient's hands",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "hands"
+   ],
+   "cui": "C0018563"
+  },
+  {
+   "id": "synth_rehab_0_n0011",
+   "name": "Dizziness",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "intermittent",
+    "duration": "short-term",
+    "impact": "wakes me up at night",
+    "notes": "The dizziness is passing."
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "dizziness"
+   ],
+   "cui": "C0012833"
+  },
+  {
+   "id": "synth_rehab_0_n0012",
+   "name": "Blood pressure",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "result_value": "112/70",
+    "result_unit": "mmHg",
+    "interpretation": "normal"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "blood pressure",
+    "one twelve over seventy"
+   ],
+   "cui": "C1271104"
+  },
+  {
+   "id": "synth_rehab_0_n0013",
+   "name": "contact guard",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "contact guard",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_body_site": "legs",
+    "notes": "Performed during walking exercise."
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "contact guard"
+   ]
+  },
+  {
+   "id": "synth_rehab_0_n0014",
+   "name": "ankle pumps",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "ankle pumps",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_body_site": "ankles",
+    "procedure_duration": "three times a day, ten each"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "ankle pumps"
+   ]
+  },
+  {
+   "id": "synth_rehab_0_n0015",
+   "name": "quad sets",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "quad sets",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_body_site": "quadriceps",
+    "procedure_duration": "three times a day, ten each"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "quad sets"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "synth_rehab_0_n0001",
+   "target": "synth_rehab_0_n0006",
+   "source_name": "patient",
+   "target_name": "hip precautions",
+   "relation": "has_activity",
+   "explanation": "The patient is instructed to perform hip precautions, indicating the patient has this activity.",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "synth_rehab_0_n0001",
+   "target": "synth_rehab_0_n0007",
+   "source_name": "patient",
+   "target_name": "foot position",
+   "relation": "has_observation",
+   "explanation": "The patient is instructed not to turn the foot in, indicating the patient has this observation.",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "synth_rehab_0_n0001",
+   "target": "synth_rehab_0_n0009",
+   "source_name": "patient",
+   "target_name": "Left leg",
+   "relation": "has_observation",
+   "explanation": "The patient is instructed to lead with the left leg, indicating the patient has this observation.",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "synth_rehab_0_n0001",
+   "target": "synth_rehab_0_n0010",
+   "source_name": "patient",
+   "target_name": "Hand",
+   "relation": "has_observation",
+   "explanation": "The patient is instructed to push down with the hands, indicating the patient has this observation.",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "synth_rehab_0_n0001",
+   "target": "synth_rehab_0_n0011",
+   "source_name": "patient",
+   "target_name": "Dizziness",
+   "relation": "has_symptom",
+   "explanation": "The patient experienced dizziness when standing up.",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "synth_rehab_0_n0001",
+   "target": "synth_rehab_0_n0013",
+   "source_name": "patient",
+   "target_name": "contact guard",
+   "relation": "has_procedure",
+   "explanation": "The patient is planned to perform ankle pumps as part of their rehabilitation.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "synth_rehab_0_n0001",
+   "target": "synth_rehab_0_n0014",
+   "source_name": "patient",
+   "target_name": "ankle pumps",
+   "relation": "has_procedure",
+   "explanation": "The patient is planned to perform quad sets as part of their rehabilitation.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "synth_rehab_0_n0004",
+   "target": "synth_rehab_0_n0002",
+   "source_name": "Follow-up visit",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "The follow-up visit is documented by the clinician.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "synth_rehab_0_n0002",
+   "target": "synth_rehab_0_n0007",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "foot position",
+   "relation": "has_observation",
+   "explanation": "The clinician noted the observation about the patient's foot position.",
+   "evidence_turn_ids": [
+    "t0008",
+    "t0009"
+   ]
+  },
+  {
+   "source": "synth_rehab_0_n0002",
+   "target": "synth_rehab_0_n0008",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "Belt",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez is holding the patient's belt during the visit.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "synth_rehab_0_n0002",
+   "target": "synth_rehab_0_n0009",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "Left leg",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez is observing the patient's left leg movement during the visit.",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "synth_rehab_0_n0002",
+   "target": "synth_rehab_0_n0010",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "Hand",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez is observing the patient's hand usage during the visit.",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "synth_rehab_0_n0001",
+   "target": "synth_rehab_0_n0005",
+   "source_name": "patient",
+   "target_name": "Tylenol",
+   "relation": "has_medication",
+   "explanation": "The patient is currently taking Tylenol as mentioned in the conversation.",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "synth_rehab_0_n0002",
+   "target": "synth_rehab_0_n0006",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "hip precautions",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez is instructing the patient on hip precautions, indicating a recommendation.",
+   "evidence_turn_ids": [
+    "t0007",
+    "t0008"
+   ]
+  },
+  {
+   "source": "synth_rehab_0_n0012",
+   "target": "synth_rehab_0_n0002",
+   "source_name": "Blood pressure",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents the patient's blood pressure reading.",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "synth_rehab_0_n0002",
+   "target": "synth_rehab_0_n0013",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "contact guard",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends the patient perform ankle pumps as part of the rehabilitation plan.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "synth_rehab_0_n0002",
+   "target": "synth_rehab_0_n0014",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "ankle pumps",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends the patient perform quad sets as part of the rehabilitation plan.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  }
+ ]
+}

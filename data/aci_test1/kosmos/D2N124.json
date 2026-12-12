@@ -1,0 +1,1015 @@
+{
+ "nodes": [
+  {
+   "id": "test1_36_n0001",
+   "name": "Jerry",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Jerry",
+    "age": "45 years",
+    "gender": "male",
+    "hobbies": "working out, going to the gym",
+    "notes": "recently got back into working out, has dogs, works from home"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0004",
+    "t0008",
+    "t0009",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0017",
+    "t0023",
+    "t0025",
+    "t0026",
+    "t0027"
+   ],
+   "mentions": [
+    "45-year-old",
+    "Jerry",
+    "gym",
+    "male",
+    "patient",
+    "ten"
+   ]
+  },
+  {
+   "id": "test1_36_n0002",
+   "name": "Dr. Michael",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Michael",
+    "role": "primary care doctor",
+    "hobbies": "dog walking",
+    "notes": "prescribed meloxicam for Jerry's ankle swelling"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0009",
+    "t0017",
+    "t0025",
+    "t0027",
+    "t0028"
+   ],
+   "mentions": [
+    "Dr. Michael",
+    "clinician"
+   ]
+  },
+  {
+   "id": "test1_36_n0003",
+   "name": "ankle injury",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "today",
+    "severity": "moderate",
+    "temporality": "intermittent",
+    "body_site": "ankle",
+    "course": "unstable",
+    "impact": "can't walk on ankle, difficulty walking, feeling of instability when walking",
+    "notes": "lateral malleolar fracture, requires surgery"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0004",
+    "t0014",
+    "t0015",
+    "t0017"
+   ],
+   "mentions": [
+    "ankle",
+    "ankle injury",
+    "bruised",
+    "hurts",
+    "injure",
+    "lateral malleolar fracture",
+    "outside",
+    "stable",
+    "swollen"
+   ]
+  },
+  {
+   "id": "test1_36_n0004",
+   "name": "swelling on the lateral side of Jerry's ankle",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "ankle swelling observation",
+    "value_text": "swelling on the lateral side of Jerry's ankle",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0009",
+    "t0013",
+    "t0025"
+   ],
+   "mentions": [
+    "lateral side",
+    "swelling",
+    "swollen"
+   ]
+  },
+  {
+   "id": "test1_36_n0005",
+   "name": "exquisite tenderness on the lateral side of Jerry's ankle",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "ankle tenderness observation",
+    "value_text": "some tenderness over the medial deltoid region, exquisite tenderness on the lateral side",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "brisk capillary refill",
+    "exquisite tenderness",
+    "tenderness"
+   ]
+  },
+  {
+   "id": "test1_36_n0006",
+   "name": "right ankle injury",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "right ankle",
+    "impact": "stops Jerry from exercising and may have to sit out for a little bit"
+   },
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "displaced lateral malleolus",
+    "instability",
+    "lateral side",
+    "right ankle",
+    "unstable",
+    "walking"
+   ]
+  },
+  {
+   "id": "test1_36_n0007",
+   "name": "lateral malleolar fracture",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "right ankle",
+    "impact": "stops Jerry from exercising and may have to sit out for a little bit"
+   },
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "lateral malleolar fracture",
+    "surgery"
+   ]
+  },
+  {
+   "id": "test1_36_n0008",
+   "name": "crutches (future)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "about to start"
+   },
+   "turn_ids": [
+    "t0017",
+    "t0023"
+   ],
+   "mentions": [
+    "crutches"
+   ]
+  },
+  {
+   "id": "test1_36_n0009",
+   "name": "Sean",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Sean",
+    "role": "Jerry's son"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "Sean"
+   ]
+  },
+  {
+   "id": "test1_36_n0010",
+   "name": "basketball",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "playing basketball",
+    "activity_context": "at the courts plan",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "basketball"
+   ]
+  },
+  {
+   "id": "test1_36_n0011",
+   "name": "walking",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "walking",
+    "activity_status": "former",
+    "notes": "Jerry's been having trouble walking due to ankle issues."
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "walking"
+   ]
+  },
+  {
+   "id": "test1_36_n0012",
+   "name": "working out",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "working out",
+    "activity_status": "current",
+    "notes": "Jerry recently got back into working out after a period of disruption."
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "working out"
+   ]
+  },
+  {
+   "id": "test1_36_n0013",
+   "name": "Jerry",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Jerry",
+    "role": "patient",
+    "hobbies": "playing basketball with his son",
+    "notes": "Jerry is trying to maintain a good workout routine despite ankle issues."
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "Jerry"
+   ]
+  },
+  {
+   "id": "test1_36_n0014",
+   "name": "Jerry's son",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Sean",
+    "age": "10 years",
+    "hobbies": "playing basketball",
+    "notes": "Sean is a big Steph Curry fan and enjoys playing basketball."
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "Jerry's son",
+    "Sean"
+   ]
+  },
+  {
+   "id": "test1_36_n0015",
+   "name": "Jerry's ankle",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "severity": "moderate",
+    "temporality": "intermittent",
+    "body_site": "ankle",
+    "impact": "can't walk on Jerry's ankle, feels like Jerry's going to possibly injure Jerry's ankle more",
+    "notes": "Jerry's ankle is swollen and tender, causing difficulty walking."
+   },
+   "turn_ids": [
+    "t0009",
+    "t0013"
+   ],
+   "mentions": [
+    "Jerry's ankle"
+   ]
+  },
+  {
+   "id": "test1_36_n0016",
+   "name": "x-ray",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "collection_time": "today",
+    "notes": "AP lateral oblique view of Jerry's right ankle showing a displaced lateral malleolus at the Weber C level."
+   },
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "x-ray"
+   ]
+  },
+  {
+   "id": "test1_36_n0017",
+   "name": "implant materials (plate and screws)",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "implant materials",
+    "value_text": "plate and screws",
+    "context": "during surgery",
+    "notes": "To be used for Jerry's ankle surgery."
+   },
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "plate",
+    "screws"
+   ]
+  },
+  {
+   "id": "test1_36_n0018",
+   "name": "volunteer to coach",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "volunteer to coach",
+    "activity_status": "current",
+    "notes": "Jerry needs to consider his current ankle condition before resuming coaching."
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "volunteer to coach"
+   ]
+  },
+  {
+   "id": "test1_36_n0019",
+   "name": "meloxicam (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "about to start",
+    "indication": "for Jerry's ankle",
+    "notes": "Prescribed to reduce swelling."
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "meloxicam"
+   ]
+  },
+  {
+   "id": "test1_36_n0020",
+   "name": "Jerry's ankle",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "ankle",
+    "status": "active",
+    "impact": "limits ability to walk and perform daily activities",
+    "notes": "Requires elevation and icing to manage swelling."
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Jerry's ankle"
+   ]
+  },
+  {
+   "id": "test1_36_n0021",
+   "name": "Ice Jerry's ankle",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "Ice",
+    "procedure_subject": "Jerry",
+    "procedure_intent": "pain relief",
+    "procedure_body_site": "ankle",
+    "procedure_status": "planned"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "ice"
+   ]
+  },
+  {
+   "id": "test1_36_n0022",
+   "name": "Elevate Jerry's ankle",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "Elevate",
+    "procedure_subject": "Jerry",
+    "procedure_intent": "pain relief",
+    "procedure_body_site": "ankle",
+    "procedure_status": "planned"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "elevate"
+   ]
+  },
+  {
+   "id": "test1_36_n0023",
+   "name": "works from home",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "work situation",
+    "value_text": "works from home",
+    "context": "at home"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "works from home"
+   ]
+  },
+  {
+   "id": "test1_36_n0024",
+   "name": "Jerry's dogs",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "pets",
+    "value_text": "dogs",
+    "notes": "Jerry needs someone to walk his dogs."
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Jerry's dogs"
+   ]
+  },
+  {
+   "id": "test1_36_n0025",
+   "name": "Jerry's family",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "family involvement",
+    "value_text": "refuses to walk Jerry's dog",
+    "notes": "Jerry's family is not helping with walking his dogs."
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Jerry's family"
+   ]
+  },
+  {
+   "id": "test1_36_n0026",
+   "name": "Jerry's dog",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "dog care responsibility",
+    "context": "after Jerry's injury",
+    "notes": "family refuses to help with dog walking"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Jerry's dog"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_36_n0001",
+   "target": "test1_36_n0002",
+   "source_name": "Jerry",
+   "target_name": "Dr. Michael",
+   "relation": "evaluated_by",
+   "explanation": "Dr. Michael evaluated Jerry's ankle injury during the encounter.",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "test1_36_n0001",
+   "target": "test1_36_n0003",
+   "source_name": "Jerry",
+   "target_name": "ankle injury",
+   "relation": "has_condition",
+   "explanation": "Jerry has an ankle injury, which is documented as a condition.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0002",
+    "t0014",
+    "t0017"
+   ]
+  },
+  {
+   "source": "test1_36_n0001",
+   "target": "test1_36_n0004",
+   "source_name": "Jerry",
+   "target_name": "swelling on the lateral side of Jerry's ankle",
+   "relation": "has_observation",
+   "explanation": "Jerry has swelling on the lateral side of Jerry's ankle, which is an observation.",
+   "evidence_turn_ids": [
+    "t0009",
+    "t0013"
+   ]
+  },
+  {
+   "source": "test1_36_n0001",
+   "target": "test1_36_n0005",
+   "source_name": "Jerry",
+   "target_name": "exquisite tenderness on the lateral side of Jerry's ankle",
+   "relation": "has_observation",
+   "explanation": "Jerry has exquisite tenderness on the lateral side of Jerry's ankle, which is an observation.",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "test1_36_n0001",
+   "target": "test1_36_n0006",
+   "source_name": "Jerry",
+   "target_name": "right ankle injury",
+   "relation": "has_condition",
+   "explanation": "Jerry has a right ankle injury, which is documented as a condition.",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "test1_36_n0001",
+   "target": "test1_36_n0010",
+   "source_name": "Jerry",
+   "target_name": "basketball",
+   "relation": "has_activity",
+   "explanation": "Jerry has been working out, which is an activity.",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "test1_36_n0001",
+   "target": "test1_36_n0015",
+   "source_name": "Jerry",
+   "target_name": "Jerry's ankle",
+   "relation": "has_condition",
+   "explanation": "Jerry has an active ankle condition as indicated by the clinician.",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "test1_36_n0001",
+   "target": "test1_36_n0016",
+   "source_name": "Jerry",
+   "target_name": "x-ray",
+   "relation": "has_lab_test",
+   "explanation": "Jerry had an x-ray taken today.",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "test1_36_n0001",
+   "target": "test1_36_n0017",
+   "source_name": "Jerry",
+   "target_name": "implant materials (plate and screws)",
+   "relation": "has_observation",
+   "explanation": "Jerry's ankle requires implant materials (plate and screws) during surgery.",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "test1_36_n0001",
+   "target": "test1_36_n0018",
+   "source_name": "Jerry",
+   "target_name": "volunteer to coach",
+   "relation": "has_activity",
+   "explanation": "Jerry volunteers to coach.",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "test1_36_n0001",
+   "target": "test1_36_n0019",
+   "source_name": "Jerry",
+   "target_name": "meloxicam (new)",
+   "relation": "has_medication",
+   "explanation": "Jerry is about to start taking meloxicam.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_36_n0001",
+   "target": "test1_36_n0020",
+   "source_name": "Jerry",
+   "target_name": "Jerry's ankle",
+   "relation": "has_condition",
+   "explanation": "Jerry has an active ankle condition.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_36_n0001",
+   "target": "test1_36_n0021",
+   "source_name": "Jerry",
+   "target_name": "Ice Jerry's ankle",
+   "relation": "has_procedure",
+   "explanation": "Jerry is instructed to ice his ankle.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_36_n0001",
+   "target": "test1_36_n0022",
+   "source_name": "Jerry",
+   "target_name": "Elevate Jerry's ankle",
+   "relation": "has_procedure",
+   "explanation": "Jerry is instructed to elevate his ankle.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_36_n0001",
+   "target": "test1_36_n0023",
+   "source_name": "Jerry",
+   "target_name": "works from home",
+   "relation": "has_observation",
+   "explanation": "Jerry works from home.",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_36_n0001",
+   "target": "test1_36_n0024",
+   "source_name": "Jerry",
+   "target_name": "Jerry's dogs",
+   "relation": "has_observation",
+   "explanation": "Jerry has dogs.",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_36_n0001",
+   "target": "test1_36_n0025",
+   "source_name": "Jerry",
+   "target_name": "Jerry's family",
+   "relation": "has_observation",
+   "explanation": "Jerry's family refuses to walk his dogs.",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_36_n0004",
+   "target": "test1_36_n0002",
+   "source_name": "swelling on the lateral side of Jerry's ankle",
+   "target_name": "Dr. Michael",
+   "relation": "documented_by",
+   "explanation": "The observation of swelling on the lateral side of Jerry's ankle is documented by Dr. Michael.",
+   "evidence_turn_ids": [
+    "t0009",
+    "t0013"
+   ]
+  },
+  {
+   "source": "test1_36_n0010",
+   "target": "test1_36_n0002",
+   "source_name": "basketball",
+   "target_name": "Dr. Michael",
+   "relation": "documented_by",
+   "explanation": "The observation of Jerry's ankle swelling and tenderness is documented by Dr. Michael.",
+   "evidence_turn_ids": [
+    "t0009",
+    "t0013"
+   ]
+  },
+  {
+   "source": "test1_36_n0016",
+   "target": "test1_36_n0002",
+   "source_name": "x-ray",
+   "target_name": "Dr. Michael",
+   "relation": "documented_by",
+   "explanation": "The observation of implant materials (plate and screws) to be used for Jerry's ankle surgery is documented by Dr. Michael.",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "test1_36_n0002",
+   "target": "test1_36_n0019",
+   "source_name": "Dr. Michael",
+   "target_name": "meloxicam (new)",
+   "relation": "prescribed",
+   "explanation": "Dr. Michael prescribed meloxicam for Jerry's ankle swelling.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_36_n0020",
+   "target": "test1_36_n0002",
+   "source_name": "Jerry's ankle",
+   "target_name": "Dr. Michael",
+   "relation": "documented_by",
+   "explanation": "Dr. Michael documented Jerry's ankle injury.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0002",
+    "t0017"
+   ]
+  },
+  {
+   "source": "test1_36_n0002",
+   "target": "test1_36_n0021",
+   "source_name": "Dr. Michael",
+   "target_name": "Ice Jerry's ankle",
+   "relation": "recommended",
+   "explanation": "Dr. Michael recommended that Jerry ice Jerry's ankle.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_36_n0002",
+   "target": "test1_36_n0022",
+   "source_name": "Dr. Michael",
+   "target_name": "Elevate Jerry's ankle",
+   "relation": "recommended",
+   "explanation": "Dr. Michael recommended that Jerry elevate Jerry's ankle.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_36_n0023",
+   "target": "test1_36_n0002",
+   "source_name": "works from home",
+   "target_name": "Dr. Michael",
+   "relation": "documented_by",
+   "explanation": "Dr. Michael documented that Jerry works from home.",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_36_n0025",
+   "target": "test1_36_n0002",
+   "source_name": "Jerry's family",
+   "target_name": "Dr. Michael",
+   "relation": "documented_by",
+   "explanation": "Dr. Michael documented that Jerry's family refuses to walk Jerry's dog.",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_36_n0003",
+   "target": "test1_36_n0006",
+   "source_name": "ankle injury",
+   "target_name": "right ankle injury",
+   "relation": "associated_with",
+   "explanation": "Jerry's ankle injury is associated with the right ankle injury.",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "test1_36_n0003",
+   "target": "test1_36_n0007",
+   "source_name": "ankle injury",
+   "target_name": "lateral malleolar fracture",
+   "relation": "associated_with",
+   "explanation": "Jerry's ankle injury is associated with the lateral malleolar fracture.",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "test1_36_n0016",
+   "target": "test1_36_n0003",
+   "source_name": "x-ray",
+   "target_name": "ankle injury",
+   "relation": "supports_diagnosis_of",
+   "explanation": "The x-ray supports the diagnosis of the ankle injury.",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "test1_36_n0009",
+   "target": "test1_36_n0010",
+   "source_name": "Sean",
+   "target_name": "basketball",
+   "relation": "has_activity",
+   "explanation": "Sean is currently playing basketball.",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "test1_36_n0019",
+   "target": "test1_36_n0020",
+   "source_name": "meloxicam (new)",
+   "target_name": "Jerry's ankle",
+   "relation": "treats",
+   "explanation": "Meloxicam is prescribed to treat Jerry's ankle condition.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_36_n0013",
+   "target": "test1_36_n0003",
+   "source_name": "Jerry",
+   "target_name": "ankle injury",
+   "relation": "has_condition",
+   "explanation": "Jerry has an active ankle injury that impacts his ability to walk and perform daily activities.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0002",
+    "t0004",
+    "t0014",
+    "t0015",
+    "t0017"
+   ]
+  },
+  {
+   "source": "test1_36_n0013",
+   "target": "test1_36_n0004",
+   "source_name": "Jerry",
+   "target_name": "swelling on the lateral side of Jerry's ankle",
+   "relation": "has_observation",
+   "explanation": "Jerry has swelling on the lateral side of his ankle as observed during the visit.",
+   "evidence_turn_ids": [
+    "t0009",
+    "t0013",
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_36_n0013",
+   "target": "test1_36_n0005",
+   "source_name": "Jerry",
+   "target_name": "exquisite tenderness on the lateral side of Jerry's ankle",
+   "relation": "has_observation",
+   "explanation": "Jerry has exquisite tenderness on the lateral side of his ankle as observed during the visit.",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "test1_36_n0013",
+   "target": "test1_36_n0006",
+   "source_name": "Jerry",
+   "target_name": "right ankle injury",
+   "relation": "has_condition",
+   "explanation": "Jerry has a right ankle injury that impacts his ability to walk and exercise.",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "test1_36_n0013",
+   "target": "test1_36_n0007",
+   "source_name": "Jerry",
+   "target_name": "lateral malleolar fracture",
+   "relation": "has_condition",
+   "explanation": "Dr. Michael diagnosed Jerry with a lateral malleolar fracture.",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "test1_36_n0013",
+   "target": "test1_36_n0010",
+   "source_name": "Jerry",
+   "target_name": "basketball",
+   "relation": "denies_activity",
+   "explanation": "Jerry is having trouble walking due to the ankle injury.",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_36_n0013",
+   "target": "test1_36_n0012",
+   "source_name": "Jerry",
+   "target_name": "working out",
+   "relation": "has_activity",
+   "explanation": "Jerry recently got back into working out.",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "test1_36_n0013",
+   "target": "test1_36_n0015",
+   "source_name": "Jerry",
+   "target_name": "Jerry's ankle",
+   "relation": "has_symptom",
+   "explanation": "Jerry's ankle is swollen and tender, causing difficulty walking.",
+   "evidence_turn_ids": [
+    "t0013",
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_36_n0013",
+   "target": "test1_36_n0020",
+   "source_name": "Jerry",
+   "target_name": "Jerry's ankle",
+   "relation": "has_symptom",
+   "explanation": "Jerry's ankle is swollen and tender, causing difficulty walking.",
+   "evidence_turn_ids": [
+    "t0013",
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_36_n0013",
+   "target": "test1_36_n0021",
+   "source_name": "Jerry",
+   "target_name": "Ice Jerry's ankle",
+   "relation": "has_procedure",
+   "explanation": "Jerry is instructed to ice his ankle.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_36_n0013",
+   "target": "test1_36_n0022",
+   "source_name": "Jerry",
+   "target_name": "Elevate Jerry's ankle",
+   "relation": "has_procedure",
+   "explanation": "Dr. Michael recommends elevating Jerry's ankle as part of the treatment plan.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_36_n0013",
+   "target": "test1_36_n0023",
+   "source_name": "Jerry",
+   "target_name": "works from home",
+   "relation": "has_observation",
+   "explanation": "Jerry works from home, which is an observation about Jerry's work situation.",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_36_n0014",
+   "target": "test1_36_n0010",
+   "source_name": "Jerry's son",
+   "target_name": "basketball",
+   "relation": "has_activity",
+   "explanation": "Jerry's son Sean plays basketball.",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  }
+ ]
+}

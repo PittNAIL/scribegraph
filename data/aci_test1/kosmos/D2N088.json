@@ -1,0 +1,1156 @@
+{
+ "nodes": [
+  {
+   "id": "test1_0_n0001",
+   "name": "shortness of breath",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "about a month ago",
+    "temporality": "intermittent",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0008",
+    "t0014",
+    "t0031"
+   ],
+   "mentions": [
+    "short of breath",
+    "shortness of breath"
+   ]
+  },
+  {
+   "id": "test1_0_n0002",
+   "name": "type two diabetes",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "course": "stable",
+    "notes": "Patient monitors sugar levels during weekdays but less so on weekends."
+   },
+   "turn_ids": [
+    "t0023",
+    "t0024",
+    "t0061"
+   ],
+   "mentions": [
+    "diabetes",
+    "diet",
+    "house parties",
+    "monitoring",
+    "sugar intake",
+    "sugar levels",
+    "type two diabetes"
+   ]
+  },
+  {
+   "id": "test1_0_n0003",
+   "name": "hypertension",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "course": "stable",
+    "notes": "Patient monitors blood pressure during weekdays but less so on weekends."
+   },
+   "turn_ids": [
+    "t0027",
+    "t0028",
+    "t0065"
+   ],
+   "mentions": [
+    "blood pressures",
+    "control",
+    "high blood pressure",
+    "monitoring"
+   ]
+  },
+  {
+   "id": "test1_0_n0004",
+   "name": "robitussin (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "about to start",
+    "indication": "for cough"
+   },
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "ibuprofen",
+    "robitussin",
+    "tylenol"
+   ]
+  },
+  {
+   "id": "test1_0_n0005",
+   "name": "physical exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "physical exam",
+    "procedure_status": "completed",
+    "procedure_body_site": "heart, lungs, lower extremities, elbows",
+    "procedure_outcome": "heart sounds strong, lungs have scattered ronchi, edema in lower extremities, pain in elbows"
+   },
+   "turn_ids": [
+    "t0035",
+    "t0037",
+    "t0039"
+   ],
+   "mentions": [
+    "cough",
+    "edema",
+    "elbows",
+    "heart",
+    "lower extremities",
+    "lungs",
+    "physical exam",
+    "ronchi",
+    "strong"
+   ]
+  },
+  {
+   "id": "test1_0_n0006",
+   "name": "tiredness",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "last week or so",
+    "temporality": "intermittent",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "tired"
+   ]
+  },
+  {
+   "id": "test1_0_n0007",
+   "name": "covid vaccines",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "covid vaccines"
+   ]
+  },
+  {
+   "id": "test1_0_n0008",
+   "name": "seasonal allergies",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "seasonal allergies"
+   ]
+  },
+  {
+   "id": "test1_0_n0009",
+   "name": "absence of seasonal allergies",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "history of seasonal allergies",
+    "value_text": "none"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "none"
+   ]
+  },
+  {
+   "id": "test1_0_n0010",
+   "name": "coughing",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "intermittent",
+    "course": "getting worse"
+   },
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "coughing"
+   ]
+  },
+  {
+   "id": "test1_0_n0011",
+   "name": "fevers",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true",
+    "temporality": "intermittent",
+    "notes": "Patient feels fever might come next."
+   },
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "fevers"
+   ]
+  },
+  {
+   "id": "test1_0_n0012",
+   "name": "fever",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "temperature sensation",
+    "value_text": "felt a little warm",
+    "context": "after exercise"
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "warm"
+   ]
+  },
+  {
+   "id": "test1_0_n0013",
+   "name": "muscle aches",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "muscle aches"
+   ]
+  },
+  {
+   "id": "test1_0_n0014",
+   "name": "joint pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "elbows, knees",
+    "notes": "Joint pain occurred due to lifting heavy bags."
+   },
+   "turn_ids": [
+    "t0019",
+    "t0020"
+   ],
+   "mentions": [
+    "joint pain",
+    "knees",
+    "tension"
+   ]
+  },
+  {
+   "id": "test1_0_n0015",
+   "name": "fatigue",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "fatigue"
+   ]
+  },
+  {
+   "id": "test1_0_n0016",
+   "name": "elbow pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "severity": "moderate",
+    "temporality": "intermittent",
+    "body_site": "elbows",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "elbows"
+   ]
+  },
+  {
+   "id": "test1_0_n0017",
+   "name": "lifting heavy items",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "lifting the bags",
+    "activity_context": "at work"
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "lifting the bags"
+   ]
+  },
+  {
+   "id": "test1_0_n0018",
+   "name": "depression",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "course": "stable",
+    "impact": "hard to concentrate at work",
+    "notes": "managed through barre classes"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "depression"
+   ]
+  },
+  {
+   "id": "test1_0_n0019",
+   "name": "Andrew (59-year-old male)",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Andrew",
+    "age": "59 years",
+    "gender": "male",
+    "relationship": "married",
+    "hobbies": "barre classes",
+    "patient_agreement": "agrees with the recommended medical treatment plan"
+   },
+   "turn_ids": [
+    "t0007",
+    "t0022"
+   ],
+   "mentions": [
+    "crazy year and a half",
+    "wife"
+   ]
+  },
+  {
+   "id": "test1_0_n0020",
+   "name": "no",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "blood pressure elevation",
+    "value_text": "no",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "no"
+   ]
+  },
+  {
+   "id": "test1_0_n0021",
+   "name": "cuff",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "blood pressure reading",
+    "context": "at home",
+    "notes": "Patient monitors blood pressure regularly during weekdays."
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "cuff"
+   ]
+  },
+  {
+   "id": "test1_0_n0022",
+   "name": "work",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "going to work",
+    "activity_frequency": "weekdays",
+    "activity_context": "during weekdays",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "work"
+   ]
+  },
+  {
+   "id": "test1_0_n0023",
+   "name": "taking medication",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "taking medication",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "taking"
+   ]
+  },
+  {
+   "id": "test1_0_n0024",
+   "name": "joint pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "negation": "no",
+    "notes": "Patient has endorsed joint pain."
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "joint pain"
+   ]
+  },
+  {
+   "id": "test1_0_n0025",
+   "name": "nausea",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "nausea"
+   ]
+  },
+  {
+   "id": "test1_0_n0026",
+   "name": "vomiting",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "vomiting"
+   ]
+  },
+  {
+   "id": "test1_0_n0027",
+   "name": "diarrhea",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "diarrhea"
+   ]
+  },
+  {
+   "id": "test1_0_n0028",
+   "name": "vital signs",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "vital signs",
+    "value_text": "look quite good",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "vital signs"
+   ]
+  },
+  {
+   "id": "test1_0_n0029",
+   "name": "fever",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "fever"
+   ]
+  },
+  {
+   "id": "test1_0_n0030",
+   "name": "chest x-ray",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "interpretation": "normal"
+   },
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "airspace disease",
+    "chest x-ray",
+    "pneumonia"
+   ]
+  },
+  {
+   "id": "test1_0_n0031",
+   "name": "hemoglobin a1c",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "result_value": "8",
+    "result_unit": "%",
+    "interpretation": "elevated",
+    "collection_time": "today"
+   },
+   "turn_ids": [
+    "t0043"
+   ],
+   "mentions": [
+    "diabetic labs",
+    "eight",
+    "hemoglobin a1c",
+    "seven",
+    "six"
+   ]
+  },
+  {
+   "id": "test1_0_n0032",
+   "name": "palpation",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_body_site": "elbows",
+    "procedure_status": "completed",
+    "procedure_outcome": "pain to palpation"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "palpation"
+   ]
+  },
+  {
+   "id": "test1_0_n0033",
+   "name": "upper respiratory infection",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "persistent",
+    "impact": "may require further testing to rule out other conditions"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "upper respiratory infection"
+   ]
+  },
+  {
+   "id": "test1_0_n0034",
+   "name": "viral syndrome",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "persistent",
+    "impact": "requires further testing to rule out other conditions"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "viral syndrome"
+   ]
+  },
+  {
+   "id": "test1_0_n0035",
+   "name": "covid test",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "planned",
+    "notes": "to ensure the patient does not have COVID"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "covid test"
+   ]
+  },
+  {
+   "id": "test1_0_n0036",
+   "name": "exposures",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_status": "none"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "exposures"
+   ]
+  },
+  {
+   "id": "test1_0_n0037",
+   "name": "cough",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "cough"
+   ]
+  },
+  {
+   "id": "test1_0_n0038",
+   "name": "fever",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "fever"
+   ]
+  },
+  {
+   "id": "test1_0_n0039",
+   "name": "depression",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "resolved"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "depression"
+   ]
+  },
+  {
+   "id": "test1_0_n0040",
+   "name": "psychotherapy",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic"
+   },
+   "turn_ids": [
+    "t0057"
+   ],
+   "mentions": [
+    "psychotherapy"
+   ]
+  },
+  {
+   "id": "test1_0_n0041",
+   "name": "metformin (updated)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "1000",
+    "dose_unit": "milligrams",
+    "dose_raw": "1000 milligrams",
+    "frequency_text": "twice daily",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "1000 milligrams",
+    "metformin",
+    "twice daily"
+   ]
+  },
+  {
+   "id": "test1_0_n0042",
+   "name": "hemoglobin a1c",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "planned",
+    "collection_time": "in four months"
+   },
+   "turn_ids": [
+    "t0063"
+   ],
+   "mentions": [
+    "hemoglobin a1c"
+   ]
+  },
+  {
+   "id": "test1_0_n0043",
+   "name": "lisinopril (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "20",
+    "dose_unit": "milligrams",
+    "dose_raw": "20 milligrams daily",
+    "frequency_text": "daily",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0065",
+    "t0067",
+    "t0070",
+    "t0071"
+   ],
+   "mentions": [
+    "20 milligrams a day",
+    "20 milligrams daily",
+    "lisinopril"
+   ]
+  },
+  {
+   "id": "test1_0_n0044",
+   "name": "lipid panel",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0067"
+   ],
+   "mentions": [
+    "lipid panel"
+   ]
+  },
+  {
+   "id": "test1_0_n0045",
+   "name": "follow-up appointment",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "follow-up appointment",
+    "procedure_status": "planned",
+    "procedure_date": "in about four months",
+    "procedure_performer": "primary care doctor",
+    "procedure_location": "outpatient clinic"
+   },
+   "turn_ids": [
+    "t0071"
+   ],
+   "mentions": [
+    "follow-up appointment"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_0_n0004",
+   "target": "test1_0_n0037",
+   "source_name": "robitussin (new)",
+   "target_name": "cough",
+   "relation": "treats",
+   "explanation": "Robitussin is prescribed for the patient's cough.",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "test1_0_n0035",
+   "target": "test1_0_n0033",
+   "source_name": "covid test",
+   "target_name": "upper respiratory infection",
+   "relation": "supports_diagnosis_of",
+   "explanation": "The clinician orders a COVID test to support the diagnosis of the viral syndrome.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_0_n0035",
+   "target": "test1_0_n0034",
+   "source_name": "covid test",
+   "target_name": "viral syndrome",
+   "relation": "supports_diagnosis_of",
+   "explanation": "The clinician orders a COVID test to support the diagnosis of the viral syndrome.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0001",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "shortness of breath",
+   "relation": "has_symptom",
+   "explanation": "The patient reports experiencing shortness of breath.",
+   "evidence_turn_ids": [
+    "t0008",
+    "t0014",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0003",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "hypertension",
+   "relation": "has_condition",
+   "explanation": "The patient has a history of hypertension.",
+   "evidence_turn_ids": [
+    "t0007",
+    "t0027",
+    "t0028",
+    "t0065"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0004",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "robitussin (new)",
+   "relation": "has_medication",
+   "explanation": "The patient is about to start taking Robitussin for cough.",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0005",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "physical exam",
+   "relation": "has_procedure",
+   "explanation": "The patient undergoes a physical exam.",
+   "evidence_turn_ids": [
+    "t0035",
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0006",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "tiredness",
+   "relation": "has_symptom",
+   "explanation": "The patient reports feeling tired.",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0007",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "covid vaccines",
+   "relation": "has_medication",
+   "explanation": "The patient has received both doses of the COVID vaccine.",
+   "evidence_turn_ids": [
+    "t0009",
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0008",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "seasonal allergies",
+   "relation": "denies_condition",
+   "explanation": "The patient explicitly denies having seasonal allergies.",
+   "evidence_turn_ids": [
+    "t0011",
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0010",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "coughing",
+   "relation": "has_symptom",
+   "explanation": "The patient mentions that they feel like coughing up something will happen next, implying they have a symptom of coughing.",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0011",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "fevers",
+   "relation": "denies_condition",
+   "explanation": "The patient denies having fevers, indicating they do not have the condition of fever.",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0013",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "muscle aches",
+   "relation": "has_symptom",
+   "explanation": "The patient mentions joint pain in their elbows and knees.",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0016",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "elbow pain",
+   "relation": "has_symptom",
+   "explanation": "The patient mentions elbow pain.",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0020",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "no",
+   "relation": "denies_observation",
+   "explanation": "The patient denies that their blood pressure has been elevated.",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0021",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "cuff",
+   "relation": "has_observation",
+   "explanation": "The patient mentions monitoring their blood pressure at home with a cuff.",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0022",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "work",
+   "relation": "has_activity",
+   "explanation": "The patient mentions going to work regularly.",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0023",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "taking medication",
+   "relation": "has_procedure",
+   "explanation": "The patient confirms they are taking their medication.",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0024",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "joint pain",
+   "relation": "has_symptom",
+   "explanation": "The patient mentions endorsing joint pain.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0025",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "nausea",
+   "relation": "denies_condition",
+   "explanation": "The patient denies nausea when asked by the clinician.",
+   "evidence_turn_ids": [
+    "t0031",
+    "t0032"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0026",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "vomiting",
+   "relation": "denies_condition",
+   "explanation": "The patient denies vomiting when asked by the clinician.",
+   "evidence_turn_ids": [
+    "t0031",
+    "t0034"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0027",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "diarrhea",
+   "relation": "denies_condition",
+   "explanation": "The patient denies diarrhea when asked by the clinician.",
+   "evidence_turn_ids": [
+    "t0031",
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0030",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "chest x-ray",
+   "relation": "has_lab_test",
+   "explanation": "The patient had a chest x-ray which showed no airspace disease or pneumonia.",
+   "evidence_turn_ids": [
+    "t0041"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0031",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "hemoglobin a1c",
+   "relation": "has_lab_test",
+   "explanation": "The patient had a hemoglobin A1c test which showed an elevated result.",
+   "evidence_turn_ids": [
+    "t0043"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0032",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "palpation",
+   "relation": "has_procedure",
+   "explanation": "The patient underwent a palpation procedure during the physical exam.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0033",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "upper respiratory infection",
+   "relation": "has_condition",
+   "explanation": "The patient has an active upper respiratory infection.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0034",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "viral syndrome",
+   "relation": "has_condition",
+   "explanation": "The patient has a viral syndrome.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0035",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "covid test",
+   "relation": "has_lab_test",
+   "explanation": "The patient is scheduled to undergo a COVID test.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0036",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "exposures",
+   "relation": "denies_activity",
+   "explanation": "The clinician asked about exposures and the patient responded with 'no' (implied by 'mm-hmm').",
+   "evidence_turn_ids": [
+    "t0051",
+    "t0052"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0037",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "cough",
+   "relation": "denies_condition",
+   "explanation": "The clinician asked about fever and the patient responded with 'no' (implied by 'mm-hmm').",
+   "evidence_turn_ids": [
+    "t0053",
+    "t0054"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0038",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "fever",
+   "relation": "has_condition",
+   "explanation": "The patient has a history of depression, which is being managed.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_0_n0019",
+   "target": "test1_0_n0041",
+   "source_name": "Andrew (59-year-old male)",
+   "target_name": "metformin (updated)",
+   "relation": "has_medication",
+   "explanation": "The patient is currently taking metformin.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  }
+ ]
+}

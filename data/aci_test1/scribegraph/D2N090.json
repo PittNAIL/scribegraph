@@ -1,0 +1,2042 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "albert",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0003",
+    "t0005"
+   ],
+   "mentions": [
+    "albert"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "nurse",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0003",
+    "t0077"
+   ],
+   "mentions": [
+    "nurse"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "dax",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0003"
+   ],
+   "mentions": [
+    "dax"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "62-year-old",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "62-year-old"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "male",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "male"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "depression",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "duration": "year-and-a-half",
+    "note": "patient has moments but generally manages"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0035",
+    "t0036",
+    "t0071"
+   ],
+   "mentions": [
+    "depression"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "type 2 diabetes",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "type 2 diabetes"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "kidney transplant",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "transplant occurred previously",
+    "result": "good"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0025",
+    "t0033",
+    "t0073"
+   ],
+   "mentions": [
+    "kidney function",
+    "kidney transplant"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "emergency room follow-up",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "follow-up",
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "emergency room follow-up"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "blood sugar readings",
+   "type": "LAB_TEST",
+   "attributes": {
+    "value": "high",
+    "result": "elevated"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "blood sugar readings"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "wife",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "relationship": "spouse"
+   },
+   "turn_ids": [
+    "t0008",
+    "t0042"
+   ],
+   "mentions": [
+    "wife"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "mother",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "relationship": "parent"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "mother"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "fall",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "fall"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "hip replacement",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "hip replacement",
+    "status": "past"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "hip replacement"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "hospital",
+   "type": "PROCEDURE",
+   "attributes": {
+    "context": "admission",
+    "status": "past"
+   },
+   "turn_ids": [
+    "t0011",
+    "t0014"
+   ],
+   "mentions": [
+    "hospital"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "last week",
+   "type": "TIME",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "last week"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "fast food",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "eating",
+    "context": "grabbing meals"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "fast food"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "diet",
+   "type": "ACTIVITY",
+   "attributes": {
+    "status": "current",
+    "context": "not as consistent on the weekend"
+   },
+   "turn_ids": [
+    "t0021",
+    "t0022"
+   ],
+   "mentions": [
+    "diet"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "immunotherapy meds",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "patient has been diligent"
+   },
+   "turn_ids": [
+    "t0027",
+    "t0073"
+   ],
+   "mentions": [
+    "immunosuppression medications",
+    "immunotherapy meds"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "dr. reyes",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "consulted about three weeks ago"
+   },
+   "turn_ids": [
+    "t0031",
+    "t0073"
+   ],
+   "mentions": [
+    "dr. reyes"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "three weeks ago",
+   "type": "TIME",
+   "attributes": {
+    "note": "time of last consultation with dr. reyes"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "three weeks ago"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "medical therapy",
+   "type": "PROCEDURE",
+   "attributes": {
+    "status": "planned",
+    "note": "considering due to current medications"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "medical therapy"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "meditation",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "meditation",
+    "status": "current",
+    "duration": "at least for a couple more months",
+    "note": "current strategy"
+   },
+   "turn_ids": [
+    "t0042",
+    "t0071"
+   ],
+   "mentions": [
+    "meditation"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "chest pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "denied by patient"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "chest pain"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "shortness of breath",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "denied by patient"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "shortness of breath"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "lightheadedness",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "denied by patient"
+   },
+   "turn_ids": [
+    "t0047"
+   ],
+   "mentions": [
+    "lightheadedness"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "dizziness",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "denied by patient"
+   },
+   "turn_ids": [
+    "t0047"
+   ],
+   "mentions": [
+    "dizziness"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "pulse ox",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "pulse ox",
+    "value": "great"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "pulse ox"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "blood pressure",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "blood pressure",
+    "value": "right where they should be"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "blood pressure"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "heart rate",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "heart rate",
+    "value": "right where they should be"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "heart rate"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "carotid bruits",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "not appreciated"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "carotid bruits"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "systolic ejection murmur",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "severity": "slight 2/6",
+    "note": "heard before"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "systolic ejection murmur"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "lungs",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "both",
+    "note": "clear"
+   },
+   "turn_ids": [
+    "t0057"
+   ],
+   "mentions": [
+    "lungs"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "edema",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "location": "lower extremities",
+    "severity": "1+"
+   },
+   "turn_ids": [
+    "t0057"
+   ],
+   "mentions": [
+    "edema"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "dragon",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0061",
+    "t0063",
+    "t0071",
+    "t0079"
+   ],
+   "mentions": [
+    "dragon"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "lantus",
+   "type": "LAB_TEST",
+   "attributes": {
+    "value": "162",
+    "unit": "mg/dL",
+    "note": "blood sugar",
+    "status": "current",
+    "dose": "20",
+    "route": "at night"
+   },
+   "turn_ids": [
+    "t0061",
+    "t0063",
+    "t0069",
+    "t0071"
+   ],
+   "mentions": [
+    "diabetes labs",
+    "glucose",
+    "hemoglobin a1c",
+    "hyperglycemia",
+    "lantus"
+   ]
+  },
+  {
+   "id": "n0037",
+   "name": "a couple months",
+   "type": "TIME",
+   "attributes": {
+    "note": "order another hemoglobin a1c"
+   },
+   "turn_ids": [
+    "t0071"
+   ],
+   "mentions": [
+    "a couple months"
+   ]
+  },
+  {
+   "id": "n0038",
+   "name": "patient",
+   "type": "PERSON_PATIENT"
+  },
+  {
+   "id": "n0039",
+   "name": "Patient is a 62-year-old male.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "Patient is a 62-year-old male."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "age",
+     "gender"
+    ]
+   }
+  },
+  {
+   "id": "n0040",
+   "name": "Patient has a past medical history of depression.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "Patient has a past medical history of depression."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "depression"
+    ]
+   }
+  },
+  {
+   "id": "n0041",
+   "name": "Patient has a past medical history of type 2 diabetes.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "Patient has a past medical history of type 2 diabetes."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "type 2 diabetes"
+    ]
+   }
+  },
+  {
+   "id": "n0042",
+   "name": "Patient has a past medical history of kidney transplant.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "Patient has a past medical history of kidney transplant."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "kidney transplant"
+    ]
+   }
+  },
+  {
+   "id": "n0043",
+   "name": "Patient visited the emergency room due to feeling woozy over the weekend.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "Patient visited the emergency room due to feeling woozy over the weekend."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "emergency room",
+     "feeling woozy"
+    ]
+   }
+  },
+  {
+   "id": "n0044",
+   "name": "Patient's blood sugar was elevated during the emergency room visit.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient's blood sugar was elevated during the emergency room visit."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood sugar"
+    ]
+   }
+  },
+  {
+   "id": "n0045",
+   "name": "Patient was not admitted to the hospital.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Patient was not admitted to the hospital."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hospital admission"
+    ]
+   }
+  },
+  {
+   "id": "n0046",
+   "name": "Patient's elevated blood sugar was related to poor dietary habits due to caring for his mother.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient's elevated blood sugar was related to poor dietary habits due to caring for his mother."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "blood sugar",
+     "dietary habits"
+    ]
+   }
+  },
+  {
+   "id": "n0047",
+   "name": "Patient's mother had a hip replacement after a fall.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient's mother had a hip replacement after a fall."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "mother",
+     "fall",
+     "hip replacement"
+    ]
+   }
+  },
+  {
+   "id": "n0048",
+   "name": "Patient feels better after returning home from the emergency room visit.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "Patient feels better after returning home from the emergency room visit."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "feeling better"
+    ]
+   }
+  },
+  {
+   "id": "n0049",
+   "name": "Patient has been following their diet closely since the emergency room visit.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Patient has been following their diet closely since the emergency room visit."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "diet"
+    ]
+   }
+  },
+  {
+   "id": "n0050",
+   "name": "Patient's diet is inconsistent on weekends.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "Patient's diet is inconsistent on weekends."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "diet"
+    ]
+   }
+  },
+  {
+   "id": "n0051",
+   "name": "Patient has a kidney transplant.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Patient has a kidney transplant."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "kidney transplant"
+    ]
+   }
+  },
+  {
+   "id": "n0052",
+   "name": "Patient is taking immunotherapy medications.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "Patient is taking immunotherapy medications."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "immunotherapy meds"
+    ]
+   }
+  },
+  {
+   "id": "n0053",
+   "name": "Patient has been diligent about taking immunotherapy medications.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "Patient has been diligent about taking immunotherapy medications."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "immunotherapy meds"
+    ]
+   }
+  },
+  {
+   "id": "n0054",
+   "name": "Patient's last visit with Dr. Reyes was about three weeks ago.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Patient's last visit with Dr. Reyes was about three weeks ago."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "dr. reyes",
+     "three weeks ago"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "Patient's kidney function is good.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Patient's kidney function is good."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "kidney function"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "Patient has experienced depression for about a year and a half.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "Patient has experienced depression for about a year and a half."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "depression"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "Patient has been managing depression by finding time to relax.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "Patient has been managing depression by finding time to relax."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "depression"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "Clinician and patient previously discussed holding off on medical therapy due to multiple medications.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037",
+    "t0039"
+   ],
+   "mentions": [
+    "Clinician and patient previously discussed holding off on medical therapy due to multiple medications."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "medical therapy"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "Patient prefers to continue meditation rather than pursue therapy.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0042"
+   ],
+   "mentions": [
+    "Patient prefers to continue meditation rather than pursue therapy."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "meditation"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "Patient denies any chest pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0046"
+   ],
+   "mentions": [
+    "Patient denies any chest pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chest pain"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "Patient denies any shortness of breath.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0046"
+   ],
+   "mentions": [
+    "Patient denies any shortness of breath."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "shortness of breath"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "Patient denies any lightheadedness.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0048"
+   ],
+   "mentions": [
+    "Patient denies any lightheadedness."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lightheadedness"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "Patient denies any dizziness.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0048"
+   ],
+   "mentions": [
+    "Patient denies any dizziness."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "dizziness"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Patient's vital signs are within normal limits.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Patient's vital signs are within normal limits."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pulse ox",
+     "blood pressure",
+     "heart rate"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "No carotid bruits detected during physical exam.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "No carotid bruits detected during physical exam."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "carotid bruits"
+    ]
+   }
+  },
+  {
+   "id": "n0066",
+   "name": "Slight 2/6 systolic ejection murmur present, as noted previously.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "Slight 2/6 systolic ejection murmur present, as noted previously."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "systolic ejection murmur"
+    ]
+   }
+  },
+  {
+   "id": "n0067",
+   "name": "Lungs are clear on auscultation.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0057"
+   ],
+   "mentions": [
+    "Lungs are clear on auscultation."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lungs"
+    ]
+   }
+  },
+  {
+   "id": "n0068",
+   "name": "1+ edema present in lower extremities.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0057"
+   ],
+   "mentions": [
+    "1+ edema present in lower extremities."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "edema"
+    ]
+   }
+  },
+  {
+   "id": "n0069",
+   "name": "Patient's blood sugar is 162 mg/dL.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Patient's blood sugar is 162 mg/dL."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "glucose"
+    ]
+   }
+  },
+  {
+   "id": "n0070",
+   "name": "Patient has not eaten before coming in.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0062"
+   ],
+   "mentions": [
+    "Patient has not eaten before coming in."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": []
+   }
+  },
+  {
+   "id": "n0071",
+   "name": "Patient's hemoglobin A1C level is 8%.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0063"
+   ],
+   "mentions": [
+    "Patient's hemoglobin A1C level is 8%."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hemoglobin a1c"
+    ]
+   }
+  },
+  {
+   "id": "n0072",
+   "name": "Patient's hemoglobin A1C level is higher than normal.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0063"
+   ],
+   "mentions": [
+    "Patient's hemoglobin A1C level is higher than normal."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "hemoglobin a1c"
+    ]
+   }
+  },
+  {
+   "id": "n0073",
+   "name": "Patient's blood sugars have been elevated over time.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0065"
+   ],
+   "mentions": [
+    "Patient's blood sugars have been elevated over time."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "hyperglycemia"
+    ]
+   }
+  },
+  {
+   "id": "n0074",
+   "name": "Clinician plans to increase Patient's Lantus dose to 20 units at night.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0069"
+   ],
+   "mentions": [
+    "Clinician plans to increase Patient's Lantus dose to 20 units at night."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lantus"
+    ]
+   }
+  },
+  {
+   "id": "n0075",
+   "name": "Clinician orders another hemoglobin A1C test in a couple of months.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0071"
+   ],
+   "mentions": [
+    "Clinician orders another hemoglobin A1C test in a couple of months."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hemoglobin a1c"
+    ]
+   }
+  },
+  {
+   "id": "n0076",
+   "name": "Patient's depression is being managed with meditation.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0071"
+   ],
+   "mentions": [
+    "Patient's depression is being managed with meditation."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "depression",
+     "meditation"
+    ]
+   }
+  },
+  {
+   "id": "n0077",
+   "name": "Clinician advises holding off on medication or therapy for depression at this time.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0071"
+   ],
+   "mentions": [
+    "Clinician advises holding off on medication or therapy for depression at this time."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "depression"
+    ]
+   }
+  },
+  {
+   "id": "n0078",
+   "name": "Patient's kidney function is stable.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0073"
+   ],
+   "mentions": [
+    "Patient's kidney function is stable."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "kidney transplant"
+    ]
+   }
+  },
+  {
+   "id": "n0079",
+   "name": "Dr. Reyes will manage Patient's immunosuppression medications.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0073"
+   ],
+   "mentions": [
+    "Dr. Reyes will manage Patient's immunosuppression medications."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "dr. reyes",
+     "immunosuppression medications"
+    ]
+   }
+  },
+  {
+   "id": "n0080",
+   "name": "Nurse will check Patient out soon.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "Nurse will check Patient out soon."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "nurse"
+    ]
+   }
+  },
+  {
+   "id": "n0081",
+   "name": "Clinician instructs Dragon to finalize the note.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0079"
+   ],
+   "mentions": [
+    "Clinician instructs Dragon to finalize the note."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "dragon"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "albert",
+   "target_name": "depression",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0007",
+   "source_name": "albert",
+   "target_name": "type 2 diabetes",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0008",
+   "source_name": "albert",
+   "target_name": "kidney transplant",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0017",
+   "source_name": "albert",
+   "target_name": "fast food",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0009",
+   "source_name": "albert",
+   "target_name": "emergency room follow-up",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0010",
+   "source_name": "albert",
+   "target_name": "blood sugar readings",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "albert",
+   "target_name": "nurse",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0003"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0003",
+   "source_name": "albert",
+   "target_name": "dax",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0003"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0015",
+   "source_name": "albert",
+   "target_name": "hospital",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0012",
+   "target": "n0013",
+   "source_name": "mother",
+   "target_name": "fall",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0012",
+   "target": "n0014",
+   "source_name": "mother",
+   "target_name": "hip replacement",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0010",
+   "target": "n0001",
+   "source_name": "blood sugar readings",
+   "target_name": "albert",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0013",
+   "target": "n0001",
+   "source_name": "fall",
+   "target_name": "albert",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0014",
+   "target": "n0001",
+   "source_name": "hip replacement",
+   "target_name": "albert",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0018",
+   "source_name": "patient",
+   "target_name": "diet",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0008",
+   "source_name": "patient",
+   "target_name": "kidney transplant",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0019",
+   "source_name": "patient",
+   "target_name": "immunotherapy meds",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0028",
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0020",
+   "source_name": "patient",
+   "target_name": "dr. reyes",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0021",
+   "target": "n0020",
+   "source_name": "three weeks ago",
+   "target_name": "dr. reyes",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0008",
+   "source_name": "patient",
+   "target_name": "kidney transplant",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0006",
+   "source_name": "patient",
+   "target_name": "depression",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0020",
+   "target": "n0008",
+   "source_name": "dr. reyes",
+   "target_name": "kidney transplant",
+   "relation": "monitors",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0020",
+   "target": "n0008",
+   "source_name": "dr. reyes",
+   "target_name": "kidney transplant",
+   "relation": "supports_diagnosis_of",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0023",
+   "source_name": "patient",
+   "target_name": "meditation",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0042"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0031",
+   "source_name": "patient",
+   "target_name": "carotid bruits",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0032",
+   "source_name": "patient",
+   "target_name": "systolic ejection murmur",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0034",
+   "source_name": "patient",
+   "target_name": "edema",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  },
+  {
+   "source": "n0035",
+   "target": "n0036",
+   "source_name": "dragon",
+   "target_name": "lantus",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0061",
+    "t0063",
+    "t0071"
+   ]
+  },
+  {
+   "source": "n0035",
+   "target": "n0036",
+   "source_name": "dragon",
+   "target_name": "lantus",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0069"
+   ]
+  },
+  {
+   "source": "n0035",
+   "target": "n0036",
+   "source_name": "dragon",
+   "target_name": "lantus",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0069"
+   ]
+  },
+  {
+   "source": "n0035",
+   "target": "n0006",
+   "source_name": "dragon",
+   "target_name": "depression",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  },
+  {
+   "source": "n0035",
+   "target": "n0023",
+   "source_name": "dragon",
+   "target_name": "meditation",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  },
+  {
+   "source": "n0035",
+   "target": "n0008",
+   "source_name": "dragon",
+   "target_name": "kidney transplant",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0035",
+   "target": "n0020",
+   "source_name": "dragon",
+   "target_name": "dr. reyes",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0035",
+   "target": "n0019",
+   "source_name": "dragon",
+   "target_name": "immunotherapy meds",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 5,
+  "n_entities_pre_merge": 44,
+  "n_nodes": 81,
+  "n_relations": 35,
+  "seconds": 179.9,
+  "n_findings": 43,
+  "n_findings_raw": 43,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0040",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0042",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0013",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0050",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0052",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0053",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0054",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0008",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0042"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0061",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0062",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0063",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0064",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0029",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0030",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0067",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0036",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0071",
+   "target": "n0036",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0063"
+   ]
+  },
+  {
+   "source": "n0072",
+   "target": "n0036",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0063"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0036",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0074",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0069"
+   ]
+  },
+  {
+   "source": "n0075",
+   "target": "n0036",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  },
+  {
+   "source": "n0076",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  },
+  {
+   "source": "n0076",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  },
+  {
+   "source": "n0077",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  },
+  {
+   "source": "n0078",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0079",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0079",
+   "target": "n0019",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0080",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "n0081",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0079"
+   ]
+  }
+ ]
+}

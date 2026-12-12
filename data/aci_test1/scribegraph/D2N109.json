@@ -1,0 +1,3135 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "Stephanie Morales",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0015",
+    "t0016",
+    "t0019",
+    "t0022",
+    "t0024",
+    "t0025",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034",
+    "t0037",
+    "t0039",
+    "t0040"
+   ],
+   "mentions": [
+    "Stephanie Morales"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "36-year-old",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "36-year-old"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "female",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "female"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "redness",
+   "type": "PROBLEM",
+   "attributes": {
+    "onset": "two days ago",
+    "location": "left ankle",
+    "severity": "quite a bit of pain",
+    "status": "current",
+    "side": "outside",
+    "note": "of Stephanie Morales",
+    "measured_item": "swelling",
+    "value": "some"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0005",
+    "t0006",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0015",
+    "t0016",
+    "t0033"
+   ],
+   "mentions": [
+    "ankle",
+    "ankle pain",
+    "ankle sprain",
+    "lateral malleolus",
+    "pain with valgus stressing",
+    "redness",
+    "swelling",
+    "tenderness"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "diabetes",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "history of diabetes"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0019",
+    "t0027",
+    "t0028",
+    "t0037"
+   ],
+   "mentions": [
+    "diabetes"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "high blood pressure",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "measured_item": "blood pressure",
+    "value": "one twenty over seventy",
+    "unit": "mmHg"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0031",
+    "t0037"
+   ],
+   "mentions": [
+    "blood pressure",
+    "high blood pressure"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "left ankle",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "left",
+    "note": "twisted, sore, swelling"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0005",
+    "t0010",
+    "t0015",
+    "t0016",
+    "t0033"
+   ],
+   "mentions": [
+    "left ankle"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "outside",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "outside",
+    "note": "pain location"
+   },
+   "turn_ids": [
+    "t0006",
+    "t0016"
+   ],
+   "mentions": [
+    "outside"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "ibuprofen",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "helped a little bit"
+   },
+   "turn_ids": [
+    "t0012",
+    "t0013"
+   ],
+   "mentions": [
+    "ibuprofen"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "ice",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "status": "current",
+    "note": "used for swelling",
+    "purpose": "cold therapy",
+    "body_site": "ankle"
+   },
+   "turn_ids": [
+    "t0012",
+    "t0033"
+   ],
+   "mentions": [
+    "ice"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "elevation",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "used for swelling"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "elevation"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "calf",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "no pain"
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "calf",
+    "lower leg"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "knee",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "no pain"
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "knee"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "two days ago",
+   "type": "TIME",
+   "attributes": {
+    "note": "onset of ankle pain"
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "two days ago"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "swelling",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "ankle",
+    "note": "of Stephanie Morales"
+   },
+   "turn_ids": [
+    "t0017",
+    "t0018"
+   ],
+   "mentions": [
+    "swollen"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "bleeding",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "no bleeding"
+   },
+   "turn_ids": [
+    "t0017",
+    "t0018"
+   ],
+   "mentions": [
+    "bleeding"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0019",
+    "t0027",
+    "t0031",
+    "t0033",
+    "t0037",
+    "t0039"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "metformin",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "taking metformin"
+   },
+   "turn_ids": [
+    "t0019",
+    "t0037"
+   ],
+   "mentions": [
+    "metformin"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "hemoglobin a1c",
+   "type": "LAB_TEST",
+   "attributes": {
+    "measured_item": "blood sugars",
+    "value": "stable",
+    "note": "been pretty stable",
+    "result": "good",
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0019",
+    "t0020",
+    "t0027",
+    "t0037"
+   ],
+   "mentions": [
+    "blood sugars",
+    "hemoglobin a1c"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "eye exam",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "for eye exam",
+    "procedure_type": "eye exam",
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "eye exam",
+    "ophthalmologist"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "cutting off the sweets and sugars",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "dietary change",
+    "status": "current",
+    "note": "cutting off the sweets and sugars"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "cutting off the sweets and sugars"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "exercising",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "exercise",
+    "status": "current",
+    "note": "doing a pretty good job with that"
+   },
+   "turn_ids": [
+    "t0027",
+    "t0034"
+   ],
+   "mentions": [
+    "exercising"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "one year",
+   "type": "TIME",
+   "attributes": {
+    "note": "haven't seen Stephanie Morales in a year"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "one year"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "next couple of weeks",
+   "type": "TIME",
+   "attributes": {
+    "note": "due for eye exam"
+   },
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "next couple of weeks"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "appointment",
+   "type": "TIME",
+   "attributes": {
+    "note": "due for one in the next couple of weeks"
+   },
+   "turn_ids": [
+    "t0028",
+    "t0029",
+    "t0030"
+   ],
+   "mentions": [
+    "appointment"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "norvasc",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "taking norvasc"
+   },
+   "turn_ids": [
+    "t0031",
+    "t0037"
+   ],
+   "mentions": [
+    "norvasc"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "refill",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "refill",
+    "status": "planned",
+    "note": "need a refill on norvasc"
+   },
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "refill"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "neck exam",
+   "type": "PROCEDURE",
+   "attributes": {
+    "body_site": "neck",
+    "result": "fine",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "neck exam"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "bruits",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "bruits",
+    "value": "no"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "bruits"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "lungs",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "clear",
+    "status": "current",
+    "result": "clear",
+    "body_site": "lungs"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "lungs"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "heart exam",
+   "type": "PROCEDURE",
+   "attributes": {
+    "body_site": "heart",
+    "result": "normal",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "heart exam"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "two over six systolic ejection murmur",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "duration": "unchanged from before",
+    "note": "not worried about"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "two over six systolic ejection murmur"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "belly exam",
+   "type": "PROCEDURE",
+   "attributes": {
+    "body_site": "belly",
+    "result": "good",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "belly exam"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "ankle exam",
+   "type": "PROCEDURE",
+   "attributes": {
+    "body_site": "ankle",
+    "note": "left ankle",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "ankle exam"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "fifth metatarsal",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "tenderness"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "fifth metatarsal"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "sensation",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "sensation",
+    "value": "normal"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "sensation"
+   ]
+  },
+  {
+   "id": "n0037",
+   "name": "pulses",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "pulses",
+    "value": "normal"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "pulses"
+   ]
+  },
+  {
+   "id": "n0038",
+   "name": "x-ray",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "x-ray",
+    "body_site": "ankle",
+    "intent": "rule out fracture",
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "x-ray"
+   ]
+  },
+  {
+   "id": "n0039",
+   "name": "splint",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "support",
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "splint"
+   ]
+  },
+  {
+   "id": "n0040",
+   "name": "air splint",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "support",
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "air splint"
+   ]
+  },
+  {
+   "id": "n0041",
+   "name": "crutches",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "mobility aid",
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "crutches"
+   ]
+  },
+  {
+   "id": "n0042",
+   "name": "partial weightbearing",
+   "type": "ACTIVITY",
+   "attributes": {
+    "status": "avoid",
+    "context": "until x-ray back",
+    "activity_type": "partial weightbearing"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "avoid weightbearing",
+    "partial weightbearing",
+    "weightbearing"
+   ]
+  },
+  {
+   "id": "n0043",
+   "name": "naprosyn",
+   "type": "MEDICATION",
+   "attributes": {
+    "dose": "five hundred milligrams",
+    "unit": "milligrams",
+    "frequency": "twice a day",
+    "route": "oral",
+    "note": "for pain control",
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "naprosyn"
+   ]
+  },
+  {
+   "id": "n0044",
+   "name": "elevated",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "elevation",
+    "status": "recommended",
+    "body_site": "ankle"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "elevated"
+   ]
+  },
+  {
+   "id": "n0045",
+   "name": "fracture",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "worried about",
+    "note": "if x-ray shows"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "fracture"
+   ]
+  },
+  {
+   "id": "n0046",
+   "name": "orthopedics",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "referral",
+    "destination": "orthopedics",
+    "status": "planned",
+    "note": "if fracture"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "orthopedics"
+   ]
+  },
+  {
+   "id": "n0047",
+   "name": "eye appointment",
+   "type": "PROCEDURE",
+   "attributes": {
+    "status": "planned",
+    "procedure_type": "appointment"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "eye appointment"
+   ]
+  },
+  {
+   "id": "n0048",
+   "name": "baseline labs",
+   "type": "LAB_TEST",
+   "attributes": {
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "baseline labs"
+   ]
+  },
+  {
+   "id": "n0049",
+   "name": "Patient is a 36-year-old female.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "Patient is a 36-year-old female."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "age",
+     "gender"
+    ]
+   }
+  },
+  {
+   "id": "n0050",
+   "name": "Patient has a history of diabetes.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "Patient has a history of diabetes."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "diabetes"
+    ]
+   }
+  },
+  {
+   "id": "n0051",
+   "name": "Patient has a history of high blood pressure.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "Patient has a history of high blood pressure."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "high blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0052",
+   "name": "Patient's left ankle injury occurred two days ago.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002",
+    "t0004"
+   ],
+   "mentions": [
+    "Patient's left ankle injury occurred two days ago."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "left ankle",
+     "injury"
+    ]
+   }
+  },
+  {
+   "id": "n0053",
+   "name": "Patient's left ankle injury involved slipping and twisting on the outside.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002",
+    "t0006"
+   ],
+   "mentions": [
+    "Patient's left ankle injury involved slipping and twisting on the outside."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "left ankle",
+     "injury"
+    ]
+   }
+  },
+  {
+   "id": "n0054",
+   "name": "Patient fell after the ankle injury.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "Patient fell after the ankle injury."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fall"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "Patient's left ankle is swollen and painful.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient's left ankle is swollen and painful."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "swelling",
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "Patient has difficulty walking due to the ankle pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient has difficulty walking due to the ankle pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "walking difficulty"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "Patient has tried ibuprofen, ice, and elevation for pain and swelling.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Patient has tried ibuprofen, ice, and elevation for pain and swelling."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ibuprofen",
+     "ice",
+     "elevation"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "Ibuprofen has provided some relief for the ankle pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Ibuprofen has provided some relief for the ankle pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ibuprofen"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "Pain is primarily localized to the outside of the left ankle.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "Pain is primarily localized to the outside of the left ankle."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain localization"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "Patient reports pain on the outside of Stephanie Morales's ankle.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "Patient reports pain on the outside of Stephanie Morales's ankle."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ankle"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "Stephanie Morales's ankle is swollen.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Stephanie Morales's ankle is swollen."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ankle",
+     "swollen"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "There is no bleeding on Stephanie Morales's ankle.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "There is no bleeding on Stephanie Morales's ankle."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ankle",
+     "bleeding"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "Stephanie Morales is taking metformin for diabetes.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "Stephanie Morales is taking metformin for diabetes."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "diabetes",
+     "metformin"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Stephanie Morales's blood sugars have been stable.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "Stephanie Morales's blood sugars have been stable."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood sugars"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "Stephanie Morales is regularly checking blood sugars.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Stephanie Morales is regularly checking blood sugars."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood sugars"
+    ]
+   }
+  },
+  {
+   "id": "n0066",
+   "name": "Stephanie Morales's hemoglobin A1c is 6.8.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Stephanie Morales's hemoglobin A1c is 6.8."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hemoglobin a1c"
+    ]
+   }
+  },
+  {
+   "id": "n0067",
+   "name": "Stephanie Morales is due for an eye exam in the next couple of weeks.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "Stephanie Morales is due for an eye exam in the next couple of weeks."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ophthalmologist",
+     "eye exam"
+    ]
+   }
+  },
+  {
+   "id": "n0068",
+   "name": "Stephanie Morales has an upcoming appointment in the next couple of weeks.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028",
+    "t0030"
+   ],
+   "mentions": [
+    "Stephanie Morales has an upcoming appointment in the next couple of weeks."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "appointment"
+    ]
+   }
+  },
+  {
+   "id": "n0069",
+   "name": "Stephanie Morales's blood pressure is currently 120/70.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Stephanie Morales's blood pressure is currently 120/70."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0070",
+   "name": "Stephanie Morales is taking norvasc.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Stephanie Morales is taking norvasc."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "norvasc"
+    ]
+   }
+  },
+  {
+   "id": "n0071",
+   "name": "Stephanie Morales needs a refill on norvasc.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "Stephanie Morales needs a refill on norvasc."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "refill",
+     "norvasc"
+    ]
+   }
+  },
+  {
+   "id": "n0072",
+   "name": "Patient requests a refill",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "Patient requests a refill"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "refill"
+    ]
+   }
+  },
+  {
+   "id": "n0073",
+   "name": "Patient's neck exam is normal with no bruits",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Patient's neck exam is normal with no bruits"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neck exam",
+     "bruits"
+    ]
+   }
+  },
+  {
+   "id": "n0074",
+   "name": "Patient's lung exam is clear",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Patient's lung exam is clear"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lungs"
+    ]
+   }
+  },
+  {
+   "id": "n0075",
+   "name": "Patient has a two over six systolic ejection murmur, unchanged from before",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Patient has a two over six systolic ejection murmur, unchanged from before"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "two over six systolic ejection murmur"
+    ]
+   }
+  },
+  {
+   "id": "n0076",
+   "name": "Patient's heart exam is normal",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Patient's heart exam is normal"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart exam"
+    ]
+   }
+  },
+  {
+   "id": "n0077",
+   "name": "Patient's belly exam is normal",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Patient's belly exam is normal"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "belly exam"
+    ]
+   }
+  },
+  {
+   "id": "n0078",
+   "name": "Patient has tenderness over the lateral malleolus of the left ankle",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Patient has tenderness over the lateral malleolus of the left ankle"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lateral malleolus",
+     "left ankle",
+     "tenderness"
+    ]
+   }
+  },
+  {
+   "id": "n0079",
+   "name": "Patient has tenderness over the fifth metatarsal of the left ankle",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Patient has tenderness over the fifth metatarsal of the left ankle"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fifth metatarsal",
+     "tenderness"
+    ]
+   }
+  },
+  {
+   "id": "n0080",
+   "name": "Patient's left ankle has swelling and redness",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Patient's left ankle has swelling and redness"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "swelling",
+     "redness"
+    ]
+   }
+  },
+  {
+   "id": "n0081",
+   "name": "Patient experiences pain with valgus stressing of the left ankle",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Patient experiences pain with valgus stressing of the left ankle"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain with valgus stressing"
+    ]
+   }
+  },
+  {
+   "id": "n0082",
+   "name": "Patient's left ankle has normal sensation and pulses",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Patient's left ankle has normal sensation and pulses"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "sensation",
+     "pulses"
+    ]
+   }
+  },
+  {
+   "id": "n0083",
+   "name": "Clinician suspects an ankle sprain",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Clinician suspects an ankle sprain"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ankle sprain"
+    ]
+   }
+  },
+  {
+   "id": "n0084",
+   "name": "Clinician plans to order an x-ray of the left ankle",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Clinician plans to order an x-ray of the left ankle"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "x-ray"
+    ]
+   }
+  },
+  {
+   "id": "n0085",
+   "name": "Clinician will place Patient in an air splint",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Clinician will place Patient in an air splint"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "air splint"
+    ]
+   }
+  },
+  {
+   "id": "n0086",
+   "name": "Clinician will provide Patient with crutches",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Clinician will provide Patient with crutches"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "crutches"
+    ]
+   }
+  },
+  {
+   "id": "n0087",
+   "name": "Clinician advises Patient to avoid weightbearing",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Clinician advises Patient to avoid weightbearing"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "weightbearing"
+    ]
+   }
+  },
+  {
+   "id": "n0088",
+   "name": "Clinician prescribes naprosyn 500 mg twice daily for pain control",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Clinician prescribes naprosyn 500 mg twice daily for pain control"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "naprosyn"
+    ]
+   }
+  },
+  {
+   "id": "n0089",
+   "name": "Clinician advises Patient to elevate and apply ice to the left ankle",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Clinician advises Patient to elevate and apply ice to the left ankle"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "elevated",
+     "ice"
+    ]
+   }
+  },
+  {
+   "id": "n0090",
+   "name": "If x-ray shows a fracture, Patient will be referred to orthopedics",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "If x-ray shows a fracture, Patient will be referred to orthopedics"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fracture",
+     "orthopedics"
+    ]
+   }
+  },
+  {
+   "id": "n0091",
+   "name": "If x-ray does not show a fracture, Patient may transition to partial weightbearing",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "If x-ray does not show a fracture, Patient may transition to partial weightbearing"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "partial weightbearing"
+    ]
+   }
+  },
+  {
+   "id": "n0092",
+   "name": "Patient's lungs are clear.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Patient's lungs are clear."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lungs"
+    ]
+   }
+  },
+  {
+   "id": "n0093",
+   "name": "Patient's heart exam is normal with a two over six systolic ejection murmur.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Patient's heart exam is normal with a two over six systolic ejection murmur."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart exam",
+     "two over six systolic ejection murmur"
+    ]
+   }
+  },
+  {
+   "id": "n0094",
+   "name": "Patient's belly exam is good.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Patient's belly exam is good."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "belly exam"
+    ]
+   }
+  },
+  {
+   "id": "n0095",
+   "name": "Clinician suspects an ankle sprain for Patient's left ankle.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Clinician suspects an ankle sprain for Patient's left ankle."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ankle sprain"
+    ]
+   }
+  },
+  {
+   "id": "n0096",
+   "name": "Clinician will place Patient in an air splint and provide crutches.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Clinician will place Patient in an air splint and provide crutches."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "splint",
+     "crutches"
+    ]
+   }
+  },
+  {
+   "id": "n0097",
+   "name": "Clinician advises Patient to avoid weightbearing on the left ankle.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Clinician advises Patient to avoid weightbearing on the left ankle."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "avoid weightbearing"
+    ]
+   }
+  },
+  {
+   "id": "n0098",
+   "name": "If x-ray shows a fracture, Clinician will refer Patient to orthopedics.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "If x-ray shows a fracture, Clinician will refer Patient to orthopedics."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fracture",
+     "orthopedics"
+    ]
+   }
+  },
+  {
+   "id": "n0099",
+   "name": "If x-ray does not show a fracture, Clinician will advise partial weightbearing.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "If x-ray does not show a fracture, Clinician will advise partial weightbearing."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "partial weightbearing"
+    ]
+   }
+  },
+  {
+   "id": "n0100",
+   "name": "Patient needs to get back to exercising.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "Patient needs to get back to exercising."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "exercising"
+    ]
+   }
+  },
+  {
+   "id": "n0101",
+   "name": "Patient has diabetes and is taking metformin.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036",
+    "t0037"
+   ],
+   "mentions": [
+    "Patient has diabetes and is taking metformin."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "diabetes",
+     "metformin"
+    ]
+   }
+  },
+  {
+   "id": "n0102",
+   "name": "Dr. Rafael Gomez will order another hemoglobin A1C test.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez will order another hemoglobin A1C test."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hemoglobin a1c",
+     "Dr. Rafael Gomez"
+    ]
+   }
+  },
+  {
+   "id": "n0103",
+   "name": "Dr. Rafael Gomez will check baseline labs.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez will check baseline labs."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "baseline labs",
+     "Dr. Rafael Gomez"
+    ]
+   }
+  },
+  {
+   "id": "n0104",
+   "name": "Patient has high blood pressure and is taking norvasc.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Patient has high blood pressure and is taking norvasc."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "high blood pressure",
+     "norvasc"
+    ]
+   }
+  },
+  {
+   "id": "n0105",
+   "name": "Patient is doing a great job managing high blood pressure with norvasc.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Patient is doing a great job managing high blood pressure with norvasc."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "high blood pressure",
+     "norvasc"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "Stephanie Morales",
+   "target_name": "redness",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0005",
+   "source_name": "Stephanie Morales",
+   "target_name": "diabetes",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0019",
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "Stephanie Morales",
+   "target_name": "high blood pressure",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0009",
+   "source_name": "Stephanie Morales",
+   "target_name": "ibuprofen",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0010",
+   "source_name": "Stephanie Morales",
+   "target_name": "ice",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0012",
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0011",
+   "source_name": "Stephanie Morales",
+   "target_name": "elevation",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0009",
+   "target": "n0004",
+   "source_name": "ibuprofen",
+   "target_name": "redness",
+   "relation": "improves",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0015",
+   "source_name": "Stephanie Morales",
+   "target_name": "swelling",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0018",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "metformin",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0018",
+   "target": "n0005",
+   "source_name": "metformin",
+   "target_name": "diabetes",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0019",
+   "source_name": "Stephanie Morales",
+   "target_name": "hemoglobin a1c",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0019",
+   "source_name": "Stephanie Morales",
+   "target_name": "hemoglobin a1c",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0021",
+   "source_name": "Stephanie Morales",
+   "target_name": "cutting off the sweets and sugars",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0022",
+   "source_name": "Stephanie Morales",
+   "target_name": "exercising",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0034"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0020",
+   "source_name": "Stephanie Morales",
+   "target_name": "eye exam",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0017",
+   "source_name": "Stephanie Morales",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0017",
+   "source_name": "Stephanie Morales",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0019",
+   "target": "n0005",
+   "source_name": "hemoglobin a1c",
+   "target_name": "diabetes",
+   "relation": "monitors",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0025",
+   "source_name": "Stephanie Morales",
+   "target_name": "appointment",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "Stephanie Morales",
+   "target_name": "high blood pressure",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0006",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "high blood pressure",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0026",
+   "source_name": "Stephanie Morales",
+   "target_name": "norvasc",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0031",
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0027",
+   "source_name": "Stephanie Morales",
+   "target_name": "refill",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0027",
+   "target": "n0001",
+   "source_name": "refill",
+   "target_name": "Stephanie Morales",
+   "relation": "reported",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0028",
+   "source_name": "Stephanie Morales",
+   "target_name": "neck exam",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0029",
+   "source_name": "Stephanie Morales",
+   "target_name": "bruits",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0030",
+   "source_name": "Stephanie Morales",
+   "target_name": "lungs",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0031",
+   "source_name": "Stephanie Morales",
+   "target_name": "heart exam",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0032",
+   "source_name": "Stephanie Morales",
+   "target_name": "two over six systolic ejection murmur",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0033",
+   "source_name": "Stephanie Morales",
+   "target_name": "belly exam",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0034",
+   "source_name": "Stephanie Morales",
+   "target_name": "ankle exam",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "Stephanie Morales",
+   "target_name": "redness",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0036",
+   "source_name": "Stephanie Morales",
+   "target_name": "sensation",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0037",
+   "source_name": "Stephanie Morales",
+   "target_name": "pulses",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0001",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "Stephanie Morales",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "Stephanie Morales",
+   "target_name": "redness",
+   "relation": "has_diagnosis",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0038",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "x-ray",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0039",
+   "source_name": "Stephanie Morales",
+   "target_name": "splint",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0040",
+   "source_name": "Stephanie Morales",
+   "target_name": "air splint",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0041",
+   "source_name": "Stephanie Morales",
+   "target_name": "crutches",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0042",
+   "source_name": "Stephanie Morales",
+   "target_name": "partial weightbearing",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0043",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "naprosyn",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0044",
+   "source_name": "Stephanie Morales",
+   "target_name": "elevated",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0045",
+   "source_name": "Stephanie Morales",
+   "target_name": "fracture",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0046",
+   "source_name": "Stephanie Morales",
+   "target_name": "orthopedics",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0042",
+   "source_name": "Stephanie Morales",
+   "target_name": "partial weightbearing",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0017",
+   "source_name": "two over six systolic ejection murmur",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0017",
+   "source_name": "redness",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0036",
+   "target": "n0017",
+   "source_name": "sensation",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0017",
+   "source_name": "pulses",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0017",
+   "source_name": "redness",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "diagnosed",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0017",
+   "source_name": "x-ray",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0043",
+   "target": "n0017",
+   "source_name": "naprosyn",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0017",
+   "source_name": "splint",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0017",
+   "source_name": "crutches",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0042",
+   "target": "n0017",
+   "source_name": "partial weightbearing",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0017",
+   "source_name": "elevated",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0010",
+   "target": "n0017",
+   "source_name": "ice",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0043",
+   "target": "n0004",
+   "source_name": "naprosyn",
+   "target_name": "redness",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0047",
+   "source_name": "Stephanie Morales",
+   "target_name": "eye appointment",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0018",
+   "source_name": "Stephanie Morales",
+   "target_name": "metformin",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0019",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "hemoglobin a1c",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0048",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "baseline labs",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0026",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "norvasc",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0026",
+   "target": "n0006",
+   "source_name": "norvasc",
+   "target_name": "high blood pressure",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 6,
+  "n_entities_pre_merge": 61,
+  "n_nodes": 105,
+  "n_relations": 65,
+  "seconds": 326.3,
+  "n_findings": 57,
+  "n_findings_raw": 66,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0050",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0057",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0060",
+   "target": "n0004",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0004",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0061",
+   "target": "n0015",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0004",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0062",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0019",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0019",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0066",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0067",
+   "target": "n0020",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0068",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0028",
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0006",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0070",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0071",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0071",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0072",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0029",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0030",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0075",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0076",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0077",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0078",
+   "target": "n0004",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0078",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0079",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0079",
+   "target": "n0004",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0080",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0080",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0081",
+   "target": "n0004",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0082",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0082",
+   "target": "n0037",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0083",
+   "target": "n0004",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0084",
+   "target": "n0038",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0085",
+   "target": "n0040",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0086",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0087",
+   "target": "n0042",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0088",
+   "target": "n0043",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0089",
+   "target": "n0044",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0089",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0090",
+   "target": "n0045",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0090",
+   "target": "n0046",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0091",
+   "target": "n0042",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0092",
+   "target": "n0030",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0093",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0093",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0094",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0095",
+   "target": "n0004",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0096",
+   "target": "n0039",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0096",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0097",
+   "target": "n0042",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0098",
+   "target": "n0045",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0098",
+   "target": "n0046",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0099",
+   "target": "n0042",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0100",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "n0101",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0101",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0102",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0102",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0103",
+   "target": "n0048",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0103",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0104",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0104",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0105",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0105",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  }
+ ]
+}

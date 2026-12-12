@@ -1,0 +1,727 @@
+{
+ "nodes": [
+  {
+   "id": "test1_38_n0001",
+   "name": "Michelle",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Michelle",
+    "role": "patient",
+    "hobbies": "chasing two four-year-old children",
+    "notes": "has a husband who works a job where he is gone quite a bit"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0018",
+    "t0024",
+    "t0039"
+   ],
+   "mentions": [
+    "husband",
+    "kids",
+    "michelle",
+    "mom",
+    "patient",
+    "two four-year-old"
+   ]
+  },
+  {
+   "id": "test1_38_n0002",
+   "name": "Knee Injury",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "last weekend",
+    "body_site": "right knee",
+    "impact": "unable to bear weight, feels like it won't hold weight, pain on the outside, pain to palpation, decreased flexion and extension, positive lachman sign"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0004",
+    "t0006",
+    "t0010",
+    "t0012",
+    "t0030",
+    "t0031",
+    "t0033",
+    "t0039"
+   ],
+   "mentions": [
+    "ankle",
+    "decreased flexion",
+    "dorsalis pedis",
+    "edema",
+    "effusion",
+    "extension",
+    "fell",
+    "hold my weight",
+    "knee",
+    "leg edema",
+    "popped",
+    "positive lachman sign",
+    "posterior tibial pulse",
+    "right knee",
+    "right lateral knee",
+    "unable to bear weight"
+   ]
+  },
+  {
+   "id": "test1_38_n0003",
+   "name": "ACL injury",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "right knee",
+    "notes": "concerned about ACL rupture based on physical exam"
+   },
+   "turn_ids": [
+    "t0033",
+    "t0039"
+   ],
+   "mentions": [
+    "acl",
+    "anterior cruciate ligament"
+   ]
+  },
+  {
+   "id": "test1_38_n0004",
+   "name": "MRI of right knee",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "notes": "ordered to confirm physical exam findings and check for other structural damage"
+   },
+   "turn_ids": [
+    "t0033",
+    "t0039"
+   ],
+   "mentions": [
+    "mri",
+    "right knee"
+   ]
+  },
+  {
+   "id": "test1_38_n0005",
+   "name": "ibuprofen (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "600 to 800",
+    "dose_unit": "milligrams",
+    "dose_raw": "600 to 800 milligrams",
+    "frequency_text": "every eight hours",
+    "route": "oral",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0034",
+    "t0039"
+   ],
+   "mentions": [
+    "every eight hours",
+    "ibuprofen",
+    "six hundred to eight hundred milligrams"
+   ]
+  },
+  {
+   "id": "test1_38_n0006",
+   "name": "Medical Assistant",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "medical assistant",
+    "name": "Medical Assistant"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "clinician",
+    "medical assistant"
+   ]
+  },
+  {
+   "id": "test1_38_n0007",
+   "name": "Follow-up Visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "follow-up visit",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "assessment",
+    "procedure_body_site": "knee",
+    "procedure_location": "outpatient clinic"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "follow-up visit"
+   ]
+  },
+  {
+   "id": "test1_38_n0008",
+   "name": "Skiing",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "skiing",
+    "activity_context": "during weekends",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "skiing"
+   ],
+   "cui": "C0037264"
+  },
+  {
+   "id": "test1_38_n0009",
+   "name": "Vermont",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "context": "location where skiing injury occurred"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "vermont"
+   ],
+   "cui": "C0042537"
+  },
+  {
+   "id": "test1_38_n0010",
+   "name": "Weekend",
+   "type": "TIME",
+   "class": "Time",
+   "attributes": {
+    "time_text": "last weekend",
+    "time_kind": "relative",
+    "time_value": "1",
+    "time_unit": "week",
+    "time_reference": "before the current visit"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "weekend"
+   ]
+  },
+  {
+   "id": "test1_38_n0011",
+   "name": "Lift",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "coming off the lift",
+    "context": "skiing in Vermont",
+    "notes": "caught ski when coming off the lift leading to knee injury"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "lift"
+   ],
+   "cui": "C0181620"
+  },
+  {
+   "id": "test1_38_n0012",
+   "name": "knee pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "outside of the knee",
+    "status": "active",
+    "temporality": "persistent",
+    "notes": "knee feels unstable and won't hold weight"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "outside"
+   ]
+  },
+  {
+   "id": "test1_38_n0013",
+   "name": "knee flexion and extension",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "ability to bend and straighten knee",
+    "value_text": "able to bend somewhat but unable to straighten fully due to pain",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0010",
+    "t0012"
+   ],
+   "mentions": [
+    "immediately after the injury",
+    "straighten all the way"
+   ]
+  },
+  {
+   "id": "test1_38_n0014",
+   "name": "numbness or tingling absence",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "absence of numbness or tingling in toes",
+    "value_text": "no numbness or tingling in toes",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "no"
+   ]
+  },
+  {
+   "id": "test1_38_n0015",
+   "name": "general health (current)",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "general health status",
+    "value_text": "generally healthy",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "yes"
+   ]
+  },
+  {
+   "id": "test1_38_n0016",
+   "name": "heart exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "heart exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "heart",
+    "procedure_outcome": "tolerated well"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "heart exam",
+    "heart sounds"
+   ]
+  },
+  {
+   "id": "test1_38_n0017",
+   "name": "lung exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "lung exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "lungs",
+    "procedure_outcome": "tolerated well"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "lung exam",
+    "lungs"
+   ]
+  },
+  {
+   "id": "test1_38_n0018",
+   "name": "murmur",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "murmur"
+   ]
+  },
+  {
+   "id": "test1_38_n0019",
+   "name": "high blood pressure",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "high blood pressure"
+   ]
+  },
+  {
+   "id": "test1_38_n0020",
+   "name": "diabetes",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "diabetes"
+   ]
+  },
+  {
+   "id": "test1_38_n0021",
+   "name": "x-ray of right knee",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "interpretation": "normal",
+    "notes": "did not show any bony abnormality"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "right knee",
+    "x-ray"
+   ]
+  },
+  {
+   "id": "test1_38_n0022",
+   "name": "bony abnormality",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true",
+    "body_site": "right knee"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "bony abnormality"
+   ]
+  },
+  {
+   "id": "test1_38_n0023",
+   "name": "brace",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "brace",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "supportive",
+    "procedure_body_site": "knee",
+    "procedure_location": "outpatient clinic"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "brace"
+   ]
+  },
+  {
+   "id": "test1_38_n0024",
+   "name": "running",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "running",
+    "activity_status": "future"
+   },
+   "turn_ids": [
+    "t0040"
+   ],
+   "mentions": [
+    "running"
+   ]
+  },
+  {
+   "id": "test1_38_n0025",
+   "name": "not that active",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0040"
+   ],
+   "mentions": [
+    "not that active"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_38_n0001",
+   "target": "test1_38_n0002",
+   "source_name": "Michelle",
+   "target_name": "Knee Injury",
+   "relation": "has_condition",
+   "explanation": "Michelle reports a knee injury from skiing.",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_38_n0001",
+   "target": "test1_38_n0003",
+   "source_name": "Michelle",
+   "target_name": "ACL injury",
+   "relation": "has_condition",
+   "explanation": "Michelle's ACL injury is a concern based on the physical exam.",
+   "evidence_turn_ids": [
+    "t0033",
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_38_n0001",
+   "target": "test1_38_n0004",
+   "source_name": "Michelle",
+   "target_name": "MRI of right knee",
+   "relation": "has_lab_test",
+   "explanation": "Michelle is to undergo an MRI of her right knee.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_38_n0001",
+   "target": "test1_38_n0005",
+   "source_name": "Michelle",
+   "target_name": "ibuprofen (current)",
+   "relation": "has_medication",
+   "explanation": "Michelle is currently taking ibuprofen for pain.",
+   "evidence_turn_ids": [
+    "t0034",
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_38_n0001",
+   "target": "test1_38_n0023",
+   "source_name": "Michelle",
+   "target_name": "brace",
+   "relation": "has_procedure",
+   "explanation": "Michelle is to wear a brace for her knee.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_38_n0001",
+   "target": "test1_38_n0024",
+   "source_name": "Michelle",
+   "target_name": "running",
+   "relation": "has_activity",
+   "explanation": "Michelle wants to get back to running in the future.",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "test1_38_n0001",
+   "target": "test1_38_n0025",
+   "source_name": "Michelle",
+   "target_name": "not that active",
+   "relation": "denies_activity",
+   "explanation": "Patient states she is 'not that active' implying denial of the activity.",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "test1_38_n0004",
+   "target": "test1_38_n0002",
+   "source_name": "MRI of right knee",
+   "target_name": "Knee Injury",
+   "relation": "monitors",
+   "explanation": "The MRI is ordered to monitor the extent of the knee injury and check for other structural damage.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_38_n0021",
+   "target": "test1_38_n0002",
+   "source_name": "x-ray of right knee",
+   "target_name": "Knee Injury",
+   "relation": "supports_diagnosis_of",
+   "explanation": "The x-ray of the right knee did not show any bony abnormalities, supporting the concern about ACL injury.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_38_n0005",
+   "target": "test1_38_n0003",
+   "source_name": "ibuprofen (current)",
+   "target_name": "ACL injury",
+   "relation": "treats",
+   "explanation": "Ibuprofen is being used to treat the pain associated with the ACL injury.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_38_n0021",
+   "target": "test1_38_n0003",
+   "source_name": "x-ray of right knee",
+   "target_name": "ACL injury",
+   "relation": "rules_out",
+   "explanation": "The x-ray of the right knee did not show any bony abnormalities, ruling out bony abnormality related to the ACL injury.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_38_n0004",
+   "target": "test1_38_n0022",
+   "source_name": "MRI of right knee",
+   "target_name": "bony abnormality",
+   "relation": "rules_out",
+   "explanation": "The MRI is ordered to confirm physical exam findings and check for other structural damage, implying it will rule out bony abnormalities.",
+   "evidence_turn_ids": [
+    "t0033",
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_38_n0001",
+   "target": "test1_38_n0012",
+   "source_name": "Michelle",
+   "target_name": "knee pain",
+   "relation": "has_symptom",
+   "explanation": "Patient Michelle reports knee pain.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_38_n0001",
+   "target": "test1_38_n0013",
+   "source_name": "Michelle",
+   "target_name": "knee flexion and extension",
+   "relation": "has_observation",
+   "explanation": "Patient Michelle has limited ability to bend and straighten her knee.",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_38_n0001",
+   "target": "test1_38_n0014",
+   "source_name": "Michelle",
+   "target_name": "numbness or tingling absence",
+   "relation": "denies_observation",
+   "explanation": "Patient Michelle denies numbness or tingling in her toes.",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_38_n0001",
+   "target": "test1_38_n0015",
+   "source_name": "Michelle",
+   "target_name": "general health (current)",
+   "relation": "has_observation",
+   "explanation": "Patient Michelle reports being generally healthy.",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_38_n0001",
+   "target": "test1_38_n0016",
+   "source_name": "Michelle",
+   "target_name": "heart exam",
+   "relation": "has_procedure",
+   "explanation": "Patient Michelle underwent a heart exam.",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_38_n0001",
+   "target": "test1_38_n0017",
+   "source_name": "Michelle",
+   "target_name": "lung exam",
+   "relation": "has_procedure",
+   "explanation": "Patient Michelle underwent a lung exam.",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_38_n0001",
+   "target": "test1_38_n0018",
+   "source_name": "Michelle",
+   "target_name": "murmur",
+   "relation": "denies_condition",
+   "explanation": "Patient Michelle denies having high blood pressure.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_38_n0001",
+   "target": "test1_38_n0019",
+   "source_name": "Michelle",
+   "target_name": "high blood pressure",
+   "relation": "denies_condition",
+   "explanation": "Patient Michelle denies having diabetes.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_38_n0001",
+   "target": "test1_38_n0021",
+   "source_name": "Michelle",
+   "target_name": "x-ray of right knee",
+   "relation": "has_lab_test",
+   "explanation": "Patient Michelle had an x-ray of her right knee.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_38_n0001",
+   "target": "test1_38_n0022",
+   "source_name": "Michelle",
+   "target_name": "bony abnormality",
+   "relation": "denies_condition",
+   "explanation": "Patient denies having a bony abnormality in the right knee.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  }
+ ]
+}

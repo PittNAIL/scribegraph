@@ -1,0 +1,862 @@
+{
+ "nodes": [
+  {
+   "id": "test1_27_n0001",
+   "name": "Jack",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Jack",
+    "role": "patient",
+    "hobbies": "played football",
+    "patient_agreement": "agrees with the recommended medical treatment plan"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0004",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0021",
+    "t0022",
+    "t0024",
+    "t0025",
+    "t0030",
+    "t0032",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0039",
+    "t0041",
+    "t0043",
+    "t0045",
+    "t0047",
+    "t0049",
+    "t0050",
+    "t0051"
+   ],
+   "mentions": [
+    "Jack",
+    "patient"
+   ]
+  },
+  {
+   "id": "test1_27_n0002",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "primary care doctor"
+   },
+   "turn_ids": [
+    "t0035",
+    "t0037",
+    "t0049",
+    "t0051"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez"
+   ]
+  },
+  {
+   "id": "test1_27_n0003",
+   "name": "neck pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "how long ago was the car accident",
+    "severity": "moderate",
+    "temporality": "persistent",
+    "body_site": "neck",
+    "course": "stable",
+    "duration": "ever since the car accident",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0004",
+    "t0017",
+    "t0018",
+    "t0020",
+    "t0025",
+    "t0035",
+    "t0039"
+   ],
+   "mentions": [
+    "Jack's neck",
+    "bruising",
+    "neck pain",
+    "positive pain to palpation",
+    "swelling"
+   ]
+  },
+  {
+   "id": "test1_27_n0004",
+   "name": "car accident",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "car accident",
+    "activity_status": "former",
+    "activity_context": "caused neck pain"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0004",
+    "t0030"
+   ],
+   "mentions": [
+    "car accident",
+    "football"
+   ]
+  },
+  {
+   "id": "test1_27_n0005",
+   "name": "physical exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "physical exam",
+    "procedure_subject": "Jack",
+    "procedure_status": "completed",
+    "procedure_body_site": "neck",
+    "procedure_outcome": "positive pain with flexion, extension, and rotation"
+   },
+   "turn_ids": [
+    "t0037",
+    "t0041",
+    "t0043",
+    "t0045",
+    "t0047"
+   ],
+   "mentions": [
+    "extension",
+    "flexion",
+    "physical exam",
+    "rotation"
+   ]
+  },
+  {
+   "id": "test1_27_n0006",
+   "name": "neck examination",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "neck examination",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "neck",
+    "procedure_approach": "manual manipulation",
+    "procedure_outcome": "positive pain on flexion, extension, rotation, and lateral bending",
+    "notes": "No signs of fracture or bony abnormalities found."
+   },
+   "turn_ids": [
+    "t0041",
+    "t0043",
+    "t0045",
+    "t0047",
+    "t0049"
+   ],
+   "mentions": [
+    "extension",
+    "flexion",
+    "lateral bending",
+    "positive pain",
+    "rotation"
+   ]
+  },
+  {
+   "id": "test1_27_n0007",
+   "name": "moving",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "moving neck",
+    "activity_context": "when moving neck",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "moving"
+   ]
+  },
+  {
+   "id": "test1_27_n0008",
+   "name": "neck",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "neck pain",
+    "value_text": "present with neck movement",
+    "context": "during examination"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "neck"
+   ]
+  },
+  {
+   "id": "test1_27_n0009",
+   "name": "headaches",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "early on",
+    "temporality": "intermittent",
+    "body_site": "head",
+    "duration": "not specified",
+    "impact": "not specified"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "headaches"
+   ]
+  },
+  {
+   "id": "test1_27_n0010",
+   "name": "upper back",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "neck pain movement",
+    "value_text": "does not move to upper back",
+    "context": "during examination"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "upper back"
+   ]
+  },
+  {
+   "id": "test1_27_n0011",
+   "name": "shoulder",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "neck pain moving to shoulder",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "shoulder"
+   ]
+  },
+  {
+   "id": "test1_27_n0012",
+   "name": "going to the emergency room",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "going to the emergency room",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "pain relief",
+    "procedure_location": "emergency room",
+    "procedure_date": "after car accident",
+    "notes": "patient did not want to due to cost concerns"
+   },
+   "turn_ids": [
+    "t0033",
+    "t0034"
+   ],
+   "mentions": [
+    "emergency room"
+   ]
+  },
+  {
+   "id": "test1_27_n0013",
+   "name": "pain on Jack's neck",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "neck",
+    "temporality": "intermittent",
+    "severity": "mild",
+    "impact": "wakes me up at night"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Jack's neck"
+   ]
+  },
+  {
+   "id": "test1_27_n0014",
+   "name": "soft tissues of Jack's neck",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "positive pain to palpation",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "soft tissues"
+   ]
+  },
+  {
+   "id": "test1_27_n0015",
+   "name": "Jack's back",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "palpation test",
+    "value_text": "no pain",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "Jack's back"
+   ]
+  },
+  {
+   "id": "test1_27_n0016",
+   "name": "Jack's shoulders",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "positive pain to palpation",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "Jack's shoulders"
+   ]
+  },
+  {
+   "id": "test1_27_n0017",
+   "name": "x-ray",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "interpretation": "no signs of fracture or bony abnormalities",
+    "notes": "results reviewed by Dr. Rafael Gomez"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "x-ray"
+   ]
+  },
+  {
+   "id": "test1_27_n0018",
+   "name": "fracture or bony abnormalities",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no signs",
+    "body_site": "neck"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "bony abnormalities",
+    "fracture"
+   ]
+  },
+  {
+   "id": "test1_27_n0019",
+   "name": "neck strain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "body_site": "neck",
+    "impact": "limits how Jack moves about and everything"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "neck strain"
+   ]
+  },
+  {
+   "id": "test1_27_n0020",
+   "name": "motrin (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "600",
+    "dose_unit": "milligrams",
+    "dose_raw": "six hundred milligrams",
+    "frequency_text": "every six to eight hours",
+    "route": "oral",
+    "medication_status": "currently taking",
+    "indication": "for neck pain"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "anti-inflammatories",
+    "every six to eight hours",
+    "motrin",
+    "six hundred milligrams"
+   ]
+  },
+  {
+   "id": "test1_27_n0021",
+   "name": "Flexeril",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "10",
+    "dose_unit": "mg",
+    "dose_raw": "ten milligrams",
+    "frequency_text": "every twelve hours",
+    "route": "oral",
+    "medication_status": "currently taking",
+    "indication": "for neck strain"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "every twelve hours",
+    "flexeril",
+    "muscle relaxant",
+    "ten milligrams"
+   ]
+  },
+  {
+   "id": "test1_27_n0022",
+   "name": "MRI",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "planned",
+    "notes": "ordered to rule out concussion and check for nerve impingement"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "mri"
+   ]
+  },
+  {
+   "id": "test1_27_n0023",
+   "name": "concussion",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true",
+    "notes": "ruled out based on MRI results"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "concussion"
+   ]
+  },
+  {
+   "id": "test1_27_n0024",
+   "name": "whiplash",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "whiplash",
+    "activity_context": "due to severe head movement",
+    "activity_status": "current",
+    "notes": "likely cause of neck pain"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "whiplash"
+   ]
+  },
+  {
+   "id": "test1_27_n0025",
+   "name": "referral to physical rehab or chiropractor",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "referral to physical rehab or chiropractor",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "neck",
+    "procedure_location": "external referral",
+    "notes": "to be done after MRI results confirm no nerve impingement"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "chiropractor",
+    "physical rehab",
+    "refer"
+   ]
+  },
+  {
+   "id": "test1_27_n0026",
+   "name": "chiropractor",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "chiropractic treatment",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "pain relief",
+    "procedure_body_site": "neck",
+    "procedure_location": "chiropractor's office"
+   },
+   "turn_ids": [
+    "t0050",
+    "t0051"
+   ],
+   "mentions": [
+    "chiropractor",
+    "chiropractors"
+   ]
+  },
+  {
+   "id": "test1_27_n0027",
+   "name": "rehab",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "rehabilitation",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "notes": "Considered as an alternative to chiropractic treatment."
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "rehab"
+   ]
+  },
+  {
+   "id": "test1_27_n0028",
+   "name": "physical therapy",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "physical therapy",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "notes": "Considered as an alternative to chiropractic treatment."
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "physical therapy"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_27_n0001",
+   "target": "test1_27_n0002",
+   "source_name": "Jack",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "evaluated_by",
+   "explanation": "Dr. Rafael Gomez evaluated Jack's condition during the encounter.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_27_n0001",
+   "target": "test1_27_n0003",
+   "source_name": "Jack",
+   "target_name": "neck pain",
+   "relation": "has_symptom",
+   "explanation": "Jack reports having neck pain.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0004",
+    "t0017",
+    "t0018",
+    "t0020",
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_27_n0001",
+   "target": "test1_27_n0004",
+   "source_name": "Jack",
+   "target_name": "car accident",
+   "relation": "has_activity",
+   "explanation": "Jack participated in a car accident.",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0004"
+   ]
+  },
+  {
+   "source": "test1_27_n0001",
+   "target": "test1_27_n0005",
+   "source_name": "Jack",
+   "target_name": "physical exam",
+   "relation": "has_procedure",
+   "explanation": "Jack underwent a neck examination.",
+   "evidence_turn_ids": [
+    "t0037",
+    "t0041",
+    "t0043",
+    "t0045",
+    "t0047",
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_27_n0001",
+   "target": "test1_27_n0007",
+   "source_name": "Jack",
+   "target_name": "moving",
+   "relation": "denies_activity",
+   "explanation": "Jack denies neck pain moving to the upper back.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_27_n0001",
+   "target": "test1_27_n0010",
+   "source_name": "Jack",
+   "target_name": "upper back",
+   "relation": "has_observation",
+   "explanation": "Jack has pain on his neck.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_27_n0001",
+   "target": "test1_27_n0014",
+   "source_name": "Jack",
+   "target_name": "soft tissues of Jack's neck",
+   "relation": "has_observation",
+   "explanation": "During the visit, the clinician noted positive pain to palpation of the soft tissues of Jack's neck.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_27_n0001",
+   "target": "test1_27_n0015",
+   "source_name": "Jack",
+   "target_name": "Jack's back",
+   "relation": "denies_observation",
+   "explanation": "During the visit, Jack denied pain when the clinician palpated his back.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_27_n0001",
+   "target": "test1_27_n0016",
+   "source_name": "Jack",
+   "target_name": "Jack's shoulders",
+   "relation": "denies_observation",
+   "explanation": "During the visit, Jack denied pain when the clinician palpated his shoulders.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_27_n0001",
+   "target": "test1_27_n0018",
+   "source_name": "Jack",
+   "target_name": "fracture or bony abnormalities",
+   "relation": "has_condition",
+   "explanation": "Jack has neck strain as assessed by the clinician.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_27_n0001",
+   "target": "test1_27_n0020",
+   "source_name": "Jack",
+   "target_name": "motrin (new)",
+   "relation": "has_medication",
+   "explanation": "Jack is prescribed Flexeril for neck strain.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_27_n0001",
+   "target": "test1_27_n0026",
+   "source_name": "Jack",
+   "target_name": "chiropractor",
+   "relation": "has_procedure",
+   "explanation": "The clinician plans to refer Jack to a chiropractor for treatment.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_27_n0001",
+   "target": "test1_27_n0027",
+   "source_name": "Jack",
+   "target_name": "rehab",
+   "relation": "has_procedure",
+   "explanation": "The clinician plans to refer Jack to physical rehab as an alternative to chiropractic treatment.",
+   "evidence_turn_ids": [
+    "t0049",
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_27_n0001",
+   "target": "test1_27_n0028",
+   "source_name": "Jack",
+   "target_name": "physical therapy",
+   "relation": "has_procedure",
+   "explanation": "The clinician plans to refer Jack to physical therapy as an alternative to chiropractic treatment.",
+   "evidence_turn_ids": [
+    "t0049",
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_27_n0002",
+   "target": "test1_27_n0018",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "fracture or bony abnormalities",
+   "relation": "diagnosed",
+   "explanation": "Dr. Rafael Gomez diagnosed Jack with neck strain.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_27_n0002",
+   "target": "test1_27_n0020",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "motrin (new)",
+   "relation": "prescribed",
+   "explanation": "Dr. Rafael Gomez prescribed Motrin to Jack.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_27_n0002",
+   "target": "test1_27_n0021",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "Flexeril",
+   "relation": "prescribed",
+   "explanation": "Dr. Rafael Gomez prescribed Flexeril to the patient for neck strain.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_27_n0002",
+   "target": "test1_27_n0022",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "MRI",
+   "relation": "ordered_test",
+   "explanation": "Dr. Rafael Gomez ordered an MRI for the patient to rule out concussion and check for nerve impingement.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_27_n0002",
+   "target": "test1_27_n0025",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "referral to physical rehab or chiropractor",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommended chiropractic treatment for the patient.",
+   "evidence_turn_ids": [
+    "t0049",
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_27_n0002",
+   "target": "test1_27_n0027",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "rehab",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommended physical therapy as an alternative to chiropractic treatment.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_27_n0017",
+   "target": "test1_27_n0018",
+   "source_name": "x-ray",
+   "target_name": "fracture or bony abnormalities",
+   "relation": "rules_out",
+   "explanation": "The x-ray results indicate no signs of fracture or bony abnormalities, which rules out these conditions.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_27_n0017",
+   "target": "test1_27_n0023",
+   "source_name": "x-ray",
+   "target_name": "concussion",
+   "relation": "rules_out",
+   "explanation": "The x-ray results ruled out the possibility of a concussion.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_27_n0022",
+   "target": "test1_27_n0023",
+   "source_name": "MRI",
+   "target_name": "concussion",
+   "relation": "rules_out",
+   "explanation": "The MRI is ordered to rule out concussion.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_27_n0002",
+   "target": "test1_27_n0014",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "soft tissues of Jack's neck",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez noted positive pain to palpation of the soft tissues of Jack's neck during the examination.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  }
+ ]
+}

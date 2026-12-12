@@ -1,0 +1,3076 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "Betty",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0026",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0039",
+    "t0040",
+    "t0042",
+    "t0043",
+    "t0045",
+    "t0047",
+    "t0049"
+   ],
+   "mentions": [
+    "Betty"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "asthma",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "onset": "past six months",
+    "duration": "ongoing",
+    "frequency": "every month or every other month",
+    "severity": "bad enough to go to the emergency department",
+    "note": "coughing, wheezing, flares with illness, cat exposure"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0045",
+    "t0047"
+   ],
+   "mentions": [
+    "asthma"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "coughing",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "related to asthma",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0012"
+   ],
+   "mentions": [
+    "coughing"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "wheezing",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "related to asthma",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0012"
+   ],
+   "mentions": [
+    "wheezing"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "cold",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "triggers asthma"
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "cold"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "cat",
+   "type": "SOCIAL_OR_EXPOSURE",
+   "attributes": {
+    "note": "at aunt's house, triggers asthma"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0031"
+   ],
+   "mentions": [
+    "cat"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "urgent care",
+   "type": "TIME",
+   "attributes": {
+    "note": "frequent visits due to asthma"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "urgent care"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "primary care doctor",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "primary care doctor"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "antibiotics",
+   "type": "MEDICATION",
+   "attributes": {
+    "note": "given by doctor for asthma"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "antibiotics"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "steroids",
+   "type": "MEDICATION",
+   "attributes": {
+    "note": "given by doctor for asthma"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "steroids"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "ER",
+   "type": "TIME",
+   "attributes": {
+    "note": "visited once due to severe asthma",
+    "status": "past"
+   },
+   "turn_ids": [
+    "t0006",
+    "t0019",
+    "t0021"
+   ],
+   "mentions": [
+    "ER",
+    "emergency department"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "inhaler",
+   "type": "MEDICATION",
+   "attributes": {
+    "note": "two inhalers, one effective"
+   },
+   "turn_ids": [
+    "t0008",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018"
+   ],
+   "mentions": [
+    "inhaler",
+    "inhalers"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "albuterol inhaler",
+   "type": "MEDICATION",
+   "attributes": {
+    "note": "blue inhaler, possibly albuterol",
+    "dose": "two puffs",
+    "frequency": "every four to six hours p.r.n.",
+    "route": "inhaled",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0009",
+    "t0045",
+    "t0047"
+   ],
+   "mentions": [
+    "Ventolin",
+    "albuterol",
+    "albuterol inhaler"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "every day",
+   "type": "MEDICATION",
+   "attributes": {
+    "frequency": "every day"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "every day"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "a couple of times a night",
+   "type": "MEDICATION",
+   "attributes": {
+    "frequency": "a couple of times a night"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "a couple of times a night"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "a couple of times a week",
+   "type": "MEDICATION",
+   "attributes": {
+    "frequency": "a couple of times a week"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "a couple of times a week"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "two puffs",
+   "type": "MEDICATION",
+   "attributes": {
+    "dose": "two puffs"
+   },
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "two puffs"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "hospitalized",
+   "type": "PROCEDURE",
+   "attributes": {
+    "status": "past",
+    "body_site": "asthma",
+    "note": "once when Betty was eight years old"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "hospitalized"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "urgent care visits",
+   "type": "PROCEDURE",
+   "attributes": {
+    "status": "past",
+    "note": "several this past year"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "urgent care visits"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "prednisone",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "past",
+    "note": "given to Betty"
+   },
+   "turn_ids": [
+    "t0022",
+    "t0023",
+    "t0024"
+   ],
+   "mentions": [
+    "prednisone"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "five days",
+   "type": "MEDICATION",
+   "attributes": {
+    "duration": "five days"
+   },
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "five days"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "eight years old",
+   "type": "OTHER",
+   "attributes": {
+    "note": "age when hospitalized"
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "eight years old"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "dosepak",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "used in tapering"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "dosepak"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "high dose",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "past",
+    "note": "used before tapering"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "high dose"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "exacerbation",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "onset": "about a month ago"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "exacerbation"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "seasonal allergies",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "no history of seasonal allergies"
+   },
+   "turn_ids": [
+    "t0031",
+    "t0033"
+   ],
+   "mentions": [
+    "seasonal allergies"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "hiking",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "hiking",
+    "status": "current",
+    "note": "enjoys hiking"
+   },
+   "turn_ids": [
+    "t0033",
+    "t0034"
+   ],
+   "mentions": [
+    "hiking"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "coughs",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "occurs when going outside"
+   },
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "coughs"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "wheezes",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "occurs when going outside"
+   },
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "wheezes"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "vape",
+   "type": "ACTIVITY",
+   "attributes": {
+    "note": "does not smoke",
+    "context": "bars"
+   },
+   "turn_ids": [
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0039",
+    "t0040"
+   ],
+   "mentions": [
+    "cigarette",
+    "e-cigarette",
+    "smoking",
+    "tobacco product",
+    "vape"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "marijuana",
+   "type": "SOCIAL_OR_EXPOSURE",
+   "attributes": {
+    "note": "does not smoke"
+   },
+   "turn_ids": [
+    "t0035",
+    "t0036"
+   ],
+   "mentions": [
+    "marijuana"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "Doctor",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0043",
+    "t0045",
+    "t0047",
+    "t0049"
+   ],
+   "mentions": [
+    "Doctor"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "bars",
+   "type": "ACTIVITY",
+   "attributes": {
+    "context": "with friends",
+    "note": "sometimes goes, smoking irritates"
+   },
+   "turn_ids": [
+    "t0039",
+    "t0040",
+    "t0042"
+   ],
+   "mentions": [
+    "bars"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "race tracks",
+   "type": "ACTIVITY",
+   "attributes": {
+    "note": "area with airborne particulate"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "race tracks"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "quick physical exam",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "physical exam",
+    "status": "planned",
+    "note": "Doctor would like to do"
+   },
+   "turn_ids": [
+    "t0043"
+   ],
+   "mentions": [
+    "quick physical exam"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "blood pressure",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "blood pressure",
+    "value": "one twenty eight over eighty two"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "blood pressure"
+   ]
+  },
+  {
+   "id": "n0037",
+   "name": "respiratory rate",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "respiratory rate",
+    "value": "sixteen"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "respiratory rate"
+   ]
+  },
+  {
+   "id": "n0038",
+   "name": "oxygen saturation",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "oxygen saturation",
+    "value": "ninety nine percent",
+    "unit": "%"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "oxygen saturation"
+   ]
+  },
+  {
+   "id": "n0039",
+   "name": "heart",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "regular rate and rhythm",
+    "measured_item": "heart"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "heart"
+   ]
+  },
+  {
+   "id": "n0040",
+   "name": "carotid bruit",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "not appreciated"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "carotid bruit"
+   ]
+  },
+  {
+   "id": "n0041",
+   "name": "hands",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "bilateral",
+    "note": "strong pulses"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "hands"
+   ]
+  },
+  {
+   "id": "n0042",
+   "name": "clubbing",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "not appreciated"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "clubbing"
+   ]
+  },
+  {
+   "id": "n0043",
+   "name": "capillary refill",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "capillary refill",
+    "value": "brisk"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "capillary refill"
+   ]
+  },
+  {
+   "id": "n0044",
+   "name": "pulmonary function test",
+   "type": "LAB_TEST",
+   "attributes": {
+    "note": "consistent with asthma diagnosis",
+    "result": "consistent with asthma"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "pulmonary function test"
+   ]
+  },
+  {
+   "id": "n0045",
+   "name": "inhaled steroid inhaler",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "to cut down on daily symptoms"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "inhaled steroid inhaler"
+   ]
+  },
+  {
+   "id": "n0046",
+   "name": "thirty days",
+   "type": "TIME",
+   "attributes": {
+    "note": "follow-up appointment"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "thirty days"
+   ]
+  },
+  {
+   "id": "n0047",
+   "name": "sixteen",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "respiratory rate",
+    "value": "sixteen"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "sixteen"
+   ]
+  },
+  {
+   "id": "n0048",
+   "name": "ninety nine percent",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "oxygen saturation",
+    "value": "ninety nine percent",
+    "unit": "percent"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "ninety nine percent"
+   ]
+  },
+  {
+   "id": "n0049",
+   "name": "Flovent",
+   "type": "MEDICATION",
+   "attributes": {
+    "dose": "one hundred ten micrograms",
+    "unit": "puff",
+    "frequency": "twice per day",
+    "route": "inhaled",
+    "note": "to prevent daily symptoms"
+   },
+   "turn_ids": [
+    "t0047"
+   ],
+   "mentions": [
+    "Flovent"
+   ]
+  },
+  {
+   "id": "n0050",
+   "name": "asthma action plan",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "plan creation",
+    "status": "planned",
+    "note": "based on Betty's symptoms"
+   },
+   "turn_ids": [
+    "t0047"
+   ],
+   "mentions": [
+    "asthma action plan"
+   ]
+  },
+  {
+   "id": "n0051",
+   "name": "month",
+   "type": "TIME",
+   "attributes": {
+    "note": "follow-up appointment"
+   },
+   "turn_ids": [
+    "t0047",
+    "t0049"
+   ],
+   "mentions": [
+    "month"
+   ]
+  },
+  {
+   "id": "n0052",
+   "name": "Patient reports frustration due to persistent asthma symptoms.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "Patient reports frustration due to persistent asthma symptoms."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "asthma"
+    ]
+   }
+  },
+  {
+   "id": "n0053",
+   "name": "Patient experiences frequent coughing and wheezing.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002",
+    "t0012"
+   ],
+   "mentions": [
+    "Patient experiences frequent coughing and wheezing."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "coughing",
+     "wheezing"
+    ]
+   }
+  },
+  {
+   "id": "n0054",
+   "name": "Patient's asthma flares when exposed to colds.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "Patient's asthma flares when exposed to colds."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "asthma",
+     "cold"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "Patient's asthma flares after exposure to a cat.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "Patient's asthma flares after exposure to a cat."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "asthma",
+     "cat"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "Patient's asthma flares occur approximately every month or every other month for the past six months.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Patient's asthma flares occur approximately every month or every other month for the past six months."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "asthma"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "Patient frequently visits urgent care and primary care doctor for asthma management.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Patient frequently visits urgent care and primary care doctor for asthma management."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "urgent care",
+     "primary care doctor",
+     "asthma"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "Patient has received antibiotics and steroids for asthma exacerbations.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Patient has received antibiotics and steroids for asthma exacerbations."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "antibiotics",
+     "steroids",
+     "asthma"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "Patient has visited the emergency department for severe asthma exacerbation.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Patient has visited the emergency department for severe asthma exacerbation."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "emergency department",
+     "asthma"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "Patient uses one inhaler regularly, which is believed to be albuterol (Ventolin).",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008",
+    "t0009"
+   ],
+   "mentions": [
+    "Patient uses one inhaler regularly, which is believed to be albuterol (Ventolin)."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "inhalers",
+     "Ventolin",
+     "albuterol"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "Patient reports using the Ventolin inhaler almost every day.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Patient reports using the Ventolin inhaler almost every day."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Ventolin"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "Patient wakes up a couple of times a night and a couple of times a week needing to use the inhaler.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Patient wakes up a couple of times a night and a couple of times a week needing to use the inhaler."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "inhaler"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "Patient takes two puffs of the inhaler when needed.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "Patient takes two puffs of the inhaler when needed."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "two puffs"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Inhaler provides relief to Patient, allowing Patient to go back to sleep.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Inhaler provides relief to Patient, allowing Patient to go back to sleep."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "inhaler"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "Patient was hospitalized once for asthma symptoms at age eight.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "Patient was hospitalized once for asthma symptoms at age eight."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hospitalized",
+     "eight years old"
+    ]
+   }
+  },
+  {
+   "id": "n0066",
+   "name": "Patient has had several ER and urgent care visits in the past year.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "Patient has had several ER and urgent care visits in the past year."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ER",
+     "urgent care visits"
+    ]
+   }
+  },
+  {
+   "id": "n0067",
+   "name": "Prednisone is typically prescribed during ER and urgent care visits.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022",
+    "t0024"
+   ],
+   "mentions": [
+    "Prednisone is typically prescribed during ER and urgent care visits."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "prednisone"
+    ]
+   }
+  },
+  {
+   "id": "n0068",
+   "name": "Prednisone is given in a large dose over five days during visits.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Prednisone is given in a large dose over five days during visits."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "prednisone",
+     "five days"
+    ]
+   }
+  },
+  {
+   "id": "n0069",
+   "name": "Betty's medication dose is reduced over nine or ten days using the dosepak method.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026",
+    "t0027"
+   ],
+   "mentions": [
+    "Betty's medication dose is reduced over nine or ten days using the dosepak method."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "dosepak"
+    ]
+   }
+  },
+  {
+   "id": "n0070",
+   "name": "Betty had an exacerbation about a month ago.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "Betty had an exacerbation about a month ago."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "exacerbation"
+    ]
+   }
+  },
+  {
+   "id": "n0071",
+   "name": "Betty experiences coughing and wheezing, especially when around cats.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031",
+    "t0034"
+   ],
+   "mentions": [
+    "Betty experiences coughing and wheezing, especially when around cats."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "coughs",
+     "wheezes",
+     "cat"
+    ]
+   }
+  },
+  {
+   "id": "n0072",
+   "name": "Betty does not have a history of seasonal allergies.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "Betty does not have a history of seasonal allergies."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "seasonal allergies"
+    ]
+   }
+  },
+  {
+   "id": "n0073",
+   "name": "Betty enjoys hiking but has to be cautious due to coughing and wheezing.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "Betty enjoys hiking but has to be cautious due to coughing and wheezing."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hiking",
+     "coughs",
+     "wheezes"
+    ]
+   }
+  },
+  {
+   "id": "n0074",
+   "name": "Betty has never smoked cigarettes, marijuana, or used e-cigarettes or vapes.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036",
+    "t0038"
+   ],
+   "mentions": [
+    "Betty has never smoked cigarettes, marijuana, or used e-cigarettes or vapes."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "cigarette",
+     "tobacco product",
+     "marijuana",
+     "vape",
+     "e-cigarette"
+    ]
+   }
+  },
+  {
+   "id": "n0075",
+   "name": "Betty occasionally visits bars where smoking occurs.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0040"
+   ],
+   "mentions": [
+    "Betty occasionally visits bars where smoking occurs."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Betty",
+     "bars",
+     "smoking"
+    ]
+   }
+  },
+  {
+   "id": "n0076",
+   "name": "Smoking in bars irritates Betty.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0040"
+   ],
+   "mentions": [
+    "Smoking in bars irritates Betty."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Betty",
+     "smoking"
+    ]
+   }
+  },
+  {
+   "id": "n0077",
+   "name": "Betty tries to avoid places with smoking.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0042"
+   ],
+   "mentions": [
+    "Betty tries to avoid places with smoking."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "Betty",
+     "smoking"
+    ]
+   }
+  },
+  {
+   "id": "n0078",
+   "name": "Doctor plans to perform a quick physical exam on Betty.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0043"
+   ],
+   "mentions": [
+    "Doctor plans to perform a quick physical exam on Betty."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "quick physical exam",
+     "Betty"
+    ]
+   }
+  },
+  {
+   "id": "n0079",
+   "name": "Betty's blood pressure is 128/82.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "Betty's blood pressure is 128/82."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0080",
+   "name": "Betty's respiratory rate is 16 breaths per minute.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "Betty's respiratory rate is 16 breaths per minute."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "respiratory rate"
+    ]
+   }
+  },
+  {
+   "id": "n0081",
+   "name": "Betty's oxygen saturation is 99% on room air.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "Betty's oxygen saturation is 99% on room air."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "oxygen saturation"
+    ]
+   }
+  },
+  {
+   "id": "n0082",
+   "name": "Doctor did not hear any ectopic beats or carotid bruit in Betty's heart.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "Doctor did not hear any ectopic beats or carotid bruit in Betty's heart."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart",
+     "carotid bruit"
+    ]
+   }
+  },
+  {
+   "id": "n0083",
+   "name": "Doctor noted strong bilateral pulses in Betty's hands.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "Doctor noted strong bilateral pulses in Betty's hands."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hands"
+    ]
+   }
+  },
+  {
+   "id": "n0084",
+   "name": "Doctor did not find any clubbing on Betty's fingertips.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "Doctor did not find any clubbing on Betty's fingertips."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "clubbing"
+    ]
+   }
+  },
+  {
+   "id": "n0085",
+   "name": "Betty's capillary refill is brisk.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "Betty's capillary refill is brisk."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "capillary refill"
+    ]
+   }
+  },
+  {
+   "id": "n0086",
+   "name": "Betty's pulmonary function test results are consistent with asthma.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "Betty's pulmonary function test results are consistent with asthma."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pulmonary function test",
+     "asthma"
+    ]
+   }
+  },
+  {
+   "id": "n0087",
+   "name": "Betty's asthma is classified as moderate intermittent.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "Betty's asthma is classified as moderate intermittent."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "asthma"
+    ]
+   }
+  },
+  {
+   "id": "n0088",
+   "name": "Doctor recommends Betty to use her inhaled steroid inhaler as prescribed.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "Doctor recommends Betty to use her inhaled steroid inhaler as prescribed."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "inhaled steroid inhaler"
+    ]
+   }
+  },
+  {
+   "id": "n0089",
+   "name": "Doctor advises Betty to use her albuterol inhaler 1-2 puffs during acute exacerbations and reassess breathing before additional use.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "Doctor advises Betty to use her albuterol inhaler 1-2 puffs during acute exacerbations and reassess breathing before additional use."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "albuterol inhaler"
+    ]
+   }
+  },
+  {
+   "id": "n0090",
+   "name": "Doctor will create an asthma action plan for Betty.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0045",
+    "t0047"
+   ],
+   "mentions": [
+    "Doctor will create an asthma action plan for Betty."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "asthma action plan"
+    ]
+   }
+  },
+  {
+   "id": "n0091",
+   "name": "Doctor plans to see Betty again in thirty days.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "Doctor plans to see Betty again in thirty days."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "thirty days"
+    ]
+   }
+  },
+  {
+   "id": "n0092",
+   "name": "Patient's blood pressure is 128/82.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "Patient's blood pressure is 128/82."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0093",
+   "name": "Patient's heart has a regular rate and rhythm without ectopic beats or carotid bruit.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "Patient's heart has a regular rate and rhythm without ectopic beats or carotid bruit."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart"
+    ]
+   }
+  },
+  {
+   "id": "n0094",
+   "name": "Patient's hands show strong bilateral pulses and no clubbing on fingertips.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "Patient's hands show strong bilateral pulses and no clubbing on fingertips."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hands"
+    ]
+   }
+  },
+  {
+   "id": "n0095",
+   "name": "Patient's capillary refill is brisk.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "Patient's capillary refill is brisk."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "capillary refill"
+    ]
+   }
+  },
+  {
+   "id": "n0096",
+   "name": "Pulmonary function test results are consistent with asthma diagnosis.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "Pulmonary function test results are consistent with asthma diagnosis."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pulmonary function test",
+     "asthma"
+    ]
+   }
+  },
+  {
+   "id": "n0097",
+   "name": "Patient needs to take inhaled steroid inhaler as prescribed.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "Patient needs to take inhaled steroid inhaler as prescribed."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "inhaled steroid inhaler"
+    ]
+   }
+  },
+  {
+   "id": "n0098",
+   "name": "Use of albuterol inhaler should be reduced with consistent use of inhaled steroid inhaler.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "Use of albuterol inhaler should be reduced with consistent use of inhaled steroid inhaler."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "albuterol inhaler",
+     "inhaled steroid inhaler"
+    ]
+   }
+  },
+  {
+   "id": "n0099",
+   "name": "For acute exacerbations, patient should use albuterol inhaler 1-2 puffs and reassess breathing before additional use.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "For acute exacerbations, patient should use albuterol inhaler 1-2 puffs and reassess breathing before additional use."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "albuterol inhaler"
+    ]
+   }
+  },
+  {
+   "id": "n0100",
+   "name": "Next follow-up appointment is scheduled for thirty days.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "Next follow-up appointment is scheduled for thirty days."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "follow-up appointment"
+    ]
+   }
+  },
+  {
+   "id": "n0101",
+   "name": "Betty has moderate intermittent asthma.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0047"
+   ],
+   "mentions": [
+    "Betty has moderate intermittent asthma."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "asthma"
+    ]
+   }
+  },
+  {
+   "id": "n0102",
+   "name": "Doctor prescribes Flovent one hundred ten micrograms, one puff twice per day for Betty.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0047"
+   ],
+   "mentions": [
+    "Doctor prescribes Flovent one hundred ten micrograms, one puff twice per day for Betty."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Flovent"
+    ]
+   }
+  },
+  {
+   "id": "n0103",
+   "name": "Betty should continue using Ventolin inhaler as needed, two puffs every four to six hours.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0047"
+   ],
+   "mentions": [
+    "Betty should continue using Ventolin inhaler as needed, two puffs every four to six hours."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Ventolin"
+    ]
+   }
+  },
+  {
+   "id": "n0104",
+   "name": "Doctor plans to see Betty again in a month or sooner if there are worsening symptoms.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0047"
+   ],
+   "mentions": [
+    "Doctor plans to see Betty again in a month or sooner if there are worsening symptoms."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "month"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "Betty",
+   "target_name": "asthma",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0003",
+   "source_name": "Betty",
+   "target_name": "coughing",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "Betty",
+   "target_name": "wheezing",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0005",
+   "target": "n0002",
+   "source_name": "cold",
+   "target_name": "asthma",
+   "relation": "causes",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0006",
+   "target": "n0002",
+   "source_name": "cat",
+   "target_name": "asthma",
+   "relation": "causes",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0008",
+   "target": "n0001",
+   "source_name": "primary care doctor",
+   "target_name": "Betty",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0009",
+   "source_name": "Betty",
+   "target_name": "antibiotics",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0010",
+   "source_name": "Betty",
+   "target_name": "steroids",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0012",
+   "source_name": "Betty",
+   "target_name": "inhaler",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0008",
+    "t0009",
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0013",
+   "target": "n0002",
+   "source_name": "albuterol inhaler",
+   "target_name": "asthma",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0009",
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0013",
+   "target": "n0002",
+   "source_name": "albuterol inhaler",
+   "target_name": "asthma",
+   "relation": "indicated_for",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0013",
+   "source_name": "Betty",
+   "target_name": "albuterol inhaler",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0009",
+    "t0010",
+    "t0047"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0014",
+   "source_name": "Betty",
+   "target_name": "every day",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0011",
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0015",
+   "source_name": "Betty",
+   "target_name": "a couple of times a night",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0016",
+   "source_name": "Betty",
+   "target_name": "a couple of times a week",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0017",
+   "source_name": "Betty",
+   "target_name": "two puffs",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0018",
+   "source_name": "Betty",
+   "target_name": "hospitalized",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0011",
+   "source_name": "Betty",
+   "target_name": "ER",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0020",
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0019",
+   "source_name": "Betty",
+   "target_name": "urgent care visits",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0020",
+   "source_name": "Betty",
+   "target_name": "prednisone",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0022",
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0021",
+   "source_name": "Betty",
+   "target_name": "five days",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0027",
+   "source_name": "Betty",
+   "target_name": "hiking",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0033",
+    "t0034"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0028",
+   "source_name": "Betty",
+   "target_name": "coughs",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0029",
+   "source_name": "Betty",
+   "target_name": "wheezes",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0030",
+   "source_name": "Betty",
+   "target_name": "vape",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0036",
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0026",
+   "source_name": "Betty",
+   "target_name": "seasonal allergies",
+   "relation": "denies_condition",
+   "evidence_turn_ids": [
+    "t0032",
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0030",
+   "source_name": "Betty",
+   "target_name": "vape",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0033",
+   "source_name": "Betty",
+   "target_name": "bars",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0034",
+   "source_name": "Betty",
+   "target_name": "race tracks",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0035",
+   "source_name": "Doctor",
+   "target_name": "quick physical exam",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0043"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0032",
+   "source_name": "Betty",
+   "target_name": "Doctor",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0043"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0001",
+   "source_name": "Doctor",
+   "target_name": "Betty",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0036",
+   "source_name": "Betty",
+   "target_name": "blood pressure",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0037",
+   "source_name": "Betty",
+   "target_name": "respiratory rate",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0038",
+   "source_name": "Betty",
+   "target_name": "oxygen saturation",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0039",
+   "source_name": "Doctor",
+   "target_name": "heart",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0040",
+   "source_name": "Doctor",
+   "target_name": "carotid bruit",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0041",
+   "source_name": "Doctor",
+   "target_name": "hands",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0042",
+   "source_name": "Doctor",
+   "target_name": "clubbing",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0043",
+   "source_name": "Betty",
+   "target_name": "capillary refill",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0044",
+   "source_name": "Betty",
+   "target_name": "pulmonary function test",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0002",
+   "source_name": "Doctor",
+   "target_name": "asthma",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0002",
+   "source_name": "Doctor",
+   "target_name": "asthma",
+   "relation": "supports_diagnosis_of",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0045",
+   "source_name": "Doctor",
+   "target_name": "inhaled steroid inhaler",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0045",
+   "target": "n0002",
+   "source_name": "inhaled steroid inhaler",
+   "target_name": "asthma",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0045",
+   "target": "n0013",
+   "source_name": "inhaled steroid inhaler",
+   "target_name": "albuterol inhaler",
+   "relation": "prevents",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0013",
+   "source_name": "Doctor",
+   "target_name": "albuterol inhaler",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0045",
+   "target": "n0013",
+   "source_name": "inhaled steroid inhaler",
+   "target_name": "albuterol inhaler",
+   "relation": "interacts_with",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0047",
+   "source_name": "Betty",
+   "target_name": "sixteen",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0048",
+   "source_name": "Betty",
+   "target_name": "ninety nine percent",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0002",
+   "source_name": "pulmonary function test",
+   "target_name": "asthma",
+   "relation": "consistent_with",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0002",
+   "source_name": "Doctor",
+   "target_name": "asthma",
+   "relation": "diagnosed",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0045",
+   "target": "n0002",
+   "source_name": "inhaled steroid inhaler",
+   "target_name": "asthma",
+   "relation": "improves",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0013",
+   "target": "n0002",
+   "source_name": "albuterol inhaler",
+   "target_name": "asthma",
+   "relation": "worsens",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "Betty",
+   "target_name": "asthma",
+   "relation": "has_diagnosis",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0049",
+   "source_name": "Doctor",
+   "target_name": "Flovent",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0002",
+   "source_name": "Flovent",
+   "target_name": "asthma",
+   "relation": "prevents",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0050",
+   "source_name": "Doctor",
+   "target_name": "asthma action plan",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 7,
+  "n_entities_pre_merge": 59,
+  "n_nodes": 104,
+  "n_relations": 58,
+  "seconds": 281.1,
+  "n_findings": 53,
+  "n_findings_raw": 59,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0052",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0011",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0012",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0013",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0013",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0062",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0065",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0066",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0067",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0022",
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0070",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0071",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "n0071",
+   "target": "n0029",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "n0071",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0072",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0073",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0029",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0030",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0075",
+   "target": "n0001",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "n0075",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "n0075",
+   "target": "n0030",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "n0076",
+   "target": "n0001",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "n0076",
+   "target": "n0030",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "n0077",
+   "target": "n0001",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0042"
+   ]
+  },
+  {
+   "source": "n0077",
+   "target": "n0030",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0078",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0043"
+   ]
+  },
+  {
+   "source": "n0078",
+   "target": "n0001",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0043"
+   ]
+  },
+  {
+   "source": "n0079",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0080",
+   "target": "n0037",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0081",
+   "target": "n0038",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0082",
+   "target": "n0039",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0082",
+   "target": "n0040",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0083",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0084",
+   "target": "n0042",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0085",
+   "target": "n0043",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0086",
+   "target": "n0044",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0086",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0087",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0088",
+   "target": "n0045",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0089",
+   "target": "n0013",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0090",
+   "target": "n0050",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "n0091",
+   "target": "n0046",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0092",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0093",
+   "target": "n0039",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0094",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0095",
+   "target": "n0043",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0096",
+   "target": "n0044",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0096",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0097",
+   "target": "n0045",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0098",
+   "target": "n0013",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0098",
+   "target": "n0045",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0099",
+   "target": "n0013",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0101",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "n0102",
+   "target": "n0049",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "n0103",
+   "target": "n0013",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "n0104",
+   "target": "n0051",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  }
+ ]
+}

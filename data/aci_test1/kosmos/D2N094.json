@@ -1,0 +1,681 @@
+{
+ "nodes": [
+  {
+   "id": "test1_6_n0001",
+   "name": "Ms. James",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "age": "42 years",
+    "gender": "female",
+    "role": "patient",
+    "hobbies": "skiing",
+    "notes": "Injured her right index finger while skiing.",
+    "name": "Ms. James"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0003",
+    "t0004",
+    "t0006",
+    "t0008",
+    "t0009",
+    "t0012",
+    "t0014",
+    "t0016",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0024",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0037",
+    "t0039",
+    "t0040"
+   ],
+   "mentions": [
+    "42-year-old",
+    "female",
+    "ms. james",
+    "patient"
+   ]
+  },
+  {
+   "id": "test1_6_n0002",
+   "name": "Dr. Cooper",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Cooper",
+    "role": "clinician"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0037",
+    "t0039"
+   ],
+   "mentions": [
+    "clinician",
+    "dr. cooper"
+   ]
+  },
+  {
+   "id": "test1_6_n0003",
+   "name": "Right index finger pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "about five days ago",
+    "severity": "severe",
+    "temporality": "persistent",
+    "body_site": "right index finger",
+    "duration": "five days",
+    "impact": "stops Ms. James from skiing"
+   },
+   "turn_ids": [
+    "t0009",
+    "t0012",
+    "t0013",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034",
+    "t0035"
+   ],
+   "mentions": [
+    "finger",
+    "joint",
+    "right index finger",
+    "right index finger pain",
+    "seven",
+    "yes"
+   ]
+  },
+  {
+   "id": "test1_6_n0004",
+   "name": "X-ray",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "interpretation": "normal",
+    "specimen": "right hand",
+    "collection_time": "today"
+   },
+   "turn_ids": [
+    "t0029",
+    "t0037"
+   ],
+   "mentions": [
+    "bones",
+    "fractures",
+    "index finger",
+    "joints",
+    "normal right hand x-ray",
+    "right hand",
+    "x-ray"
+   ],
+   "cui": "C1962945"
+  },
+  {
+   "id": "test1_6_n0005",
+   "name": "Skiing on double black diamonds",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "skiing",
+    "activity_context": "double black diamonds",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "double black diamonds"
+   ]
+  },
+  {
+   "id": "test1_6_n0006",
+   "name": "ibuprofen (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "used to take"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "ibuprofen"
+   ]
+  },
+  {
+   "id": "test1_6_n0007",
+   "name": "skiing down a double black diamond",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "skiing down a double black diamond"
+   },
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "double black diamond"
+   ]
+  },
+  {
+   "id": "test1_6_n0008",
+   "name": "chronic constipation",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "persistent"
+   },
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "chronic constipation"
+   ]
+  },
+  {
+   "id": "test1_6_n0009",
+   "name": "Miralax (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking",
+    "indication": "for chronic constipation"
+   },
+   "turn_ids": [
+    "t0024",
+    "t0026"
+   ],
+   "mentions": [
+    "miralax"
+   ]
+  },
+  {
+   "id": "test1_6_n0010",
+   "name": "appendectomy",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "appendectomy",
+    "procedure_status": "completed",
+    "procedure_date": "when ms. james was seven"
+   },
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "appendix"
+   ]
+  },
+  {
+   "id": "test1_6_n0011",
+   "name": "Finger",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "x-ray and physical examination",
+    "value_text": "normal x-ray, no fractures, joints and bones in correct positions",
+    "context": "during visit",
+    "notes": "index finger examined for pain upon palpation"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "finger"
+   ],
+   "cui": "C0016129"
+  },
+  {
+   "id": "test1_6_n0012",
+   "name": "Ms. James",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Ms. James",
+    "role": "patient",
+    "patient_agreement": "agrees with the recommended medical treatment plan"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "ms. james"
+   ]
+  },
+  {
+   "id": "test1_6_n0013",
+   "name": "Physical Exam of Ms. James's Finger",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "physical exam",
+    "procedure_subject": "Ms. James",
+    "procedure_status": "completed",
+    "procedure_body_site": "right index finger",
+    "procedure_outcome": "identified sprain of the distal interphalangeal joint"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "exam"
+   ]
+  },
+  {
+   "id": "test1_6_n0014",
+   "name": "Sprain of the Distal Interphalangeal Joint of the Right Index Finger",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "right index finger",
+    "status": "active"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "dip joint",
+    "distal interphalangeal joint",
+    "right index finger",
+    "sprain"
+   ]
+  },
+  {
+   "id": "test1_6_n0015",
+   "name": "Splint (current)",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "splint application",
+    "procedure_subject": "Ms. James",
+    "procedure_status": "planned",
+    "procedure_body_site": "right finger",
+    "procedure_intent": "therapeutic"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "splint"
+   ]
+  },
+  {
+   "id": "test1_6_n0016",
+   "name": "Mobic",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "15",
+    "dose_unit": "milligrams",
+    "dose_raw": "15 milligrams",
+    "frequency_text": "once a day",
+    "route": "oral",
+    "medication_status": "about to start"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "15 milligrams",
+    "mobic",
+    "once a day"
+   ]
+  },
+  {
+   "id": "test1_6_n0017",
+   "name": "14 tablets (prescribed)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "14",
+    "dose_unit": "tablets",
+    "dose_raw": "14 tablets",
+    "medication_status": "about to start"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "14"
+   ]
+  },
+  {
+   "id": "test1_6_n0018",
+   "name": "hand therapy",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "hand therapy",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "right index finger",
+    "procedure_date": "in two weeks"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "hand therapy"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_6_n0001",
+   "target": "test1_6_n0002",
+   "source_name": "Ms. James",
+   "target_name": "Dr. Cooper",
+   "relation": "has_provider",
+   "explanation": "Dr. Cooper is the clinician providing care to Ms. James.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0003"
+   ]
+  },
+  {
+   "source": "test1_6_n0001",
+   "target": "test1_6_n0003",
+   "source_name": "Ms. James",
+   "target_name": "Right index finger pain",
+   "relation": "has_symptom",
+   "explanation": "Ms. James reports right index finger pain.",
+   "evidence_turn_ids": [
+    "t0009",
+    "t0012",
+    "t0016"
+   ]
+  },
+  {
+   "source": "test1_6_n0001",
+   "target": "test1_6_n0004",
+   "source_name": "Ms. James",
+   "target_name": "X-ray",
+   "relation": "has_lab_test",
+   "explanation": "Ms. James had an X-ray of her right hand.",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_6_n0001",
+   "target": "test1_6_n0005",
+   "source_name": "Ms. James",
+   "target_name": "Skiing on double black diamonds",
+   "relation": "has_activity",
+   "explanation": "Ms. James was skiing on double black diamonds.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_6_n0001",
+   "target": "test1_6_n0008",
+   "source_name": "Ms. James",
+   "target_name": "chronic constipation",
+   "relation": "has_condition",
+   "explanation": "Ms. James has chronic constipation.",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "test1_6_n0001",
+   "target": "test1_6_n0010",
+   "source_name": "Ms. James",
+   "target_name": "appendectomy",
+   "relation": "has_procedure",
+   "explanation": "Ms. James had a physical exam of her finger.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_6_n0001",
+   "target": "test1_6_n0016",
+   "source_name": "Ms. James",
+   "target_name": "Mobic",
+   "relation": "has_medication",
+   "explanation": "Ms. James is about to start taking 14 tablets of Mobic.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_6_n0001",
+   "target": "test1_6_n0018",
+   "source_name": "Ms. James",
+   "target_name": "hand therapy",
+   "relation": "has_procedure",
+   "explanation": "Ms. James is planned to undergo hand therapy in two weeks.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_6_n0004",
+   "target": "test1_6_n0002",
+   "source_name": "X-ray",
+   "target_name": "Dr. Cooper",
+   "relation": "documented_by",
+   "explanation": "Dr. Cooper documented the X-ray results.",
+   "evidence_turn_ids": [
+    "t0029",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_6_n0013",
+   "target": "test1_6_n0002",
+   "source_name": "Physical Exam of Ms. James's Finger",
+   "target_name": "Dr. Cooper",
+   "relation": "documented_by",
+   "explanation": "Dr. Cooper documented the physical exam findings.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_6_n0002",
+   "target": "test1_6_n0014",
+   "source_name": "Dr. Cooper",
+   "target_name": "Sprain of the Distal Interphalangeal Joint of the Right Index Finger",
+   "relation": "diagnosed",
+   "explanation": "Dr. Cooper diagnosed Ms. James with a sprain of the distal interphalangeal joint of the right index finger.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_6_n0002",
+   "target": "test1_6_n0016",
+   "source_name": "Dr. Cooper",
+   "target_name": "Mobic",
+   "relation": "prescribed",
+   "explanation": "Dr. Cooper prescribed 14 tablets of Mobic to Ms. James.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_6_n0002",
+   "target": "test1_6_n0018",
+   "source_name": "Dr. Cooper",
+   "target_name": "hand therapy",
+   "relation": "recommended",
+   "explanation": "Dr. Cooper recommended hand therapy for Ms. James.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_6_n0001",
+   "target": "test1_6_n0007",
+   "source_name": "Ms. James",
+   "target_name": "skiing down a double black diamond",
+   "relation": "has_activity",
+   "explanation": "Ms. James was skiing down a double black diamond when she got injured.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_6_n0001",
+   "target": "test1_6_n0009",
+   "source_name": "Ms. James",
+   "target_name": "Miralax (current)",
+   "relation": "has_medication",
+   "explanation": "Ms. James is currently taking Miralax for chronic constipation.",
+   "evidence_turn_ids": [
+    "t0024",
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_6_n0002",
+   "target": "test1_6_n0009",
+   "source_name": "Dr. Cooper",
+   "target_name": "Miralax (current)",
+   "relation": "prescribed",
+   "explanation": "Dr. Cooper prescribed Miralax for chronic constipation.",
+   "evidence_turn_ids": [
+    "t0024",
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_6_n0002",
+   "target": "test1_6_n0011",
+   "source_name": "Dr. Cooper",
+   "target_name": "Finger",
+   "relation": "has_observation",
+   "explanation": "Dr. Cooper (clinician) noted the observation of the finger during the visit.",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_6_n0012",
+   "target": "test1_6_n0002",
+   "source_name": "Ms. James",
+   "target_name": "Dr. Cooper",
+   "relation": "evaluated_by",
+   "explanation": "Ms. James (patient) was evaluated by Dr. Cooper (clinician) during the encounter.",
+   "evidence_turn_ids": [
+    "t0003",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_6_n0012",
+   "target": "test1_6_n0004",
+   "source_name": "Ms. James",
+   "target_name": "X-ray",
+   "relation": "has_lab_test",
+   "explanation": "Ms. James (patient) had an X-ray (lab test) conducted.",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_6_n0012",
+   "target": "test1_6_n0005",
+   "source_name": "Ms. James",
+   "target_name": "Skiing on double black diamonds",
+   "relation": "has_activity",
+   "explanation": "Ms. James (patient) was skiing on double black diamonds.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_6_n0012",
+   "target": "test1_6_n0011",
+   "source_name": "Ms. James",
+   "target_name": "Finger",
+   "relation": "has_observation",
+   "explanation": "Ms. James (patient) had an observation of her finger during the visit.",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_6_n0012",
+   "target": "test1_6_n0013",
+   "source_name": "Ms. James",
+   "target_name": "Physical Exam of Ms. James's Finger",
+   "relation": "has_procedure",
+   "explanation": "Ms. James (patient) underwent a physical exam of her finger.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_6_n0012",
+   "target": "test1_6_n0014",
+   "source_name": "Ms. James",
+   "target_name": "Sprain of the Distal Interphalangeal Joint of the Right Index Finger",
+   "relation": "has_condition",
+   "explanation": "Ms. James (patient) has a sprain of the distal interphalangeal joint of the right index finger.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_6_n0012",
+   "target": "test1_6_n0015",
+   "source_name": "Ms. James",
+   "target_name": "Splint (current)",
+   "relation": "has_procedure",
+   "explanation": "The clinician states that Ms. James will have a splint applied to her right finger.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_6_n0012",
+   "target": "test1_6_n0016",
+   "source_name": "Ms. James",
+   "target_name": "Mobic",
+   "relation": "has_medication",
+   "explanation": "The clinician states that Ms. James is about to start taking Mobic (15 milligrams once a day).",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_6_n0012",
+   "target": "test1_6_n0018",
+   "source_name": "Ms. James",
+   "target_name": "hand therapy",
+   "relation": "has_procedure",
+   "explanation": "The clinician mentions that Ms. James might undergo hand therapy in two weeks if needed.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  }
+ ]
+}

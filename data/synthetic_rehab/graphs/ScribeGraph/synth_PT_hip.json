@@ -1,0 +1,891 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "patient",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0003",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026"
+   ],
+   "mentions": [
+    "patient"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "hip",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "left",
+    "note": "aches, precautions"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0007",
+    "t0009",
+    "t0015",
+    "t0017",
+    "t0019"
+   ],
+   "mentions": [
+    "hip"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "hip pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "onset": "around three in the morning",
+    "severity": "five out of ten",
+    "status": "current",
+    "note": "aches"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0003"
+   ],
+   "mentions": [
+    "hip pain"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "Tylenol",
+   "type": "MEDICATION",
+   "attributes": {
+    "dose": "not specified",
+    "route": "oral",
+    "status": "current",
+    "note": "given by nurse"
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "Tylenol"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "three",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "pain level",
+    "value": "three",
+    "unit": "out of ten",
+    "note": "onset of hip pain"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0004"
+   ],
+   "mentions": [
+    "three",
+    "three in the morning"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "stair",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "bed mobility",
+    "status": "planned",
+    "device": "walker",
+    "assistance_level": "minimal assist",
+    "procedure_type": "practise",
+    "intent": "evaluate"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0021",
+    "t0025",
+    "t0027"
+   ],
+   "mentions": [
+    "car transfers",
+    "get in and out of bed",
+    "sit to stand",
+    "stair",
+    "walking with the walker"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "two steps",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "stair climbing",
+    "status": "planned",
+    "note": "if feels up to it"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0019"
+   ],
+   "mentions": [
+    "two steps"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "contact guard",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "support during standing",
+    "status": "used"
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "contact guard"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "steadying the patient"
+   },
+   "turn_ids": [
+    "t0011",
+    "t0021"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "blood pressure",
+   "type": "LAB_TEST",
+   "attributes": {
+    "value": "one twelve over seventy",
+    "result": "normal"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "blood pressure"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "dizziness",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "passing"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "dizziness"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "hands",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "push down"
+   },
+   "turn_ids": [
+    "t0013",
+    "t0019"
+   ],
+   "mentions": [
+    "hands",
+    "left hand"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "left leg",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "lead with, push down"
+   },
+   "turn_ids": [
+    "t0009",
+    "t0015",
+    "t0018",
+    "t0019"
+   ],
+   "mentions": [
+    "left leg",
+    "right leg"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "foot",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "don't turn in"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "foot"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "belt",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "Dr. Rafael Gomez's hand on"
+   },
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "belt"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "nose over toes",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "posture correction",
+    "status": "instruction"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "nose over toes"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "last night",
+   "type": "TIME",
+   "attributes": {
+    "note": "sleep quality"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "last night"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "six",
+   "type": "TIME",
+   "attributes": {
+    "note": "time Tylenol given"
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "six"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "Friday",
+   "type": "TIME",
+   "attributes": {
+    "note": "potential discharge date"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Friday"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "daughter",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "note": "family member"
+   },
+   "turn_ids": [
+    "t0025",
+    "t0026"
+   ],
+   "mentions": [
+    "daughter"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "ankle pumps",
+   "type": "ACTIVITY",
+   "attributes": {
+    "repetitions": "ten",
+    "frequency": "three times a day"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "ankle pumps"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "quad sets",
+   "type": "ACTIVITY",
+   "attributes": {
+    "repetitions": "ten",
+    "frequency": "three times a day"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "quad sets"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "Pt reported hip pain around three in the morning, rated as a five out of ten.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "Pt reported hip pain around three in the morning, rated as a five out of ten."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hip pain"
+    ]
+   }
+  },
+  {
+   "id": "n0024",
+   "name": "Pt took Tylenol at six in the morning, reducing hip pain to a three out of ten.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "Pt took Tylenol at six in the morning, reducing hip pain to a three out of ten."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Tylenol",
+     "hip pain"
+    ]
+   }
+  },
+  {
+   "id": "n0025",
+   "name": "Pt was able to scoot to the edge of the bed and sit up with contact guard from Dr. Rafael Gomez.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010",
+    "t0011"
+   ],
+   "mentions": [
+    "Pt was able to scoot to the edge of the bed and sit up with contact guard from Dr. Rafael Gomez."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "contact guard",
+     "Dr. Rafael Gomez"
+    ]
+   }
+  },
+  {
+   "id": "n0026",
+   "name": "Pt experienced mild dizziness upon sitting up, which passed quickly.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Pt experienced mild dizziness upon sitting up, which passed quickly."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "dizziness"
+    ]
+   }
+  },
+  {
+   "id": "n0027",
+   "name": "Pt's blood pressure was 112/70 after sitting up.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "Pt's blood pressure was 112/70 after sitting up."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0028",
+   "name": "Pt stood up from the bed using hands on the bed and contact guard only.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Pt stood up from the bed using hands on the bed and contact guard only."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "stand up",
+     "hands"
+    ]
+   }
+  },
+  {
+   "id": "n0029",
+   "name": "Pt walked approximately forty feet with the walker, needing reminders for the sequence of steps initially.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0015",
+    "t0017"
+   ],
+   "mentions": [
+    "Pt walked approximately forty feet with the walker, needing reminders for the sequence of steps initially."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "walking with the walker"
+    ]
+   }
+  },
+  {
+   "id": "n0030",
+   "name": "Pt correctly followed the sequence of 'walker, right leg, left leg' after initial reminders.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Pt correctly followed the sequence of 'walker, right leg, left leg' after initial reminders."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "sequence"
+    ]
+   }
+  },
+  {
+   "id": "n0031",
+   "name": "Pt completed approximately forty feet of walking with reminders on the sequence for the first few steps",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "Pt completed approximately forty feet of walking with reminders on the sequence for the first few steps"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "walking"
+    ]
+   }
+  },
+  {
+   "id": "n0032",
+   "name": "Pt performed two-step sequence with minimal assist, holding the rail with the left hand",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019",
+    "t0021"
+   ],
+   "mentions": [
+    "Pt performed two-step sequence with minimal assist, holding the rail with the left hand"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "two-step sequence"
+    ]
+   }
+  },
+  {
+   "id": "n0033",
+   "name": "Dr. Rafael Gomez provided minimal assist by holding Pt's belt during the steps",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez provided minimal assist by holding Pt's belt during the steps"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "minimal assist"
+    ]
+   }
+  },
+  {
+   "id": "n0034",
+   "name": "Pt reported feeling tired after the exercise, noting it was harder than expected",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "Pt reported feeling tired after the exercise, noting it was harder than expected"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "tiredness"
+    ]
+   }
+  },
+  {
+   "id": "n0035",
+   "name": "Pt's plan includes ankle pumps and quad sets three times a day, ten repetitions each",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Pt's plan includes ankle pumps and quad sets three times a day, ten repetitions each"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ankle pumps",
+     "quad sets"
+    ]
+   }
+  },
+  {
+   "id": "n0036",
+   "name": "Pt's daughter has agreed to stay for the first week after discharge",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Pt's daughter has agreed to stay for the first week after discharge"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "daughter"
+    ]
+   }
+  },
+  {
+   "id": "n0037",
+   "name": "Pt will practice car transfers the following day",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Pt will practice car transfers the following day"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "car transfers"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0003",
+   "source_name": "patient",
+   "target_name": "hip pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "patient",
+   "target_name": "stair",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0007",
+   "source_name": "patient",
+   "target_name": "two steps",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0016",
+   "source_name": "patient",
+   "target_name": "nose over toes",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0005",
+   "source_name": "patient",
+   "target_name": "three",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0009",
+   "target": "n0001",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "patient",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0011",
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0009",
+   "target": "n0010",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "blood pressure",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0011"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0003",
+   "source_name": "Tylenol",
+   "target_name": "hip pain",
+   "relation": "improves",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "patient",
+   "target_name": "stair",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0025",
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0021",
+   "source_name": "patient",
+   "target_name": "ankle pumps",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0022",
+   "source_name": "patient",
+   "target_name": "quad sets",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0009",
+   "source_name": "patient",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 2,
+  "n_entities_pre_merge": 29,
+  "n_nodes": 37,
+  "n_relations": 12,
+  "seconds": 86.4,
+  "n_findings": 15,
+  "n_findings_raw": 15,
+  "usage": {
+   "calls": 7,
+   "prompt_tokens": 8362,
+   "completion_tokens": 3939
+  }
+ },
+ "statement_edges": [
+  {
+   "source": "n0023",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0024",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0024",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0025",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0025",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0011"
+   ]
+  },
+  {
+   "source": "n0026",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0027",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "n0028",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0029",
+   "target": "n0006",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0035",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0035",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0036",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0006",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2171 @@
+{
+ "nodes": [
+  {
+   "id": "test1_31_n0001",
+   "name": "Betty",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Betty",
+    "role": "patient",
+    "hobbies": "hiking",
+    "patient_agreement": "agrees with the recommended medical treatment plan",
+    "notes": "has trouble with asthma when exposed to cats"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0004",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0021",
+    "t0022",
+    "t0031",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0039",
+    "t0040",
+    "t0043",
+    "t0045",
+    "t0047",
+    "t0049"
+   ],
+   "mentions": [
+    "Betty",
+    "patient"
+   ]
+  },
+  {
+   "id": "test1_31_n0002",
+   "name": "asthma",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "severity": "moderate",
+    "temporality": "intermittent",
+    "duration": "past six months",
+    "impact": "stops her from exercising",
+    "notes": "symptoms include coughing and wheezing"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0004",
+    "t0006",
+    "t0012",
+    "t0020",
+    "t0024",
+    "t0026",
+    "t0029",
+    "t0030",
+    "t0034",
+    "t0045",
+    "t0047"
+   ],
+   "mentions": [
+    "Betty",
+    "about a month ago",
+    "asthma",
+    "coughing",
+    "coughs",
+    "eight years old",
+    "last exacerbation",
+    "less and less and less",
+    "moderate intermittent asthma",
+    "nine or ten days",
+    "prednisone",
+    "wheezes",
+    "wheezing"
+   ]
+  },
+  {
+   "id": "test1_31_n0003",
+   "name": "clinician",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "doctor",
+    "name": "clinician"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0021",
+    "t0043",
+    "t0045"
+   ],
+   "mentions": [
+    "Doctor",
+    "clinician"
+   ]
+  },
+  {
+   "id": "test1_31_n0004",
+   "name": "Ventolin (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_raw": "two puffs",
+    "frequency_text": "every four to six hours p.r.n.",
+    "route": "inhaled",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0009",
+    "t0012",
+    "t0047"
+   ],
+   "mentions": [
+    "Ventolin",
+    "albuterol",
+    "every day",
+    "two puffs"
+   ]
+  },
+  {
+   "id": "test1_31_n0005",
+   "name": "Flovent (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "110",
+    "dose_unit": "micrograms",
+    "dose_raw": "one hundred ten micrograms",
+    "frequency_text": "twice per day",
+    "route": "inhaled",
+    "medication_status": "about to start"
+   },
+   "turn_ids": [
+    "t0047"
+   ],
+   "mentions": [
+    "Flovent",
+    "asthma action plan",
+    "one hundred ten micrograms",
+    "one puff",
+    "twice per day"
+   ]
+  },
+  {
+   "id": "test1_31_n0006",
+   "name": "inhaled steroid inhaler (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_raw": "Flovent one hundred ten micrograms, one puff twice per day",
+    "route": "inhaled",
+    "medication_status": "currently taking",
+    "indication": "for moderate intermittent asthma"
+   },
+   "turn_ids": [
+    "t0045",
+    "t0047"
+   ],
+   "mentions": [
+    "inhaled steroid inhaler"
+   ]
+  },
+  {
+   "id": "test1_31_n0007",
+   "name": "albuterol inhaler (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_raw": "one to two puffs as needed",
+    "route": "inhaled",
+    "medication_status": "currently taking",
+    "indication": "for acute exacerbations of asthma"
+   },
+   "turn_ids": [
+    "t0045",
+    "t0047"
+   ],
+   "mentions": [
+    "albuterol inhaler"
+   ]
+  },
+  {
+   "id": "test1_31_n0008",
+   "name": "coughing and wheezing",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "intermittent",
+    "severity": "moderate",
+    "duration": "long-term",
+    "impact": "wakes Betty up at night and causes Betty to use inhalers frequently"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0012",
+    "t0034",
+    "t0047"
+   ],
+   "mentions": [
+    "Betty",
+    "coughing",
+    "coughs",
+    "wheezes",
+    "wheezing"
+   ]
+  },
+  {
+   "id": "test1_31_n0009",
+   "name": "physical exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "physical exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "heart, hands",
+    "procedure_performer": "primary care doctor",
+    "procedure_location": "outpatient clinic",
+    "procedure_outcome": "no complications"
+   },
+   "turn_ids": [
+    "t0043",
+    "t0045"
+   ],
+   "mentions": [
+    "bilateral pulses",
+    "capillary refill",
+    "carotid bruit",
+    "clubbing",
+    "ectopic beats",
+    "fingertips",
+    "hands",
+    "heart",
+    "physical exam",
+    "regular rate and rhythm"
+   ]
+  },
+  {
+   "id": "test1_31_n0010",
+   "name": "prednisone (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_raw": "large dose over five days or less and less over nine or ten days",
+    "route": "oral",
+    "medication_status": "used to take",
+    "indication": "for asthma exacerbations"
+   },
+   "turn_ids": [
+    "t0022",
+    "t0024",
+    "t0026"
+   ],
+   "mentions": [
+    "less and less and less",
+    "nine or ten days",
+    "prednisone",
+    "this past year"
+   ]
+  },
+  {
+   "id": "test1_31_n0011",
+   "name": "cold",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "temporality": "intermittent",
+    "impact": "worsens my asthma"
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "cold"
+   ]
+  },
+  {
+   "id": "test1_31_n0012",
+   "name": "cat exposure",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "exposure to cat",
+    "activity_context": "at aunt's house",
+    "activity_status": "avoiding"
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "cat"
+   ]
+  },
+  {
+   "id": "test1_31_n0013",
+   "name": "follow-up visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "follow-up visit",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "follow-up visit"
+   ]
+  },
+  {
+   "id": "test1_31_n0014",
+   "name": "urgent care",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "visit to urgent care",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "therapeutic",
+    "procedure_location": "urgent care",
+    "procedure_duration": "for the past six months"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "urgent care"
+   ]
+  },
+  {
+   "id": "test1_31_n0015",
+   "name": "primary care doctor",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "primary care doctor",
+    "name": "primary care doctor"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "primary care doctor"
+   ]
+  },
+  {
+   "id": "test1_31_n0016",
+   "name": "antibiotics (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "indication": "for asthma",
+    "medication_status": "used to take"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "antibiotics"
+   ]
+  },
+  {
+   "id": "test1_31_n0017",
+   "name": "steroids (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "indication": "for asthma",
+    "medication_status": "used to take"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "steroids"
+   ]
+  },
+  {
+   "id": "test1_31_n0018",
+   "name": "emergency department",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_location": "emergency department",
+    "procedure_date": "one time in the past"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "emergency department"
+   ]
+  },
+  {
+   "id": "test1_31_n0019",
+   "name": "primary care provider",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "primary care doctor",
+    "name": "primary care provider"
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "primary care provider"
+   ]
+  },
+  {
+   "id": "test1_31_n0020",
+   "name": "urgent care provider",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "urgent care provider",
+    "name": "urgent care provider"
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "urgent care provider"
+   ]
+  },
+  {
+   "id": "test1_31_n0021",
+   "name": "medications",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "indication": "for asthma",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "medications"
+   ]
+  },
+  {
+   "id": "test1_31_n0022",
+   "name": "inhalers (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "indication": "for asthma",
+    "medication_status": "currently taking",
+    "notes": "Betty uses one of the two inhalers, specifically a blue one."
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "inhaler",
+    "inhalers"
+   ]
+  },
+  {
+   "id": "test1_31_n0023",
+   "name": "hospitalization",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "hospitalization",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "therapeutic",
+    "procedure_date": "around eight years old",
+    "procedure_outcome": "nothing since then"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "asthma",
+    "hospitalized"
+   ]
+  },
+  {
+   "id": "test1_31_n0024",
+   "name": "emergency department visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "emergency department visit",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "therapeutic",
+    "procedure_location": "emergency department"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "ER"
+   ]
+  },
+  {
+   "id": "test1_31_n0025",
+   "name": "cat",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "visiting aunt's house with cat",
+    "activity_status": "current",
+    "activity_context": "when visiting aunt's house"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "cat"
+   ]
+  },
+  {
+   "id": "test1_31_n0026",
+   "name": "outside",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "going outside and walk",
+    "context": "when Betty goes outside",
+    "notes": "Betty enjoys going outside and walking"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "outside"
+   ]
+  },
+  {
+   "id": "test1_31_n0027",
+   "name": "seasonal allergies",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no",
+    "notes": "Betty does not have a history of seasonal allergies"
+   },
+   "turn_ids": [
+    "t0031",
+    "t0033"
+   ],
+   "mentions": [
+    "seasonal allergies"
+   ]
+  },
+  {
+   "id": "test1_31_n0028",
+   "name": "hiking",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "hiking",
+    "activity_status": "future",
+    "notes": "Betty is looking forward to getting better to start hiking again"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "hiking"
+   ]
+  },
+  {
+   "id": "test1_31_n0029",
+   "name": "Doctor",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "primary care doctor",
+    "notes": "Doctor is asking about smoking habits for a good history",
+    "name": "Doctor"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "Doctor"
+   ]
+  },
+  {
+   "id": "test1_31_n0030",
+   "name": "smoking activity",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "smoking cigarettes",
+    "activity_status": "never",
+    "notes": "Betty has never smoked cigarettes or marijuana"
+   },
+   "turn_ids": [
+    "t0035",
+    "t0036"
+   ],
+   "mentions": [
+    "cigarette",
+    "cigarettes",
+    "smoke",
+    "smoked",
+    "tobacco product"
+   ]
+  },
+  {
+   "id": "test1_31_n0031",
+   "name": "vaping activity",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_status": "never"
+   },
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "vape"
+   ]
+  },
+  {
+   "id": "test1_31_n0032",
+   "name": "marijuana use",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_status": "never"
+   },
+   "turn_ids": [
+    "t0035",
+    "t0036"
+   ],
+   "mentions": [
+    "marijuana"
+   ]
+  },
+  {
+   "id": "test1_31_n0033",
+   "name": "vaping",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_status": "never"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "vape"
+   ]
+  },
+  {
+   "id": "test1_31_n0034",
+   "name": "smoking",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_context": "around friends in bars",
+    "notes": "Betty is irritated by secondhand smoke."
+   },
+   "turn_ids": [
+    "t0039",
+    "t0040"
+   ],
+   "mentions": [
+    "smoking"
+   ]
+  },
+  {
+   "id": "test1_31_n0035",
+   "name": "race tracks",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "context": "areas with a lot of airborne particulate"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "race tracks"
+   ]
+  },
+  {
+   "id": "test1_31_n0036",
+   "name": "bars",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "going to the bars",
+    "context": "socially",
+    "notes": "Betty goes to the bars with some friends and smoking irritates her"
+   },
+   "turn_ids": [
+    "t0040"
+   ],
+   "mentions": [
+    "bars"
+   ]
+  },
+  {
+   "id": "test1_31_n0037",
+   "name": "smoking irritation",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "smoking irritation",
+    "value_text": "yes, the smoking does irritate Betty",
+    "context": "socially",
+    "notes": "occurs when Betty goes to the bars with friends"
+   },
+   "turn_ids": [
+    "t0040"
+   ],
+   "mentions": [
+    "irritate"
+   ]
+  },
+  {
+   "id": "test1_31_n0038",
+   "name": "blood pressure",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "result_value": "128/82",
+    "result_unit": "mmHg",
+    "interpretation": "good",
+    "collection_time": "today"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "blood pressure",
+    "one twenty eight over eighty two"
+   ]
+  },
+  {
+   "id": "test1_31_n0039",
+   "name": "respiratory rate",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "result_value": "16",
+    "result_unit": "bpm",
+    "interpretation": "normal",
+    "collection_time": "today"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "respiratory rate",
+    "sixteen"
+   ]
+  },
+  {
+   "id": "test1_31_n0040",
+   "name": "oxygen saturation",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "result_value": "99%",
+    "result_unit": "%",
+    "interpretation": "good",
+    "collection_time": "today"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "ninety nine percent",
+    "oxygen saturation"
+   ]
+  },
+  {
+   "id": "test1_31_n0041",
+   "name": "room air",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "oxygen saturation measurement",
+    "value_text": "ninety nine percent",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "room air"
+   ]
+  },
+  {
+   "id": "test1_31_n0042",
+   "name": "pulmonary function test",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "collection_time": "today",
+    "interpretation": "consistent with someone who would be diagnosed with asthma",
+    "notes": "Betty had the test done when she came into the office today"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "pulmonary function test"
+   ]
+  },
+  {
+   "id": "test1_31_n0043",
+   "name": "acute exacerbation",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "temporality": "intermittent",
+    "body_site": "respiratory system",
+    "impact": "needs to use albuterol inhaler"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "acute exacerbation"
+   ]
+  },
+  {
+   "id": "test1_31_n0044",
+   "name": "breathing",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "temporality": "intermittent",
+    "body_site": "respiratory system",
+    "impact": "needs to use albuterol inhaler"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "breathing"
+   ]
+  },
+  {
+   "id": "test1_31_n0045",
+   "name": "asthma action plan",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "asthma action plan",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_performer": "Doctor",
+    "procedure_location": "outpatient clinic",
+    "notes": "to help look at Betty's symptoms and see where Betty's pain points can be"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "asthma action plan"
+   ]
+  },
+  {
+   "id": "test1_31_n0046",
+   "name": "cats",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "having issues with cats",
+    "activity_context": "asthma action plan",
+    "notes": "triggers asthma symptoms"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "cats"
+   ]
+  },
+  {
+   "id": "test1_31_n0047",
+   "name": "dust",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "having issues with dust",
+    "activity_context": "asthma action plan",
+    "notes": "triggers asthma symptoms"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "dust"
+   ]
+  },
+  {
+   "id": "test1_31_n0048",
+   "name": "Ventolin (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "two",
+    "dose_unit": "puffs",
+    "frequency_text": "every four to six hours p.r.n.",
+    "route": "inhaled",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0010",
+    "t0012",
+    "t0014",
+    "t0016"
+   ],
+   "mentions": [
+    "every four to six hours",
+    "p.r.n."
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0002",
+   "source_name": "Betty",
+   "target_name": "asthma",
+   "relation": "has_condition",
+   "explanation": "Betty mentions having asthma, which is a condition.",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0004",
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0003",
+   "source_name": "Betty",
+   "target_name": "clinician",
+   "relation": "has_provider",
+   "explanation": "The clinician is providing care to Betty.",
+   "evidence_turn_ids": [
+    "t0045",
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0004",
+   "source_name": "Betty",
+   "target_name": "Ventolin (current)",
+   "relation": "has_medication",
+   "explanation": "Betty is currently taking Ventolin (albuterol) inhaler.",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0005",
+   "source_name": "Betty",
+   "target_name": "Flovent (new)",
+   "relation": "has_medication",
+   "explanation": "Betty is about to start taking Flovent (inhaled steroid) inhaler.",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0006",
+   "source_name": "Betty",
+   "target_name": "inhaled steroid inhaler (current)",
+   "relation": "has_medication",
+   "explanation": "Betty is currently taking an inhaled steroid inhaler.",
+   "evidence_turn_ids": [
+    "t0045",
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0007",
+   "source_name": "Betty",
+   "target_name": "albuterol inhaler (current)",
+   "relation": "has_medication",
+   "explanation": "Betty is currently taking albuterol inhaler.",
+   "evidence_turn_ids": [
+    "t0045",
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0008",
+   "source_name": "Betty",
+   "target_name": "coughing and wheezing",
+   "relation": "has_symptom",
+   "explanation": "Betty reports experiencing coughing and wheezing.",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0012",
+    "t0034"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0009",
+   "source_name": "Betty",
+   "target_name": "physical exam",
+   "relation": "has_procedure",
+   "explanation": "Betty underwent a physical exam.",
+   "evidence_turn_ids": [
+    "t0043"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0010",
+   "source_name": "Betty",
+   "target_name": "prednisone (current)",
+   "relation": "has_medication",
+   "explanation": "Betty has taken prednisone in the past for asthma exacerbations.",
+   "evidence_turn_ids": [
+    "t0022",
+    "t0024",
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0012",
+   "source_name": "Betty",
+   "target_name": "cat exposure",
+   "relation": "denies_activity",
+   "explanation": "Betty avoids exposure to cats due to asthma.",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0013",
+   "source_name": "Betty",
+   "target_name": "follow-up visit",
+   "relation": "has_procedure",
+   "explanation": "Betty has a follow-up visit planned.",
+   "evidence_turn_ids": [
+    "t0047",
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0014",
+   "source_name": "Betty",
+   "target_name": "urgent care",
+   "relation": "has_procedure",
+   "explanation": "Betty mentions visiting the urgent care frequently due to her asthma.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0015",
+   "source_name": "Betty",
+   "target_name": "primary care doctor",
+   "relation": "has_provider",
+   "explanation": "Betty mentions seeing her primary care doctor for asthma-related issues.",
+   "evidence_turn_ids": [
+    "t0006",
+    "t0007"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0016",
+   "source_name": "Betty",
+   "target_name": "antibiotics (current)",
+   "relation": "has_medication",
+   "explanation": "Betty mentions that she has been given antibiotics for her asthma.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0017",
+   "source_name": "Betty",
+   "target_name": "steroids (current)",
+   "relation": "has_medication",
+   "explanation": "Betty mentions that she has been given steroids for her asthma.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0018",
+   "source_name": "Betty",
+   "target_name": "emergency department",
+   "relation": "has_procedure",
+   "explanation": "Betty mentions visiting the emergency department once due to her asthma.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0019",
+   "source_name": "Betty",
+   "target_name": "primary care provider",
+   "relation": "has_provider",
+   "explanation": "Betty mentions seeing her primary care provider for asthma-related issues.",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0020",
+   "source_name": "Betty",
+   "target_name": "urgent care provider",
+   "relation": "has_provider",
+   "explanation": "Betty mentions seeing the urgent care provider for asthma-related issues.",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0021",
+   "source_name": "Betty",
+   "target_name": "medications",
+   "relation": "has_medication",
+   "explanation": "Betty mentions using inhalers for her asthma, specifically a blue one.",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0025",
+   "source_name": "Betty",
+   "target_name": "cat",
+   "relation": "denies_activity",
+   "explanation": "Betty denies having seasonal allergies, which could be triggered by cats.",
+   "evidence_turn_ids": [
+    "t0031",
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0026",
+   "source_name": "Betty",
+   "target_name": "outside",
+   "relation": "has_observation",
+   "explanation": "Betty enjoys going outside and walking.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0027",
+   "source_name": "Betty",
+   "target_name": "seasonal allergies",
+   "relation": "denies_condition",
+   "explanation": "Betty explicitly denies having seasonal allergies.",
+   "evidence_turn_ids": [
+    "t0031",
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0028",
+   "source_name": "Betty",
+   "target_name": "hiking",
+   "relation": "has_activity",
+   "explanation": "Betty mentions that she enjoys hiking and is looking forward to getting better to start hiking again.",
+   "evidence_turn_ids": [
+    "t0033",
+    "t0034"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0030",
+   "source_name": "Betty",
+   "target_name": "smoking activity",
+   "relation": "denies_activity",
+   "explanation": "Betty explicitly states that she has never smoked cigarettes or marijuana.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0031",
+   "source_name": "Betty",
+   "target_name": "vaping activity",
+   "relation": "denies_activity",
+   "explanation": "Betty explicitly states that she has never smoked marijuana.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0032",
+   "source_name": "Betty",
+   "target_name": "marijuana use",
+   "relation": "denies_activity",
+   "explanation": "Betty explicitly states that she has never vaped.",
+   "evidence_turn_ids": [
+    "t0036",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0033",
+   "source_name": "Betty",
+   "target_name": "vaping",
+   "relation": "denies_activity",
+   "explanation": "Betty explicitly states that she avoids areas with a lot of airborne particulate like smoking in bars.",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0036",
+   "source_name": "Betty",
+   "target_name": "bars",
+   "relation": "has_observation",
+   "explanation": "Betty mentions that she is irritated by smoking when she goes to the bars with friends.",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0038",
+   "source_name": "Betty",
+   "target_name": "blood pressure",
+   "relation": "has_lab_test",
+   "explanation": "Doctor mentions that Betty's respiratory rate is normal today.",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0042",
+   "source_name": "Betty",
+   "target_name": "pulmonary function test",
+   "relation": "has_lab_test",
+   "explanation": "Betty had a pulmonary function test done during the visit.",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0045",
+   "source_name": "Betty",
+   "target_name": "asthma action plan",
+   "relation": "has_procedure",
+   "explanation": "Betty is going to have an asthma action plan put together.",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_31_n0004",
+   "target": "test1_31_n0002",
+   "source_name": "Ventolin (current)",
+   "target_name": "asthma",
+   "relation": "treats",
+   "explanation": "Ventolin inhaler is used to treat Betty's asthma.",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0005",
+   "target": "test1_31_n0002",
+   "source_name": "Flovent (new)",
+   "target_name": "asthma",
+   "relation": "indicated_for",
+   "explanation": "Flovent is indicated for treating Betty's asthma.",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0002",
+   "target": "test1_31_n0008",
+   "source_name": "asthma",
+   "target_name": "coughing and wheezing",
+   "relation": "causes",
+   "explanation": "Asthma causes coughing and wheezing.",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0012",
+    "t0034"
+   ]
+  },
+  {
+   "source": "test1_31_n0010",
+   "target": "test1_31_n0002",
+   "source_name": "prednisone (current)",
+   "target_name": "asthma",
+   "relation": "treats",
+   "explanation": "Prednisone is used to treat asthma exacerbations.",
+   "evidence_turn_ids": [
+    "t0022",
+    "t0024",
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_31_n0003",
+   "target": "test1_31_n0006",
+   "source_name": "clinician",
+   "target_name": "inhaled steroid inhaler (current)",
+   "relation": "prescribed",
+   "explanation": "The clinician prescribed the inhaled steroid inhaler (Flovent) for Betty's asthma.",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0003",
+   "target": "test1_31_n0007",
+   "source_name": "clinician",
+   "target_name": "albuterol inhaler (current)",
+   "relation": "prescribed",
+   "explanation": "The clinician prescribed the albuterol inhaler for Betty's asthma.",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0010",
+   "target": "test1_31_n0003",
+   "source_name": "prednisone (current)",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented that Betty used to take prednisone for asthma exacerbations.",
+   "evidence_turn_ids": [
+    "t0022",
+    "t0024",
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_31_n0041",
+   "target": "test1_31_n0003",
+   "source_name": "room air",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the results of Betty's pulmonary function test.",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_31_n0003",
+   "target": "test1_31_n0045",
+   "source_name": "clinician",
+   "target_name": "asthma action plan",
+   "relation": "recommended",
+   "explanation": "The clinician recommends creating an asthma action plan for the patient.",
+   "evidence_turn_ids": [
+    "t0045",
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0004",
+   "target": "test1_31_n0005",
+   "source_name": "Ventolin (current)",
+   "target_name": "Flovent (new)",
+   "relation": "duplicate_therapy_with",
+   "explanation": "Both Ventolin and Flovent are inhaled medications for asthma management, suggesting a duplicate therapy relation.",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0005",
+   "target": "test1_31_n0048",
+   "source_name": "Flovent (new)",
+   "target_name": "Ventolin (current)",
+   "relation": "duplicate_therapy_with",
+   "explanation": "Both Flovent and Ventolin are inhaled medications used for managing asthma symptoms.",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0006",
+   "target": "test1_31_n0008",
+   "source_name": "inhaled steroid inhaler (current)",
+   "target_name": "coughing and wheezing",
+   "relation": "treats",
+   "explanation": "The inhaled steroid inhaler (Flovent) is prescribed to manage the symptoms of coughing and wheezing associated with asthma.",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0006",
+   "target": "test1_31_n0048",
+   "source_name": "inhaled steroid inhaler (current)",
+   "target_name": "Ventolin (current)",
+   "relation": "duplicate_therapy_with",
+   "explanation": "Both medications are used to manage asthma symptoms.",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0007",
+   "target": "test1_31_n0008",
+   "source_name": "albuterol inhaler (current)",
+   "target_name": "coughing and wheezing",
+   "relation": "treats",
+   "explanation": "Albuterol inhaler is used to treat acute exacerbations of asthma, which cause coughing and wheezing.",
+   "evidence_turn_ids": [
+    "t0045",
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0007",
+   "target": "test1_31_n0048",
+   "source_name": "albuterol inhaler (current)",
+   "target_name": "Ventolin (current)",
+   "relation": "duplicate_therapy_with",
+   "explanation": "Both 'albuterol inhaler' and 'Ventolin' are the same medication used for similar purposes.",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0015",
+   "target": "test1_31_n0016",
+   "source_name": "primary care doctor",
+   "target_name": "antibiotics (current)",
+   "relation": "prescribed",
+   "explanation": "The primary care doctor is mentioned as giving antibiotics to the patient.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_31_n0015",
+   "target": "test1_31_n0017",
+   "source_name": "primary care doctor",
+   "target_name": "steroids (current)",
+   "relation": "prescribed",
+   "explanation": "The primary care doctor is mentioned as giving steroids to the patient.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_31_n0015",
+   "target": "test1_31_n0021",
+   "source_name": "primary care doctor",
+   "target_name": "medications",
+   "relation": "prescribed",
+   "explanation": "The primary care doctor is mentioned as giving medications to the patient.",
+   "evidence_turn_ids": [
+    "t0006",
+    "t0007"
+   ]
+  },
+  {
+   "source": "test1_31_n0019",
+   "target": "test1_31_n0021",
+   "source_name": "primary care provider",
+   "target_name": "medications",
+   "relation": "prescribed",
+   "explanation": "The primary care provider prescribed medications for Betty's asthma.",
+   "evidence_turn_ids": [
+    "t0007",
+    "t0008"
+   ]
+  },
+  {
+   "source": "test1_31_n0019",
+   "target": "test1_31_n0022",
+   "source_name": "primary care provider",
+   "target_name": "inhalers (current)",
+   "relation": "prescribed",
+   "explanation": "The primary care provider prescribed inhalers for Betty's asthma.",
+   "evidence_turn_ids": [
+    "t0007",
+    "t0008"
+   ]
+  },
+  {
+   "source": "test1_31_n0020",
+   "target": "test1_31_n0022",
+   "source_name": "urgent care provider",
+   "target_name": "inhalers (current)",
+   "relation": "prescribed",
+   "explanation": "The urgent care provider prescribed inhalers for Betty's asthma.",
+   "evidence_turn_ids": [
+    "t0007",
+    "t0008"
+   ]
+  },
+  {
+   "source": "test1_31_n0021",
+   "target": "test1_31_n0022",
+   "source_name": "medications",
+   "target_name": "inhalers (current)",
+   "relation": "duplicate_therapy_with",
+   "explanation": "Betty has two inhalers, but only one is effective, indicating a potential duplication of therapy.",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "test1_31_n0042",
+   "target": "test1_31_n0043",
+   "source_name": "pulmonary function test",
+   "target_name": "acute exacerbation",
+   "relation": "supports_diagnosis_of",
+   "explanation": "The pulmonary function test supports the diagnosis of acute exacerbation.",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_31_n0042",
+   "target": "test1_31_n0044",
+   "source_name": "pulmonary function test",
+   "target_name": "breathing",
+   "relation": "consistent_with",
+   "explanation": "The pulmonary function test is consistent with the patient's breathing issues.",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0023",
+   "source_name": "Betty",
+   "target_name": "hospitalization",
+   "relation": "has_procedure",
+   "explanation": "Betty had a hospitalization due to asthma when she was around eight years old.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_31_n0001",
+   "target": "test1_31_n0024",
+   "source_name": "Betty",
+   "target_name": "emergency department visit",
+   "relation": "has_procedure",
+   "explanation": "The patient has had an emergency department visit in the past.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_31_n0003",
+   "target": "test1_31_n0004",
+   "source_name": "clinician",
+   "target_name": "Ventolin (current)",
+   "relation": "prescribed",
+   "explanation": "The clinician prescribed Ventolin for the patient.",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0003",
+   "target": "test1_31_n0005",
+   "source_name": "clinician",
+   "target_name": "Flovent (new)",
+   "relation": "prescribed",
+   "explanation": "The clinician prescribed Flovent for the patient.",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0012",
+   "target": "test1_31_n0003",
+   "source_name": "cat exposure",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's visits to urgent care.",
+   "evidence_turn_ids": [
+    "t0006",
+    "t0022"
+   ]
+  },
+  {
+   "source": "test1_31_n0014",
+   "target": "test1_31_n0003",
+   "source_name": "urgent care",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's use of antibiotics.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_31_n0016",
+   "target": "test1_31_n0003",
+   "source_name": "antibiotics (current)",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's visit to the emergency department.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_31_n0018",
+   "target": "test1_31_n0003",
+   "source_name": "emergency department",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's visits to the primary care provider.",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "test1_31_n0022",
+   "target": "test1_31_n0003",
+   "source_name": "inhalers (current)",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's use of inhalers.",
+   "evidence_turn_ids": [
+    "t0008",
+    "t0009"
+   ]
+  },
+  {
+   "source": "test1_31_n0023",
+   "target": "test1_31_n0003",
+   "source_name": "hospitalization",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's hospitalization.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_31_n0024",
+   "target": "test1_31_n0003",
+   "source_name": "emergency department visit",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's visits to the emergency department.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_31_n0003",
+   "target": "test1_31_n0037",
+   "source_name": "clinician",
+   "target_name": "smoking irritation",
+   "relation": "denies_observation",
+   "explanation": "The clinician asks about smoking irritation, and the patient denies experiencing it regularly.",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "test1_31_n0003",
+   "target": "test1_31_n0048",
+   "source_name": "clinician",
+   "target_name": "Ventolin (current)",
+   "relation": "prescribed",
+   "explanation": "The clinician prescribes Ventolin (albuterol) inhaler for the patient.",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0010",
+   "target": "test1_31_n0015",
+   "source_name": "prednisone (current)",
+   "target_name": "primary care doctor",
+   "relation": "documented_by",
+   "explanation": "The primary care doctor is documented as the prescriber of prednisone.",
+   "evidence_turn_ids": [
+    "t0022",
+    "t0024",
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_31_n0015",
+   "target": "test1_31_n0035",
+   "source_name": "primary care doctor",
+   "target_name": "race tracks",
+   "relation": "has_observation",
+   "explanation": "The patient mentions that Betty goes to bars socially and smoking irritates her.",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "test1_31_n0015",
+   "target": "test1_31_n0036",
+   "source_name": "primary care doctor",
+   "target_name": "bars",
+   "relation": "has_observation",
+   "explanation": "The patient mentions that Betty is irritated by smoking when she goes to bars with friends.",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "test1_31_n0037",
+   "target": "test1_31_n0015",
+   "source_name": "smoking irritation",
+   "target_name": "primary care doctor",
+   "relation": "documented_by",
+   "explanation": "The clinician documents Betty's blood pressure measurement.",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_31_n0038",
+   "target": "test1_31_n0015",
+   "source_name": "blood pressure",
+   "target_name": "primary care doctor",
+   "relation": "documented_by",
+   "explanation": "The clinician documents Betty's respiratory rate measurement.",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_31_n0039",
+   "target": "test1_31_n0015",
+   "source_name": "respiratory rate",
+   "target_name": "primary care doctor",
+   "relation": "documented_by",
+   "explanation": "The clinician documents Betty's oxygen saturation measurement.",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_31_n0042",
+   "target": "test1_31_n0015",
+   "source_name": "pulmonary function test",
+   "target_name": "primary care doctor",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the results of Betty's pulmonary function test.",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_31_n0015",
+   "target": "test1_31_n0045",
+   "source_name": "primary care doctor",
+   "target_name": "asthma action plan",
+   "relation": "recommended",
+   "explanation": "The clinician recommended an asthma action plan for Betty.",
+   "evidence_turn_ids": [
+    "t0045",
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0015",
+   "target": "test1_31_n0048",
+   "source_name": "primary care doctor",
+   "target_name": "Ventolin (current)",
+   "relation": "prescribed",
+   "explanation": "The clinician prescribed Ventolin for Betty.",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0019",
+   "target": "test1_31_n0004",
+   "source_name": "primary care provider",
+   "target_name": "Ventolin (current)",
+   "relation": "prescribed",
+   "explanation": "The primary care provider prescribed Ventolin for Betty.",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0019",
+   "target": "test1_31_n0005",
+   "source_name": "primary care provider",
+   "target_name": "Flovent (new)",
+   "relation": "prescribed",
+   "explanation": "The primary care provider prescribed Flovent for Betty.",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0019",
+   "target": "test1_31_n0006",
+   "source_name": "primary care provider",
+   "target_name": "inhaled steroid inhaler (current)",
+   "relation": "prescribed",
+   "explanation": "The primary care provider prescribed an inhaled steroid inhaler for Betty.",
+   "evidence_turn_ids": [
+    "t0045",
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0019",
+   "target": "test1_31_n0007",
+   "source_name": "primary care provider",
+   "target_name": "albuterol inhaler (current)",
+   "relation": "prescribed",
+   "explanation": "The primary care provider prescribed an albuterol inhaler for Betty.",
+   "evidence_turn_ids": [
+    "t0045",
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0009",
+   "target": "test1_31_n0019",
+   "source_name": "physical exam",
+   "target_name": "primary care provider",
+   "relation": "documented_by",
+   "explanation": "The clinician documents the physical exam findings.",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_31_n0036",
+   "target": "test1_31_n0019",
+   "source_name": "bars",
+   "target_name": "primary care provider",
+   "relation": "documented_by",
+   "explanation": "Doctor documented Betty's respiratory rate.",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_31_n0037",
+   "target": "test1_31_n0019",
+   "source_name": "smoking irritation",
+   "target_name": "primary care provider",
+   "relation": "documented_by",
+   "explanation": "Doctor documented Betty's blood pressure.",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_31_n0038",
+   "target": "test1_31_n0019",
+   "source_name": "blood pressure",
+   "target_name": "primary care provider",
+   "relation": "documented_by",
+   "explanation": "Doctor documented Betty's oxygen saturation.",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_31_n0047",
+   "target": "test1_31_n0019",
+   "source_name": "dust",
+   "target_name": "primary care provider",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the use of Ventolin inhaler by the patient.",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0004",
+   "target": "test1_31_n0020",
+   "source_name": "Ventolin (current)",
+   "target_name": "urgent care provider",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the use of Ventolin inhaler by the patient.",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0005",
+   "target": "test1_31_n0020",
+   "source_name": "Flovent (new)",
+   "target_name": "urgent care provider",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the new prescription of Flovent for the patient.",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0006",
+   "target": "test1_31_n0020",
+   "source_name": "inhaled steroid inhaler (current)",
+   "target_name": "urgent care provider",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the use of inhaled steroid inhaler by the patient.",
+   "evidence_turn_ids": [
+    "t0045",
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0007",
+   "target": "test1_31_n0020",
+   "source_name": "albuterol inhaler (current)",
+   "target_name": "urgent care provider",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the use of albuterol inhaler by the patient.",
+   "evidence_turn_ids": [
+    "t0045",
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0029",
+   "target": "test1_31_n0004",
+   "source_name": "Doctor",
+   "target_name": "Ventolin (current)",
+   "relation": "recommended",
+   "explanation": "Doctor recommends continuing the use of Ventolin inhaler for acute exacerbations.",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0029",
+   "target": "test1_31_n0005",
+   "source_name": "Doctor",
+   "target_name": "Flovent (new)",
+   "relation": "prescribed",
+   "explanation": "Doctor prescribes Flovent for Betty's asthma.",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0029",
+   "target": "test1_31_n0006",
+   "source_name": "Doctor",
+   "target_name": "inhaled steroid inhaler (current)",
+   "relation": "recommended",
+   "explanation": "Doctor recommends Betty to continue using her inhaled steroid inhaler.",
+   "evidence_turn_ids": [
+    "t0045",
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0029",
+   "target": "test1_31_n0007",
+   "source_name": "Doctor",
+   "target_name": "albuterol inhaler (current)",
+   "relation": "recommended",
+   "explanation": "Doctor recommends Betty to continue using her albuterol inhaler for acute exacerbations.",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_31_n0010",
+   "target": "test1_31_n0029",
+   "source_name": "prednisone (current)",
+   "target_name": "Doctor",
+   "relation": "documented_by",
+   "explanation": "Doctor documented that Betty used to take prednisone for asthma exacerbations.",
+   "evidence_turn_ids": [
+    "t0022",
+    "t0024",
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_31_n0013",
+   "target": "test1_31_n0029",
+   "source_name": "follow-up visit",
+   "target_name": "Doctor",
+   "relation": "documented_by",
+   "explanation": "Doctor documented that Betty visited urgent care.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_31_n0014",
+   "target": "test1_31_n0029",
+   "source_name": "urgent care",
+   "target_name": "Doctor",
+   "relation": "documented_by",
+   "explanation": "Doctor documented that Betty used to take antibiotics for asthma.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_31_n0016",
+   "target": "test1_31_n0029",
+   "source_name": "antibiotics (current)",
+   "target_name": "Doctor",
+   "relation": "documented_by",
+   "explanation": "Doctor documented that Betty used to take steroids for asthma.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_31_n0017",
+   "target": "test1_31_n0029",
+   "source_name": "steroids (current)",
+   "target_name": "Doctor",
+   "relation": "documented_by",
+   "explanation": "Doctor documented that Betty visited the emergency department.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_31_n0018",
+   "target": "test1_31_n0029",
+   "source_name": "emergency department",
+   "target_name": "Doctor",
+   "relation": "documented_by",
+   "explanation": "Doctor documented that Betty takes medications for asthma.",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "test1_31_n0021",
+   "target": "test1_31_n0029",
+   "source_name": "medications",
+   "target_name": "Doctor",
+   "relation": "documented_by",
+   "explanation": "Doctor documented that Betty uses inhalers for asthma.",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "test1_31_n0022",
+   "target": "test1_31_n0029",
+   "source_name": "inhalers (current)",
+   "target_name": "Doctor",
+   "relation": "documented_by",
+   "explanation": "Doctor documented that Betty was hospitalized for asthma around eight years old.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_31_n0023",
+   "target": "test1_31_n0029",
+   "source_name": "hospitalization",
+   "target_name": "Doctor",
+   "relation": "documented_by",
+   "explanation": "Doctor documented that Betty visited the emergency department.",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "test1_31_n0029",
+   "target": "test1_31_n0036",
+   "source_name": "Doctor",
+   "target_name": "bars",
+   "relation": "has_observation",
+   "explanation": "Doctor noted Betty's respiratory rate during the encounter.",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_31_n0029",
+   "target": "test1_31_n0037",
+   "source_name": "Doctor",
+   "target_name": "smoking irritation",
+   "relation": "has_observation",
+   "explanation": "Doctor noted Betty's blood pressure during the encounter.",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_31_n0029",
+   "target": "test1_31_n0041",
+   "source_name": "Doctor",
+   "target_name": "room air",
+   "relation": "has_observation",
+   "explanation": "Doctor documented Betty's oxygen saturation measurement on room air.",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_31_n0029",
+   "target": "test1_31_n0042",
+   "source_name": "Doctor",
+   "target_name": "pulmonary function test",
+   "relation": "ordered_test",
+   "explanation": "Doctor ordered the pulmonary function test for Betty.",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_31_n0029",
+   "target": "test1_31_n0045",
+   "source_name": "Doctor",
+   "target_name": "asthma action plan",
+   "relation": "recommended",
+   "explanation": "Doctor recommended creating an asthma action plan for Betty.",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  }
+ ]
+}

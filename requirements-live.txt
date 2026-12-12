@@ -1,0 +1,3 @@
+# Extra packages for live mode (LIVE_MODE=1). The precomputed demo needs only requirements.txt.
+-r requirements.txt
+openai>=1.40

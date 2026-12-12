@@ -1,0 +1,1343 @@
+{
+ "nodes": [
+  {
+   "id": "test1_15_n0001",
+   "name": "Melissa Sanchez",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Melissa Sanchez",
+    "age": "54 years",
+    "role": "patient",
+    "hobbies": "learning what she can and cannot do",
+    "location": "not specified",
+    "relationship": "not specified",
+    "patient_agreement": "agrees with the recommended medical treatment plan",
+    "notes": "recovering from mitral valve repair surgery, managing chest pains and atrial fibrillation"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0006",
+    "t0008",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0014",
+    "t0016",
+    "t0018",
+    "t0019",
+    "t0023",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0039",
+    "t0040",
+    "t0042",
+    "t0043",
+    "t0044",
+    "t0047",
+    "t0048"
+   ],
+   "mentions": [
+    "Melissa Sanchez",
+    "Ms. Sanchez",
+    "patient"
+   ]
+  },
+  {
+   "id": "test1_15_n0002",
+   "name": "Dr. Hughes",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Hughes",
+    "role": "primary care doctor",
+    "notes": "conducting physical examination and discussing patient's recovery"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0005",
+    "t0008",
+    "t0018",
+    "t0021",
+    "t0023",
+    "t0025",
+    "t0027",
+    "t0029",
+    "t0031",
+    "t0033",
+    "t0035",
+    "t0039",
+    "t0043",
+    "t0044",
+    "t0045"
+   ],
+   "mentions": [
+    "Dr. Hughes",
+    "clinician"
+   ]
+  },
+  {
+   "id": "test1_15_n0003",
+   "name": "mitral valve repair",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "mitral valve repair",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "mitral valve",
+    "procedure_date": "8/3/2020",
+    "procedure_outcome": "patient is recovering nicely"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0004",
+    "t0033"
+   ],
+   "mentions": [
+    "mitral valve repair",
+    "surgery"
+   ]
+  },
+  {
+   "id": "test1_15_n0004",
+   "name": "chest pains",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "intermittent",
+    "body_site": "chest",
+    "duration": "a few minutes",
+    "impact": "stops her from pushing herself when it happens"
+   },
+   "turn_ids": [
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0010",
+    "t0011"
+   ],
+   "mentions": [
+    "chest pains"
+   ]
+  },
+  {
+   "id": "test1_15_n0005",
+   "name": "atrial fibrillation",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "persistent",
+    "body_site": "heart",
+    "course": "stable",
+    "impact": "being well controlled with the current medication regimen"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0025",
+    "t0035"
+   ],
+   "mentions": [
+    "a-fib",
+    "atrial fibrillation"
+   ]
+  },
+  {
+   "id": "test1_15_n0006",
+   "name": "coumadin (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "4",
+    "dose_unit": "mg",
+    "dose_raw": "four milligrams",
+    "frequency_text": "every day",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0015",
+    "t0035"
+   ],
+   "mentions": [
+    "coumadin",
+    "four milligrams"
+   ]
+  },
+  {
+   "id": "test1_15_n0007",
+   "name": "lasix (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "4",
+    "dose_unit": "mg",
+    "dose_raw": "four milligrams a day",
+    "frequency_text": "every day",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0016",
+    "t0035"
+   ],
+   "mentions": [
+    "four milligrams a day",
+    "lasix"
+   ]
+  },
+  {
+   "id": "test1_15_n0008",
+   "name": "atenolol (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "50",
+    "dose_unit": "mg",
+    "dose_raw": "50 milligrams every day",
+    "frequency_text": "every day",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0016",
+    "t0018",
+    "t0035",
+    "t0036"
+   ],
+   "mentions": [
+    "50 milligrams every day",
+    "atenolol"
+   ]
+  },
+  {
+   "id": "test1_15_n0009",
+   "name": "respiratory exam",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "respiratory exam"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Ms. Sanchez",
+    "auscultation",
+    "head and neck",
+    "lungs",
+    "percussion",
+    "reduced breath"
+   ]
+  },
+  {
+   "id": "test1_15_n0010",
+   "name": "follow-up visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "followup",
+    "procedure_status": "planned",
+    "procedure_date": "in about six to nine months"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0019",
+    "t0042",
+    "t0043"
+   ],
+   "mentions": [
+    "come back",
+    "follow-up visit",
+    "followup",
+    "physical exam"
+   ]
+  },
+  {
+   "id": "test1_15_n0011",
+   "name": "medication (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0035",
+    "t0036"
+   ],
+   "mentions": [
+    "medication"
+   ]
+  },
+  {
+   "id": "test1_15_n0012",
+   "name": "ecg",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "collection_time": "12/26/2020",
+    "interpretation": "atrial fibrillation with a controlled ventricular response"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0035"
+   ],
+   "mentions": [
+    "ecg"
+   ]
+  },
+  {
+   "id": "test1_15_n0013",
+   "name": "controlled ventricular response",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "controlled ventricular response",
+    "value_text": "controlled ventricular response",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "controlled ventricular response"
+   ]
+  },
+  {
+   "id": "test1_15_n0014",
+   "name": "t-wave inversion",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "t-wave inversion",
+    "value_text": "t-wave inversion anteriorly",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "t-wave inversion"
+   ]
+  },
+  {
+   "id": "test1_15_n0015",
+   "name": "mitral regurgitation",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "resolved"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "mitral regurgitation"
+   ]
+  },
+  {
+   "id": "test1_15_n0016",
+   "name": "diabetes",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "chronic",
+    "notes": "history of diabetes"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "diabetes"
+   ]
+  },
+  {
+   "id": "test1_15_n0017",
+   "name": "asthma",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "chronic",
+    "notes": "history of asthma"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "asthma"
+   ]
+  },
+  {
+   "id": "test1_15_n0018",
+   "name": "recurrent chest discomfort",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "chronic",
+    "notes": "history of recurrent chest discomfort with negative cardiac workup for coronary artery disease"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "recurrent chest discomfort"
+   ]
+  },
+  {
+   "id": "test1_15_n0019",
+   "name": "negative cardiac workup",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "cardiac workup",
+    "value_text": "negative",
+    "context": "for coronary artery disease"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "negative cardiac workup"
+   ]
+  },
+  {
+   "id": "test1_15_n0020",
+   "name": "coronary artery disease",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true",
+    "notes": "negative cardiac workup for coronary artery disease"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "coronary artery disease"
+   ]
+  },
+  {
+   "id": "test1_15_n0021",
+   "name": "shallow breathing",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "shallow breathing",
+    "activity_context": "when exerting herself",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "breathing gets shallow"
+   ]
+  },
+  {
+   "id": "test1_15_n0022",
+   "name": "chest pains (duration)",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "chest pains duration",
+    "value_text": "a few minutes",
+    "context": "during episodes"
+   },
+   "turn_ids": [
+    "t0008",
+    "t0010"
+   ],
+   "mentions": [
+    "minutes",
+    "weeks"
+   ]
+  },
+  {
+   "id": "test1_15_n0023",
+   "name": "chest pains (frequency)",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "chest pains frequency",
+    "value_text": "a couple times a month",
+    "context": "during the month"
+   },
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "couple times a month"
+   ]
+  },
+  {
+   "id": "test1_15_n0024",
+   "name": "cardiac rhythm",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "cardiac rhythm",
+    "value_text": "irregularly irregular",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "heart",
+    "rhythm is irregularly irregular"
+   ]
+  },
+  {
+   "id": "test1_15_n0025",
+   "name": "cardiac exam",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "cardiac exam findings",
+    "value_text": "s1 slightly accentuated, no s3",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "no s3",
+    "s1",
+    "slightly accentuated"
+   ]
+  },
+  {
+   "id": "test1_15_n0026",
+   "name": "trace peripheral edema",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "extremities",
+    "severity": "trace",
+    "temporality": "persistent"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "extremities",
+    "trace peripheral edema"
+   ]
+  },
+  {
+   "id": "test1_15_n0027",
+   "name": "ECG (current)",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "collection_time": "earlier today",
+    "interpretation": "normal"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "ecg"
+   ]
+  },
+  {
+   "id": "test1_15_n0028",
+   "name": "recovery",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "recovery",
+    "value_text": "well on the way to recovery",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "recovery"
+   ]
+  },
+  {
+   "id": "test1_15_n0029",
+   "name": "current meds",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "current meds"
+   ]
+  },
+  {
+   "id": "test1_15_n0030",
+   "name": "Melissa Sanchez",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "role": "patient",
+    "patient_agreement": "agrees with the recommended medical treatment plan",
+    "name": "Melissa Sanchez"
+   },
+   "turn_ids": [
+    "t0043"
+   ],
+   "mentions": [
+    "Melissa Sanchez"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_15_n0001",
+   "target": "test1_15_n0002",
+   "source_name": "Melissa Sanchez",
+   "target_name": "Dr. Hughes",
+   "relation": "evaluated_by",
+   "explanation": "Dr. Hughes is evaluating Melissa Sanchez during the encounter.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0003",
+    "t0005",
+    "t0023",
+    "t0029",
+    "t0039",
+    "t0043"
+   ]
+  },
+  {
+   "source": "test1_15_n0001",
+   "target": "test1_15_n0003",
+   "source_name": "Melissa Sanchez",
+   "target_name": "mitral valve repair",
+   "relation": "has_procedure",
+   "explanation": "Melissa Sanchez underwent mitral valve repair surgery.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0004",
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_15_n0001",
+   "target": "test1_15_n0004",
+   "source_name": "Melissa Sanchez",
+   "target_name": "chest pains",
+   "relation": "has_symptom",
+   "explanation": "Melissa Sanchez reports experiencing intermittent chest pains.",
+   "evidence_turn_ids": [
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0010",
+    "t0011"
+   ]
+  },
+  {
+   "source": "test1_15_n0001",
+   "target": "test1_15_n0005",
+   "source_name": "Melissa Sanchez",
+   "target_name": "atrial fibrillation",
+   "relation": "has_condition",
+   "explanation": "Melissa Sanchez has atrial fibrillation, which is being well-controlled with medication.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0025",
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_15_n0001",
+   "target": "test1_15_n0008",
+   "source_name": "Melissa Sanchez",
+   "target_name": "atenolol (current)",
+   "relation": "has_medication",
+   "explanation": "Melissa Sanchez is currently taking atenolol.",
+   "evidence_turn_ids": [
+    "t0016",
+    "t0018",
+    "t0035",
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_15_n0001",
+   "target": "test1_15_n0015",
+   "source_name": "Melissa Sanchez",
+   "target_name": "mitral regurgitation",
+   "relation": "has_condition",
+   "explanation": "Melissa Sanchez has a history of diabetes.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_15_n0001",
+   "target": "test1_15_n0016",
+   "source_name": "Melissa Sanchez",
+   "target_name": "diabetes",
+   "relation": "has_condition",
+   "explanation": "Melissa Sanchez has a history of diabetes.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_15_n0001",
+   "target": "test1_15_n0017",
+   "source_name": "Melissa Sanchez",
+   "target_name": "asthma",
+   "relation": "has_condition",
+   "explanation": "Melissa Sanchez has a history of asthma as mentioned in the initial context.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_15_n0001",
+   "target": "test1_15_n0018",
+   "source_name": "Melissa Sanchez",
+   "target_name": "recurrent chest discomfort",
+   "relation": "has_condition",
+   "explanation": "Melissa Sanchez has a history of recurrent chest discomfort as mentioned in the initial context.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_15_n0001",
+   "target": "test1_15_n0019",
+   "source_name": "Melissa Sanchez",
+   "target_name": "negative cardiac workup",
+   "relation": "has_observation",
+   "explanation": "Melissa Sanchez has a negative cardiac workup as mentioned in the initial context.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_15_n0001",
+   "target": "test1_15_n0020",
+   "source_name": "Melissa Sanchez",
+   "target_name": "coronary artery disease",
+   "relation": "denies_condition",
+   "explanation": "Melissa Sanchez has a negative cardiac workup for coronary artery disease, implying she does not have coronary artery disease.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_15_n0001",
+   "target": "test1_15_n0021",
+   "source_name": "Melissa Sanchez",
+   "target_name": "shallow breathing",
+   "relation": "has_activity",
+   "explanation": "Melissa Sanchez is learning what she can and cannot do, indicating an activity related to understanding her physical limitations.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0004"
+   ]
+  },
+  {
+   "source": "test1_15_n0003",
+   "target": "test1_15_n0002",
+   "source_name": "mitral valve repair",
+   "target_name": "Dr. Hughes",
+   "relation": "documented_by",
+   "explanation": "The mitral valve repair procedure is documented by Dr. Hughes.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_15_n0004",
+   "target": "test1_15_n0002",
+   "source_name": "chest pains",
+   "target_name": "Dr. Hughes",
+   "relation": "documented_by",
+   "explanation": "Dr. Hughes documents that Melissa Sanchez is experiencing intermittent chest pains.",
+   "evidence_turn_ids": [
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0010",
+    "t0011"
+   ]
+  },
+  {
+   "source": "test1_15_n0005",
+   "target": "test1_15_n0002",
+   "source_name": "atrial fibrillation",
+   "target_name": "Dr. Hughes",
+   "relation": "documented_by",
+   "explanation": "Dr. Hughes documented the atrial fibrillation condition in the patient's history.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_15_n0002",
+   "target": "test1_15_n0010",
+   "source_name": "Dr. Hughes",
+   "target_name": "follow-up visit",
+   "relation": "recommended",
+   "explanation": "Dr. Hughes recommended a follow-up visit in about six to nine months.",
+   "evidence_turn_ids": [
+    "t0043"
+   ]
+  },
+  {
+   "source": "test1_15_n0011",
+   "target": "test1_15_n0002",
+   "source_name": "medication (current)",
+   "target_name": "Dr. Hughes",
+   "relation": "documented_by",
+   "explanation": "Dr. Hughes documented the ECG results in the patient's record.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_15_n0013",
+   "target": "test1_15_n0002",
+   "source_name": "controlled ventricular response",
+   "target_name": "Dr. Hughes",
+   "relation": "documented_by",
+   "explanation": "Dr. Hughes documented the history of mitral regurgitation in the patient's record.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_15_n0014",
+   "target": "test1_15_n0002",
+   "source_name": "t-wave inversion",
+   "target_name": "Dr. Hughes",
+   "relation": "documented_by",
+   "explanation": "Dr. Hughes documented the history of diabetes in the patient's record.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_15_n0015",
+   "target": "test1_15_n0002",
+   "source_name": "mitral regurgitation",
+   "target_name": "Dr. Hughes",
+   "relation": "documented_by",
+   "explanation": "Dr. Hughes documented the history of asthma in the patient's record.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_15_n0016",
+   "target": "test1_15_n0002",
+   "source_name": "diabetes",
+   "target_name": "Dr. Hughes",
+   "relation": "documented_by",
+   "explanation": "Dr. Hughes documented the history of recurrent chest discomfort in the patient's record.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_15_n0017",
+   "target": "test1_15_n0002",
+   "source_name": "asthma",
+   "target_name": "Dr. Hughes",
+   "relation": "documented_by",
+   "explanation": "Dr. Hughes documented the negative cardiac workup in the patient's record.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_15_n0002",
+   "target": "test1_15_n0024",
+   "source_name": "Dr. Hughes",
+   "target_name": "cardiac rhythm",
+   "relation": "has_observation",
+   "explanation": "Dr. Hughes observes the patient's cardiac rhythm as 'irregularly irregular' during the visit.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_15_n0002",
+   "target": "test1_15_n0025",
+   "source_name": "Dr. Hughes",
+   "target_name": "cardiac exam",
+   "relation": "has_observation",
+   "explanation": "Dr. Hughes observes that the patient has trace peripheral edema on extremities during the visit.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_15_n0006",
+   "target": "test1_15_n0005",
+   "source_name": "coumadin (current)",
+   "target_name": "atrial fibrillation",
+   "relation": "treats",
+   "explanation": "'coumadin' is used to treat 'atrial fibrillation'.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_15_n0007",
+   "target": "test1_15_n0005",
+   "source_name": "lasix (current)",
+   "target_name": "atrial fibrillation",
+   "relation": "treats",
+   "explanation": "'lasix' is used to treat 'atrial fibrillation'.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_15_n0006",
+   "target": "test1_15_n0007",
+   "source_name": "coumadin (current)",
+   "target_name": "lasix (current)",
+   "relation": "duplicate_therapy_with",
+   "explanation": "Both coumadin and lasix are medications that Melissa Sanchez is currently taking, suggesting they are part of the same therapeutic regimen.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_15_n0006",
+   "target": "test1_15_n0008",
+   "source_name": "coumadin (current)",
+   "target_name": "atenolol (current)",
+   "relation": "duplicate_therapy_with",
+   "explanation": "Both coumadin and atenolol are medications that Melissa Sanchez is currently taking, suggesting they are part of the same therapeutic regimen.",
+   "evidence_turn_ids": [
+    "t0035",
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_15_n0007",
+   "target": "test1_15_n0008",
+   "source_name": "lasix (current)",
+   "target_name": "atenolol (current)",
+   "relation": "duplicate_therapy_with",
+   "explanation": "Both lasix and atenolol are medications that Melissa Sanchez is currently taking, suggesting they are part of the same therapeutic regimen.",
+   "evidence_turn_ids": [
+    "t0035",
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_15_n0012",
+   "target": "test1_15_n0020",
+   "source_name": "ecg",
+   "target_name": "coronary artery disease",
+   "relation": "rules_out",
+   "explanation": "The ECG result supports the negative cardiac workup for coronary artery disease.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_15_n0001",
+   "target": "test1_15_n0006",
+   "source_name": "Melissa Sanchez",
+   "target_name": "coumadin (current)",
+   "relation": "has_medication",
+   "explanation": "Melissa Sanchez is currently taking coumadin.",
+   "evidence_turn_ids": [
+    "t0015",
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_15_n0001",
+   "target": "test1_15_n0007",
+   "source_name": "Melissa Sanchez",
+   "target_name": "lasix (current)",
+   "relation": "has_medication",
+   "explanation": "Melissa Sanchez is currently taking lasix.",
+   "evidence_turn_ids": [
+    "t0016",
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_15_n0001",
+   "target": "test1_15_n0022",
+   "source_name": "Melissa Sanchez",
+   "target_name": "chest pains (duration)",
+   "relation": "has_observation",
+   "explanation": "Melissa Sanchez experiences chest pains that last a few minutes during episodes.",
+   "evidence_turn_ids": [
+    "t0008",
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_15_n0001",
+   "target": "test1_15_n0023",
+   "source_name": "Melissa Sanchez",
+   "target_name": "chest pains (frequency)",
+   "relation": "has_observation",
+   "explanation": "Melissa Sanchez experiences chest pains a couple times a month.",
+   "evidence_turn_ids": [
+    "t0011"
+   ]
+  },
+  {
+   "source": "test1_15_n0001",
+   "target": "test1_15_n0024",
+   "source_name": "Melissa Sanchez",
+   "target_name": "cardiac rhythm",
+   "relation": "has_observation",
+   "explanation": "Dr. Hughes observes Melissa Sanchez's cardiac rhythm during the visit and notes it as 'irregularly irregular'.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_15_n0001",
+   "target": "test1_15_n0027",
+   "source_name": "Melissa Sanchez",
+   "target_name": "ECG (current)",
+   "relation": "has_lab_test",
+   "explanation": "Melissa Sanchez had an ECG taken earlier today, which is part of her current medical record.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_15_n0002",
+   "target": "test1_15_n0006",
+   "source_name": "Dr. Hughes",
+   "target_name": "coumadin (current)",
+   "relation": "prescribed",
+   "explanation": "Dr. Hughes confirms that Melissa Sanchez is currently taking Coumadin, indicating that it was likely prescribed by Dr. Hughes or another clinician.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_15_n0002",
+   "target": "test1_15_n0007",
+   "source_name": "Dr. Hughes",
+   "target_name": "lasix (current)",
+   "relation": "prescribed",
+   "explanation": "Dr. Hughes confirms that Melissa Sanchez is currently taking Lasix, indicating that it was likely prescribed by Dr. Hughes or another clinician.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_15_n0002",
+   "target": "test1_15_n0008",
+   "source_name": "Dr. Hughes",
+   "target_name": "atenolol (current)",
+   "relation": "prescribed",
+   "explanation": "Dr. Hughes confirms that Melissa Sanchez is currently taking Atenolol, indicating that it was likely prescribed by Dr. Hughes or another clinician.",
+   "evidence_turn_ids": [
+    "t0035",
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_15_n0026",
+   "target": "test1_15_n0002",
+   "source_name": "trace peripheral edema",
+   "target_name": "Dr. Hughes",
+   "relation": "documented_by",
+   "explanation": "Dr. Hughes documents the observation of trace peripheral edema on Melissa Sanchez's extremities during the visit.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_15_n0027",
+   "target": "test1_15_n0002",
+   "source_name": "ECG (current)",
+   "target_name": "Dr. Hughes",
+   "relation": "documented_by",
+   "explanation": "Dr. Hughes documents the ECG taken earlier today for Melissa Sanchez.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_15_n0028",
+   "target": "test1_15_n0002",
+   "source_name": "recovery",
+   "target_name": "Dr. Hughes",
+   "relation": "documented_by",
+   "explanation": "Dr. Hughes documents Melissa Sanchez's recovery status during the visit.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_15_n0009",
+   "target": "test1_15_n0006",
+   "source_name": "respiratory exam",
+   "target_name": "coumadin (current)",
+   "relation": "has_medication",
+   "explanation": "Melissa Sanchez is currently taking coumadin as per the discussion in the transcript.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_15_n0009",
+   "target": "test1_15_n0007",
+   "source_name": "respiratory exam",
+   "target_name": "lasix (current)",
+   "relation": "has_medication",
+   "explanation": "Melissa Sanchez is currently taking lasix as per the discussion in the transcript.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_15_n0009",
+   "target": "test1_15_n0008",
+   "source_name": "respiratory exam",
+   "target_name": "atenolol (current)",
+   "relation": "has_medication",
+   "explanation": "Melissa Sanchez is currently taking atenolol as per the discussion in the transcript.",
+   "evidence_turn_ids": [
+    "t0035",
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_15_n0009",
+   "target": "test1_15_n0010",
+   "source_name": "respiratory exam",
+   "target_name": "follow-up visit",
+   "relation": "has_procedure",
+   "explanation": "Melissa Sanchez is scheduled for a follow-up visit as per the discussion in the transcript.",
+   "evidence_turn_ids": [
+    "t0043"
+   ]
+  },
+  {
+   "source": "test1_15_n0009",
+   "target": "test1_15_n0020",
+   "source_name": "respiratory exam",
+   "target_name": "coronary artery disease",
+   "relation": "has_symptom",
+   "explanation": "Patient reports shallow breathing when exerting herself.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_15_n0009",
+   "target": "test1_15_n0026",
+   "source_name": "respiratory exam",
+   "target_name": "trace peripheral edema",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_15_n0009",
+   "target": "test1_15_n0027",
+   "source_name": "respiratory exam",
+   "target_name": "ECG (current)",
+   "relation": "has_lab_test",
+   "explanation": "Patient had an ECG taken earlier today.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_15_n0030",
+   "target": "test1_15_n0003",
+   "source_name": "Melissa Sanchez",
+   "target_name": "mitral valve repair",
+   "relation": "has_procedure",
+   "explanation": "Melissa Sanchez underwent mitral valve repair on 8/3/2020.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_15_n0030",
+   "target": "test1_15_n0004",
+   "source_name": "Melissa Sanchez",
+   "target_name": "chest pains",
+   "relation": "has_symptom",
+   "explanation": "Melissa Sanchez reports experiencing intermittent chest pains.",
+   "evidence_turn_ids": [
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0010",
+    "t0011"
+   ]
+  },
+  {
+   "source": "test1_15_n0030",
+   "target": "test1_15_n0005",
+   "source_name": "Melissa Sanchez",
+   "target_name": "atrial fibrillation",
+   "relation": "has_condition",
+   "explanation": "Melissa Sanchez has atrial fibrillation, which is being well-controlled with medication.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0025",
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_15_n0030",
+   "target": "test1_15_n0006",
+   "source_name": "Melissa Sanchez",
+   "target_name": "coumadin (current)",
+   "relation": "has_medication",
+   "explanation": "Melissa Sanchez is currently taking coumadin.",
+   "evidence_turn_ids": [
+    "t0015",
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_15_n0030",
+   "target": "test1_15_n0007",
+   "source_name": "Melissa Sanchez",
+   "target_name": "lasix (current)",
+   "relation": "has_medication",
+   "explanation": "Melissa Sanchez is currently taking atenolol.",
+   "evidence_turn_ids": [
+    "t0016",
+    "t0018",
+    "t0035",
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_15_n0030",
+   "target": "test1_15_n0011",
+   "source_name": "Melissa Sanchez",
+   "target_name": "medication (current)",
+   "relation": "has_medication",
+   "explanation": "Melissa Sanchez is currently taking unspecified medication.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_15_n0030",
+   "target": "test1_15_n0015",
+   "source_name": "Melissa Sanchez",
+   "target_name": "mitral regurgitation",
+   "relation": "has_condition",
+   "explanation": "Melissa Sanchez has a history of asthma.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_15_n0030",
+   "target": "test1_15_n0016",
+   "source_name": "Melissa Sanchez",
+   "target_name": "diabetes",
+   "relation": "has_condition",
+   "explanation": "Melissa Sanchez has a history of recurrent chest discomfort with negative cardiac workup for coronary artery disease.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_15_n0030",
+   "target": "test1_15_n0017",
+   "source_name": "Melissa Sanchez",
+   "target_name": "asthma",
+   "relation": "has_condition",
+   "explanation": "Melissa Sanchez has a history of asthma as documented in the initial context.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_15_n0030",
+   "target": "test1_15_n0018",
+   "source_name": "Melissa Sanchez",
+   "target_name": "recurrent chest discomfort",
+   "relation": "has_symptom",
+   "explanation": "Melissa Sanchez reports recurrent chest discomfort with negative cardiac workup for coronary artery disease.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_15_n0030",
+   "target": "test1_15_n0021",
+   "source_name": "Melissa Sanchez",
+   "target_name": "shallow breathing",
+   "relation": "has_activity",
+   "explanation": "Melissa Sanchez experiences shallow breathing when exerting herself.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_15_n0030",
+   "target": "test1_15_n0022",
+   "source_name": "Melissa Sanchez",
+   "target_name": "chest pains (duration)",
+   "relation": "has_observation",
+   "explanation": "Melissa Sanchez reports that chest pains last a few minutes during episodes.",
+   "evidence_turn_ids": [
+    "t0008",
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_15_n0030",
+   "target": "test1_15_n0023",
+   "source_name": "Melissa Sanchez",
+   "target_name": "chest pains (frequency)",
+   "relation": "has_observation",
+   "explanation": "Melissa Sanchez reports that chest pains occur a couple times a month.",
+   "evidence_turn_ids": [
+    "t0011",
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_15_n0030",
+   "target": "test1_15_n0029",
+   "source_name": "Melissa Sanchez",
+   "target_name": "current meds",
+   "relation": "has_medication",
+   "explanation": "The clinician mentions continuing on 'current meds', indicating that Melissa Sanchez is currently taking these medications.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  }
+ ]
+}

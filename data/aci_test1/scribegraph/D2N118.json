@@ -1,0 +1,2268 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "Angela Brown",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0025",
+    "t0028",
+    "t0029",
+    "t0031",
+    "t0033",
+    "t0034",
+    "t0039",
+    "t0041",
+    "t0042",
+    "t0045",
+    "t0046",
+    "t0048",
+    "t0049",
+    "t0053",
+    "t0055",
+    "t0057",
+    "t0059",
+    "t0061",
+    "t0062",
+    "t0063",
+    "t0065",
+    "t0067",
+    "t0069",
+    "t0071",
+    "t0073",
+    "t0075",
+    "t0078",
+    "t0080",
+    "t0081",
+    "t0083",
+    "t0084",
+    "t0085",
+    "t0088",
+    "t0089",
+    "t0093",
+    "t0094",
+    "t0095",
+    "t0096",
+    "t0097",
+    "t0099",
+    "t0103",
+    "t0105"
+   ],
+   "mentions": [
+    "Angela Brown"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "kidney stones",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "onset": "last week",
+    "frequency": "seventh or eighth",
+    "note": "passed about three days ago"
+   },
+   "turn_ids": [
+    "t0003",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0010",
+    "t0011",
+    "t0021",
+    "t0023",
+    "t0053",
+    "t0057"
+   ],
+   "mentions": [
+    "kidney stone",
+    "kidney stones",
+    "stone"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "hypertension",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "doing well on the two . five of norvasc",
+    "measured_item": "blood pressure",
+    "value": "150/90",
+    "unit": "mmHg",
+    "purpose": "monitoring blood pressure"
+   },
+   "turn_ids": [
+    "t0003",
+    "t0025",
+    "t0028",
+    "t0029",
+    "t0065"
+   ],
+   "mentions": [
+    "blood pressure",
+    "blood pressure cuff",
+    "hypertension",
+    "white coat syndrome"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "diabetes",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "on five hundred of metformin",
+    "dose": "five hundred milligrams",
+    "frequency": "daily",
+    "measured_item": "blood sugars",
+    "duration": "a year"
+   },
+   "turn_ids": [
+    "t0003",
+    "t0041",
+    "t0042",
+    "t0045",
+    "t0049",
+    "t0073",
+    "t0075"
+   ],
+   "mentions": [
+    "blood sugars",
+    "diabetes",
+    "metformin",
+    "type two diabetes"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "up and down, now gone"
+   },
+   "turn_ids": [
+    "t0003",
+    "t0004",
+    "t0013",
+    "t0014",
+    "t0016",
+    "t0049",
+    "t0051"
+   ],
+   "mentions": [
+    "belly pain",
+    "chest pain",
+    "pain"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "blood sugars",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "location": "urine",
+    "note": "no more blood"
+   },
+   "turn_ids": [
+    "t0011",
+    "t0012"
+   ],
+   "mentions": [
+    "blood"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "pain medicine",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "past",
+    "note": "given at the hospital"
+   },
+   "turn_ids": [
+    "t0018",
+    "t0020"
+   ],
+   "mentions": [
+    "pain medicine",
+    "percocet"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "last week",
+   "type": "TIME",
+   "attributes": {
+    "note": "went to ER, pain onset"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0010"
+   ],
+   "mentions": [
+    "last week"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "three days ago",
+   "type": "TIME",
+   "attributes": {
+    "note": "stone passed"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "three days ago"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "urology",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "referral",
+    "status": "planned",
+    "note": "to help get that under control"
+   },
+   "turn_ids": [
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0059",
+    "t0061"
+   ],
+   "mentions": [
+    "urologist",
+    "urology"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "norvasc",
+   "type": "MEDICATION",
+   "attributes": {
+    "dose": "2.5",
+    "note": "for hypertension",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0025",
+    "t0065"
+   ],
+   "mentions": [
+    "norvasc"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "dietitian",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "procedure_type": "consult",
+    "status": "planned",
+    "note": "to help with diet"
+   },
+   "turn_ids": [
+    "t0033",
+    "t0067",
+    "t0069"
+   ],
+   "mentions": [
+    "dietitian",
+    "nutrition"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "fast food",
+   "type": "ACTIVITY",
+   "attributes": {
+    "context": "on the go"
+   },
+   "turn_ids": [
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0039"
+   ],
+   "mentions": [
+    "cakes and cookies",
+    "fast food",
+    "prepackage foods"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "twenty three hundred milligrams",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "sodium",
+    "unit": "milligrams"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "twenty three hundred milligrams"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "six . seven",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "a1c",
+    "value": "6.7"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "six . seven"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "lungs",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "bilaterally",
+    "note": "exam clear"
+   },
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "lungs"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "heart",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "grade two out of six systolic ejection murmur"
+   },
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "heart"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "abdomen",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "no tenderness to palpation"
+   },
+   "turn_ids": [
+    "t0053",
+    "t0057"
+   ],
+   "mentions": [
+    "abdomen"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "urinalysis",
+   "type": "LAB_TEST",
+   "attributes": {
+    "note": "planned"
+   },
+   "turn_ids": [
+    "t0057"
+   ],
+   "mentions": [
+    "urinalysis"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "last visit",
+   "type": "TIME",
+   "attributes": {
+    "note": "time reference"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "last visit"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "urine culture",
+   "type": "LAB_TEST",
+   "attributes": {
+    "note": "to make sure everything is cleared up"
+   },
+   "turn_ids": [
+    "t0059"
+   ],
+   "mentions": [
+    "urine culture"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "doctor harris",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "great, does really good work"
+   },
+   "turn_ids": [
+    "t0062",
+    "t0063"
+   ],
+   "mentions": [
+    "doctor harris"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "refills",
+   "type": "TIME",
+   "attributes": {
+    "note": "pharmacy sends them through"
+   },
+   "turn_ids": [
+    "t0065",
+    "t0066",
+    "t0067"
+   ],
+   "mentions": [
+    "refills"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0080",
+    "t0103"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "three months",
+   "type": "TIME",
+   "attributes": {
+    "note": "follow-up appointment"
+   },
+   "turn_ids": [
+    "t0081",
+    "t0105"
+   ],
+   "mentions": [
+    "three months"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "insomnia",
+   "type": "ACTIVITY",
+   "attributes": {
+    "status": "current",
+    "note": "sometimes stays awake worrying",
+    "activity_type": "meditation",
+    "purpose": "reduce disturbance",
+    "dose": "ten milligrams",
+    "frequency": "as needed"
+   },
+   "turn_ids": [
+    "t0081",
+    "t0083",
+    "t0084",
+    "t0085",
+    "t0088",
+    "t0089",
+    "t0093",
+    "t0094",
+    "t0096",
+    "t0097",
+    "t0099"
+   ],
+   "mentions": [
+    "electronics are off",
+    "insomnia",
+    "meditation apps",
+    "melatonin",
+    "proper sleep hygiene",
+    "sleep mode",
+    "sleeping pills",
+    "tv on"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "Patient reports a history of kidney stones, approximately seven or eight in total.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Patient reports a history of kidney stones, approximately seven or eight in total."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "kidney stone"
+    ]
+   }
+  },
+  {
+   "id": "n0028",
+   "name": "Patient's pain from the kidney stone has resolved.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014",
+    "t0016"
+   ],
+   "mentions": [
+    "Patient's pain from the kidney stone has resolved."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0029",
+   "name": "Patient believes the kidney stone passed about three days ago.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient believes the kidney stone passed about three days ago."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "kidney stone"
+    ]
+   }
+  },
+  {
+   "id": "n0030",
+   "name": "Patient no longer notices blood in the urine.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Patient no longer notices blood in the urine."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood"
+    ]
+   }
+  },
+  {
+   "id": "n0031",
+   "name": "Patient received pain medication during a recent emergency room visit.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Patient received pain medication during a recent emergency room visit."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain medicine"
+    ]
+   }
+  },
+  {
+   "id": "n0032",
+   "name": "Patient received pain medicine, likely percocet, for Angela Brown",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018",
+    "t0020"
+   ],
+   "mentions": [
+    "Patient received pain medicine, likely percocet, for Angela Brown"
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "pain medicine",
+     "percocet"
+    ]
+   }
+  },
+  {
+   "id": "n0033",
+   "name": "Patient passed a kidney stone",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "Patient passed a kidney stone"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "stone"
+    ]
+   }
+  },
+  {
+   "id": "n0034",
+   "name": "Patient has a history of kidney stones",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Patient has a history of kidney stones"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "kidney stones"
+    ]
+   }
+  },
+  {
+   "id": "n0035",
+   "name": "Patient has not seen a urologist recently, but did see one about a year ago",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "Patient has not seen a urologist recently, but did see one about a year ago"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "urologist"
+    ]
+   }
+  },
+  {
+   "id": "n0036",
+   "name": "Clinician plans to refer Patient to urology",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Clinician plans to refer Patient to urology"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "urology"
+    ]
+   }
+  },
+  {
+   "id": "n0037",
+   "name": "Patient has a past medical history of hypertension",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Patient has a past medical history of hypertension"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hypertension"
+    ]
+   }
+  },
+  {
+   "id": "n0038",
+   "name": "Patient's blood pressure at the visit was 150/90",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Patient's blood pressure at the visit was 150/90"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0039",
+   "name": "Patient is on 2.5 mg of norvasc",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Patient is on 2.5 mg of norvasc"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "norvasc"
+    ]
+   }
+  },
+  {
+   "id": "n0040",
+   "name": "Patient reports taking norvasc regularly",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "Patient reports taking norvasc regularly"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "norvasc"
+    ]
+   }
+  },
+  {
+   "id": "n0041",
+   "name": "Patient's blood pressure at home is typically 130-140/60-70",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "Patient's blood pressure at home is typically 130-140/60-70"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0042",
+   "name": "Clinician suspects Patient may have white coat syndrome",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "Clinician suspects Patient may have white coat syndrome"
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "white coat syndrome"
+    ]
+   }
+  },
+  {
+   "id": "n0043",
+   "name": "Patient's blood pressure has improved from around 180 to a lower value.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Patient's blood pressure has improved from around 180 to a lower value."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0044",
+   "name": "Patient finds it difficult to completely give up fast food due to convenience.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "Patient finds it difficult to completely give up fast food due to convenience."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fast food"
+    ]
+   }
+  },
+  {
+   "id": "n0045",
+   "name": "Patient acknowledges the need to limit sodium intake to 2300 milligrams or less per day.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "Patient acknowledges the need to limit sodium intake to 2300 milligrams or less per day."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "sodium intake"
+    ]
+   }
+  },
+  {
+   "id": "n0046",
+   "name": "Patient is on 500 milligrams of metformin daily.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "Patient is on 500 milligrams of metformin daily."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "metformin"
+    ]
+   }
+  },
+  {
+   "id": "n0047",
+   "name": "Patient confirms taking metformin as prescribed.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0042"
+   ],
+   "mentions": [
+    "Patient confirms taking metformin as prescribed."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "metformin"
+    ]
+   }
+  },
+  {
+   "id": "n0048",
+   "name": "Patient does not check blood sugars frequently.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0046"
+   ],
+   "mentions": [
+    "Patient does not check blood sugars frequently."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood sugars"
+    ]
+   }
+  },
+  {
+   "id": "n0049",
+   "name": "Patient believes blood sugars have been good.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0048"
+   ],
+   "mentions": [
+    "Patient believes blood sugars have been good."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood sugars"
+    ]
+   }
+  },
+  {
+   "id": "n0050",
+   "name": "Patient's A1C at last visit was 6.7.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "Patient's A1C at last visit was 6.7."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "A1C"
+    ]
+   }
+  },
+  {
+   "id": "n0051",
+   "name": "Patient's A1C has decreased slightly since diagnosis a year ago.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "Patient's A1C has decreased slightly since diagnosis a year ago."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "A1C"
+    ]
+   }
+  },
+  {
+   "id": "n0052",
+   "name": "Patient denies chest pain today.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0050"
+   ],
+   "mentions": [
+    "Patient denies chest pain today."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chest pain"
+    ]
+   }
+  },
+  {
+   "id": "n0053",
+   "name": "Patient denies belly pain today.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0052"
+   ],
+   "mentions": [
+    "Patient denies belly pain today."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "belly pain"
+    ]
+   }
+  },
+  {
+   "id": "n0054",
+   "name": "Patient's lung exam shows clear lungs bilaterally without crackles.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "Patient's lung exam shows clear lungs bilaterally without crackles."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lungs"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "Patient's heart exam reveals a grade 2 out of 6 systolic ejection murmur.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "Patient's heart exam reveals a grade 2 out of 6 systolic ejection murmur."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "Patient's abdominal exam shows no tenderness to palpation.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0057"
+   ],
+   "mentions": [
+    "Patient's abdominal exam shows no tenderness to palpation."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "abdomen"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "Patient's back exam shows no pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0056"
+   ],
+   "mentions": [
+    "Patient's back exam shows no pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "Patient had kidney stones previously.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "Patient had kidney stones previously."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "kidney stones"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "Clinician plans to order a urinalysis.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0057"
+   ],
+   "mentions": [
+    "Clinician plans to order a urinalysis."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "urinalysis"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "Patient will undergo a urine culture",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0059"
+   ],
+   "mentions": [
+    "Patient will undergo a urine culture"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "urine culture"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "Patient has recurrent urinary issues",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Patient has recurrent urinary issues"
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "urinary issues"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "Patient will be referred to urology",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0059"
+   ],
+   "mentions": [
+    "Patient will be referred to urology"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "urology"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "Patient will be referred to Dr. Harris in urology",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0062",
+    "t0063"
+   ],
+   "mentions": [
+    "Patient will be referred to Dr. Harris in urology"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "doctor harris",
+     "urology"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Patient's hypertension is controlled on 2.5 mg of Norvasc",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0065"
+   ],
+   "mentions": [
+    "Patient's hypertension is controlled on 2.5 mg of Norvasc"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hypertension",
+     "norvasc"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "Patient does not require immediate refills",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0066"
+   ],
+   "mentions": [
+    "Patient does not require immediate refills"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "refills"
+    ]
+   }
+  },
+  {
+   "id": "n0066",
+   "name": "Patient will be referred to nutrition for dietary guidance",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0067",
+    "t0069"
+   ],
+   "mentions": [
+    "Patient will be referred to nutrition for dietary guidance"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "nutrition"
+    ]
+   }
+  },
+  {
+   "id": "n0067",
+   "name": "Patient is on 500 mg of Metformin for diabetes",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0073"
+   ],
+   "mentions": [
+    "Patient is on 500 mg of Metformin for diabetes"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "diabetes",
+     "metformin"
+    ]
+   }
+  },
+  {
+   "id": "n0068",
+   "name": "Patient will start monitoring blood sugars before meals",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0073",
+    "t0075"
+   ],
+   "mentions": [
+    "Patient will start monitoring blood sugars before meals"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood sugars"
+    ]
+   }
+  },
+  {
+   "id": "n0069",
+   "name": "Angela Brown will return in three months for a follow-up appointment.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0081"
+   ],
+   "mentions": [
+    "Angela Brown will return in three months for a follow-up appointment."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "appointment"
+    ]
+   }
+  },
+  {
+   "id": "n0070",
+   "name": "Angela Brown experiences occasional insomnia, often due to worry.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0084"
+   ],
+   "mentions": [
+    "Angela Brown experiences occasional insomnia, often due to worry."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "insomnia"
+    ]
+   }
+  },
+  {
+   "id": "n0071",
+   "name": "Meditation apps have helped Angela Brown with insomnia.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0084"
+   ],
+   "mentions": [
+    "Meditation apps have helped Angela Brown with insomnia."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "meditation apps",
+     "insomnia"
+    ]
+   }
+  },
+  {
+   "id": "n0072",
+   "name": "Angela Brown keeps her TV on while sleeping.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0088"
+   ],
+   "mentions": [
+    "Angela Brown keeps her TV on while sleeping."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "tv on",
+     "sleeping"
+    ]
+   }
+  },
+  {
+   "id": "n0073",
+   "name": "Angela Brown keeps her phone near her bed while sleeping.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0088"
+   ],
+   "mentions": [
+    "Angela Brown keeps her phone near her bed while sleeping."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "phone",
+     "sleeping"
+    ]
+   }
+  },
+  {
+   "id": "n0074",
+   "name": "Angela Brown has tried using melatonin but found it ineffective.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0094"
+   ],
+   "mentions": [
+    "Angela Brown has tried using melatonin but found it ineffective."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "melatonin"
+    ]
+   }
+  },
+  {
+   "id": "n0075",
+   "name": "Angela Brown prefers not to use sleeping pills.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0096"
+   ],
+   "mentions": [
+    "Angela Brown prefers not to use sleeping pills."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "sleeping pills"
+    ]
+   }
+  },
+  {
+   "id": "n0076",
+   "name": "Patient does not want to take sleeping pills.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0096"
+   ],
+   "mentions": [
+    "Patient does not want to take sleeping pills."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "sleeping pills"
+    ]
+   }
+  },
+  {
+   "id": "n0077",
+   "name": "Patient has insomnia.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0097"
+   ],
+   "mentions": [
+    "Patient has insomnia."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "insomnia"
+    ]
+   }
+  },
+  {
+   "id": "n0078",
+   "name": "Patient will take 10 mg of melatonin as needed for insomnia.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0097"
+   ],
+   "mentions": [
+    "Patient will take 10 mg of melatonin as needed for insomnia."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "melatonin",
+     "insomnia"
+    ]
+   }
+  },
+  {
+   "id": "n0079",
+   "name": "Clinician advises patient to practice proper sleep hygiene.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0100"
+   ],
+   "mentions": [
+    "Clinician advises patient to practice proper sleep hygiene."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "proper sleep hygiene"
+    ]
+   }
+  },
+  {
+   "id": "n0080",
+   "name": "Next appointment is scheduled for three months from now.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0105"
+   ],
+   "mentions": [
+    "Next appointment is scheduled for three months from now."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "three months"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0003",
+   "source_name": "Angela Brown",
+   "target_name": "hypertension",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0003",
+    "t0025",
+    "t0029",
+    "t0065"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "Angela Brown",
+   "target_name": "diabetes",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0003",
+    "t0041",
+    "t0049",
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0005",
+   "source_name": "Angela Brown",
+   "target_name": "pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0003"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "Angela Brown",
+   "target_name": "blood sugars",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0011",
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "Angela Brown",
+   "target_name": "kidney stones",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0003"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0008",
+   "source_name": "Angela Brown",
+   "target_name": "last week",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0009",
+   "source_name": "Angela Brown",
+   "target_name": "three days ago",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0007",
+   "source_name": "Angela Brown",
+   "target_name": "pain medicine",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0018",
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0010",
+   "source_name": "Angela Brown",
+   "target_name": "urology",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0023",
+    "t0059",
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0003",
+   "source_name": "Angela Brown",
+   "target_name": "hypertension",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0025",
+    "t0028",
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0011",
+   "source_name": "Angela Brown",
+   "target_name": "norvasc",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0025",
+    "t0065"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0013",
+   "source_name": "Angela Brown",
+   "target_name": "fast food",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0031",
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0013",
+   "source_name": "Angela Brown",
+   "target_name": "fast food",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "Angela Brown",
+   "target_name": "diabetes",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0041",
+    "t0042",
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "Angela Brown",
+   "target_name": "diabetes",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "Angela Brown",
+   "target_name": "diabetes",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0045",
+    "t0073",
+    "t0075"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0019",
+   "source_name": "Angela Brown",
+   "target_name": "urinalysis",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "Angela Brown",
+   "target_name": "kidney stones",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0053",
+    "t0057"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0021",
+   "source_name": "Angela Brown",
+   "target_name": "urine culture",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0059"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0022",
+   "source_name": "Angela Brown",
+   "target_name": "doctor harris",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0062",
+    "t0063"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0012",
+   "source_name": "Angela Brown",
+   "target_name": "dietitian",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0067",
+    "t0068"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0001",
+   "source_name": "doctor harris",
+   "target_name": "Angela Brown",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0063"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0012",
+   "source_name": "doctor harris",
+   "target_name": "dietitian",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0067",
+    "t0068"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0004",
+   "source_name": "doctor harris",
+   "target_name": "diabetes",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0073",
+    "t0075"
+   ]
+  },
+  {
+   "source": "n0011",
+   "target": "n0003",
+   "source_name": "norvasc",
+   "target_name": "hypertension",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0065"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0026",
+   "source_name": "Angela Brown",
+   "target_name": "insomnia",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0081"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0026",
+   "source_name": "Angela Brown",
+   "target_name": "insomnia",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0084",
+    "t0088",
+    "t0089",
+    "t0094",
+    "t0099"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0026",
+   "source_name": "Angela Brown",
+   "target_name": "insomnia",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0088",
+    "t0096"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0024",
+   "source_name": "Angela Brown",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0080",
+    "t0096",
+    "t0097",
+    "t0099"
+   ]
+  },
+  {
+   "source": "n0024",
+   "target": "n0001",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "Angela Brown",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0081",
+    "t0096",
+    "t0097",
+    "t0099"
+   ]
+  },
+  {
+   "source": "n0024",
+   "target": "n0026",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "insomnia",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0097"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0026",
+   "source_name": "Angela Brown",
+   "target_name": "insomnia",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0097"
+   ]
+  },
+  {
+   "source": "n0024",
+   "target": "n0026",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "insomnia",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0099"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 7,
+  "n_entities_pre_merge": 48,
+  "n_nodes": 80,
+  "n_relations": 33,
+  "seconds": 238.8,
+  "n_findings": 54,
+  "n_findings_raw": 54,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0027",
+   "target": "n0002",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0028",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014",
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0029",
+   "target": "n0002",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0030",
+   "target": "n0006",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0031",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018",
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0033",
+   "target": "n0002",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0034",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0035",
+   "target": "n0010",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0036",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0003",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0041",
+   "target": "n0003",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0042",
+   "target": "n0003",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0043",
+   "target": "n0003",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0044",
+   "target": "n0013",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0046",
+   "target": "n0004",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0041"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0004",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0042"
+   ]
+  },
+  {
+   "source": "n0048",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0049",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0052",
+   "target": "n0005",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0053",
+   "target": "n0005",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0054",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0059"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0059"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0062",
+    "t0063"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0064",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0065"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0065"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0066"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0012",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0067",
+    "t0069"
+   ]
+  },
+  {
+   "source": "n0067",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0070",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0084"
+   ]
+  },
+  {
+   "source": "n0071",
+   "target": "n0026",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0084"
+   ]
+  },
+  {
+   "source": "n0072",
+   "target": "n0026",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0088"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0026",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0094"
+   ]
+  },
+  {
+   "source": "n0075",
+   "target": "n0026",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0096"
+   ]
+  },
+  {
+   "source": "n0076",
+   "target": "n0026",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0096"
+   ]
+  },
+  {
+   "source": "n0077",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0097"
+   ]
+  },
+  {
+   "source": "n0078",
+   "target": "n0026",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0097"
+   ]
+  },
+  {
+   "source": "n0079",
+   "target": "n0026",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0080",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0105"
+   ]
+  }
+ ]
+}

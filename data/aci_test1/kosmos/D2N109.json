@@ -1,0 +1,2123 @@
+{
+ "nodes": [
+  {
+   "id": "test1_21_n0001",
+   "name": "Stephanie Morales",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Stephanie Morales",
+    "age": "36 years",
+    "gender": "female",
+    "role": "patient",
+    "patient_agreement": "agrees with the recommended medical treatment plan",
+    "notes": "has a history of diabetes and high blood pressure"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0004",
+    "t0006",
+    "t0008",
+    "t0010",
+    "t0012",
+    "t0014",
+    "t0016",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0022",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0038",
+    "t0039",
+    "t0040"
+   ],
+   "mentions": [
+    "36-year-old",
+    "Stephanie Morales",
+    "female",
+    "patient"
+   ]
+  },
+  {
+   "id": "test1_21_n0002",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "primary care doctor"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0019",
+    "t0031",
+    "t0037"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez",
+    "clinician"
+   ]
+  },
+  {
+   "id": "test1_21_n0003",
+   "name": "ankle pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "two days ago",
+    "severity": "severe",
+    "temporality": "persistent",
+    "body_site": "ankle",
+    "impact": "hard for Stephanie Morales to walk"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0010",
+    "t0015",
+    "t0016"
+   ],
+   "mentions": [
+    "ankle",
+    "ankle pain",
+    "left ankle",
+    "outside of Stephanie Morales's ankle",
+    "pain",
+    "sore",
+    "swelling"
+   ]
+  },
+  {
+   "id": "test1_21_n0004",
+   "name": "ankle sprain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "two days ago",
+    "severity": "severe",
+    "temporality": "persistent",
+    "body_site": "ankle",
+    "impact": "hard for Stephanie Morales to walk"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0010",
+    "t0033"
+   ],
+   "mentions": [
+    "ankle sprain",
+    "left ankle",
+    "outside of Stephanie Morales's ankle",
+    "pain",
+    "sore",
+    "swelling"
+   ]
+  },
+  {
+   "id": "test1_21_n0005",
+   "name": "blood pressure (current)",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "severity": "mild",
+    "temporality": "persistent",
+    "course": "stable",
+    "notes": "taking norvasc"
+   },
+   "turn_ids": [
+    "t0031",
+    "t0037"
+   ],
+   "mentions": [
+    "blood pressure",
+    "high blood pressure",
+    "one twenty over seventy"
+   ]
+  },
+  {
+   "id": "test1_21_n0006",
+   "name": "ankle exam findings",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "ankle exam",
+    "value_text": "some tenderness over the lateral malleolus and the fifth metatarsal, swelling, redness, pain with valgus stressing, otherwise normal sensation and pulses",
+    "context": "during visit",
+    "notes": "left ankle"
+   },
+   "turn_ids": [
+    "t0017",
+    "t0018",
+    "t0033"
+   ],
+   "mentions": [
+    "bleeding",
+    "fifth metatarsal",
+    "lateral malleolus",
+    "pain with valgus stressing",
+    "pulses",
+    "redness",
+    "sensation",
+    "swelling",
+    "swollen"
+   ]
+  },
+  {
+   "id": "test1_21_n0007",
+   "name": "eye exam (procedure)",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "eye exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "eyes",
+    "procedure_location": "ophthalmologist office",
+    "procedure_date": "in the next couple of weeks"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "diabetes checkup",
+    "eye exam"
+   ]
+  },
+  {
+   "id": "test1_21_n0008",
+   "name": "follow-up visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "follow-up visit",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "assessment",
+    "procedure_body_site": "ankle",
+    "procedure_location": "outpatient clinic"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "follow-up visit"
+   ]
+  },
+  {
+   "id": "test1_21_n0009",
+   "name": "diabetes",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "duration": "unknown",
+    "impact": "makes my blood sugar harder to control"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "diabetes"
+   ]
+  },
+  {
+   "id": "test1_21_n0010",
+   "name": "high blood pressure",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "duration": "unknown"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "high blood pressure"
+   ]
+  },
+  {
+   "id": "test1_21_n0011",
+   "name": "snow",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "snow"
+   ]
+  },
+  {
+   "id": "test1_21_n0012",
+   "name": "ice",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "ice"
+   ]
+  },
+  {
+   "id": "test1_21_n0013",
+   "name": "fall",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "falling",
+    "activity_context": "walking to car",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "fell"
+   ]
+  },
+  {
+   "id": "test1_21_n0014",
+   "name": "Ibuprofen (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Ibuprofen"
+   ]
+  },
+  {
+   "id": "test1_21_n0015",
+   "name": "ice",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "using ice",
+    "activity_context": "for pain/swelling",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "ice"
+   ]
+  },
+  {
+   "id": "test1_21_n0016",
+   "name": "elevation",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "elevation",
+    "activity_context": "for pain or swelling",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "elevation"
+   ]
+  },
+  {
+   "id": "test1_21_n0017",
+   "name": "shoes",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "shoes"
+   ]
+  },
+  {
+   "id": "test1_21_n0018",
+   "name": "examine",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "examine",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_location": "outpatient clinic"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "examine"
+   ]
+  },
+  {
+   "id": "test1_21_n0019",
+   "name": "diabetes",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "course": "stable",
+    "duration": "long-term"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "diabetes"
+   ]
+  },
+  {
+   "id": "test1_21_n0020",
+   "name": "metformin (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking",
+    "indication": "for diabetes"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "metformin"
+   ]
+  },
+  {
+   "id": "test1_21_n0021",
+   "name": "blood sugars",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "blood sugar levels",
+    "value_text": "pretty stable",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "blood sugars"
+   ]
+  },
+  {
+   "id": "test1_21_n0022",
+   "name": "hemoglobin a1c",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "result_value": "6.8",
+    "interpretation": "really good",
+    "notes": "related to diabetes management"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "hemoglobin a1c",
+    "six . eight"
+   ]
+  },
+  {
+   "id": "test1_21_n0023",
+   "name": "dietary restrictions",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "cutting off sweets and sugars",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "sugars",
+    "sweets"
+   ]
+  },
+  {
+   "id": "test1_21_n0024",
+   "name": "exercising",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "exercising",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "exercising"
+   ]
+  },
+  {
+   "id": "test1_21_n0025",
+   "name": "ophthalmologist",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "eye specialist",
+    "notes": "related to diabetes checkup",
+    "name": "ophthalmologist"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "ophthalmologist"
+   ]
+  },
+  {
+   "id": "test1_21_n0026",
+   "name": "eye exam (procedure)",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "appointment",
+    "procedure_subject": "Stephanie Morales",
+    "procedure_status": "planned",
+    "procedure_intent": "screening",
+    "procedure_body_site": "eyes",
+    "procedure_date": "in the next couple of weeks"
+   },
+   "turn_ids": [
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030"
+   ],
+   "mentions": [
+    "appointment"
+   ]
+  },
+  {
+   "id": "test1_21_n0027",
+   "name": "norvasc (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking",
+    "indication": "for blood pressure"
+   },
+   "turn_ids": [
+    "t0031",
+    "t0032"
+   ],
+   "mentions": [
+    "norvasc"
+   ]
+  },
+  {
+   "id": "test1_21_n0028",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "primary care doctor"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez"
+   ]
+  },
+  {
+   "id": "test1_21_n0029",
+   "name": "neck exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "neck exam",
+    "procedure_subject": "Stephanie Morales",
+    "procedure_status": "completed",
+    "procedure_body_site": "neck",
+    "procedure_outcome": "fine"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "neck exam"
+   ]
+  },
+  {
+   "id": "test1_21_n0030",
+   "name": "bruits",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no",
+    "body_site": "neck"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "bruits"
+   ]
+  },
+  {
+   "id": "test1_21_n0031",
+   "name": "lungs",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "exam finding",
+    "value_text": "clear",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "lungs"
+   ]
+  },
+  {
+   "id": "test1_21_n0032",
+   "name": "heart exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "heart exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_body_site": "heart",
+    "procedure_outcome": "normal"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "heart exam"
+   ]
+  },
+  {
+   "id": "test1_21_n0033",
+   "name": "two over six systolic ejection murmur",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "heart exam finding",
+    "value_text": "two over six systolic ejection murmur",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "two over six systolic ejection murmur"
+   ]
+  },
+  {
+   "id": "test1_21_n0034",
+   "name": "belly exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "belly exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_body_site": "belly",
+    "procedure_outcome": "good"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "belly exam"
+   ]
+  },
+  {
+   "id": "test1_21_n0035",
+   "name": "ankle exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "ankle exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_body_site": "ankle",
+    "procedure_outcome": "some tenderness over the lateral malleolus and the fifth metatarsal, swelling, redness, pain with valgus stressing, otherwise normal sensation and pulses"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "ankle exam"
+   ]
+  },
+  {
+   "id": "test1_21_n0036",
+   "name": "left ankle",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "ankle exam",
+    "value_text": "some tenderness over the lateral malleolus and the fifth metatarsal, swelling, redness, pain with valgus stressing",
+    "context": "during visit",
+    "notes": "otherwise normal sensation and normal pulses"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "left ankle"
+   ]
+  },
+  {
+   "id": "test1_21_n0037",
+   "name": "x-ray",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "planned",
+    "notes": "ordered for Stephanie Morales's ankle due to tenderness and concern for a fracture"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "x-ray"
+   ]
+  },
+  {
+   "id": "test1_21_n0038",
+   "name": "fracture",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true",
+    "body_site": "ankle",
+    "notes": "concern for a fracture, but x-ray results pending"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "fracture"
+   ]
+  },
+  {
+   "id": "test1_21_n0039",
+   "name": "splint",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "splint application",
+    "procedure_subject": "Stephanie Morales",
+    "procedure_status": "planned",
+    "procedure_intent": "support and immobilization",
+    "procedure_body_site": "ankle",
+    "procedure_approach": "air splint",
+    "procedure_performer": "Dr. Rafael Gomez",
+    "procedure_location": "during visit",
+    "notes": "to be applied if x-ray does not show a fracture"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "air splint",
+    "splint"
+   ]
+  },
+  {
+   "id": "test1_21_n0040",
+   "name": "crutches",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "crutch provision",
+    "procedure_subject": "Stephanie Morales",
+    "procedure_status": "planned",
+    "procedure_intent": "avoid weightbearing",
+    "procedure_body_site": "ankle",
+    "procedure_performer": "Dr. Rafael Gomez",
+    "procedure_location": "during visit",
+    "notes": "until x-ray results are back"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "crutches"
+   ]
+  },
+  {
+   "id": "test1_21_n0041",
+   "name": "weightbearing",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "weightbearing",
+    "activity_context": "to make sure there is no fracture",
+    "activity_status": "avoiding",
+    "notes": "partial weightbearing considered if no fracture"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "weightbearing"
+   ]
+  },
+  {
+   "id": "test1_21_n0042",
+   "name": "naprosyn (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "500",
+    "dose_unit": "milligrams",
+    "dose_raw": "five hundred milligrams",
+    "frequency_text": "twice a day",
+    "route": "oral",
+    "indication": "for pain control",
+    "medication_status": "about to start"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "five hundred milligrams",
+    "naprosyn",
+    "twice a day"
+   ]
+  },
+  {
+   "id": "test1_21_n0043",
+   "name": "pain control",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "pain control",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "notes": "includes naprosyn and elevation"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "pain control"
+   ]
+  },
+  {
+   "id": "test1_21_n0044",
+   "name": "elevated",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "position",
+    "value_text": "elevated",
+    "context": "during recovery"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "elevated"
+   ]
+  },
+  {
+   "id": "test1_21_n0045",
+   "name": "ice",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "application of ice",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "pain relief",
+    "procedure_body_site": "ankle",
+    "notes": "part of pain control measures"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "ice"
+   ]
+  },
+  {
+   "id": "test1_21_n0046",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "primary care doctor"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "orthopedics"
+   ]
+  },
+  {
+   "id": "test1_21_n0047",
+   "name": "diabetes",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "course": "stable",
+    "notes": "continuing with metformin, eye appointment scheduled"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "diabetes"
+   ]
+  },
+  {
+   "id": "test1_21_n0048",
+   "name": "eye appointment",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "eye appointment",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "screening",
+    "notes": "already scheduled"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "eye appointment"
+   ]
+  },
+  {
+   "id": "test1_21_n0049",
+   "name": "metformin (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "metformin"
+   ]
+  },
+  {
+   "id": "test1_21_n0050",
+   "name": "hemoglobin a1c",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "planned",
+    "collection_time": "today"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "hemoglobin a1c"
+   ]
+  },
+  {
+   "id": "test1_21_n0051",
+   "name": "baseline labs",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "active",
+    "notes": "Since it's been a while since they were last checked."
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "baseline labs"
+   ]
+  },
+  {
+   "id": "test1_21_n0052",
+   "name": "norvasc (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking",
+    "indication": "for high blood pressure"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "norvasc"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_21_n0001",
+   "target": "test1_21_n0002",
+   "source_name": "Stephanie Morales",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "has_provider",
+   "explanation": "Dr. Rafael Gomez is the primary care doctor for Stephanie Morales.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_21_n0001",
+   "target": "test1_21_n0003",
+   "source_name": "Stephanie Morales",
+   "target_name": "ankle pain",
+   "relation": "has_symptom",
+   "explanation": "Stephanie Morales is experiencing ankle pain.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_21_n0001",
+   "target": "test1_21_n0004",
+   "source_name": "Stephanie Morales",
+   "target_name": "ankle sprain",
+   "relation": "has_condition",
+   "explanation": "Dr. Rafael Gomez suspects Stephanie Morales has an ankle sprain based on the examination.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0001",
+   "target": "test1_21_n0005",
+   "source_name": "Stephanie Morales",
+   "target_name": "blood pressure (current)",
+   "relation": "has_condition",
+   "explanation": "Stephanie Morales currently has high blood pressure.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_21_n0001",
+   "target": "test1_21_n0006",
+   "source_name": "Stephanie Morales",
+   "target_name": "ankle exam findings",
+   "relation": "has_observation",
+   "explanation": "Stephanie Morales's ankle exam findings were noted during the visit.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0001",
+   "target": "test1_21_n0007",
+   "source_name": "Stephanie Morales",
+   "target_name": "eye exam (procedure)",
+   "relation": "has_procedure",
+   "explanation": "Stephanie Morales is scheduled for an eye exam in the next couple of weeks.",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0028"
+   ]
+  },
+  {
+   "source": "test1_21_n0001",
+   "target": "test1_21_n0009",
+   "source_name": "Stephanie Morales",
+   "target_name": "diabetes",
+   "relation": "has_condition",
+   "explanation": "Stephanie Morales has a history of diabetes.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_21_n0001",
+   "target": "test1_21_n0018",
+   "source_name": "Stephanie Morales",
+   "target_name": "examine",
+   "relation": "has_procedure",
+   "explanation": "Stephanie Morales is scheduled to undergo an examination.",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "test1_21_n0001",
+   "target": "test1_21_n0019",
+   "source_name": "Stephanie Morales",
+   "target_name": "diabetes",
+   "relation": "has_condition",
+   "explanation": "Stephanie Morales has a history of diabetes.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0019"
+   ]
+  },
+  {
+   "source": "test1_21_n0001",
+   "target": "test1_21_n0020",
+   "source_name": "Stephanie Morales",
+   "target_name": "metformin (current)",
+   "relation": "has_medication",
+   "explanation": "Stephanie Morales is taking metformin.",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "test1_21_n0001",
+   "target": "test1_21_n0021",
+   "source_name": "Stephanie Morales",
+   "target_name": "blood sugars",
+   "relation": "has_observation",
+   "explanation": "Stephanie Morales's blood sugars are pretty stable.",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "test1_21_n0001",
+   "target": "test1_21_n0022",
+   "source_name": "Stephanie Morales",
+   "target_name": "hemoglobin a1c",
+   "relation": "has_lab_test",
+   "explanation": "Stephanie Morales's hemoglobin a1c was checked and the result was 6.8.",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0001",
+   "target": "test1_21_n0023",
+   "source_name": "Stephanie Morales",
+   "target_name": "dietary restrictions",
+   "relation": "has_activity",
+   "explanation": "Stephanie Morales is currently cutting off sweets and sugars as part of dietary restrictions.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_21_n0001",
+   "target": "test1_21_n0024",
+   "source_name": "Stephanie Morales",
+   "target_name": "exercising",
+   "relation": "has_activity",
+   "explanation": "Stephanie Morales is currently exercising.",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "test1_21_n0001",
+   "target": "test1_21_n0030",
+   "source_name": "Stephanie Morales",
+   "target_name": "bruits",
+   "relation": "denies_condition",
+   "explanation": "The clinician mentions 'there is no bruits' indicating that the patient does not have bruits.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0001",
+   "target": "test1_21_n0031",
+   "source_name": "Stephanie Morales",
+   "target_name": "lungs",
+   "relation": "has_observation",
+   "explanation": "The clinician states that the patient's lungs are clear during the exam.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0001",
+   "target": "test1_21_n0033",
+   "source_name": "Stephanie Morales",
+   "target_name": "two over six systolic ejection murmur",
+   "relation": "has_observation",
+   "explanation": "The clinician notes that the patient has a two over six systolic ejection murmur during the exam.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0001",
+   "target": "test1_21_n0039",
+   "source_name": "Stephanie Morales",
+   "target_name": "splint",
+   "relation": "has_procedure",
+   "explanation": "The clinician plans to provide crutches to the patient to avoid weightbearing.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0001",
+   "target": "test1_21_n0043",
+   "source_name": "Stephanie Morales",
+   "target_name": "pain control",
+   "relation": "has_procedure",
+   "explanation": "The clinician recommends that Stephanie Morales elevate her ankle as part of pain control measures.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0001",
+   "target": "test1_21_n0050",
+   "source_name": "Stephanie Morales",
+   "target_name": "hemoglobin a1c",
+   "relation": "has_lab_test",
+   "explanation": "Stephanie Morales is having baseline labs checked since it's been a while.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0003",
+   "target": "test1_21_n0002",
+   "source_name": "ankle pain",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents that Stephanie Morales has ankle pain.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0005",
+   "target": "test1_21_n0002",
+   "source_name": "blood pressure (current)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the blood pressure reading.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_21_n0002",
+   "target": "test1_21_n0006",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "ankle exam findings",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez noted the ankle exam findings.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0008",
+   "target": "test1_21_n0002",
+   "source_name": "follow-up visit",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented Stephanie Morales's history of diabetes.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0019",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0009",
+   "target": "test1_21_n0002",
+   "source_name": "diabetes",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented Stephanie Morales's history of high blood pressure.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0031",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0018",
+   "target": "test1_21_n0002",
+   "source_name": "examine",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented Stephanie Morales's history of diabetes.",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "test1_21_n0020",
+   "target": "test1_21_n0002",
+   "source_name": "metformin (current)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that Stephanie Morales is currently taking metformin.",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "test1_21_n0021",
+   "target": "test1_21_n0002",
+   "source_name": "blood sugars",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the observation of blood sugars being pretty stable.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_21_n0002",
+   "target": "test1_21_n0027",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "norvasc (current)",
+   "relation": "prescribed",
+   "explanation": "Dr. Rafael Gomez prescribed a refill of norvasc for the patient.",
+   "evidence_turn_ids": [
+    "t0031",
+    "t0032"
+   ]
+  },
+  {
+   "source": "test1_21_n0002",
+   "target": "test1_21_n0048",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "eye appointment",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends that the patient continue with the eye appointment.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0002",
+   "target": "test1_21_n0049",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "metformin (current)",
+   "relation": "prescribed",
+   "explanation": "Dr. Rafael Gomez acknowledges that the patient is currently taking metformin.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0002",
+   "target": "test1_21_n0050",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "hemoglobin a1c",
+   "relation": "ordered_test",
+   "explanation": "Dr. Rafael Gomez orders an hemoglobin a1c test for the patient.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0002",
+   "target": "test1_21_n0051",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "baseline labs",
+   "relation": "ordered_test",
+   "explanation": "Dr. Rafael Gomez orders baseline labs for the patient.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0002",
+   "target": "test1_21_n0052",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "norvasc (current)",
+   "relation": "prescribed",
+   "explanation": "Dr. Rafael Gomez acknowledges that the patient is currently taking norvasc for high blood pressure.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0003",
+   "target": "test1_21_n0004",
+   "source_name": "ankle pain",
+   "target_name": "ankle sprain",
+   "relation": "causes",
+   "explanation": "The ankle pain causes the ankle sprain.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0027",
+   "target": "test1_21_n0005",
+   "source_name": "norvasc (current)",
+   "target_name": "blood pressure (current)",
+   "relation": "treats",
+   "explanation": "Norvasc is being taken to treat blood pressure.",
+   "evidence_turn_ids": [
+    "t0031",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0050",
+   "target": "test1_21_n0005",
+   "source_name": "hemoglobin a1c",
+   "target_name": "blood pressure (current)",
+   "relation": "monitors",
+   "explanation": "The hemoglobin A1C test is used to monitor diabetes, which can affect blood pressure.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0030",
+   "target": "test1_21_n0028",
+   "source_name": "bruits",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the absence of bruits during the neck exam.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0031",
+   "target": "test1_21_n0028",
+   "source_name": "lungs",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the clear lungs during the exam.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0032",
+   "target": "test1_21_n0028",
+   "source_name": "heart exam",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the normal heart exam.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0028",
+   "target": "test1_21_n0033",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "two over six systolic ejection murmur",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez notes the observation of a two over six systolic ejection murmur during the exam.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0036",
+   "target": "test1_21_n0028",
+   "source_name": "left ankle",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents the observation of the left ankle during the exam.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0028",
+   "target": "test1_21_n0037",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "x-ray",
+   "relation": "ordered_test",
+   "explanation": "Dr. Rafael Gomez orders an x-ray of the ankle.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0028",
+   "target": "test1_21_n0039",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "splint",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends providing crutches to the patient.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0028",
+   "target": "test1_21_n0040",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "crutches",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends avoiding weightbearing on the ankle.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0042",
+   "target": "test1_21_n0028",
+   "source_name": "naprosyn (new)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents the recommendation for pain control measures.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0043",
+   "target": "test1_21_n0028",
+   "source_name": "pain control",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents the recommendation for elevating the ankle.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0028",
+   "target": "test1_21_n0045",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "ice",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends applying ice as part of pain control measures.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0037",
+   "target": "test1_21_n0038",
+   "source_name": "x-ray",
+   "target_name": "fracture",
+   "relation": "rules_out",
+   "explanation": "The x-ray is ordered to rule out a fracture.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0046",
+   "target": "test1_21_n0042",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "naprosyn (new)",
+   "relation": "prescribed",
+   "explanation": "Dr. Rafael Gomez prescribed naprosyn.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0043",
+   "target": "test1_21_n0046",
+   "source_name": "pain control",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the plan for pain control.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0045",
+   "target": "test1_21_n0046",
+   "source_name": "ice",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the application of ice as part of the pain control measures.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0050",
+   "target": "test1_21_n0047",
+   "source_name": "hemoglobin a1c",
+   "target_name": "diabetes",
+   "relation": "monitors",
+   "explanation": "The hemoglobin A1c test is used to monitor the patient's diabetes.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0051",
+   "target": "test1_21_n0047",
+   "source_name": "baseline labs",
+   "target_name": "diabetes",
+   "relation": "monitors",
+   "explanation": "Baseline labs are used to monitor the patient's diabetes.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0001",
+   "target": "test1_21_n0013",
+   "source_name": "Stephanie Morales",
+   "target_name": "fall",
+   "relation": "has_activity",
+   "explanation": "The patient Stephanie Morales fell while walking to her car.",
+   "evidence_turn_ids": [
+    "t0008",
+    "t0009"
+   ]
+  },
+  {
+   "source": "test1_21_n0001",
+   "target": "test1_21_n0014",
+   "source_name": "Stephanie Morales",
+   "target_name": "Ibuprofen (current)",
+   "relation": "has_medication",
+   "explanation": "The patient Stephanie Morales is currently taking Ibuprofen.",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_21_n0001",
+   "target": "test1_21_n0015",
+   "source_name": "Stephanie Morales",
+   "target_name": "ice",
+   "relation": "has_activity",
+   "explanation": "The patient Stephanie Morales is using ice for pain/swelling.",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_21_n0001",
+   "target": "test1_21_n0016",
+   "source_name": "Stephanie Morales",
+   "target_name": "elevation",
+   "relation": "has_activity",
+   "explanation": "The patient Stephanie Morales is elevating her ankle for pain/swelling.",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_21_n0007",
+   "target": "test1_21_n0002",
+   "source_name": "eye exam (procedure)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the upcoming eye exam for the patient.",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0028"
+   ]
+  },
+  {
+   "source": "test1_21_n0022",
+   "target": "test1_21_n0002",
+   "source_name": "hemoglobin a1c",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the hemoglobin a1c result.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_21_n0023",
+   "target": "test1_21_n0002",
+   "source_name": "dietary restrictions",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the dietary restriction of cutting off sweets and sugars.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_21_n0024",
+   "target": "test1_21_n0002",
+   "source_name": "exercising",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that Stephanie Morales is currently exercising.",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "test1_21_n0030",
+   "target": "test1_21_n0002",
+   "source_name": "bruits",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that there were no bruits found during the neck exam.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0031",
+   "target": "test1_21_n0002",
+   "source_name": "lungs",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that the lung exam was clear.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0032",
+   "target": "test1_21_n0002",
+   "source_name": "heart exam",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the heart exam finding of a two over six systolic ejection murmur.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0034",
+   "target": "test1_21_n0002",
+   "source_name": "belly exam",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that the belly exam was good.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0035",
+   "target": "test1_21_n0002",
+   "source_name": "ankle exam",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the findings of the ankle exam.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0002",
+   "target": "test1_21_n0036",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "left ankle",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez examines Stephanie Morales's left ankle and notes the observation.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0002",
+   "target": "test1_21_n0037",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "x-ray",
+   "relation": "ordered_test",
+   "explanation": "Dr. Rafael Gomez orders an x-ray for Stephanie Morales's ankle.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0002",
+   "target": "test1_21_n0039",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "splint",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends applying a splint to Stephanie Morales's ankle.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0002",
+   "target": "test1_21_n0040",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "crutches",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends using crutches to avoid weightbearing on Stephanie Morales's ankle.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0002",
+   "target": "test1_21_n0043",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "pain control",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends applying ice to Stephanie Morales's ankle.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0044",
+   "target": "test1_21_n0002",
+   "source_name": "elevated",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents the referral to orthopedics if the x-ray shows a fracture.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0026",
+   "target": "test1_21_n0025",
+   "source_name": "eye exam (procedure)",
+   "target_name": "ophthalmologist",
+   "relation": "documented_by",
+   "explanation": "The ophthalmologist is related to the eye exam appointment, and the appointment is documented by the ophthalmologist.",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_21_n0048",
+   "target": "test1_21_n0025",
+   "source_name": "eye appointment",
+   "target_name": "ophthalmologist",
+   "relation": "documented_by",
+   "explanation": "The ophthalmologist is related to the eye appointment, which is documented by Dr. Rafael Gomez.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0007",
+   "target": "test1_21_n0028",
+   "source_name": "eye exam (procedure)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "The eye exam is documented by Dr. Rafael Gomez.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0016",
+   "target": "test1_21_n0028",
+   "source_name": "elevation",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents the examination of the patient.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_21_n0028",
+   "target": "test1_21_n0021",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "blood sugars",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez notes that the patient's blood sugars have been pretty stable.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_21_n0028",
+   "target": "test1_21_n0022",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "hemoglobin a1c",
+   "relation": "ordered_test",
+   "explanation": "Dr. Rafael Gomez mentions ordering another hemoglobin a1c test.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0028",
+   "target": "test1_21_n0023",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "dietary restrictions",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends continuing with the diet of cutting off sweets and sugars.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_21_n0028",
+   "target": "test1_21_n0024",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "exercising",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez suggests that the patient continue exercising.",
+   "evidence_turn_ids": [
+    "t0031",
+    "t0034"
+   ]
+  },
+  {
+   "source": "test1_21_n0026",
+   "target": "test1_21_n0028",
+   "source_name": "eye exam (procedure)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents that the patient has an eye exam scheduled.",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0027",
+   "target": "test1_21_n0028",
+   "source_name": "norvasc (current)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents that the patient is currently taking norvasc.",
+   "evidence_turn_ids": [
+    "t0031",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0047",
+   "target": "test1_21_n0028",
+   "source_name": "diabetes",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents that the patient has diabetes.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0048",
+   "target": "test1_21_n0028",
+   "source_name": "eye appointment",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents that the patient has an eye appointment scheduled.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0028",
+   "target": "test1_21_n0050",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "hemoglobin a1c",
+   "relation": "ordered_test",
+   "explanation": "Dr. Rafael Gomez orders baseline labs.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0051",
+   "target": "test1_21_n0028",
+   "source_name": "baseline labs",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents that the patient is currently taking norvasc.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0007",
+   "target": "test1_21_n0046",
+   "source_name": "eye exam (procedure)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "The eye exam is documented by Dr. Rafael Gomez.",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0018",
+   "target": "test1_21_n0046",
+   "source_name": "examine",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez is documenting the patient's history of diabetes.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0019",
+   "target": "test1_21_n0046",
+   "source_name": "diabetes",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez is documenting the patient's blood sugar stability.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_21_n0020",
+   "target": "test1_21_n0046",
+   "source_name": "metformin (current)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez is documenting the patient's current use of metformin.",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "test1_21_n0021",
+   "target": "test1_21_n0046",
+   "source_name": "blood sugars",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez is documenting the patient's dietary restrictions related to cutting off sweets and sugars.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_21_n0022",
+   "target": "test1_21_n0046",
+   "source_name": "hemoglobin a1c",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez is documenting the patient's current exercising activity.",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0034"
+   ]
+  },
+  {
+   "source": "test1_21_n0023",
+   "target": "test1_21_n0046",
+   "source_name": "dietary restrictions",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez is documenting the patient's eye exam appointment.",
+   "evidence_turn_ids": [
+    "t0029",
+    "t0030"
+   ]
+  },
+  {
+   "source": "test1_21_n0024",
+   "target": "test1_21_n0046",
+   "source_name": "exercising",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez is documenting the patient's current use of norvasc.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_21_n0026",
+   "target": "test1_21_n0046",
+   "source_name": "eye exam (procedure)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez is documenting the patient's diabetes condition.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0027",
+   "target": "test1_21_n0046",
+   "source_name": "norvasc (current)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez is documenting the patient's eye appointment.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0046",
+   "target": "test1_21_n0050",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "hemoglobin a1c",
+   "relation": "ordered_test",
+   "explanation": "Dr. Rafael Gomez orders baseline labs for Stephanie Morales.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0046",
+   "target": "test1_21_n0051",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "baseline labs",
+   "relation": "ordered_test",
+   "explanation": "Dr. Rafael Gomez orders baseline labs for Stephanie Morales.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_21_n0046",
+   "target": "test1_21_n0052",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "norvasc (current)",
+   "relation": "prescribed",
+   "explanation": "Dr. Rafael Gomez refills the prescription for norvasc, indicating he prescribed it.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  }
+ ]
+}

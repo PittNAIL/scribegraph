@@ -1,0 +1,1501 @@
+{
+ "per_encounter": [
+  {
+   "eid": "D2N088",
+   "idx": 0,
+   "ScribeGraph": {
+    "calls": 16,
+    "prompt_tokens_est": 20937,
+    "completion_tokens_est": 9305,
+    "build_seconds": 204.1,
+    "n_segments": 5,
+    "n_nodes": 101,
+    "n_findings": 46,
+    "n_relations": 48,
+    "prompt_tokens": 21824,
+    "completion_tokens": 10181,
+    "calls_token_run": 16
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 38,
+    "llm_seconds": 1849.5,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 5,
+     "ner_refine_mentions_llm": 2,
+     "coref_grouping": 11,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 9,
+     "relationships_batch": 8
+    },
+    "n_nodes": 45,
+    "n_typed_relations": 32,
+    "n_candidate_pairs": 94,
+    "prompt_tokens": 377749,
+    "completion_tokens": 36278,
+    "calls_token_run": 41
+   }
+  },
+  {
+   "eid": "D2N089",
+   "idx": 1,
+   "ScribeGraph": {
+    "calls": 16,
+    "prompt_tokens_est": 20937,
+    "completion_tokens_est": 9305,
+    "build_seconds": 222.5,
+    "n_segments": 5,
+    "n_nodes": 88,
+    "n_findings": 35,
+    "n_relations": 54,
+    "prompt_tokens": 22598,
+    "completion_tokens": 10294,
+    "calls_token_run": 17
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 44,
+    "llm_seconds": 2405.8,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 5,
+     "ner_refine_mentions_llm": 3,
+     "coref_grouping": 12,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 6,
+     "relationships_batch": 15
+    },
+    "n_nodes": 28,
+    "n_typed_relations": 42,
+    "n_candidate_pairs": 170,
+    "prompt_tokens": 813848,
+    "completion_tokens": 51643,
+    "calls_token_run": 56
+   }
+  },
+  {
+   "eid": "D2N090",
+   "idx": 2,
+   "ScribeGraph": {
+    "calls": 16,
+    "prompt_tokens_est": 20937,
+    "completion_tokens_est": 9305,
+    "build_seconds": 179.9,
+    "n_segments": 5,
+    "n_nodes": 81,
+    "n_findings": 43,
+    "n_relations": 35,
+    "prompt_tokens": 21283,
+    "completion_tokens": 7797,
+    "calls_token_run": 16
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 33,
+    "llm_seconds": 1260.4,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 5,
+     "ner_refine_mentions_llm": 2,
+     "coref_grouping": 7,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 6,
+     "relationships_batch": 10
+    },
+    "n_nodes": 30,
+    "n_typed_relations": 34,
+    "n_candidate_pairs": 112,
+    "prompt_tokens": 350458,
+    "completion_tokens": 27621,
+    "calls_token_run": 34
+   }
+  },
+  {
+   "eid": "D2N091",
+   "idx": 3,
+   "ScribeGraph": {
+    "calls": 10,
+    "prompt_tokens_est": 13086,
+    "completion_tokens_est": 5816,
+    "build_seconds": 130.4,
+    "n_segments": 3,
+    "n_nodes": 45,
+    "n_findings": 23,
+    "n_relations": 21,
+    "prompt_tokens": 12436,
+    "completion_tokens": 5826,
+    "calls_token_run": 10
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 33,
+    "llm_seconds": 1450.7,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 3,
+     "ner_refine_mentions_llm": 2,
+     "coref_grouping": 8,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 6,
+     "relationships_batch": 11
+    },
+    "n_nodes": 28,
+    "n_typed_relations": 30,
+    "n_candidate_pairs": 130,
+    "prompt_tokens": 326853,
+    "completion_tokens": 27521,
+    "calls_token_run": 30
+   }
+  },
+  {
+   "eid": "D2N092",
+   "idx": 4,
+   "ScribeGraph": {
+    "calls": 10,
+    "prompt_tokens_est": 13086,
+    "completion_tokens_est": 5816,
+    "build_seconds": 110.7,
+    "n_segments": 3,
+    "n_nodes": 51,
+    "n_findings": 21,
+    "n_relations": 22,
+    "prompt_tokens": 12245,
+    "completion_tokens": 4921,
+    "calls_token_run": 10
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 26,
+    "llm_seconds": 1315.9,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 3,
+     "ner_refine_mentions_llm": 2,
+     "coref_grouping": 7,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 4,
+     "relationships_batch": 7
+    },
+    "n_nodes": 19,
+    "n_typed_relations": 17,
+    "n_candidate_pairs": 75,
+    "prompt_tokens": 197632,
+    "completion_tokens": 20313,
+    "calls_token_run": 24
+   }
+  },
+  {
+   "eid": "D2N093",
+   "idx": 5,
+   "ScribeGraph": {
+    "calls": 16,
+    "prompt_tokens_est": 20937,
+    "completion_tokens_est": 9305,
+    "build_seconds": 222.9,
+    "n_segments": 5,
+    "n_nodes": 105,
+    "n_findings": 55,
+    "n_relations": 40,
+    "prompt_tokens": 21280,
+    "completion_tokens": 10072,
+    "calls_token_run": 16
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 41,
+    "llm_seconds": 2020.7,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 5,
+     "ner_refine_mentions_llm": 2,
+     "coref_grouping": 9,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 9,
+     "relationships_batch": 13
+    },
+    "n_nodes": 44,
+    "n_typed_relations": 34,
+    "n_candidate_pairs": 154,
+    "prompt_tokens": 454381,
+    "completion_tokens": 35184,
+    "calls_token_run": 41
+   }
+  },
+  {
+   "eid": "D2N094",
+   "idx": 6,
+   "ScribeGraph": {
+    "calls": 10,
+    "prompt_tokens_est": 13086,
+    "completion_tokens_est": 5816,
+    "build_seconds": 116.8,
+    "n_segments": 3,
+    "n_nodes": 48,
+    "n_findings": 19,
+    "n_relations": 21,
+    "prompt_tokens": 12527,
+    "completion_tokens": 5320,
+    "calls_token_run": 10
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 27,
+    "llm_seconds": 956.3,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 3,
+     "ner_refine_mentions_llm": 2,
+     "coref_grouping": 8,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 4,
+     "relationships_batch": 7
+    },
+    "n_nodes": 18,
+    "n_typed_relations": 26,
+    "n_candidate_pairs": 76,
+    "prompt_tokens": 251998,
+    "completion_tokens": 24865,
+    "calls_token_run": 27
+   }
+  },
+  {
+   "eid": "D2N095",
+   "idx": 7,
+   "ScribeGraph": {
+    "calls": 16,
+    "prompt_tokens_est": 20937,
+    "completion_tokens_est": 9305,
+    "build_seconds": 189.1,
+    "n_segments": 5,
+    "n_nodes": 78,
+    "n_findings": 34,
+    "n_relations": 36,
+    "prompt_tokens": 18782,
+    "completion_tokens": 8455,
+    "calls_token_run": 14
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 66,
+    "llm_seconds": 3684.1,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 5,
+     "ner_refine_mentions_llm": 3,
+     "coref_grouping": 12,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 9,
+     "relationships_batch": 34
+    },
+    "n_nodes": 41,
+    "n_typed_relations": 106,
+    "n_candidate_pairs": 402,
+    "prompt_tokens": 1090319,
+    "completion_tokens": 64225,
+    "calls_token_run": 71
+   }
+  },
+  {
+   "eid": "D2N096",
+   "idx": 8,
+   "ScribeGraph": {
+    "calls": 10,
+    "prompt_tokens_est": 13086,
+    "completion_tokens_est": 5816,
+    "build_seconds": 119.3,
+    "n_segments": 3,
+    "n_nodes": 41,
+    "n_findings": 20,
+    "n_relations": 27,
+    "prompt_tokens": 13467,
+    "completion_tokens": 4903,
+    "calls_token_run": 10
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 22,
+    "llm_seconds": 1398.4,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 3,
+     "ner_refine_mentions_llm": 2,
+     "coref_grouping": 6,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 4,
+     "relationships_batch": 4
+    },
+    "n_nodes": 19,
+    "n_typed_relations": 17,
+    "n_candidate_pairs": 39,
+    "prompt_tokens": 167817,
+    "completion_tokens": 17872,
+    "calls_token_run": 22
+   }
+  },
+  {
+   "eid": "D2N097",
+   "idx": 9,
+   "ScribeGraph": {
+    "calls": 13,
+    "prompt_tokens_est": 17011,
+    "completion_tokens_est": 7561,
+    "build_seconds": 161.7,
+    "n_segments": 4,
+    "n_nodes": 65,
+    "n_findings": 27,
+    "n_relations": 31,
+    "prompt_tokens": 17181,
+    "completion_tokens": 6308,
+    "calls_token_run": 13
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 41,
+    "llm_seconds": 2818.6,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 4,
+     "ner_refine_mentions_llm": 2,
+     "coref_grouping": 9,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 6,
+     "relationships_batch": 17
+    },
+    "n_nodes": 29,
+    "n_typed_relations": 37,
+    "n_candidate_pairs": 193,
+    "prompt_tokens": 545275,
+    "completion_tokens": 36610,
+    "calls_token_run": 41
+   }
+  },
+  {
+   "eid": "D2N098",
+   "idx": 10,
+   "ScribeGraph": {
+    "calls": 13,
+    "prompt_tokens_est": 17011,
+    "completion_tokens_est": 7561,
+    "build_seconds": 176.4,
+    "n_segments": 4,
+    "n_nodes": 57,
+    "n_findings": 32,
+    "n_relations": 32,
+    "prompt_tokens": 16202,
+    "completion_tokens": 7752,
+    "calls_token_run": 13
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 45,
+    "llm_seconds": 3422.8,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 4,
+     "ner_refine_mentions_llm": 3,
+     "coref_grouping": 12,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 7,
+     "relationships_batch": 16
+    },
+    "n_nodes": 31,
+    "n_typed_relations": 56,
+    "n_candidate_pairs": 191,
+    "prompt_tokens": 610731,
+    "completion_tokens": 43809,
+    "calls_token_run": 48
+   }
+  },
+  {
+   "eid": "D2N099",
+   "idx": 11,
+   "ScribeGraph": {
+    "calls": 4,
+    "prompt_tokens_est": 5234,
+    "completion_tokens_est": 2326,
+    "build_seconds": 92.4,
+    "n_segments": 1,
+    "n_nodes": 45,
+    "n_findings": 21,
+    "n_relations": 6,
+    "prompt_tokens": 9875,
+    "completion_tokens": 4550,
+    "calls_token_run": 4
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 92,
+    "llm_seconds": 6132.9,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 1,
+     "ner_refine_mentions_llm": 2,
+     "coref_grouping": 5,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 9,
+     "relationships_batch": 72
+    },
+    "n_nodes": 42,
+    "n_typed_relations": 51,
+    "n_candidate_pairs": 861,
+    "prompt_tokens": 1936774,
+    "completion_tokens": 76632,
+    "calls_token_run": 92
+   }
+  },
+  {
+   "eid": "D2N100",
+   "idx": 12,
+   "ScribeGraph": {
+    "calls": 10,
+    "prompt_tokens_est": 13086,
+    "completion_tokens_est": 5816,
+    "build_seconds": 165.4,
+    "n_segments": 3,
+    "n_nodes": 72,
+    "n_findings": 25,
+    "n_relations": 37,
+    "prompt_tokens": 13526,
+    "completion_tokens": 7539,
+    "calls_token_run": 10
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 72,
+    "llm_seconds": 4796.0,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 4,
+     "ner_refine_mentions_llm": 3,
+     "coref_grouping": 11,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 9,
+     "relationships_batch": 42
+    },
+    "n_nodes": 41,
+    "n_typed_relations": 156,
+    "n_candidate_pairs": 499,
+    "prompt_tokens": 739572,
+    "completion_tokens": 47662,
+    "calls_token_run": 53
+   }
+  },
+  {
+   "eid": "D2N101",
+   "idx": 13,
+   "ScribeGraph": {
+    "calls": 28,
+    "prompt_tokens_est": 36640,
+    "completion_tokens_est": 16284,
+    "build_seconds": 342.3,
+    "n_segments": 9,
+    "n_nodes": 147,
+    "n_findings": 65,
+    "n_relations": 51,
+    "prompt_tokens": 37183,
+    "completion_tokens": 15388,
+    "calls_token_run": 28
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 75,
+    "llm_seconds": 5939.2,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 9,
+     "ner_refine_mentions_llm": 5,
+     "coref_grouping": 22,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 7,
+     "relationships_batch": 29
+    },
+    "n_nodes": 37,
+    "n_typed_relations": 69,
+    "n_candidate_pairs": 415,
+    "prompt_tokens": 4264173,
+    "completion_tokens": 188966,
+    "calls_token_run": 217
+   }
+  },
+  {
+   "eid": "D2N102",
+   "idx": 14,
+   "ScribeGraph": {
+    "calls": 10,
+    "prompt_tokens_est": 13086,
+    "completion_tokens_est": 5816,
+    "build_seconds": 198.6,
+    "n_segments": 3,
+    "n_nodes": 65,
+    "n_findings": 33,
+    "n_relations": 23,
+    "prompt_tokens": 13518,
+    "completion_tokens": 8932,
+    "calls_token_run": 10
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 46,
+    "llm_seconds": 3467.3,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 3,
+     "ner_refine_mentions_llm": 2,
+     "coref_grouping": 10,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 8,
+     "relationships_batch": 20
+    },
+    "n_nodes": 37,
+    "n_typed_relations": 44,
+    "n_candidate_pairs": 237,
+    "prompt_tokens": 577213,
+    "completion_tokens": 41777,
+    "calls_token_run": 46
+   }
+  },
+  {
+   "eid": "D2N103",
+   "idx": 15,
+   "ScribeGraph": {
+    "calls": 13,
+    "prompt_tokens_est": 17011,
+    "completion_tokens_est": 7561,
+    "build_seconds": 169.0,
+    "n_segments": 4,
+    "n_nodes": 79,
+    "n_findings": 37,
+    "n_relations": 36,
+    "prompt_tokens": 17438,
+    "completion_tokens": 7497,
+    "calls_token_run": 13
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 44,
+    "llm_seconds": 3226.6,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 5,
+     "ner_refine_mentions_llm": 2,
+     "coref_grouping": 10,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 6,
+     "relationships_batch": 18
+    },
+    "n_nodes": 30,
+    "n_typed_relations": 63,
+    "n_candidate_pairs": 205,
+    "prompt_tokens": 560287,
+    "completion_tokens": 39439,
+    "calls_token_run": 45
+   }
+  },
+  {
+   "eid": "D2N104",
+   "idx": 16,
+   "ScribeGraph": {
+    "calls": 10,
+    "prompt_tokens_est": 13086,
+    "completion_tokens_est": 5816,
+    "build_seconds": 113.1,
+    "n_segments": 3,
+    "n_nodes": 39,
+    "n_findings": 21,
+    "n_relations": 24,
+    "prompt_tokens": 12481,
+    "completion_tokens": 4989,
+    "calls_token_run": 10
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 28,
+    "llm_seconds": 2221.7,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 3,
+     "ner_refine_mentions_llm": 2,
+     "coref_grouping": 8,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 5,
+     "relationships_batch": 7
+    },
+    "n_nodes": 22,
+    "n_typed_relations": 28,
+    "n_candidate_pairs": 78,
+    "prompt_tokens": 314992,
+    "completion_tokens": 26536,
+    "calls_token_run": 29
+   }
+  },
+  {
+   "eid": "D2N105",
+   "idx": 17,
+   "ScribeGraph": {
+    "calls": 25,
+    "prompt_tokens_est": 32714,
+    "completion_tokens_est": 14540,
+    "build_seconds": 353.5,
+    "n_segments": 8,
+    "n_nodes": 146,
+    "n_findings": 67,
+    "n_relations": 73,
+    "prompt_tokens": 36269,
+    "completion_tokens": 15768,
+    "calls_token_run": 25
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 108,
+    "llm_seconds": 8258.4,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 9,
+     "ner_refine_mentions_llm": 5,
+     "coref_grouping": 22,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 13,
+     "relationships_batch": 56
+    },
+    "n_nodes": 62,
+    "n_typed_relations": 162,
+    "n_candidate_pairs": 741,
+    "prompt_tokens": 1547644,
+    "completion_tokens": 94360,
+    "calls_token_run": 98
+   }
+  },
+  {
+   "eid": "D2N106",
+   "idx": 18,
+   "ScribeGraph": {
+    "calls": 13,
+    "prompt_tokens_est": 17011,
+    "completion_tokens_est": 7561,
+    "build_seconds": 147.0,
+    "n_segments": 4,
+    "n_nodes": 71,
+    "n_findings": 30,
+    "n_relations": 31,
+    "prompt_tokens": 16310,
+    "completion_tokens": 6889,
+    "calls_token_run": 13
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 43,
+    "llm_seconds": 2834.5,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 4,
+     "ner_refine_mentions_llm": 2,
+     "coref_grouping": 10,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 8,
+     "relationships_batch": 16
+    },
+    "n_nodes": 36,
+    "n_typed_relations": 58,
+    "n_candidate_pairs": 183,
+    "prompt_tokens": 1031786,
+    "completion_tokens": 53437,
+    "calls_token_run": 67
+   }
+  },
+  {
+   "eid": "D2N107",
+   "idx": 19,
+   "ScribeGraph": {
+    "calls": 13,
+    "prompt_tokens_est": 17011,
+    "completion_tokens_est": 7561,
+    "build_seconds": 137.6,
+    "n_segments": 4,
+    "n_nodes": 53,
+    "n_findings": 28,
+    "n_relations": 26,
+    "prompt_tokens": 16196,
+    "completion_tokens": 6763,
+    "calls_token_run": 13
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 34,
+    "llm_seconds": 2434.8,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 4,
+     "ner_refine_mentions_llm": 2,
+     "coref_grouping": 11,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 5,
+     "relationships_batch": 9
+    },
+    "n_nodes": 21,
+    "n_typed_relations": 26,
+    "n_candidate_pairs": 107,
+    "prompt_tokens": 358518,
+    "completion_tokens": 30923,
+    "calls_token_run": 32
+   }
+  },
+  {
+   "eid": "D2N108",
+   "idx": 20,
+   "ScribeGraph": {
+    "calls": 16,
+    "prompt_tokens_est": 20937,
+    "completion_tokens_est": 9305,
+    "build_seconds": 206.6,
+    "n_segments": 5,
+    "n_nodes": 70,
+    "n_findings": 41,
+    "n_relations": 36,
+    "prompt_tokens": 19184,
+    "completion_tokens": 9382,
+    "calls_token_run": 16
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 46,
+    "llm_seconds": 3151.0,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 5,
+     "ner_refine_mentions_llm": 3,
+     "coref_grouping": 11,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 7,
+     "relationships_batch": 17
+    },
+    "n_nodes": 31,
+    "n_typed_relations": 40,
+    "n_candidate_pairs": 199,
+    "prompt_tokens": 566248,
+    "completion_tokens": 40265,
+    "calls_token_run": 45
+   }
+  },
+  {
+   "eid": "D2N109",
+   "idx": 21,
+   "ScribeGraph": {
+    "calls": 19,
+    "prompt_tokens_est": 24863,
+    "completion_tokens_est": 11050,
+    "build_seconds": 326.3,
+    "n_segments": 6,
+    "n_nodes": 105,
+    "n_findings": 57,
+    "n_relations": 65,
+    "prompt_tokens": 25007,
+    "completion_tokens": 14048,
+    "calls_token_run": 19
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 74,
+    "llm_seconds": 5127.7,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 5,
+     "ner_refine_mentions_llm": 3,
+     "coref_grouping": 11,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 11,
+     "relationships_batch": 41
+    },
+    "n_nodes": 52,
+    "n_typed_relations": 100,
+    "n_candidate_pairs": 484,
+    "prompt_tokens": 839029,
+    "completion_tokens": 51732,
+    "calls_token_run": 61
+   }
+  },
+  {
+   "eid": "D2N110",
+   "idx": 22,
+   "ScribeGraph": {
+    "calls": 10,
+    "prompt_tokens_est": 13086,
+    "completion_tokens_est": 5816,
+    "build_seconds": 164.6,
+    "n_segments": 3,
+    "n_nodes": 80,
+    "n_findings": 36,
+    "n_relations": 37,
+    "prompt_tokens": 13055,
+    "completion_tokens": 7784,
+    "calls_token_run": 10
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 52,
+    "llm_seconds": 3337.7,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 5,
+     "ner_refine_mentions_llm": 2,
+     "coref_grouping": 8,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 9,
+     "relationships_batch": 25
+    },
+    "n_nodes": 41,
+    "n_typed_relations": 34,
+    "n_candidate_pairs": 292,
+    "prompt_tokens": 665512,
+    "completion_tokens": 41756,
+    "calls_token_run": 52
+   }
+  },
+  {
+   "eid": "D2N111",
+   "idx": 23,
+   "ScribeGraph": {
+    "calls": 22,
+    "prompt_tokens_est": 28788,
+    "completion_tokens_est": 12795,
+    "build_seconds": 246.0,
+    "n_segments": 7,
+    "n_nodes": 93,
+    "n_findings": 46,
+    "n_relations": 53,
+    "prompt_tokens": 26082,
+    "completion_tokens": 11264,
+    "calls_token_run": 20
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 56,
+    "llm_seconds": 4373.4,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 6,
+     "ner_refine_mentions_llm": 3,
+     "coref_grouping": 12,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 7,
+     "relationships_batch": 25
+    },
+    "n_nodes": 32,
+    "n_typed_relations": 45,
+    "n_candidate_pairs": 289,
+    "prompt_tokens": 754524,
+    "completion_tokens": 52095,
+    "calls_token_run": 57
+   }
+  },
+  {
+   "eid": "D2N112",
+   "idx": 24,
+   "ScribeGraph": {
+    "calls": 22,
+    "prompt_tokens_est": 28788,
+    "completion_tokens_est": 12795,
+    "build_seconds": 274.4,
+    "n_segments": 7,
+    "n_nodes": 100,
+    "n_findings": 49,
+    "n_relations": 59,
+    "prompt_tokens": 26751,
+    "completion_tokens": 12300,
+    "calls_token_run": 22
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 66,
+    "llm_seconds": 4907.7,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 8,
+     "ner_refine_mentions_llm": 4,
+     "coref_grouping": 16,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 8,
+     "relationships_batch": 27
+    },
+    "n_nodes": 37,
+    "n_typed_relations": 59,
+    "n_candidate_pairs": 319,
+    "prompt_tokens": 1674977,
+    "completion_tokens": 87386,
+    "calls_token_run": 102
+   }
+  },
+  {
+   "eid": "D2N113",
+   "idx": 25,
+   "ScribeGraph": {
+    "calls": 16,
+    "prompt_tokens_est": 20937,
+    "completion_tokens_est": 9305,
+    "build_seconds": 162.8,
+    "n_segments": 5,
+    "n_nodes": 65,
+    "n_findings": 30,
+    "n_relations": 28,
+    "prompt_tokens": 19656,
+    "completion_tokens": 7388,
+    "calls_token_run": 16
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 39,
+    "llm_seconds": 3106.9,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 5,
+     "ner_refine_mentions_llm": 2,
+     "coref_grouping": 9,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 6,
+     "relationships_batch": 14
+    },
+    "n_nodes": 27,
+    "n_typed_relations": 38,
+    "n_candidate_pairs": 158,
+    "prompt_tokens": 452072,
+    "completion_tokens": 33945,
+    "calls_token_run": 38
+   }
+  },
+  {
+   "eid": "D2N114",
+   "idx": 26,
+   "ScribeGraph": {
+    "calls": 16,
+    "prompt_tokens_est": 20937,
+    "completion_tokens_est": 9305,
+    "build_seconds": 170.0,
+    "n_segments": 5,
+    "n_nodes": 74,
+    "n_findings": 28,
+    "n_relations": 43,
+    "prompt_tokens": 20049,
+    "completion_tokens": 7696,
+    "calls_token_run": 16
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 42,
+    "llm_seconds": 3043.8,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 5,
+     "ner_refine_mentions_llm": 2,
+     "coref_grouping": 8,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 9,
+     "relationships_batch": 15
+    },
+    "n_nodes": 41,
+    "n_typed_relations": 30,
+    "n_candidate_pairs": 174,
+    "prompt_tokens": 478450,
+    "completion_tokens": 33916,
+    "calls_token_run": 42
+   }
+  },
+  {
+   "eid": "D2N115",
+   "idx": 27,
+   "ScribeGraph": {
+    "calls": 13,
+    "prompt_tokens_est": 17011,
+    "completion_tokens_est": 7561,
+    "build_seconds": 139.2,
+    "n_segments": 4,
+    "n_nodes": 65,
+    "n_findings": 31,
+    "n_relations": 27,
+    "prompt_tokens": 16370,
+    "completion_tokens": 6334,
+    "calls_token_run": 13
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 37,
+    "llm_seconds": 2967.1,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 5,
+     "ner_refine_mentions_llm": 2,
+     "coref_grouping": 10,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 6,
+     "relationships_batch": 11
+    },
+    "n_nodes": 28,
+    "n_typed_relations": 24,
+    "n_candidate_pairs": 128,
+    "prompt_tokens": 507864,
+    "completion_tokens": 35877,
+    "calls_token_run": 42
+   }
+  },
+  {
+   "eid": "D2N116",
+   "idx": 28,
+   "ScribeGraph": {
+    "calls": 16,
+    "prompt_tokens_est": 20937,
+    "completion_tokens_est": 9305,
+    "build_seconds": 255.9,
+    "n_segments": 5,
+    "n_nodes": 97,
+    "n_findings": 50,
+    "n_relations": 48,
+    "prompt_tokens": 20841,
+    "completion_tokens": 11651,
+    "calls_token_run": 16
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 58,
+    "llm_seconds": 4451.6,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 4,
+     "ner_refine_mentions_llm": 3,
+     "coref_grouping": 12,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 9,
+     "relationships_batch": 27
+    },
+    "n_nodes": 41,
+    "n_typed_relations": 50,
+    "n_candidate_pairs": 317,
+    "prompt_tokens": 682117,
+    "completion_tokens": 49004,
+    "calls_token_run": 50
+   }
+  },
+  {
+   "eid": "D2N117",
+   "idx": 29,
+   "ScribeGraph": {
+    "calls": 22,
+    "prompt_tokens_est": 28788,
+    "completion_tokens_est": 12795,
+    "build_seconds": 309.8,
+    "n_segments": 7,
+    "n_nodes": 119,
+    "n_findings": 60,
+    "n_relations": 60,
+    "prompt_tokens": 29906,
+    "completion_tokens": 14303,
+    "calls_token_run": 22
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 59,
+    "llm_seconds": 4193.1,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 8,
+     "ner_refine_mentions_llm": 3,
+     "coref_grouping": 11,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 8,
+     "relationships_batch": 26
+    },
+    "n_nodes": 38,
+    "n_typed_relations": 49,
+    "n_candidate_pairs": 302,
+    "prompt_tokens": 1001738,
+    "completion_tokens": 58069,
+    "calls_token_run": 66
+   }
+  },
+  {
+   "eid": "D2N118",
+   "idx": 30,
+   "ScribeGraph": {
+    "calls": 22,
+    "prompt_tokens_est": 28788,
+    "completion_tokens_est": 12795,
+    "build_seconds": 238.8,
+    "n_segments": 7,
+    "n_nodes": 80,
+    "n_findings": 54,
+    "n_relations": 33,
+    "prompt_tokens": 29283,
+    "completion_tokens": 10735,
+    "calls_token_run": 22
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 64,
+    "llm_seconds": 4751.1,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 8,
+     "ner_refine_mentions_llm": 3,
+     "coref_grouping": 16,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 9,
+     "relationships_batch": 25
+    },
+    "n_nodes": 43,
+    "n_typed_relations": 106,
+    "n_candidate_pairs": 314,
+    "prompt_tokens": 716684,
+    "completion_tokens": 58880,
+    "calls_token_run": 62
+   }
+  },
+  {
+   "eid": "D2N119",
+   "idx": 31,
+   "ScribeGraph": {
+    "calls": 22,
+    "prompt_tokens_est": 28788,
+    "completion_tokens_est": 12795,
+    "build_seconds": 281.1,
+    "n_segments": 7,
+    "n_nodes": 104,
+    "n_findings": 53,
+    "n_relations": 58,
+    "prompt_tokens": 28999,
+    "completion_tokens": 12404,
+    "calls_token_run": 22
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 71,
+    "llm_seconds": 5353.9,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 6,
+     "ner_refine_mentions_llm": 3,
+     "coref_grouping": 13,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 10,
+     "relationships_batch": 36
+    },
+    "n_nodes": 48,
+    "n_typed_relations": 108,
+    "n_candidate_pairs": 428,
+    "prompt_tokens": 1096276,
+    "completion_tokens": 63349,
+    "calls_token_run": 71
+   }
+  },
+  {
+   "eid": "D2N120",
+   "idx": 32,
+   "ScribeGraph": {
+    "calls": 16,
+    "prompt_tokens_est": 20937,
+    "completion_tokens_est": 9305,
+    "build_seconds": 189.1,
+    "n_segments": 5,
+    "n_nodes": 86,
+    "n_findings": 34,
+    "n_relations": 44,
+    "prompt_tokens": 19869,
+    "completion_tokens": 8534,
+    "calls_token_run": 16
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 54,
+    "llm_seconds": 3952.6,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 5,
+     "ner_refine_mentions_llm": 2,
+     "coref_grouping": 11,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 7,
+     "relationships_batch": 26
+    },
+    "n_nodes": 34,
+    "n_typed_relations": 82,
+    "n_candidate_pairs": 306,
+    "prompt_tokens": 748816,
+    "completion_tokens": 47979,
+    "calls_token_run": 54
+   }
+  },
+  {
+   "eid": "D2N121",
+   "idx": 33,
+   "ScribeGraph": {
+    "calls": 16,
+    "prompt_tokens_est": 20937,
+    "completion_tokens_est": 9305,
+    "build_seconds": 213.3,
+    "n_segments": 5,
+    "n_nodes": 88,
+    "n_findings": 41,
+    "n_relations": 48,
+    "prompt_tokens": 20328,
+    "completion_tokens": 9339,
+    "calls_token_run": 16
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 49,
+    "llm_seconds": 3339.0,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 5,
+     "ner_refine_mentions_llm": 2,
+     "coref_grouping": 9,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 9,
+     "relationships_batch": 21
+    },
+    "n_nodes": 41,
+    "n_typed_relations": 60,
+    "n_candidate_pairs": 246,
+    "prompt_tokens": 644275,
+    "completion_tokens": 40983,
+    "calls_token_run": 49
+   }
+  },
+  {
+   "eid": "D2N122",
+   "idx": 34,
+   "ScribeGraph": {
+    "calls": 19,
+    "prompt_tokens_est": 24863,
+    "completion_tokens_est": 11050,
+    "build_seconds": 295.0,
+    "n_segments": 6,
+    "n_nodes": 133,
+    "n_findings": 62,
+    "n_relations": 65,
+    "prompt_tokens": 25979,
+    "completion_tokens": 13380,
+    "calls_token_run": 19
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 69,
+    "llm_seconds": 5188.5,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 5,
+     "ner_refine_mentions_llm": 3,
+     "coref_grouping": 11,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 8,
+     "relationships_batch": 39
+    },
+    "n_nodes": 38,
+    "n_typed_relations": 37,
+    "n_candidate_pairs": 463,
+    "prompt_tokens": 652568,
+    "completion_tokens": 46917,
+    "calls_token_run": 50
+   }
+  },
+  {
+   "eid": "D2N123",
+   "idx": 35,
+   "ScribeGraph": {
+    "calls": 19,
+    "prompt_tokens_est": 24863,
+    "completion_tokens_est": 11050,
+    "build_seconds": 297.5,
+    "n_segments": 6,
+    "n_nodes": 113,
+    "n_findings": 60,
+    "n_relations": 53,
+    "prompt_tokens": 25792,
+    "completion_tokens": 13189,
+    "calls_token_run": 19
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 78,
+    "llm_seconds": 5831.2,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 6,
+     "ner_refine_mentions_llm": 3,
+     "coref_grouping": 14,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 11,
+     "relationships_batch": 41
+    },
+    "n_nodes": 54,
+    "n_typed_relations": 92,
+    "n_candidate_pairs": 481,
+    "prompt_tokens": 1513229,
+    "completion_tokens": 78589,
+    "calls_token_run": 88
+   }
+  },
+  {
+   "eid": "D2N124",
+   "idx": 36,
+   "ScribeGraph": {
+    "calls": 13,
+    "prompt_tokens_est": 17011,
+    "completion_tokens_est": 7561,
+    "build_seconds": 152.2,
+    "n_segments": 4,
+    "n_nodes": 68,
+    "n_findings": 31,
+    "n_relations": 30,
+    "prompt_tokens": 16113,
+    "completion_tokens": 6333,
+    "calls_token_run": 13
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 41,
+    "llm_seconds": 3120.3,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 5,
+     "ner_refine_mentions_llm": 2,
+     "coref_grouping": 9,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 6,
+     "relationships_batch": 16
+    },
+    "n_nodes": 26,
+    "n_typed_relations": 44,
+    "n_candidate_pairs": 182,
+    "prompt_tokens": 269506,
+    "completion_tokens": 24235,
+    "calls_token_run": 26
+   }
+  },
+  {
+   "eid": "D2N125",
+   "idx": 37,
+   "ScribeGraph": {
+    "calls": 16,
+    "prompt_tokens_est": 20937,
+    "completion_tokens_est": 9305,
+    "build_seconds": 219.4,
+    "n_segments": 5,
+    "n_nodes": 83,
+    "n_findings": 34,
+    "n_relations": 46,
+    "prompt_tokens": 20939,
+    "completion_tokens": 9634,
+    "calls_token_run": 16
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 40,
+    "llm_seconds": 2735.1,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 5,
+     "ner_refine_mentions_llm": 2,
+     "coref_grouping": 10,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 6,
+     "relationships_batch": 14
+    },
+    "n_nodes": 27,
+    "n_typed_relations": 37,
+    "n_candidate_pairs": 168,
+    "prompt_tokens": 463724,
+    "completion_tokens": 34459,
+    "calls_token_run": 41
+   }
+  },
+  {
+   "eid": "D2N126",
+   "idx": 38,
+   "ScribeGraph": {
+    "calls": 13,
+    "prompt_tokens_est": 17011,
+    "completion_tokens_est": 7561,
+    "build_seconds": 152.4,
+    "n_segments": 4,
+    "n_nodes": 79,
+    "n_findings": 35,
+    "n_relations": 16,
+    "prompt_tokens": 16172,
+    "completion_tokens": 6983,
+    "calls_token_run": 13
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 30,
+    "llm_seconds": 2099.8,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 4,
+     "ner_refine_mentions_llm": 2,
+     "coref_grouping": 7,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 5,
+     "relationships_batch": 9
+    },
+    "n_nodes": 25,
+    "n_typed_relations": 22,
+    "n_candidate_pairs": 102,
+    "prompt_tokens": 317505,
+    "completion_tokens": 25385,
+    "calls_token_run": 31
+   }
+  },
+  {
+   "eid": "D2N127",
+   "idx": 39,
+   "ScribeGraph": {
+    "calls": 19,
+    "prompt_tokens_est": 24863,
+    "completion_tokens_est": 11050,
+    "build_seconds": 195.4,
+    "n_segments": 6,
+    "n_nodes": 84,
+    "n_findings": 45,
+    "n_relations": 44,
+    "prompt_tokens": 25480,
+    "completion_tokens": 9156,
+    "calls_token_run": 19
+   },
+   "KOSMOS": {
+    "llm_calls_logged": 55,
+    "llm_seconds": 3461.8,
+    "calls_by_stage": {
+     "preprocess_llm": 1,
+     "ner_extract_mentions_llm": 8,
+     "ner_refine_mentions_llm": 2,
+     "coref_grouping": 11,
+     "temporal_context_llm": 1,
+     "coref_merge_suggestions": 1,
+     "node_build_llm_batch": 9,
+     "relationships_batch": 22
+    },
+    "n_nodes": 42,
+    "n_typed_relations": 39,
+    "n_candidate_pairs": 263,
+    "prompt_tokens": 748447,
+    "completion_tokens": 44875,
+    "calls_token_run": 56
+   }
+  }
+ ],
+ "method": {
+  "tokens": "Measured: prompt and completion tokens reported by the model server, summed over every LLM call of an encounter (retries included), from a rebuild with the same settings (Qwen2.5-32B). The graphs, notes and scores shown are from the original run, so a few call counts can differ by a retry.",
+  "ScribeGraph": "LLM calls and wall-clock build seconds of the original build; the app adds the turn-splitting call shared with KOSMOS (3S+2 calls for S segments, as in the paper).",
+  "KOSMOS": "LLM calls and summed LLM seconds from the original build log (one relation-batch call classifies up to 12 entity pairs).",
+  "totals_measured": {
+   "ScribeGraph": {
+    "prompt": 808476,
+    "completion": 361981,
+    "encounters": 40
+   },
+   "KOSMOS": {
+    "prompt": 31311581,
+    "completion": 1935369,
+    "encounters": 40
+   }
+  }
+ }
+}

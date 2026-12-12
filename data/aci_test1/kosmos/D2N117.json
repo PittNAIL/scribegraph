@@ -1,0 +1,1319 @@
+{
+ "nodes": [
+  {
+   "id": "test1_29_n0001",
+   "name": "Mark Jackson",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Mark Jackson",
+    "age": "45 years",
+    "gender": "male",
+    "role": "patient",
+    "relationship": "father of two",
+    "patient_agreement": "agrees with the recommended medical treatment plan"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0034",
+    "t0045"
+   ],
+   "mentions": [
+    "45-year-old",
+    "kids",
+    "male",
+    "mark",
+    "mister jackson",
+    "patient"
+   ]
+  },
+  {
+   "id": "test1_29_n0002",
+   "name": "clinician",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "primary care doctor",
+    "notes": "has a cardiologist",
+    "name": "clinician"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0037"
+   ],
+   "mentions": [
+    "cardiologist",
+    "clinician"
+   ]
+  },
+  {
+   "id": "test1_29_n0003",
+   "name": "right elbow pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "past few weeks",
+    "severity": "moderate",
+    "temporality": "intermittent",
+    "body_site": "right elbow",
+    "course": "stable",
+    "duration": "past few weeks",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0006",
+    "t0010",
+    "t0012",
+    "t0045",
+    "t0049",
+    "t0051",
+    "t0052"
+   ],
+   "mentions": [
+    "acute lateral epicondylitis",
+    "eight",
+    "elbow pain",
+    "moderate lateral epicondylar tenderness",
+    "outside part",
+    "right elbow",
+    "right elbow pain",
+    "shooting",
+    "stabbing",
+    "tennis elbow",
+    "three",
+    "very sharp"
+   ]
+  },
+  {
+   "id": "test1_29_n0004",
+   "name": "tennis",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "playing tennis",
+    "activity_frequency": "recently",
+    "activity_context": "with a friend",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0019"
+   ],
+   "mentions": [
+    "tennis"
+   ]
+  },
+  {
+   "id": "test1_29_n0005",
+   "name": "diabetes type two",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "severity": "mild",
+    "temporality": "persistent",
+    "course": "getting worse",
+    "impact": "makes my blood sugar harder to control"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0019",
+    "t0033",
+    "t0051"
+   ],
+   "mentions": [
+    "diabetes",
+    "diabetes type two"
+   ]
+  },
+  {
+   "id": "test1_29_n0006",
+   "name": "blood sugar levels",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "blood sugar levels",
+    "value_text": "one fifty one sixty",
+    "context": "after eating candies during Easter",
+    "notes": "Patient mentions fluctuating blood sugar levels."
+   },
+   "turn_ids": [
+    "t0033",
+    "t0034",
+    "t0039",
+    "t0051"
+   ],
+   "mentions": [
+    "blood sugar",
+    "blood sugars",
+    "low one hundreds",
+    "one fifty",
+    "one sixty",
+    "two hundreds"
+   ]
+  },
+  {
+   "id": "test1_29_n0007",
+   "name": "right elbow x-ray",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "result_value": "normal",
+    "interpretation": "reassuring",
+    "collection_time": "today"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "acute fracture",
+    "bony abnormality",
+    "joint effusion",
+    "malalignment",
+    "normal right elbow x-ray",
+    "x-ray"
+   ]
+  },
+  {
+   "id": "test1_29_n0008",
+   "name": "Heart Exam",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "unchanged",
+    "severity": "mild",
+    "body_site": "heart",
+    "course": "stable",
+    "notes": "Grade three out of six systolic ejection murmur detected."
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "grade three out of six",
+    "heart exam",
+    "systolic ejection murmur"
+   ]
+  },
+  {
+   "id": "test1_29_n0009",
+   "name": "Musculoskeletal Exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "Musculoskeletal Exam",
+    "procedure_body_site": "right elbow",
+    "procedure_status": "completed",
+    "procedure_outcome": "moderate lateral epicondylar tenderness detected"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "cardiovascular exam",
+    "musculoskeletal exam"
+   ]
+  },
+  {
+   "id": "test1_29_n0010",
+   "name": "ice (procedure)",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "ice application",
+    "value_text": "for twenty minutes",
+    "context": "as part of treatment for tennis elbow",
+    "notes": "Recommended to be done at least three times per day."
+   },
+   "turn_ids": [
+    "t0018",
+    "t0051"
+   ],
+   "mentions": [
+    "ice",
+    "three times per day",
+    "twenty minutes"
+   ]
+  },
+  {
+   "id": "test1_29_n0011",
+   "name": "metformin (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "500",
+    "dose_unit": "milligrams",
+    "dose_raw": "five hundred milligrams",
+    "frequency_text": "twice a day",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0016",
+    "t0037"
+   ],
+   "mentions": [
+    "five hundred milligrams",
+    "metformin",
+    "once a day",
+    "twice a day",
+    "tylenol"
+   ]
+  },
+  {
+   "id": "test1_29_n0012",
+   "name": "asthma",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "intermittent",
+    "course": "stable",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0039",
+    "t0051"
+   ],
+   "mentions": [
+    "asthma",
+    "asthma attacks",
+    "right forearm"
+   ]
+  },
+  {
+   "id": "test1_29_n0013",
+   "name": "flovent (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "frequency_text": "twice a day",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0039",
+    "t0051"
+   ],
+   "mentions": [
+    "flovent",
+    "twice a day"
+   ]
+  },
+  {
+   "id": "test1_29_n0014",
+   "name": "albuterol (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "frequency_text": "as needed",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0039",
+    "t0051"
+   ],
+   "mentions": [
+    "albuterol"
+   ]
+  },
+  {
+   "id": "test1_29_n0015",
+   "name": "follow-up visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "follow-up visit",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_date": "in four weeks"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "follow-up visit"
+   ]
+  },
+  {
+   "id": "test1_29_n0016",
+   "name": "mild intermittent asthma",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "severity": "mild",
+    "temporality": "intermittent",
+    "notes": "Asthma is under control."
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "mild intermittent asthma"
+   ]
+  },
+  {
+   "id": "test1_29_n0017",
+   "name": "ibuprofen (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking",
+    "notes": "Does not help with the current pain issue."
+   },
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "ibuprofen"
+   ]
+  },
+  {
+   "id": "test1_29_n0018",
+   "name": "penicillin",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "used to take",
+    "indication": "allergy",
+    "notes": "Patient confirms allergy to penicillin."
+   },
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "penicillin"
+   ]
+  },
+  {
+   "id": "test1_29_n0019",
+   "name": "gallbladder removal",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "gallbladder removal",
+    "procedure_status": "completed",
+    "procedure_date": "about ten years ago",
+    "procedure_performer": "doctor nelson",
+    "notes": "Performed by Doctor Nelson approximately ten years ago."
+   },
+   "turn_ids": [
+    "t0043"
+   ],
+   "mentions": [
+    "gallbladder"
+   ]
+  },
+  {
+   "id": "test1_29_n0020",
+   "name": "doctor nelson",
+   "type": "PERSON_CLINICICAN",
+   "class": "Observation",
+   "turn_ids": [
+    "t0043"
+   ],
+   "mentions": [
+    "doctor nelson"
+   ]
+  },
+  {
+   "id": "test1_29_n0021",
+   "name": "right elbow exam",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "exam of the right elbow",
+    "value_text": "moderate pain with passive range of motion",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0047",
+    "t0048"
+   ],
+   "mentions": [
+    "mild pain",
+    "moderate pain",
+    "palpable joint effusion",
+    "passive range of motion",
+    "resisted extension",
+    "right elbow",
+    "right wrist"
+   ]
+  },
+  {
+   "id": "test1_29_n0022",
+   "name": "fever",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no",
+    "temporality": "recent",
+    "notes": "Asked about in relation to elbow pain."
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "fever"
+   ]
+  },
+  {
+   "id": "test1_29_n0023",
+   "name": "rest",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "rest",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "right arm",
+    "procedure_duration": "as much as you can"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "rest"
+   ]
+  },
+  {
+   "id": "test1_29_n0024",
+   "name": "stop tennis",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "stop tennis",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_duration": "for the next four to six weeks"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "stop tennis"
+   ]
+  },
+  {
+   "id": "test1_29_n0025",
+   "name": "overuse",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "tennis activity",
+    "activity_status": "current",
+    "activity_duration": "recently increased"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "overuse"
+   ]
+  },
+  {
+   "id": "test1_29_n0026",
+   "name": "repetitive stress",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "repetitive stress",
+    "activity_context": "at work",
+    "activity_status": "current",
+    "activity_start_date": "due to overuse likely the increase in your your tennis activity which normally would be good but maybe we're overdoing it a little bit",
+    "notes": "likely related to increased tennis activity"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "repetitive stress"
+   ]
+  },
+  {
+   "id": "test1_29_n0027",
+   "name": "pain and inflammation",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "right elbow",
+    "temporality": "intermittent",
+    "status": "active",
+    "onset": "due to overuse likely the increase in your your tennis activity which normally would be good but maybe we're overdoing it a little bit",
+    "impact": "stops you from exercising",
+    "notes": "related to acute lateral epicondylitis"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "inflammation",
+    "pain"
+   ]
+  },
+  {
+   "id": "test1_29_n0028",
+   "name": "brace (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "route": "topical",
+    "status": "active",
+    "start_date": "before you leave",
+    "indication": "for the discomfort in your right elbow",
+    "medication_status": "about to start"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "brace"
+   ]
+  },
+  {
+   "id": "test1_29_n0029",
+   "name": "ultram (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "50",
+    "dose_unit": "mg",
+    "dose_raw": "fifty milligrams",
+    "frequency_text": "once per day",
+    "route": "oral",
+    "status": "active",
+    "start_date": "today",
+    "indication": "for the pain in your elbow",
+    "medication_status": "about to start"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "fifty milligrams",
+    "once per day",
+    "ultram"
+   ]
+  },
+  {
+   "id": "test1_29_n0030",
+   "name": "follow-up",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "follow-up",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "right elbow",
+    "procedure_date": "in four weeks",
+    "notes": "to reevaluate the elbow"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "follow-up"
+   ]
+  },
+  {
+   "id": "test1_29_n0031",
+   "name": "metformin (updated)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "1000",
+    "dose_unit": "milligrams",
+    "dose_raw": "one thousand milligrams",
+    "frequency_text": "twice per day",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "metformin",
+    "one thousand milligrams",
+    "twice per day"
+   ]
+  },
+  {
+   "id": "test1_29_n0032",
+   "name": "hemoglobin a1c",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "collection_time": "today"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "hemoglobin a1c"
+   ]
+  },
+  {
+   "id": "test1_29_n0033",
+   "name": "cbc",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "collection_time": "today"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "cbc"
+   ]
+  },
+  {
+   "id": "test1_29_n0034",
+   "name": "chem-12",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "collection_time": "today"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "chem-12"
+   ]
+  },
+  {
+   "id": "test1_29_n0035",
+   "name": "mild acute intermittent asthma",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "severity": "mild",
+    "temporality": "intermittent",
+    "status": "active"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "mild acute intermittent asthma"
+   ]
+  },
+  {
+   "id": "test1_29_n0036",
+   "name": "refill",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "refill",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "right elbow",
+    "procedure_location": "pharmacy",
+    "notes": "refill for albuterol"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "refill"
+   ]
+  },
+  {
+   "id": "test1_29_n0037",
+   "name": "not young anymore",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "self-perception",
+    "value_text": "feels older",
+    "context": "during visit",
+    "notes": "patient acknowledges feeling older"
+   },
+   "turn_ids": [
+    "t0054"
+   ],
+   "mentions": [
+    "not young anymore"
+   ]
+  },
+  {
+   "id": "test1_29_n0038",
+   "name": "active",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "being active",
+    "activity_status": "current",
+    "notes": "doctor advises to maintain activity levels while taking a break"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "active"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_29_n0001",
+   "target": "test1_29_n0002",
+   "source_name": "Mark Jackson",
+   "target_name": "clinician",
+   "relation": "has_provider",
+   "explanation": "The clinician is providing care to Mark Jackson.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_29_n0001",
+   "target": "test1_29_n0003",
+   "source_name": "Mark Jackson",
+   "target_name": "right elbow pain",
+   "relation": "has_condition",
+   "explanation": "Mark Jackson has right elbow pain.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0001",
+   "target": "test1_29_n0005",
+   "source_name": "Mark Jackson",
+   "target_name": "diabetes type two",
+   "relation": "has_condition",
+   "explanation": "Mark Jackson has diabetes type two.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0001",
+   "target": "test1_29_n0006",
+   "source_name": "Mark Jackson",
+   "target_name": "blood sugar levels",
+   "relation": "has_observation",
+   "explanation": "Mark Jackson has blood sugar levels that are fluctuating.",
+   "evidence_turn_ids": [
+    "t0033",
+    "t0034",
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0001",
+   "target": "test1_29_n0009",
+   "source_name": "Mark Jackson",
+   "target_name": "Musculoskeletal Exam",
+   "relation": "has_procedure",
+   "explanation": "Mark Jackson underwent a musculoskeletal exam.",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_29_n0001",
+   "target": "test1_29_n0015",
+   "source_name": "Mark Jackson",
+   "target_name": "follow-up visit",
+   "relation": "has_procedure",
+   "explanation": "Mark Jackson has a follow-up visit planned.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0001",
+   "target": "test1_29_n0016",
+   "source_name": "Mark Jackson",
+   "target_name": "mild intermittent asthma",
+   "relation": "has_condition",
+   "explanation": "Mark Jackson has mild intermittent asthma.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_29_n0003",
+   "target": "test1_29_n0002",
+   "source_name": "right elbow pain",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented Mark Jackson's right elbow pain.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0002",
+   "target": "test1_29_n0011",
+   "source_name": "clinician",
+   "target_name": "metformin (current)",
+   "relation": "prescribed",
+   "explanation": "The clinician prescribed metformin to Mark Jackson.",
+   "evidence_turn_ids": [
+    "t0037",
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0015",
+   "target": "test1_29_n0002",
+   "source_name": "follow-up visit",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the follow-up visit.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0028",
+   "target": "test1_29_n0003",
+   "source_name": "brace (current)",
+   "target_name": "right elbow pain",
+   "relation": "treats",
+   "explanation": "The clinician prescribes Ultram to treat the pain in the right elbow.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0033",
+   "target": "test1_29_n0003",
+   "source_name": "cbc",
+   "target_name": "right elbow pain",
+   "relation": "monitors",
+   "explanation": "The CBC blood test is ordered to monitor the patient's overall health, which includes the condition of right elbow pain.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0034",
+   "target": "test1_29_n0003",
+   "source_name": "chem-12",
+   "target_name": "right elbow pain",
+   "relation": "monitors",
+   "explanation": "The chem-12 blood test is ordered to monitor the patient's overall health, which includes the condition of right elbow pain.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0032",
+   "target": "test1_29_n0005",
+   "source_name": "hemoglobin a1c",
+   "target_name": "diabetes type two",
+   "relation": "monitors",
+   "explanation": "The hemoglobin A1C test is used to monitor the patient's diabetes type two.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0033",
+   "target": "test1_29_n0005",
+   "source_name": "cbc",
+   "target_name": "diabetes type two",
+   "relation": "monitors",
+   "explanation": "The CBC test is used to monitor the patient's overall health, which is relevant to managing diabetes type two.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0007",
+   "target": "test1_29_n0022",
+   "source_name": "right elbow x-ray",
+   "target_name": "fever",
+   "relation": "rules_out",
+   "explanation": "The x-ray showing no acute fracture or other abnormalities rules out fever as a concern related to the elbow injury.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_29_n0013",
+   "target": "test1_29_n0012",
+   "source_name": "flovent (current)",
+   "target_name": "asthma",
+   "relation": "treats",
+   "explanation": "Flovent is a medication used to treat asthma.",
+   "evidence_turn_ids": [
+    "t0039",
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0014",
+   "target": "test1_29_n0012",
+   "source_name": "albuterol (current)",
+   "target_name": "asthma",
+   "relation": "treats",
+   "explanation": "Albuterol is a medication used to treat asthma.",
+   "evidence_turn_ids": [
+    "t0039",
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0013",
+   "target": "test1_29_n0014",
+   "source_name": "flovent (current)",
+   "target_name": "albuterol (current)",
+   "relation": "duplicate_therapy_with",
+   "explanation": "Flovent and Albuterol are both medications used for asthma management.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0014",
+   "target": "test1_29_n0035",
+   "source_name": "albuterol (current)",
+   "target_name": "mild acute intermittent asthma",
+   "relation": "treats",
+   "explanation": "Albuterol is used to treat mild acute intermittent asthma.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0031",
+   "target": "test1_29_n0035",
+   "source_name": "metformin (updated)",
+   "target_name": "mild acute intermittent asthma",
+   "relation": "indicated_for",
+   "explanation": "Metformin is being increased to manage the patient's blood sugar, which is related to their type 2 diabetes, not directly to their mild acute intermittent asthma.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0001",
+   "target": "test1_29_n0004",
+   "source_name": "Mark Jackson",
+   "target_name": "tennis",
+   "relation": "has_activity",
+   "explanation": "Mark Jackson is currently playing tennis.",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0019"
+   ]
+  },
+  {
+   "source": "test1_29_n0001",
+   "target": "test1_29_n0011",
+   "source_name": "Mark Jackson",
+   "target_name": "metformin (current)",
+   "relation": "has_medication",
+   "explanation": "Mark Jackson is currently taking metformin.",
+   "evidence_turn_ids": [
+    "t0037",
+    "t0038",
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0001",
+   "target": "test1_29_n0013",
+   "source_name": "Mark Jackson",
+   "target_name": "flovent (current)",
+   "relation": "has_medication",
+   "explanation": "Mark Jackson is currently taking albuterol.",
+   "evidence_turn_ids": [
+    "t0039",
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0001",
+   "target": "test1_29_n0017",
+   "source_name": "Mark Jackson",
+   "target_name": "ibuprofen (current)",
+   "relation": "has_medication",
+   "explanation": "Mark Jackson is currently taking ibuprofen.",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "test1_29_n0001",
+   "target": "test1_29_n0019",
+   "source_name": "Mark Jackson",
+   "target_name": "gallbladder removal",
+   "relation": "has_procedure",
+   "explanation": "Mark Jackson underwent gallbladder removal.",
+   "evidence_turn_ids": [
+    "t0043",
+    "t0044"
+   ]
+  },
+  {
+   "source": "test1_29_n0001",
+   "target": "test1_29_n0021",
+   "source_name": "Mark Jackson",
+   "target_name": "right elbow exam",
+   "relation": "has_observation",
+   "explanation": "Mark Jackson has an observation of moderate pain with passive range of motion of the right elbow.",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_29_n0001",
+   "target": "test1_29_n0022",
+   "source_name": "Mark Jackson",
+   "target_name": "fever",
+   "relation": "denies_condition",
+   "explanation": "Mark Jackson denies having a fever recently.",
+   "evidence_turn_ids": [
+    "t0049",
+    "t0050"
+   ]
+  },
+  {
+   "source": "test1_29_n0001",
+   "target": "test1_29_n0023",
+   "source_name": "Mark Jackson",
+   "target_name": "rest",
+   "relation": "has_procedure",
+   "explanation": "Mark Jackson is advised to rest his right arm as much as he can.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0001",
+   "target": "test1_29_n0025",
+   "source_name": "Mark Jackson",
+   "target_name": "overuse",
+   "relation": "has_activity",
+   "explanation": "Mark Jackson is advised to avoid repetitive stress in his right arm, indicating he has been engaging in such activities.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0001",
+   "target": "test1_29_n0028",
+   "source_name": "Mark Jackson",
+   "target_name": "brace (current)",
+   "relation": "has_medication",
+   "explanation": "Mark Jackson is prescribed Ultram for the pain in his elbow.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0001",
+   "target": "test1_29_n0032",
+   "source_name": "Mark Jackson",
+   "target_name": "hemoglobin a1c",
+   "relation": "has_lab_test",
+   "explanation": "The clinician orders a hemoglobin a1c test for the patient.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0001",
+   "target": "test1_29_n0033",
+   "source_name": "Mark Jackson",
+   "target_name": "cbc",
+   "relation": "has_lab_test",
+   "explanation": "The clinician orders a CBC test for the patient.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0001",
+   "target": "test1_29_n0034",
+   "source_name": "Mark Jackson",
+   "target_name": "chem-12",
+   "relation": "has_lab_test",
+   "explanation": "The clinician orders a chem-12 test for the patient.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0001",
+   "target": "test1_29_n0035",
+   "source_name": "Mark Jackson",
+   "target_name": "mild acute intermittent asthma",
+   "relation": "has_condition",
+   "explanation": "The patient has mild acute intermittent asthma.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0001",
+   "target": "test1_29_n0037",
+   "source_name": "Mark Jackson",
+   "target_name": "not young anymore",
+   "relation": "has_observation",
+   "explanation": "The patient is currently active.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_29_n0006",
+   "target": "test1_29_n0002",
+   "source_name": "blood sugar levels",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documents the patient's blood sugar levels.",
+   "evidence_turn_ids": [
+    "t0033",
+    "t0034",
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0002",
+   "target": "test1_29_n0007",
+   "source_name": "clinician",
+   "target_name": "right elbow x-ray",
+   "relation": "ordered_test",
+   "explanation": "The clinician orders a right elbow x-ray for the patient.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_29_n0009",
+   "target": "test1_29_n0002",
+   "source_name": "Musculoskeletal Exam",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documents the musculoskeletal exam findings.",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_29_n0012",
+   "target": "test1_29_n0002",
+   "source_name": "asthma",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documents that the patient has mild acute intermittent asthma.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0013",
+   "target": "test1_29_n0002",
+   "source_name": "flovent (current)",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documents that the patient is currently taking flovent twice a day.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0017",
+   "target": "test1_29_n0002",
+   "source_name": "ibuprofen (current)",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documents that the patient has a history of gallbladder removal.",
+   "evidence_turn_ids": [
+    "t0043"
+   ]
+  },
+  {
+   "source": "test1_29_n0027",
+   "target": "test1_29_n0002",
+   "source_name": "pain and inflammation",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documents that the patient has pain and inflammation in the right elbow.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0002",
+   "target": "test1_29_n0029",
+   "source_name": "clinician",
+   "target_name": "ultram (new)",
+   "relation": "prescribed",
+   "explanation": "The clinician prescribes Ultram to the patient.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0002",
+   "target": "test1_29_n0031",
+   "source_name": "clinician",
+   "target_name": "metformin (updated)",
+   "relation": "prescribed",
+   "explanation": "The clinician prescribes an updated dose of Metformin to the patient.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0002",
+   "target": "test1_29_n0032",
+   "source_name": "clinician",
+   "target_name": "hemoglobin a1c",
+   "relation": "ordered_test",
+   "explanation": "The clinician orders a hemoglobin A1C test for the patient.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0002",
+   "target": "test1_29_n0033",
+   "source_name": "clinician",
+   "target_name": "cbc",
+   "relation": "ordered_test",
+   "explanation": "The clinician orders a CBC test for the patient.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0002",
+   "target": "test1_29_n0034",
+   "source_name": "clinician",
+   "target_name": "chem-12",
+   "relation": "ordered_test",
+   "explanation": "The clinician orders a Chem-12 test for the patient.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_29_n0036",
+   "target": "test1_29_n0002",
+   "source_name": "refill",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documents the planned refill for Albuterol.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  }
+ ]
+}

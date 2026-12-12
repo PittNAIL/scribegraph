@@ -1,0 +1,3012 @@
+{
+ "nodes": [
+  {
+   "id": "test1_17_n0001",
+   "name": "Diana Scott",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Diana Scott",
+    "age": "100",
+    "relationship": "elderly",
+    "patient_agreement": "agrees with the recommended medical treatment plan",
+    "notes": "has a walker, feels overly tired due to medications"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0003",
+    "t0004",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0013",
+    "t0014",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0022",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0032",
+    "t0033",
+    "t0047",
+    "t0048",
+    "t0049",
+    "t0051",
+    "t0053",
+    "t0058",
+    "t0060",
+    "t0061",
+    "t0064",
+    "t0065",
+    "t0066",
+    "t0069",
+    "t0071",
+    "t0072",
+    "t0073",
+    "t0075",
+    "t0078",
+    "t0079",
+    "t0080",
+    "t0081",
+    "t0083",
+    "t0090",
+    "t0091"
+   ],
+   "mentions": [
+    "100",
+    "20 milligrams",
+    "diana scott",
+    "dizzy",
+    "dr. rafael gomez",
+    "elderly",
+    "passing out",
+    "patient",
+    "simvastatin",
+    "year ago"
+   ]
+  },
+  {
+   "id": "test1_17_n0002",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "clinician"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0003",
+    "t0011",
+    "t0051",
+    "t0065",
+    "t0075",
+    "t0077",
+    "t0080",
+    "t0091"
+   ],
+   "mentions": [
+    "clinician",
+    "dr. rafael gomez",
+    "surgeries"
+   ]
+  },
+  {
+   "id": "test1_17_n0003",
+   "name": "heart murmur",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "new",
+    "severity": "worrisome",
+    "temporality": "persistent",
+    "body_site": "heart",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0047"
+   ],
+   "mentions": [
+    "heart murmur"
+   ]
+  },
+  {
+   "id": "test1_17_n0004",
+   "name": "shortness of breath",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "intermittent",
+    "body_site": "chest",
+    "duration": "when walking too fast or drinking quickly",
+    "impact": "can't walk up stairs without stopping"
+   },
+   "turn_ids": [
+    "t0013",
+    "t0017",
+    "t0018",
+    "t0019"
+   ],
+   "mentions": [
+    "short of breath",
+    "shortness of breath"
+   ]
+  },
+  {
+   "id": "test1_17_n0005",
+   "name": "leg pain (current)",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "about a month ago",
+    "severity": "severe",
+    "temporality": "persistent",
+    "body_site": "legs",
+    "duration": "past month",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0014",
+    "t0018",
+    "t0028",
+    "t0038",
+    "t0083"
+   ],
+   "mentions": [
+    "leg pain",
+    "legs",
+    "severe pains"
+   ]
+  },
+  {
+   "id": "test1_17_n0006",
+   "name": "echocardiogram",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "collection_time": "today",
+    "notes": "To assess overall cardiac structure and function, as well as valve view."
+   },
+   "turn_ids": [
+    "t0069",
+    "t0071",
+    "t0073",
+    "t0080",
+    "t0085",
+    "t0089",
+    "t0091"
+   ],
+   "mentions": [
+    "echocardiogram",
+    "echocardiogram test"
+   ]
+  },
+  {
+   "id": "test1_17_n0007",
+   "name": "family history of heart problem",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "heart",
+    "notes": "Family history includes son and eldest sister with heart problems."
+   },
+   "turn_ids": [
+    "t0055",
+    "t0056",
+    "t0058",
+    "t0080"
+   ],
+   "mentions": [
+    "brother",
+    "echocardiogram test",
+    "eldest sister",
+    "heart attack",
+    "heart problem",
+    "son"
+   ]
+  },
+  {
+   "id": "test1_17_n0008",
+   "name": "aortic stenosis",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "severity": "moderate",
+    "impact": "worsens my asthma",
+    "notes": "Symptoms could be due to severe aortic stenosis, but S2 is relatively preserved, indicating moderate severity."
+   },
+   "turn_ids": [
+    "t0075",
+    "t0077",
+    "t0091"
+   ],
+   "mentions": [
+    "aorta stenosis",
+    "aortic stenosis"
+   ]
+  },
+  {
+   "id": "test1_17_n0009",
+   "name": "medication (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking",
+    "notes": "Includes lisinopril and simvastatin. Consideration to stop statin due to leg pain."
+   },
+   "turn_ids": [
+    "t0048",
+    "t0077",
+    "t0081",
+    "t0083",
+    "t0091"
+   ],
+   "mentions": [
+    "lisinopril",
+    "medication",
+    "procedure",
+    "statin",
+    "tavr",
+    "transcatheter aortic valve replacement"
+   ]
+  },
+  {
+   "id": "test1_17_n0010",
+   "name": "meclizine (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking",
+    "indication": "lightheadedness, dizziness",
+    "notes": "Used when lightheadedness or dizziness gets bad."
+   },
+   "turn_ids": [
+    "t0030",
+    "t0091"
+   ],
+   "mentions": [
+    "meclizine",
+    "pill"
+   ]
+  },
+  {
+   "id": "test1_17_n0011",
+   "name": "lightheadedness",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "severity": "severe",
+    "temporality": "intermittent",
+    "duration": "past month",
+    "impact": "stops me from exercising",
+    "notes": "related to aortic stenosis"
+   },
+   "turn_ids": [
+    "t0027",
+    "t0028",
+    "t0032",
+    "t0035",
+    "t0065",
+    "t0091"
+   ],
+   "mentions": [
+    "dizziness",
+    "dizzy",
+    "leg pain",
+    "lightheadedness",
+    "month",
+    "severe"
+   ]
+  },
+  {
+   "id": "test1_17_n0012",
+   "name": "dizziness",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "intermittent",
+    "notes": "related to aortic stenosis"
+   },
+   "turn_ids": [
+    "t0029",
+    "t0091"
+   ],
+   "mentions": [
+    "dizziness",
+    "lightheaded"
+   ]
+  },
+  {
+   "id": "test1_17_n0013",
+   "name": "monitor",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "heart monitor",
+    "context": "to assess overall burden of the pvcs"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "asymptomatic",
+    "monitor"
+   ]
+  },
+  {
+   "id": "test1_17_n0014",
+   "name": "chest pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "chest pain"
+   ]
+  },
+  {
+   "id": "test1_17_n0015",
+   "name": "chest pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "chest pain"
+   ]
+  },
+  {
+   "id": "test1_17_n0016",
+   "name": "chest x-ray (past)",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "collection_time": "last week"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "chest x-ray",
+    "last week"
+   ]
+  },
+  {
+   "id": "test1_17_n0017",
+   "name": "pain pills (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "indication": "for diana scott's legs",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "pain pills"
+   ]
+  },
+  {
+   "id": "test1_17_n0018",
+   "name": "Walker",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "Walker",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "walker"
+   ],
+   "cui": "C0043016"
+  },
+  {
+   "id": "test1_17_n0019",
+   "name": "shortness of breath",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "intermittent",
+    "impact": "stops diana scott from overdoing it"
+   },
+   "turn_ids": [
+    "t0022",
+    "t0024"
+   ],
+   "mentions": [
+    "short of breath",
+    "shortness of breath"
+   ]
+  },
+  {
+   "id": "test1_17_n0020",
+   "name": "six months ago",
+   "type": "TIME",
+   "class": "Time",
+   "attributes": {
+    "time_text": "6 months ago",
+    "time_kind": "relative",
+    "time_normalized": "P6M",
+    "time_granularity": "month",
+    "time_value": "6",
+    "time_unit": "months"
+   },
+   "turn_ids": [
+    "t0025",
+    "t0026"
+   ],
+   "mentions": [
+    "6 months ago"
+   ]
+  },
+  {
+   "id": "test1_17_n0021",
+   "name": "Irregular Heartbeats",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "yes"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "irregular heartbeats"
+   ]
+  },
+  {
+   "id": "test1_17_n0022",
+   "name": "diana scott",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "diana scott"
+   },
+   "turn_ids": [
+    "t0036",
+    "t0038",
+    "t0040"
+   ],
+   "mentions": [
+    "diana scott"
+   ]
+  },
+  {
+   "id": "test1_17_n0023",
+   "name": "leg swelling",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "ankles",
+    "duration": "six months",
+    "temporality": "intermittent"
+   },
+   "turn_ids": [
+    "t0037",
+    "t0038"
+   ],
+   "mentions": [
+    "ankles",
+    "legs",
+    "swelling"
+   ]
+  },
+  {
+   "id": "test1_17_n0024",
+   "name": "fever or chills",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "yes"
+   },
+   "turn_ids": [
+    "t0041",
+    "t0042"
+   ],
+   "mentions": [
+    "120 pounds",
+    "130 pounds",
+    "diana scott",
+    "lost",
+    "weight gain"
+   ]
+  },
+  {
+   "id": "test1_17_n0025",
+   "name": "fever or chills",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "chills",
+    "fevers",
+    "gradually",
+    "year"
+   ]
+  },
+  {
+   "id": "test1_17_n0026",
+   "name": "fatigue",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "temporality": "persistent",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0048"
+   ],
+   "mentions": [
+    "fatigue"
+   ]
+  },
+  {
+   "id": "test1_17_n0027",
+   "name": "Madison",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Madison",
+    "role": "clinician"
+   },
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "madison"
+   ]
+  },
+  {
+   "id": "test1_17_n0028",
+   "name": "Diana Scott",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Diana Scott",
+    "role": "patient",
+    "notes": "has a son who had a heart attack"
+   },
+   "turn_ids": [
+    "t0053",
+    "t0055",
+    "t0056"
+   ],
+   "mentions": [
+    "diana scott"
+   ]
+  },
+  {
+   "id": "test1_17_n0029",
+   "name": "medicines (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "medicines"
+   ]
+  },
+  {
+   "id": "test1_17_n0030",
+   "name": "family history of stroke",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "notes": "brother had a stroke due to sugar diabetes"
+   },
+   "turn_ids": [
+    "t0058"
+   ],
+   "mentions": [
+    "brother",
+    "stroke"
+   ]
+  },
+  {
+   "id": "test1_17_n0031",
+   "name": "family history of sugar diabetes",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "notes": "Diana Scott's brother had sugar diabetes which led to a stroke."
+   },
+   "turn_ids": [
+    "t0058"
+   ],
+   "mentions": [
+    "sugar diabetes"
+   ]
+  },
+  {
+   "id": "test1_17_n0032",
+   "name": "family history of heart problems",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "notes": "Heart problems run in Diana Scott's family."
+   },
+   "turn_ids": [
+    "t0060"
+   ],
+   "mentions": [
+    "heart problems"
+   ]
+  },
+  {
+   "id": "test1_17_n0033",
+   "name": "smoking (discontinued)",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_status": "never"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "smoked"
+   ]
+  },
+  {
+   "id": "test1_17_n0034",
+   "name": "allergies (none)",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true",
+    "notes": "No known allergies to medicines."
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "allergies"
+   ]
+  },
+  {
+   "id": "test1_17_n0035",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "primary care doctor"
+   },
+   "turn_ids": [
+    "t0069",
+    "t0071",
+    "t0073"
+   ],
+   "mentions": [
+    "dr. rafael gomez"
+   ]
+  },
+  {
+   "id": "test1_17_n0036",
+   "name": "valve view",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "valve view",
+    "value_text": "where diseased",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0073"
+   ],
+   "mentions": [
+    "valve view"
+   ]
+  },
+  {
+   "id": "test1_17_n0037",
+   "name": "age",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "age",
+    "value_text": "of all",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0078",
+    "t0079"
+   ],
+   "mentions": [
+    "age"
+   ]
+  },
+  {
+   "id": "test1_17_n0038",
+   "name": "medical history",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "medical history",
+    "value_text": "not specified",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0079"
+   ],
+   "mentions": [
+    "medical history"
+   ]
+  },
+  {
+   "id": "test1_17_n0039",
+   "name": "surgical aortic valve replacement",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "turn_ids": [
+    "t0079"
+   ],
+   "mentions": [
+    "savr",
+    "surgical aortic valve replacement"
+   ]
+  },
+  {
+   "id": "test1_17_n0040",
+   "name": "amlodipine (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0081"
+   ],
+   "mentions": [
+    "amlodipine"
+   ]
+  },
+  {
+   "id": "test1_17_n0041",
+   "name": "lipids",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "lipids",
+    "value_text": "elevated",
+    "context": "during visit",
+    "notes": "being considered to stop statin due to leg pain"
+   },
+   "turn_ids": [
+    "t0083"
+   ],
+   "mentions": [
+    "lipids"
+   ]
+  },
+  {
+   "id": "test1_17_n0042",
+   "name": "blood pressure",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "blood pressure reading",
+    "value_text": "looked really good today",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0081"
+   ],
+   "mentions": [
+    "blood pressure"
+   ]
+  },
+  {
+   "id": "test1_17_n0043",
+   "name": "coronary artery disease",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no history of"
+   },
+   "turn_ids": [
+    "t0083"
+   ],
+   "mentions": [
+    "coronary artery disease"
+   ]
+  },
+  {
+   "id": "test1_17_n0044",
+   "name": "diana scott",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "diana scott",
+    "role": "patient",
+    "patient_agreement": "agrees with the recommended medical treatment plan"
+   },
+   "turn_ids": [
+    "t0087",
+    "t0089"
+   ],
+   "mentions": [
+    "diana scott"
+   ]
+  },
+  {
+   "id": "test1_17_n0045",
+   "name": "hyperthyroidism",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "body_site": "thyroid",
+    "notes": "taking levothyroxine, no change in treatment"
+   },
+   "turn_ids": [
+    "t0087"
+   ],
+   "mentions": [
+    "hyperthyroidism"
+   ]
+  },
+  {
+   "id": "test1_17_n0046",
+   "name": "levothyroxine (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0087"
+   ],
+   "mentions": [
+    "levothyroxine"
+   ]
+  },
+  {
+   "id": "test1_17_n0047",
+   "name": "cardiovascular exam",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "physical exam",
+    "value_text": "normal s1 and s2 is preserved with a normal rate and regular rhythm",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "4/6 systolic murmur",
+    "normal rate",
+    "regular rhythm",
+    "s1",
+    "s2"
+   ]
+  },
+  {
+   "id": "test1_17_n0048",
+   "name": "gait",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "physical exam",
+    "value_text": "normal for age",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "gait"
+   ]
+  },
+  {
+   "id": "test1_17_n0049",
+   "name": "aortic stenosis",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "severity": "moderate",
+    "body_site": "heart"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "aortic stenosis"
+   ]
+  },
+  {
+   "id": "test1_17_n0050",
+   "name": "diastolic dysfunction",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "notes": "mentioned in outside records"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "diastolic dysfunction"
+   ]
+  },
+  {
+   "id": "test1_17_n0051",
+   "name": "volume overloaded",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "value_text": "does not appear significantly volume overloaded today",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "volume overloaded"
+   ]
+  },
+  {
+   "id": "test1_17_n0052",
+   "name": "pvcs",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "intermittent",
+    "notes": "diana scott does not have any significant palpitations"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "pvcs"
+   ]
+  },
+  {
+   "id": "test1_17_n0053",
+   "name": "tachycardia",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "tachycardia"
+   ]
+  },
+  {
+   "id": "test1_17_n0054",
+   "name": "sinus rhythm",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "value_text": "sinus rhythm",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "sinus rhythm"
+   ]
+  },
+  {
+   "id": "test1_17_n0055",
+   "name": "anterior septum infarct pattern",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "value_text": "anterior septum infarct pattern",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "anterior septum infarct pattern"
+   ]
+  },
+  {
+   "id": "test1_17_n0056",
+   "name": "palpitations",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "resolved",
+    "temporality": "intermittent",
+    "negation": "true",
+    "notes": "Patient does not have any significant palpitations."
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "palpitations"
+   ]
+  },
+  {
+   "id": "test1_17_n0057",
+   "name": "ischemic evaluation",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "ischemic evaluation",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "diagnostic",
+    "notes": "Depending on echocardiogram results and severity of aortic stenosis, an ischemic evaluation may be needed."
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "ischemic evaluation"
+   ]
+  },
+  {
+   "id": "test1_17_n0058",
+   "name": "heart monitor",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "heart monitor",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "diagnostic",
+    "notes": "Dr. Rafael Gomez will consider a heart monitor to assess the overall burden of the PVCS."
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "heart monitor"
+   ]
+  },
+  {
+   "id": "test1_17_n0059",
+   "name": "hypolipidemia",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "notes": "Hypolipidemia is managed by the patient's primary care provider."
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "hypolipidemia"
+   ]
+  },
+  {
+   "id": "test1_17_n0060",
+   "name": "primary care provider (pcp)",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "primary care doctor",
+    "notes": "Manages the patient's hypolipidemia.",
+    "name": "primary care provider (pcp)"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "pcp"
+   ]
+  },
+  {
+   "id": "test1_17_n0061",
+   "name": "bilateral leg pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "over the last month",
+    "impact": "considered tavr evaluation following echocardiogram"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "bilateral leg pain"
+   ]
+  },
+  {
+   "id": "test1_17_n0062",
+   "name": "transcatheter aortic valve replacement (tavr) evaluation",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "tavr evaluation",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "aortic valve",
+    "procedure_date": "following echocardiogram"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "tavr evaluation"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_17_n0011",
+   "target": "test1_17_n0002",
+   "source_name": "lightheadedness",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "reported_by",
+   "explanation": "Dr. Rafael Gomez is reporting lightheadedness/dizziness based on the patient's statements.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0012",
+   "target": "test1_17_n0002",
+   "source_name": "dizziness",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "reported_by",
+   "explanation": "Dr. Rafael Gomez is reporting dizziness based on the patient's statements.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0013",
+   "target": "test1_17_n0002",
+   "source_name": "monitor",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the need for a heart monitor.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0037",
+   "target": "test1_17_n0002",
+   "source_name": "age",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the patient's age during the visit.",
+   "evidence_turn_ids": [
+    "t0078",
+    "t0079"
+   ]
+  },
+  {
+   "source": "test1_17_n0038",
+   "target": "test1_17_n0002",
+   "source_name": "medical history",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the patient's medical history during the visit.",
+   "evidence_turn_ids": [
+    "t0079"
+   ]
+  },
+  {
+   "source": "test1_17_n0039",
+   "target": "test1_17_n0002",
+   "source_name": "surgical aortic valve replacement",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the possibility of surgical aortic valve replacement.",
+   "evidence_turn_ids": [
+    "t0079"
+   ]
+  },
+  {
+   "source": "test1_17_n0040",
+   "target": "test1_17_n0002",
+   "source_name": "amlodipine (current)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the patient's blood pressure reading during the visit.",
+   "evidence_turn_ids": [
+    "t0081"
+   ]
+  },
+  {
+   "source": "test1_17_n0047",
+   "target": "test1_17_n0002",
+   "source_name": "cardiovascular exam",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the cardiovascular exam findings during the visit.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0048",
+   "target": "test1_17_n0002",
+   "source_name": "gait",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the presence of aortic stenosis during the visit.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0049",
+   "target": "test1_17_n0002",
+   "source_name": "aortic stenosis",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the diastolic dysfunction mentioned in outside records.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0002",
+   "target": "test1_17_n0051",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "volume overloaded",
+   "relation": "denies_observation",
+   "explanation": "Dr. Rafael Gomez documented that Diana Scott does not appear significantly volume overloaded today.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0002",
+   "target": "test1_17_n0054",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "sinus rhythm",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez documented that Diana Scott has a sinus rhythm on her EKG.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0002",
+   "target": "test1_17_n0057",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "ischemic evaluation",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez will consider a heart monitor to assess the overall burden of the PVCs.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0059",
+   "target": "test1_17_n0002",
+   "source_name": "hypolipidemia",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that hypolipidemia is managed by the patient's PCP.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0002",
+   "target": "test1_17_n0062",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "transcatheter aortic valve replacement (tavr) evaluation",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends a TAVR evaluation following echocardiogram.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0035",
+   "target": "test1_17_n0006",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "echocardiogram",
+   "relation": "ordered_test",
+   "explanation": "Dr. Rafael Gomez ordered the echocardiogram test.",
+   "evidence_turn_ids": [
+    "t0069",
+    "t0071",
+    "t0073"
+   ]
+  },
+  {
+   "source": "test1_17_n0006",
+   "target": "test1_17_n0049",
+   "source_name": "echocardiogram",
+   "target_name": "aortic stenosis",
+   "relation": "monitors",
+   "explanation": "The echocardiogram is used to assess overall cardiac structure and function, which includes monitoring diastolic dysfunction.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0006",
+   "target": "test1_17_n0050",
+   "source_name": "echocardiogram",
+   "target_name": "diastolic dysfunction",
+   "relation": "monitors",
+   "explanation": "The echocardiogram is used to assess overall cardiac structure and function, which includes monitoring volume overload.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0006",
+   "target": "test1_17_n0061",
+   "source_name": "echocardiogram",
+   "target_name": "bilateral leg pain",
+   "relation": "supports_diagnosis_of",
+   "explanation": "Echocardiogram is used to support the diagnosis of potential issues related to the heart, such as TAVR evaluation.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0008",
+   "target": "test1_17_n0011",
+   "source_name": "aortic stenosis",
+   "target_name": "lightheadedness",
+   "relation": "causes",
+   "explanation": "Aortic stenosis could be causing dizziness.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0009",
+   "target": "test1_17_n0011",
+   "source_name": "medication (current)",
+   "target_name": "lightheadedness",
+   "relation": "causes_adverse_effect",
+   "explanation": "The medications the patient is currently taking may cause dizziness.",
+   "evidence_turn_ids": [
+    "t0048",
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0009",
+   "target": "test1_17_n0040",
+   "source_name": "medication (current)",
+   "target_name": "amlodipine (current)",
+   "relation": "interacts_with",
+   "explanation": "The current medications (including amlodipine) are part of the patient's medication regimen.",
+   "evidence_turn_ids": [
+    "t0081"
+   ]
+  },
+  {
+   "source": "test1_17_n0010",
+   "target": "test1_17_n0011",
+   "source_name": "meclizine (current)",
+   "target_name": "lightheadedness",
+   "relation": "treats",
+   "explanation": "Meclizine is used to treat lightheadedness.",
+   "evidence_turn_ids": [
+    "t0030",
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0010",
+   "target": "test1_17_n0012",
+   "source_name": "meclizine (current)",
+   "target_name": "dizziness",
+   "relation": "treats",
+   "explanation": "Meclizine is used to treat dizziness.",
+   "evidence_turn_ids": [
+    "t0030",
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0021",
+   "source_name": "diana scott",
+   "target_name": "Irregular Heartbeats",
+   "relation": "denies_condition",
+   "explanation": "Patient Diana Scott denies having irregular heartbeats.",
+   "evidence_turn_ids": [
+    "t0036",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0023",
+   "source_name": "diana scott",
+   "target_name": "leg swelling",
+   "relation": "has_symptom",
+   "explanation": "Patient Diana Scott reports leg swelling.",
+   "evidence_turn_ids": [
+    "t0037",
+    "t0038"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0027",
+   "source_name": "Diana Scott",
+   "target_name": "Madison",
+   "relation": "has_provider",
+   "explanation": "Madison is the clinician providing care to Diana Scott.",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0029",
+   "source_name": "Diana Scott",
+   "target_name": "medicines (current)",
+   "relation": "has_medication",
+   "explanation": "Diana Scott (patient) is taking all the medicines that she went through with Madison.",
+   "evidence_turn_ids": [
+    "t0053",
+    "t0054"
+   ]
+  },
+  {
+   "source": "test1_17_n0030",
+   "target": "test1_17_n0031",
+   "source_name": "family history of stroke",
+   "target_name": "family history of sugar diabetes",
+   "relation": "causes",
+   "explanation": "Diana Scott's brother had a stroke due to sugar diabetes, implying that sugar diabetes can cause a stroke.",
+   "evidence_turn_ids": [
+    "t0058"
+   ]
+  },
+  {
+   "source": "test1_17_n0035",
+   "target": "test1_17_n0036",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "valve view",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez (clinician) will assess the valve view during the echocardiogram.",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0045",
+   "source_name": "diana scott",
+   "target_name": "hyperthyroidism",
+   "relation": "has_condition",
+   "explanation": "Diana Scott is documented as having hyperthyroidism.",
+   "evidence_turn_ids": [
+    "t0087"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0046",
+   "source_name": "diana scott",
+   "target_name": "levothyroxine (current)",
+   "relation": "has_medication",
+   "explanation": "Diana Scott is currently taking levothyroxine.",
+   "evidence_turn_ids": [
+    "t0087"
+   ]
+  },
+  {
+   "source": "test1_17_n0049",
+   "target": "test1_17_n0050",
+   "source_name": "aortic stenosis",
+   "target_name": "diastolic dysfunction",
+   "relation": "associated_with",
+   "explanation": "Aortic stenosis is associated with diastolic dysfunction based on outside records.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0016",
+   "target": "test1_17_n0002",
+   "source_name": "chest x-ray (past)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents that Diana Scott had a chest x-ray last week.",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_17_n0017",
+   "target": "test1_17_n0002",
+   "source_name": "pain pills (current)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents that Diana Scott is currently taking pain pills for her legs.",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "test1_17_n0018",
+   "target": "test1_17_n0002",
+   "source_name": "Walker",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents that Diana Scott uses a walker during the visit.",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_17_n0019",
+   "target": "test1_17_n0002",
+   "source_name": "shortness of breath",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents that Diana Scott's leg pain started about six months ago.",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_17_n0021",
+   "target": "test1_17_n0002",
+   "source_name": "Irregular Heartbeats",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents that Diana Scott has leg swelling.",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "test1_17_n0032",
+   "target": "test1_17_n0002",
+   "source_name": "family history of heart problems",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that Diana Scott never smoked.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_17_n0033",
+   "target": "test1_17_n0002",
+   "source_name": "smoking (discontinued)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that Diana Scott has no known allergies to medicines.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_17_n0002",
+   "target": "test1_17_n0036",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "valve view",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez noted that he will assess the valve view during the echocardiogram.",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "test1_17_n0041",
+   "target": "test1_17_n0002",
+   "source_name": "lipids",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that Diana Scott is taking simvastatin for her lipids.",
+   "evidence_turn_ids": [
+    "t0083"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0003",
+   "source_name": "diana scott",
+   "target_name": "heart murmur",
+   "relation": "has_condition",
+   "explanation": "Diana Scott has a heart murmur as mentioned by her doctor.",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0008"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0004",
+   "source_name": "diana scott",
+   "target_name": "shortness of breath",
+   "relation": "has_symptom",
+   "explanation": "Diana Scott experiences shortness of breath under certain conditions.",
+   "evidence_turn_ids": [
+    "t0017",
+    "t0018"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0005",
+   "source_name": "diana scott",
+   "target_name": "leg pain (current)",
+   "relation": "has_condition",
+   "explanation": "Diana Scott has severe leg pain that has persisted for about a month.",
+   "evidence_turn_ids": [
+    "t0014",
+    "t0083"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0007",
+   "source_name": "diana scott",
+   "target_name": "family history of heart problem",
+   "relation": "has_family_history_of",
+   "explanation": "Diana Scott has a family history of heart problems, specifically her son and eldest sister.",
+   "evidence_turn_ids": [
+    "t0056",
+    "t0058"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0009",
+   "source_name": "diana scott",
+   "target_name": "medication (current)",
+   "relation": "has_medication",
+   "explanation": "Diana Scott is currently taking meclizine for lightheadedness and dizziness.",
+   "evidence_turn_ids": [
+    "t0030",
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0011",
+   "source_name": "diana scott",
+   "target_name": "lightheadedness",
+   "relation": "has_condition",
+   "explanation": "Diana Scott is documented as having lightheadedness.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0012",
+   "source_name": "diana scott",
+   "target_name": "dizziness",
+   "relation": "has_condition",
+   "explanation": "Diana Scott is documented as having dizziness.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0014",
+   "source_name": "diana scott",
+   "target_name": "chest pain",
+   "relation": "denies_condition",
+   "explanation": "Diana Scott denies having chest pain.",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0015",
+   "source_name": "diana scott",
+   "target_name": "chest pain",
+   "relation": "denies_condition",
+   "explanation": "Diana Scott denies having chest pain.",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0025",
+   "source_name": "diana scott",
+   "target_name": "fever or chills",
+   "relation": "has_condition",
+   "explanation": "Diana Scott is documented as having fatigue.",
+   "evidence_turn_ids": [
+    "t0048"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0030",
+   "source_name": "diana scott",
+   "target_name": "family history of stroke",
+   "relation": "has_family_history_of",
+   "explanation": "Diana Scott reports that her brother had a stroke due to sugar diabetes, indicating a family history of sugar diabetes.",
+   "evidence_turn_ids": [
+    "t0058"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0031",
+   "source_name": "diana scott",
+   "target_name": "family history of sugar diabetes",
+   "relation": "has_family_history_of",
+   "explanation": "Diana Scott mentions that heart problems run in her family.",
+   "evidence_turn_ids": [
+    "t0060"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0033",
+   "source_name": "diana scott",
+   "target_name": "smoking (discontinued)",
+   "relation": "denies_activity",
+   "explanation": "Diana Scott states that she never smoked.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0034",
+   "source_name": "diana scott",
+   "target_name": "allergies (none)",
+   "relation": "denies_condition",
+   "explanation": "Diana Scott confirms that she has no known allergies to medicines.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0035",
+   "source_name": "diana scott",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "has_provider",
+   "explanation": "Diana Scott is being seen by Dr. Rafael Gomez.",
+   "evidence_turn_ids": [
+    "t0069",
+    "t0071",
+    "t0073"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0037",
+   "source_name": "diana scott",
+   "target_name": "age",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez discusses assessing Diana Scott's overall cardiac structure and function, including the valve view.",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0038",
+   "source_name": "diana scott",
+   "target_name": "medical history",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez mentions that Diana Scott's age and medical history make certain procedures unsuitable.",
+   "evidence_turn_ids": [
+    "t0079"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0040",
+   "source_name": "diana scott",
+   "target_name": "amlodipine (current)",
+   "relation": "has_medication",
+   "explanation": "Diana Scott is currently taking amlodipine as part of her treatment plan.",
+   "evidence_turn_ids": [
+    "t0081"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0041",
+   "source_name": "diana scott",
+   "target_name": "lipids",
+   "relation": "has_observation",
+   "explanation": "Diana Scott's blood pressure looked really good during the visit.",
+   "evidence_turn_ids": [
+    "t0081"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0043",
+   "source_name": "diana scott",
+   "target_name": "coronary artery disease",
+   "relation": "has_condition",
+   "explanation": "Diana Scott has hyperthyroidism and is taking levothyroxine for it.",
+   "evidence_turn_ids": [
+    "t0087"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0051",
+   "source_name": "diana scott",
+   "target_name": "volume overloaded",
+   "relation": "has_observation",
+   "explanation": "The clinician notes that Diana Scott does not appear significantly volume overloaded today.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0052",
+   "source_name": "diana scott",
+   "target_name": "pvcs",
+   "relation": "has_condition",
+   "explanation": "The clinician documents that Diana Scott has frequent PVCs.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0053",
+   "source_name": "diana scott",
+   "target_name": "tachycardia",
+   "relation": "denies_condition",
+   "explanation": "The clinician mentions tachycardia in the context of the referral but notes that Diana Scott does not have significant palpitations, implying she does not have tachycardia.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0054",
+   "source_name": "diana scott",
+   "target_name": "sinus rhythm",
+   "relation": "has_observation",
+   "explanation": "The clinician notes that Diana Scott's EKG shows sinus rhythm.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0022",
+   "target": "test1_17_n0057",
+   "source_name": "diana scott",
+   "target_name": "ischemic evaluation",
+   "relation": "has_procedure",
+   "explanation": "The clinician plans a heart monitor for Diana Scott to assess the overall burden of the PVCs.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0006",
+   "target": "test1_17_n0027",
+   "source_name": "echocardiogram",
+   "target_name": "Madison",
+   "relation": "documented_by",
+   "explanation": "Madison documented the family history of heart problems.",
+   "evidence_turn_ids": [
+    "t0055",
+    "t0056",
+    "t0058"
+   ]
+  },
+  {
+   "source": "test1_17_n0007",
+   "target": "test1_17_n0027",
+   "source_name": "family history of heart problem",
+   "target_name": "Madison",
+   "relation": "documented_by",
+   "explanation": "Madison documented the presence of aortic stenosis.",
+   "evidence_turn_ids": [
+    "t0075",
+    "t0077",
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0010",
+   "target": "test1_17_n0027",
+   "source_name": "meclizine (current)",
+   "target_name": "Madison",
+   "relation": "documented_by",
+   "explanation": "Madison documented the presence of lightheadedness.",
+   "evidence_turn_ids": [
+    "t0030",
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0011",
+   "target": "test1_17_n0027",
+   "source_name": "lightheadedness",
+   "target_name": "Madison",
+   "relation": "documented_by",
+   "explanation": "Madison documented the presence of dizziness.",
+   "evidence_turn_ids": [
+    "t0029",
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0016",
+   "target": "test1_17_n0027",
+   "source_name": "chest x-ray (past)",
+   "target_name": "Madison",
+   "relation": "documented_by",
+   "explanation": "Madison documented that Diana Scott had a chest x-ray last week.",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_17_n0019",
+   "target": "test1_17_n0027",
+   "source_name": "shortness of breath",
+   "target_name": "Madison",
+   "relation": "documented_by",
+   "explanation": "Madison documented that Diana Scott has leg swelling.",
+   "evidence_turn_ids": [
+    "t0038",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_17_n0021",
+   "target": "test1_17_n0027",
+   "source_name": "Irregular Heartbeats",
+   "target_name": "Madison",
+   "relation": "documented_by",
+   "explanation": "Madison documented that Diana Scott has fatigue.",
+   "evidence_turn_ids": [
+    "t0048",
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_17_n0027",
+   "target": "test1_17_n0041",
+   "source_name": "Madison",
+   "target_name": "lipids",
+   "relation": "has_observation",
+   "explanation": "Madison mentions that Diana Scott's blood pressure looked really good today.",
+   "evidence_turn_ids": [
+    "t0081"
+   ]
+  },
+  {
+   "source": "test1_17_n0055",
+   "target": "test1_17_n0027",
+   "source_name": "anterior septum infarct pattern",
+   "target_name": "Madison",
+   "relation": "documented_by",
+   "explanation": "Madison (clinician) documented the observation of an anterior septum infarct pattern.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0056",
+   "target": "test1_17_n0027",
+   "source_name": "palpitations",
+   "target_name": "Madison",
+   "relation": "documented_by",
+   "explanation": "Madison (clinician) documented that the patient does not have any significant palpitations.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0057",
+   "target": "test1_17_n0027",
+   "source_name": "ischemic evaluation",
+   "target_name": "Madison",
+   "relation": "documented_by",
+   "explanation": "Madison (clinician) documented the possibility of needing an ischemic evaluation based on echocardiogram results and severity of aortic stenosis.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0058",
+   "target": "test1_17_n0027",
+   "source_name": "heart monitor",
+   "target_name": "Madison",
+   "relation": "documented_by",
+   "explanation": "Madison (clinician) documented the consideration of a heart monitor to assess the overall burden of the PVCs.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0059",
+   "target": "test1_17_n0027",
+   "source_name": "hypolipidemia",
+   "target_name": "Madison",
+   "relation": "documented_by",
+   "explanation": "Madison (clinician) documented that the patient's hypolipidemia is managed by the PCP.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0062",
+   "target": "test1_17_n0027",
+   "source_name": "transcatheter aortic valve replacement (tavr) evaluation",
+   "target_name": "Madison",
+   "relation": "documented_by",
+   "explanation": "Madison (clinician) documented the consideration of a TAVR evaluation following the echocardiogram.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0003",
+   "source_name": "Diana Scott",
+   "target_name": "heart murmur",
+   "relation": "has_condition",
+   "explanation": "Diana Scott (patient) has a heart murmur.",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0008",
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0004",
+   "source_name": "Diana Scott",
+   "target_name": "shortness of breath",
+   "relation": "has_symptom",
+   "explanation": "Diana Scott (patient) experiences shortness of breath under certain conditions.",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0005",
+   "source_name": "Diana Scott",
+   "target_name": "leg pain (current)",
+   "relation": "has_condition",
+   "explanation": "Diana Scott (patient) has severe leg pain.",
+   "evidence_turn_ids": [
+    "t0014",
+    "t0083"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0006",
+   "source_name": "Diana Scott",
+   "target_name": "echocardiogram",
+   "relation": "has_lab_test",
+   "explanation": "Diana Scott (patient) is scheduled for an echocardiogram.",
+   "evidence_turn_ids": [
+    "t0069",
+    "t0071",
+    "t0073",
+    "t0080",
+    "t0085",
+    "t0089",
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0008",
+   "source_name": "Diana Scott",
+   "target_name": "aortic stenosis",
+   "relation": "has_condition",
+   "explanation": "Diana Scott is documented as having aortic stenosis based on the physical exam and assessment.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0009",
+   "source_name": "Diana Scott",
+   "target_name": "medication (current)",
+   "relation": "has_medication",
+   "explanation": "Diana Scott is currently taking various medications, including those listed under 'medication (current)' such as lisinopril and simvastatin.",
+   "evidence_turn_ids": [
+    "t0081",
+    "t0083"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0011",
+   "source_name": "Diana Scott",
+   "target_name": "lightheadedness",
+   "relation": "has_symptom",
+   "explanation": "Diana Scott reports experiencing dizziness.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0021",
+   "source_name": "Diana Scott",
+   "target_name": "Irregular Heartbeats",
+   "relation": "denies_condition",
+   "explanation": "Diana Scott denies experiencing irregular heartbeats when asked by the clinician.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0023",
+   "source_name": "Diana Scott",
+   "target_name": "leg swelling",
+   "relation": "has_symptom",
+   "explanation": "Diana Scott reports that her ankles swell, indicating leg swelling.",
+   "evidence_turn_ids": [
+    "t0038",
+    "t0040"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0024",
+   "source_name": "Diana Scott",
+   "target_name": "fever or chills",
+   "relation": "denies_condition",
+   "explanation": "Diana Scott denies having fevers or chills when asked by the clinician.",
+   "evidence_turn_ids": [
+    "t0046"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0025",
+   "source_name": "Diana Scott",
+   "target_name": "fever or chills",
+   "relation": "has_condition",
+   "explanation": "Diana Scott reports feeling fatigued, which is attributed to the medications she is taking.",
+   "evidence_turn_ids": [
+    "t0048"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0030",
+   "source_name": "Diana Scott",
+   "target_name": "family history of stroke",
+   "relation": "has_family_history_of",
+   "explanation": "Diana Scott mentions that her brother had a stroke, indicating a family history of stroke.",
+   "evidence_turn_ids": [
+    "t0058"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0031",
+   "source_name": "Diana Scott",
+   "target_name": "family history of sugar diabetes",
+   "relation": "has_family_history_of",
+   "explanation": "Diana Scott mentions that her brother had sugar diabetes, indicating a family history of sugar diabetes.",
+   "evidence_turn_ids": [
+    "t0058"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0034",
+   "source_name": "Diana Scott",
+   "target_name": "allergies (none)",
+   "relation": "denies_condition",
+   "explanation": "Diana Scott explicitly denies having any allergies to medicines.",
+   "evidence_turn_ids": [
+    "t0062"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0035",
+   "source_name": "Diana Scott",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "has_provider",
+   "explanation": "Diana Scott is being seen by Dr. Rafael Gomez, indicating he is her provider.",
+   "evidence_turn_ids": [
+    "t0069",
+    "t0071",
+    "t0073"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0042",
+   "source_name": "Diana Scott",
+   "target_name": "blood pressure",
+   "relation": "has_observation",
+   "explanation": "Diana Scott's blood pressure looked really good today.",
+   "evidence_turn_ids": [
+    "t0081"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0043",
+   "source_name": "Diana Scott",
+   "target_name": "coronary artery disease",
+   "relation": "denies_condition",
+   "explanation": "Diana Scott does not have a history of coronary artery disease.",
+   "evidence_turn_ids": [
+    "t0083"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0047",
+   "source_name": "Diana Scott",
+   "target_name": "cardiovascular exam",
+   "relation": "has_observation",
+   "explanation": "Diana Scott's cardiovascular exam showed normal s1 and s2, a normal rate, and a regular rhythm.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0048",
+   "source_name": "Diana Scott",
+   "target_name": "gait",
+   "relation": "has_observation",
+   "explanation": "The clinician notes that Diana Scott's gait is normal for her age during the physical exam.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0049",
+   "source_name": "Diana Scott",
+   "target_name": "aortic stenosis",
+   "relation": "has_condition",
+   "explanation": "The clinician mentions that Diana Scott has a 4/6 systolic murmur indicative of aortic stenosis.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0050",
+   "source_name": "Diana Scott",
+   "target_name": "diastolic dysfunction",
+   "relation": "has_condition",
+   "explanation": "The clinician notes that some of Diana Scott's outside records mention diastolic dysfunction.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0052",
+   "source_name": "Diana Scott",
+   "target_name": "pvcs",
+   "relation": "denies_condition",
+   "explanation": "The clinician states that Diana Scott does not have any significant palpitations, implying she denies tachycardia.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0060",
+   "source_name": "Diana Scott",
+   "target_name": "primary care provider (pcp)",
+   "relation": "has_provider",
+   "explanation": "Dr. Rafael Gomez is managing Diana Scott's care, including her hypolipidemia.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0061",
+   "source_name": "Diana Scott",
+   "target_name": "bilateral leg pain",
+   "relation": "has_condition",
+   "explanation": "Diana Scott has bilateral leg pain over the last month.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0028",
+   "target": "test1_17_n0062",
+   "source_name": "Diana Scott",
+   "target_name": "transcatheter aortic valve replacement (tavr) evaluation",
+   "relation": "has_procedure",
+   "explanation": "Diana Scott is being considered for a TAVR evaluation following an echocardiogram.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0003",
+   "target": "test1_17_n0035",
+   "source_name": "heart murmur",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that Diana Scott has a heart murmur.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0005",
+   "target": "test1_17_n0035",
+   "source_name": "leg pain (current)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that Diana Scott has leg pain.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0007",
+   "target": "test1_17_n0035",
+   "source_name": "family history of heart problem",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that Diana Scott has a family history of heart problems.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0008",
+   "target": "test1_17_n0035",
+   "source_name": "aortic stenosis",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that Diana Scott is currently taking medications such as lisinopril and simvastatin.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0009",
+   "target": "test1_17_n0035",
+   "source_name": "medication (current)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that Diana Scott is currently taking meclizine for lightheadedness and dizziness.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0010",
+   "target": "test1_17_n0035",
+   "source_name": "meclizine (current)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that Diana Scott has lightheadedness.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0011",
+   "target": "test1_17_n0035",
+   "source_name": "lightheadedness",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that Diana Scott has dizziness.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0013",
+   "target": "test1_17_n0035",
+   "source_name": "monitor",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the observation of diana scott being asymptomatic.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0035",
+   "target": "test1_17_n0016",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "chest x-ray (past)",
+   "relation": "ordered_test",
+   "explanation": "Dr. Rafael Gomez ordered a chest x-ray for diana scott.",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_17_n0017",
+   "target": "test1_17_n0035",
+   "source_name": "pain pills (current)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the observation of diana scott's shortness of breath.",
+   "evidence_turn_ids": [
+    "t0022",
+    "t0024"
+   ]
+  },
+  {
+   "source": "test1_17_n0029",
+   "target": "test1_17_n0035",
+   "source_name": "medicines (current)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez is documenting that Diana Scott is taking all her medications.",
+   "evidence_turn_ids": [
+    "t0053",
+    "t0054"
+   ]
+  },
+  {
+   "source": "test1_17_n0039",
+   "target": "test1_17_n0035",
+   "source_name": "surgical aortic valve replacement",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents that Diana Scott is currently taking amlodipine.",
+   "evidence_turn_ids": [
+    "t0081"
+   ]
+  },
+  {
+   "source": "test1_17_n0042",
+   "target": "test1_17_n0035",
+   "source_name": "blood pressure",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that Diana Scott's blood pressure looked really good today.",
+   "evidence_turn_ids": [
+    "t0081"
+   ]
+  },
+  {
+   "source": "test1_17_n0045",
+   "target": "test1_17_n0035",
+   "source_name": "hyperthyroidism",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that Diana Scott is taking levothyroxine for her hyperthyroidism.",
+   "evidence_turn_ids": [
+    "t0087"
+   ]
+  },
+  {
+   "source": "test1_17_n0046",
+   "target": "test1_17_n0035",
+   "source_name": "levothyroxine (current)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the findings of the cardiovascular exam, including normal s1 and s2, normal rate, regular rhythm, and a 4/6 systolic murmur.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0047",
+   "target": "test1_17_n0035",
+   "source_name": "cardiovascular exam",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that Diana Scott's gait is normal for her age.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0048",
+   "target": "test1_17_n0035",
+   "source_name": "gait",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the possibility of aortic stenosis based on the 4/6 systolic murmur.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0049",
+   "target": "test1_17_n0035",
+   "source_name": "aortic stenosis",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that some of Diana Scott's outside records note diastolic dysfunction.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0051",
+   "target": "test1_17_n0035",
+   "source_name": "volume overloaded",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that Diana Scott has frequent PVCs on her EKG.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0054",
+   "target": "test1_17_n0035",
+   "source_name": "sinus rhythm",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the observation of sinus rhythm during the visit.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0055",
+   "target": "test1_17_n0035",
+   "source_name": "anterior septum infarct pattern",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the observation of an anterior septum infarct pattern during the visit.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0035",
+   "target": "test1_17_n0057",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "ischemic evaluation",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends an ischemic evaluation based on echocardiogram results and severity of aortic stenosis.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0035",
+   "target": "test1_17_n0058",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "heart monitor",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez considers recommending a heart monitor to assess the overall burden of the PVCs.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0003",
+   "source_name": "diana scott",
+   "target_name": "heart murmur",
+   "relation": "has_condition",
+   "explanation": "Diana Scott is documented as having a heart murmur.",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0047"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0004",
+   "source_name": "diana scott",
+   "target_name": "shortness of breath",
+   "relation": "has_symptom",
+   "explanation": "Diana Scott reports experiencing shortness of breath under certain conditions.",
+   "evidence_turn_ids": [
+    "t0013",
+    "t0017",
+    "t0018",
+    "t0019"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0005",
+   "source_name": "diana scott",
+   "target_name": "leg pain (current)",
+   "relation": "has_condition",
+   "explanation": "Diana Scott is documented as having severe leg pain that has persisted for about a month.",
+   "evidence_turn_ids": [
+    "t0014",
+    "t0083"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0007",
+   "source_name": "diana scott",
+   "target_name": "family history of heart problem",
+   "relation": "has_family_history_of",
+   "explanation": "Patient mentions family history of heart problems involving her son and eldest sister.",
+   "evidence_turn_ids": [
+    "t0056",
+    "t0058"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0008",
+   "source_name": "diana scott",
+   "target_name": "aortic stenosis",
+   "relation": "has_condition",
+   "explanation": "Clinician discusses aortic stenosis as a potential issue for the patient.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0009",
+   "source_name": "diana scott",
+   "target_name": "medication (current)",
+   "relation": "has_medication",
+   "explanation": "Patient is currently taking meclizine for lightheadedness and dizziness.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0011",
+   "source_name": "diana scott",
+   "target_name": "lightheadedness",
+   "relation": "has_symptom",
+   "explanation": "Patient reports experiencing dizziness.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0013",
+   "source_name": "diana scott",
+   "target_name": "monitor",
+   "relation": "has_observation",
+   "explanation": "Clinician mentions that the patient is asymptomatic.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0014",
+   "source_name": "diana scott",
+   "target_name": "chest pain",
+   "relation": "denies_condition",
+   "explanation": "Patient denies having chest pain.",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0019",
+   "source_name": "diana scott",
+   "target_name": "shortness of breath",
+   "relation": "has_symptom",
+   "explanation": "The patient mentions that shortness of breath is a symptom, especially when overdoing activities.",
+   "evidence_turn_ids": [
+    "t0022",
+    "t0024"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0021",
+   "source_name": "diana scott",
+   "target_name": "Irregular Heartbeats",
+   "relation": "denies_condition",
+   "explanation": "The patient explicitly denies having irregular heartbeats.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0024",
+   "source_name": "diana scott",
+   "target_name": "fever or chills",
+   "relation": "denies_condition",
+   "explanation": "The patient explicitly denies having fever or chills.",
+   "evidence_turn_ids": [
+    "t0046"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0026",
+   "source_name": "diana scott",
+   "target_name": "fatigue",
+   "relation": "has_condition",
+   "explanation": "The patient mentions persistent fatigue that impacts her ability to exercise.",
+   "evidence_turn_ids": [
+    "t0048"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0029",
+   "source_name": "diana scott",
+   "target_name": "medicines (current)",
+   "relation": "has_medication",
+   "explanation": "The patient is currently taking medications.",
+   "evidence_turn_ids": [
+    "t0054"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0030",
+   "source_name": "diana scott",
+   "target_name": "family history of stroke",
+   "relation": "has_family_history_of",
+   "explanation": "The patient mentions that her brother had a stroke due to sugar diabetes.",
+   "evidence_turn_ids": [
+    "t0058"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0031",
+   "source_name": "diana scott",
+   "target_name": "family history of sugar diabetes",
+   "relation": "has_family_history_of",
+   "explanation": "The patient mentions that heart problems run in her family.",
+   "evidence_turn_ids": [
+    "t0060"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0034",
+   "source_name": "diana scott",
+   "target_name": "allergies (none)",
+   "relation": "denies_condition",
+   "explanation": "Patient confirms no allergies to medicines.",
+   "evidence_turn_ids": [
+    "t0061",
+    "t0062"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0036",
+   "source_name": "diana scott",
+   "target_name": "valve view",
+   "relation": "has_observation",
+   "explanation": "Clinician mentions valve view during the visit.",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0040",
+   "source_name": "diana scott",
+   "target_name": "amlodipine (current)",
+   "relation": "has_medication",
+   "explanation": "Patient is currently taking amlodipine.",
+   "evidence_turn_ids": [
+    "t0081"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0042",
+   "source_name": "diana scott",
+   "target_name": "blood pressure",
+   "relation": "has_observation",
+   "explanation": "Patient's blood pressure is noted as good during the visit.",
+   "evidence_turn_ids": [
+    "t0081"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0047",
+   "source_name": "diana scott",
+   "target_name": "cardiovascular exam",
+   "relation": "has_observation",
+   "explanation": "Cardiovascular exam observations are noted during the visit.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0048",
+   "source_name": "diana scott",
+   "target_name": "gait",
+   "relation": "has_observation",
+   "explanation": "Gait is noted as normal for age during the visit.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0049",
+   "source_name": "diana scott",
+   "target_name": "aortic stenosis",
+   "relation": "has_condition",
+   "explanation": "Aortic stenosis is assessed as a condition for the patient.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0050",
+   "source_name": "diana scott",
+   "target_name": "diastolic dysfunction",
+   "relation": "has_condition",
+   "explanation": "The clinician mentions that Diana Scott's outside records note diastolic dysfunction.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0051",
+   "source_name": "diana scott",
+   "target_name": "volume overloaded",
+   "relation": "denies_observation",
+   "explanation": "The clinician states that Diana Scott does not appear significantly volume overloaded today.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0052",
+   "source_name": "diana scott",
+   "target_name": "pvcs",
+   "relation": "has_symptom",
+   "explanation": "The clinician mentions that Diana Scott has PVCs.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0053",
+   "source_name": "diana scott",
+   "target_name": "tachycardia",
+   "relation": "denies_condition",
+   "explanation": "The clinician mentions that Diana Scott does not have any significant palpitations, implying she does not have tachycardia.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0054",
+   "source_name": "diana scott",
+   "target_name": "sinus rhythm",
+   "relation": "has_observation",
+   "explanation": "The clinician mentions that Diana Scott's EKG shows sinus rhythm.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0057",
+   "source_name": "diana scott",
+   "target_name": "ischemic evaluation",
+   "relation": "has_procedure",
+   "explanation": "The clinician mentions considering a heart monitor to assess the overall burden of the PVCs.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0044",
+   "target": "test1_17_n0062",
+   "source_name": "diana scott",
+   "target_name": "transcatheter aortic valve replacement (tavr) evaluation",
+   "relation": "has_procedure",
+   "explanation": "Diana Scott is scheduled for a TAVR evaluation following the echocardiogram.",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "test1_17_n0042",
+   "target": "test1_17_n0060",
+   "source_name": "blood pressure",
+   "target_name": "primary care provider (pcp)",
+   "relation": "documented_by",
+   "explanation": "The primary care provider (PCP) manages the patient's hypolipidemia, which implies they document the patient's lipid levels.",
+   "evidence_turn_ids": [
+    "t0083"
+   ]
+  },
+  {
+   "source": "test1_17_n0045",
+   "target": "test1_17_n0060",
+   "source_name": "hyperthyroidism",
+   "target_name": "primary care provider (pcp)",
+   "relation": "documented_by",
+   "explanation": "The primary care provider (PCP) manages the patient's hypolipidemia, which implies they document the patient's hyperthyroidism.",
+   "evidence_turn_ids": [
+    "t0087"
+   ]
+  },
+  {
+   "source": "test1_17_n0046",
+   "target": "test1_17_n0060",
+   "source_name": "levothyroxine (current)",
+   "target_name": "primary care provider (pcp)",
+   "relation": "documented_by",
+   "explanation": "The primary care provider (PCP) manages the patient's hypolipidemia, which implies they document the patient's current levothyroxine medication.",
+   "evidence_turn_ids": [
+    "t0087"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2180 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "Cheryl",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0025",
+    "t0026",
+    "t0029",
+    "t0030",
+    "t0033",
+    "t0035",
+    "t0037",
+    "t0039",
+    "t0041",
+    "t0043",
+    "t0044"
+   ],
+   "mentions": [
+    "Cheryl"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "suggested cuff, knows about review of systems sheet"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0003",
+    "t0005",
+    "t0026",
+    "t0029",
+    "t0031",
+    "t0033",
+    "t0035",
+    "t0037",
+    "t0039",
+    "t0041",
+    "t0043"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "nurse",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0003",
+    "t0045"
+   ],
+   "mentions": [
+    "nurse"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "Dax",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0003"
+   ],
+   "mentions": [
+    "Dax"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "34-year-old",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "34-year-old"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "female",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "female"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "hypertension",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past"
+   },
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "hypertension"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "back pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "onset": "six days ago",
+    "note": "due to walking"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0006",
+    "t0011",
+    "t0012",
+    "t0039"
+   ],
+   "mentions": [
+    "back pain"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "walking",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "walking",
+    "duration": "30 minutes to an hour",
+    "context": "daily"
+   },
+   "turn_ids": [
+    "t0006",
+    "t0013"
+   ],
+   "mentions": [
+    "walking"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "ibuprofen",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "ibuprofen"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "heat",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "pain relief",
+    "activity_type": "apply heat",
+    "status": "planned",
+    "context": "sometimes"
+   },
+   "turn_ids": [
+    "t0012",
+    "t0039"
+   ],
+   "mentions": [
+    "apply heat",
+    "heat"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "back",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "both",
+    "note": "stiff, seized up"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0011",
+    "t0012",
+    "t0014",
+    "t0016",
+    "t0017",
+    "t0021",
+    "t0033",
+    "t0035",
+    "t0037"
+   ],
+   "mentions": [
+    "back",
+    "lower back"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "six days ago",
+   "type": "TIME",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "six days ago"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "crossfit",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "crossfit",
+    "note": "strenuous activity",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0013",
+    "t0014",
+    "t0039"
+   ],
+   "mentions": [
+    "crossfit",
+    "deadlifts",
+    "exercising",
+    "lifting boxes",
+    "work out"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "legs",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "used less than back"
+   },
+   "turn_ids": [
+    "t0016",
+    "t0021"
+   ],
+   "mentions": [
+    "legs"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "feet",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "no numbing or tingling"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "feet"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "lower extremities",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "no weakness"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "lower extremities"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "blood pressure",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "note": "doing well with home readings",
+    "measured_item": "blood pressure",
+    "value": "well controlled",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0025",
+    "t0033",
+    "t0041"
+   ],
+   "mentions": [
+    "blood pressure",
+    "blood pressure readings",
+    "high blood pressure"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "cuff",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "measuring blood pressure",
+    "note": "suggested by Dr. Rafael Gomez"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "cuff"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "lisinopril",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "taking medication",
+    "dose": "10 milligrams",
+    "frequency": "daily",
+    "route": "po"
+   },
+   "turn_ids": [
+    "t0027",
+    "t0028",
+    "t0041",
+    "t0043",
+    "t0045"
+   ],
+   "mentions": [
+    "lisinopril"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "nasal congestion",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "from seasonal allergies"
+   },
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "nasal congestion"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "seasonal allergies",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "causing nasal congestion"
+   },
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "seasonal allergies"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "boyfriend",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "note": "helping with diet"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "boyfriend"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "diet",
+   "type": "ACTIVITY",
+   "attributes": {
+    "status": "current",
+    "note": "watching diet"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "diet"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "review of systems sheet",
+   "type": "LAB_TEST",
+   "attributes": {
+    "note": "completed with the nurse"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "review of systems sheet"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "physical exam",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "exam",
+    "status": "planned",
+    "note": "quick exam on Cheryl"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "physical exam"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "heart",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "examined by Dr. Rafael Gomez"
+   },
+   "turn_ids": [
+    "t0033",
+    "t0035"
+   ],
+   "mentions": [
+    "heart"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "lungs",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "examined by Dr. Rafael Gomez"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "lungs"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "systolic ejection murmur",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "severity": "slight two out of six",
+    "duration": "stable",
+    "note": "heard during heart exam"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "systolic ejection murmur"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "pain to palpation",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "location": "right lateral aspect of lumbar spine"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "pain to palpation"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "pain with flexion and extension",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "location": "lumbar spine"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "pain with flexion and extension"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "negative straight leg raise",
+   "type": "LAB_TEST",
+   "attributes": {
+    "result": "negative"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "negative straight leg raise"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "x-ray",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "x-ray",
+    "body_site": "lumbar spine",
+    "note": "taken before seeing Dr. Rafael Gomez"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "x-ray"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "lumbar spine",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "imaged in x-ray"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "lumbar spine"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "Dragon",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0039",
+    "t0045"
+   ],
+   "mentions": [
+    "Dragon"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "labs",
+   "type": "LAB_TEST",
+   "attributes": {
+    "result": "look great"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "labs"
+   ]
+  },
+  {
+   "id": "n0037",
+   "name": "white blood cell count",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "white blood cell count",
+    "value": "no elevated"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "white blood cell count"
+   ]
+  },
+  {
+   "id": "n0038",
+   "name": "infection",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "no signs of"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "infection"
+   ]
+  },
+  {
+   "id": "n0039",
+   "name": "lumbar strain",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "assessment"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "lumbar strain"
+   ]
+  },
+  {
+   "id": "n0040",
+   "name": "lifting something",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "possible cause"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "lifting something"
+   ]
+  },
+  {
+   "id": "n0041",
+   "name": "meloxicam",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "planned",
+    "dose": "15 milligrams",
+    "frequency": "once a day",
+    "note": "prescribe"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "meloxicam"
+   ]
+  },
+  {
+   "id": "n0042",
+   "name": "ice",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "ice",
+    "status": "planned",
+    "context": "area"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "ice"
+   ]
+  },
+  {
+   "id": "n0043",
+   "name": "physical therapy",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "strengthening exercises",
+    "status": "planned",
+    "body_site": "back",
+    "note": "referral"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "physical therapy"
+   ]
+  },
+  {
+   "id": "n0044",
+   "name": "refill",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "refill",
+    "status": "planned",
+    "note": "lisinopril"
+   },
+   "turn_ids": [
+    "t0043",
+    "t0044"
+   ],
+   "mentions": [
+    "refill"
+   ]
+  },
+  {
+   "id": "n0045",
+   "name": "Patient is a 34-year-old female with a past medical history of hypertension.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "Patient is a 34-year-old female with a past medical history of hypertension."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hypertension"
+    ]
+   }
+  },
+  {
+   "id": "n0046",
+   "name": "Patient reports back pain that started six days ago while walking.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient reports back pain that started six days ago while walking."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0047",
+   "name": "Patient describes the back pain as a sudden clenching or spasm.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006",
+    "t0007"
+   ],
+   "mentions": [
+    "Patient describes the back pain as a sudden clenching or spasm."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0048",
+   "name": "Patient has been walking for 30 minutes to an hour daily.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Patient has been walking for 30 minutes to an hour daily."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "walking"
+    ]
+   }
+  },
+  {
+   "id": "n0049",
+   "name": "Patient has been taking ibuprofen for the back pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Patient has been taking ibuprofen for the back pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ibuprofen"
+    ]
+   }
+  },
+  {
+   "id": "n0050",
+   "name": "Patient has applied heat to the back but it remains stiff.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Patient has applied heat to the back but it remains stiff."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heat",
+     "back"
+    ]
+   }
+  },
+  {
+   "id": "n0051",
+   "name": "Patient has been lifting weights more frequently, about three times a week.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient has been lifting weights more frequently, about three times a week."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lifting"
+    ]
+   }
+  },
+  {
+   "id": "n0052",
+   "name": "Patient may have been using the back more than the legs during exercise.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "Patient may have been using the back more than the legs during exercise."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back",
+     "legs"
+    ]
+   }
+  },
+  {
+   "id": "n0053",
+   "name": "Patient reports back pain, specifically in the lower back.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0017",
+    "t0018"
+   ],
+   "mentions": [
+    "Patient reports back pain, specifically in the lower back."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain",
+     "lower back"
+    ]
+   }
+  },
+  {
+   "id": "n0054",
+   "name": "The back pain is distributed equally on both sides.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019",
+    "t0020"
+   ],
+   "mentions": [
+    "The back pain is distributed equally on both sides."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "Patient denies numbness or tingling in the legs or feet.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0021",
+    "t0022"
+   ],
+   "mentions": [
+    "Patient denies numbness or tingling in the legs or feet."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "numbness",
+     "tingling",
+     "legs",
+     "feet"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "Patient denies weakness in the lower extremities.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023",
+    "t0024"
+   ],
+   "mentions": [
+    "Patient denies weakness in the lower extremities."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "weakness",
+     "lower extremities"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "Patient's blood pressure readings at home are good.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025",
+    "t0026"
+   ],
+   "mentions": [
+    "Patient's blood pressure readings at home are good."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "Patient is adherent to lisinopril medication.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027",
+    "t0028"
+   ],
+   "mentions": [
+    "Patient is adherent to lisinopril medication."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lisinopril"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "Patient reports mild nasal congestion due to seasonal allergies.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029",
+    "t0030"
+   ],
+   "mentions": [
+    "Patient reports mild nasal congestion due to seasonal allergies."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "nasal congestion",
+     "seasonal allergies"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "Cheryl's blood pressure is well-controlled",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Cheryl's blood pressure is well-controlled"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "Dr. Rafael Gomez hears a slight two out of six systolic ejection murmur on Cheryl's heart exam",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez hears a slight two out of six systolic ejection murmur on Cheryl's heart exam"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart",
+     "systolic ejection murmur"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "The systolic ejection murmur is stable compared to previous exams",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "The systolic ejection murmur is stable compared to previous exams"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "systolic ejection murmur"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "Cheryl has pain to palpation on the right lateral aspect of her lumbar spine",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "Cheryl has pain to palpation on the right lateral aspect of her lumbar spine"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back",
+     "pain to palpation"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Cheryl experiences pain with flexion and extension of her back",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "Cheryl experiences pain with flexion and extension of her back"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back",
+     "pain with flexion and extension"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "Cheryl has a negative straight leg raise test",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "Cheryl has a negative straight leg raise test"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "negative straight leg raise"
+    ]
+   }
+  },
+  {
+   "id": "n0066",
+   "name": "X-ray of Cheryl's lumbar spine shows good boney alignment and no obvious fracture",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "X-ray of Cheryl's lumbar spine shows good boney alignment and no obvious fracture"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "x-ray",
+     "lumbar spine"
+    ]
+   }
+  },
+  {
+   "id": "n0067",
+   "name": "Cheryl's labs show no elevated white blood cell count.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "Cheryl's labs show no elevated white blood cell count."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "labs",
+     "white blood cell count"
+    ]
+   }
+  },
+  {
+   "id": "n0068",
+   "name": "Cheryl's labs show no signs of infection.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "Cheryl's labs show no signs of infection."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "labs",
+     "infection"
+    ]
+   }
+  },
+  {
+   "id": "n0069",
+   "name": "Dr. Rafael Gomez assesses Cheryl's back pain as a lumbar strain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez assesses Cheryl's back pain as a lumbar strain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain",
+     "lumbar strain"
+    ]
+   }
+  },
+  {
+   "id": "n0070",
+   "name": "Lumbar strain may have occurred due to lifting something or exercising.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "Lumbar strain may have occurred due to lifting something or exercising."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lumbar strain",
+     "lifting something",
+     "exercising"
+    ]
+   }
+  },
+  {
+   "id": "n0071",
+   "name": "Prescribed meloxicam 15 mg once a day for Cheryl's back pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "Prescribed meloxicam 15 mg once a day for Cheryl's back pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "meloxicam",
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0072",
+   "name": "Cheryl can ice the area of back pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "Cheryl can ice the area of back pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ice",
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0073",
+   "name": "Cheryl can apply heat to the area of back pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "Cheryl can apply heat to the area of back pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "apply heat",
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0074",
+   "name": "Cheryl will be referred to physical therapy for strengthening exercises of her back.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "Cheryl will be referred to physical therapy for strengthening exercises of her back."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "physical therapy",
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0075",
+   "name": "Cheryl's high blood pressure is under control.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "Cheryl's high blood pressure is under control."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "high blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0076",
+   "name": "Cheryl is instructed to continue on lisinopril 10 mg a day.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "Cheryl is instructed to continue on lisinopril 10 mg a day."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lisinopril",
+     "high blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0077",
+   "name": "Cheryl should notify Dr. Rafael Gomez if there are any increases in blood pressure readings.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "Cheryl should notify Dr. Rafael Gomez if there are any increases in blood pressure readings."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressure readings",
+     "high blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0078",
+   "name": "Cheryl needs a refill of lisinopril.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0044"
+   ],
+   "mentions": [
+    "Cheryl needs a refill of lisinopril."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "refill",
+     "lisinopril"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0007",
+   "source_name": "Cheryl",
+   "target_name": "hypertension",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0008",
+   "source_name": "Cheryl",
+   "target_name": "back pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0029",
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0009",
+   "source_name": "Cheryl",
+   "target_name": "walking",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0014",
+   "source_name": "Cheryl",
+   "target_name": "crossfit",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0013",
+    "t0014",
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0010",
+   "source_name": "Cheryl",
+   "target_name": "ibuprofen",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0001",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "Cheryl",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0029",
+    "t0031",
+    "t0033",
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0014",
+   "source_name": "Cheryl",
+   "target_name": "crossfit",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "n0010",
+   "target": "n0008",
+   "source_name": "ibuprofen",
+   "target_name": "back pain",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0024",
+   "source_name": "Cheryl",
+   "target_name": "diet",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0019",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "cuff",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0018",
+   "source_name": "Cheryl",
+   "target_name": "blood pressure",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0020",
+   "source_name": "Cheryl",
+   "target_name": "lisinopril",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0021",
+   "source_name": "Cheryl",
+   "target_name": "nasal congestion",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0022",
+   "source_name": "Cheryl",
+   "target_name": "seasonal allergies",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0026",
+   "source_name": "Cheryl",
+   "target_name": "physical exam",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0025",
+   "source_name": "Cheryl",
+   "target_name": "review of systems sheet",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0018",
+   "source_name": "Cheryl",
+   "target_name": "blood pressure",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0029",
+   "source_name": "Cheryl",
+   "target_name": "systolic ejection murmur",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0030",
+   "source_name": "Cheryl",
+   "target_name": "pain to palpation",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0031",
+   "source_name": "Cheryl",
+   "target_name": "pain with flexion and extension",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0032",
+   "source_name": "Cheryl",
+   "target_name": "negative straight leg raise",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0033",
+   "source_name": "Cheryl",
+   "target_name": "x-ray",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0033",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "x-ray",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "Cheryl",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0036",
+   "source_name": "Cheryl",
+   "target_name": "labs",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0036",
+   "target": "n0038",
+   "source_name": "labs",
+   "target_name": "infection",
+   "relation": "rules_out",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0039",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "lumbar strain",
+   "relation": "has_diagnosis",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0041",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "meloxicam",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0042",
+   "source_name": "Cheryl",
+   "target_name": "ice",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0011",
+   "source_name": "Cheryl",
+   "target_name": "heat",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0043",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "physical therapy",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0018",
+   "source_name": "Cheryl",
+   "target_name": "blood pressure",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0041"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0020",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "lisinopril",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0041"
+   ]
+  },
+  {
+   "source": "n0020",
+   "target": "n0018",
+   "source_name": "lisinopril",
+   "target_name": "blood pressure",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0041"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0044",
+   "source_name": "Cheryl",
+   "target_name": "refill",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0043"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0018",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "blood pressure",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0041"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 5,
+  "n_entities_pre_merge": 52,
+  "n_nodes": 78,
+  "n_relations": 36,
+  "seconds": 189.1,
+  "n_findings": 34,
+  "n_findings_raw": 34,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0045",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0046",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0047",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0048",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0053",
+   "target": "n0012",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0055",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0029",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0029",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0030",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0067",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0067",
+   "target": "n0037",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0038",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0039",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0070",
+   "target": "n0039",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0070",
+   "target": "n0040",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0070",
+   "target": "n0014",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0071",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0071",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0072",
+   "target": "n0042",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0072",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0011",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0043",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0075",
+   "target": "n0018",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0041"
+   ]
+  },
+  {
+   "source": "n0076",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0041"
+   ]
+  },
+  {
+   "source": "n0076",
+   "target": "n0018",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0041"
+   ]
+  },
+  {
+   "source": "n0077",
+   "target": "n0018",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0041"
+   ]
+  },
+  {
+   "source": "n0078",
+   "target": "n0044",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0044"
+   ]
+  },
+  {
+   "source": "n0078",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  }
+ ]
+}

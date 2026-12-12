@@ -1,0 +1,1862 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "Jack",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0002",
+    "t0004",
+    "t0006",
+    "t0008",
+    "t0010",
+    "t0012",
+    "t0014",
+    "t0016",
+    "t0018",
+    "t0022",
+    "t0024",
+    "t0030",
+    "t0032",
+    "t0034",
+    "t0036",
+    "t0037",
+    "t0039",
+    "t0041",
+    "t0043",
+    "t0045",
+    "t0047",
+    "t0049",
+    "t0050",
+    "t0051"
+   ],
+   "mentions": [
+    "Jack"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "neck pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "onset": "a week ago",
+    "severity": "seven out of ten",
+    "duration": "not constant",
+    "location": "back of neck",
+    "status": "current",
+    "note": "worse when moving neck"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0004",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0010",
+    "t0012",
+    "t0014",
+    "t0016",
+    "t0018",
+    "t0020",
+    "t0025"
+   ],
+   "mentions": [
+    "neck pain"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "car accident",
+   "type": "PROBLEM",
+   "attributes": {
+    "onset": "a week ago",
+    "note": "caused neck pain",
+    "status": "past"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0004",
+    "t0005",
+    "t0033"
+   ],
+   "mentions": [
+    "car accident"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "ibuprofen",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "tried",
+    "note": "helped a little bit"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "ibuprofen"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "headaches",
+   "type": "PROBLEM",
+   "attributes": {
+    "onset": "early on",
+    "status": "past",
+    "note": "occurred after car accident"
+   },
+   "turn_ids": [
+    "t0021",
+    "t0022",
+    "t0024"
+   ],
+   "mentions": [
+    "headaches"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "upper back",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "neck pain does not move here"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "upper back"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "shoulder",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "neck pain does not move here"
+   },
+   "turn_ids": [
+    "t0025",
+    "t0039"
+   ],
+   "mentions": [
+    "shoulder",
+    "shoulders"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "hearing problems",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "denied"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "hearing problems"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "visual disturbances",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "denied"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "visual disturbances"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "a week ago",
+   "type": "TIME",
+   "attributes": {
+    "note": "onset of neck pain"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0006"
+   ],
+   "mentions": [
+    "a week ago"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "one to ten",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "severity of neck pain",
+    "value": "seven",
+    "unit": "out of ten"
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "one to ten"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0035",
+    "t0037",
+    "t0039",
+    "t0047",
+    "t0049",
+    "t0051"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "football",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "playing"
+   },
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "football"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "years ago",
+   "type": "TIME",
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "years ago"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "emergency room",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "visit",
+    "status": "planned",
+    "note": "cost concerns"
+   },
+   "turn_ids": [
+    "t0033",
+    "t0034"
+   ],
+   "mentions": [
+    "emergency room"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "five hundred bucks",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "cost",
+    "value": "five hundred",
+    "unit": "bucks"
+   },
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "five hundred bucks"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "neck",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "Jack's",
+    "note": "examined"
+   },
+   "turn_ids": [
+    "t0032",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0039",
+    "t0041",
+    "t0043",
+    "t0045",
+    "t0047"
+   ],
+   "mentions": [
+    "neck"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "swelling",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "location": "neck"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "swelling"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "bruising",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "location": "neck"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "bruising"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "positive pain to palpation",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "palpation",
+    "value": "positive",
+    "unit": "pain",
+    "body_site": "soft tissues of neck"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "positive pain to palpation"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "back",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "examined"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "back"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "flexion",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "flexion",
+    "value": "positive",
+    "unit": "pain",
+    "body_site": "neck"
+   },
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "flexion"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "extension",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "extension",
+    "value": "severe positive",
+    "unit": "pain",
+    "body_site": "neck"
+   },
+   "turn_ids": [
+    "t0043"
+   ],
+   "mentions": [
+    "extension"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "rotation",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "rotation",
+    "value": "positive",
+    "unit": "pain",
+    "body_site": "neck"
+   },
+   "turn_ids": [
+    "t0047"
+   ],
+   "mentions": [
+    "rotation"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "lateral bending",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "positive pain"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "lateral bending"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "neck strain",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "causing neck pain"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "neck strain"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "anti-inflammatories",
+   "type": "MEDICATION",
+   "attributes": {
+    "dose": "six hundred milligrams",
+    "frequency": "every six to eight hours",
+    "note": "motrin"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "anti-inflammatories"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "flexeril",
+   "type": "MEDICATION",
+   "attributes": {
+    "dose": "ten milligrams",
+    "frequency": "every twelve hours as needed",
+    "note": "muscle relaxant"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "flexeril"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "mri",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "mri",
+    "status": "planned",
+    "note": "to check for concussion"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "mri"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "concussion",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "relevant negative",
+    "note": "no signs"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "concussion"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "whiplash",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "head moved back and forth"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "whiplash"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "rehab",
+   "type": "PROCEDURE",
+   "attributes": {
+    "status": "planned",
+    "note": "after MRI",
+    "procedure_type": "rehab"
+   },
+   "turn_ids": [
+    "t0049",
+    "t0051"
+   ],
+   "mentions": [
+    "physical rehab",
+    "physical therapy",
+    "rehab"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "chiropractor",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "status": "planned",
+    "note": "after MRI"
+   },
+   "turn_ids": [
+    "t0049",
+    "t0050",
+    "t0051"
+   ],
+   "mentions": [
+    "chiropractor",
+    "chiropractors"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "nerves",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "checking for impingement"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "nerves"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "Patient reports neck pain since a car accident a week ago.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002",
+    "t0006"
+   ],
+   "mentions": [
+    "Patient reports neck pain since a car accident a week ago."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neck pain",
+     "car accident"
+    ]
+   }
+  },
+  {
+   "id": "n0036",
+   "name": "The neck pain is rated as a seven on a scale of one to ten.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "The neck pain is rated as a seven on a scale of one to ten."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neck pain"
+    ]
+   }
+  },
+  {
+   "id": "n0037",
+   "name": "Neck pain is intermittent and occurs mainly when moving the neck.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Neck pain is intermittent and occurs mainly when moving the neck."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neck pain"
+    ]
+   }
+  },
+  {
+   "id": "n0038",
+   "name": "The neck pain is located in the back of the neck.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "The neck pain is located in the back of the neck."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neck pain"
+    ]
+   }
+  },
+  {
+   "id": "n0039",
+   "name": "Ibuprofen provides some relief but is not fully effective.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Ibuprofen provides some relief but is not fully effective."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ibuprofen",
+     "neck pain"
+    ]
+   }
+  },
+  {
+   "id": "n0040",
+   "name": "The neck pain has remained relatively stable without significant worsening.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "The neck pain has remained relatively stable without significant worsening."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neck pain"
+    ]
+   }
+  },
+  {
+   "id": "n0041",
+   "name": "Patient can turn the neck from side to side but experiences pain while doing so.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "Patient can turn the neck from side to side but experiences pain while doing so."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neck pain"
+    ]
+   }
+  },
+  {
+   "id": "n0042",
+   "name": "Patient experienced headaches early after the accident but not recently.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022",
+    "t0024"
+   ],
+   "mentions": [
+    "Patient experienced headaches early after the accident but not recently."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "headaches"
+    ]
+   }
+  },
+  {
+   "id": "n0043",
+   "name": "Neck pain does not radiate to the upper back or shoulders.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Neck pain does not radiate to the upper back or shoulders."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neck pain",
+     "upper back",
+     "shoulder"
+    ]
+   }
+  },
+  {
+   "id": "n0044",
+   "name": "No hearing problems or visual disturbances reported.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "No hearing problems or visual disturbances reported."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hearing problems",
+     "visual disturbances"
+    ]
+   }
+  },
+  {
+   "id": "n0045",
+   "name": "Jack played football years ago.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0030",
+    "t0032"
+   ],
+   "mentions": [
+    "Jack played football years ago."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "football"
+    ]
+   }
+  },
+  {
+   "id": "n0046",
+   "name": "Jack did not have any issues with Jack's neck after playing football.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "Jack did not have any issues with Jack's neck after playing football."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neck"
+    ]
+   }
+  },
+  {
+   "id": "n0047",
+   "name": "Jack was involved in a car accident.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Jack was involved in a car accident."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "car accident"
+    ]
+   }
+  },
+  {
+   "id": "n0048",
+   "name": "Jack did not go to the emergency room after the car accident.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "Jack did not go to the emergency room after the car accident."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "emergency room"
+    ]
+   }
+  },
+  {
+   "id": "n0049",
+   "name": "There was no swelling or bruising on Jack's neck.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "There was no swelling or bruising on Jack's neck."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "swelling",
+     "bruising"
+    ]
+   }
+  },
+  {
+   "id": "n0050",
+   "name": "Jack has positive pain to palpation of the soft tissues of Jack's neck.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "Jack has positive pain to palpation of the soft tissues of Jack's neck."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "positive pain to palpation"
+    ]
+   }
+  },
+  {
+   "id": "n0051",
+   "name": "Jack does not have pain when pressing on Jack's back or shoulders.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0040"
+   ],
+   "mentions": [
+    "Jack does not have pain when pressing on Jack's back or shoulders."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back",
+     "shoulders"
+    ]
+   }
+  },
+  {
+   "id": "n0052",
+   "name": "Jack has positive pain with flexion of the neck.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0042",
+    "t0046"
+   ],
+   "mentions": [
+    "Jack has positive pain with flexion of the neck."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "flexion",
+     "rotation"
+    ]
+   }
+  },
+  {
+   "id": "n0053",
+   "name": "Jack has severe positive pain with extension of the neck.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0044"
+   ],
+   "mentions": [
+    "Jack has severe positive pain with extension of the neck."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "extension"
+    ]
+   }
+  },
+  {
+   "id": "n0054",
+   "name": "Jack cannot touch Jack's ear to Jack's shoulder.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0048"
+   ],
+   "mentions": [
+    "Jack cannot touch Jack's ear to Jack's shoulder."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ear",
+     "shoulder"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "Jack has pain on lateral bending of the neck.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "Jack has pain on lateral bending of the neck."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lateral bending",
+     "neck pain"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "Dr. Rafael Gomez assessed Jack's neck pain as likely due to neck strain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez assessed Jack's neck pain as likely due to neck strain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neck strain",
+     "Jack"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "Jack will be treated conservatively with anti-inflammatories and a muscle relaxant.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "Jack will be treated conservatively with anti-inflammatories and a muscle relaxant."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "anti-inflammatories",
+     "flexeril",
+     "Jack"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "Jack will take Motrin 600 mg every 6 to 8 hours.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "Jack will take Motrin 600 mg every 6 to 8 hours."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Motrin",
+     "Jack"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "Jack will take Flexeril 10 mg every 12 hours as needed.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "Jack will take Flexeril 10 mg every 12 hours as needed."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Flexeril",
+     "Jack"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "An MRI will be ordered to rule out concussion and other issues.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "An MRI will be ordered to rule out concussion and other issues."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "mri",
+     "concussion",
+     "Jack"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "Jack's neck pain is thought to be caused by whiplash.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "Jack's neck pain is thought to be caused by whiplash."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "whiplash",
+     "Jack"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "Jack will be referred to physical rehab or a chiropractor after MRI results.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "Jack will be referred to physical rehab or a chiropractor after MRI results."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "physical rehab",
+     "chiropractor",
+     "Jack"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "Patient mentions Jack has heard about chiropractors",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0050"
+   ],
+   "mentions": [
+    "Patient mentions Jack has heard about chiropractors"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Jack",
+     "chiropractors"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Dr. Rafael Gomez acknowledges some people have reservations about chiropractors",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez acknowledges some people have reservations about chiropractors"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Dr. Rafael Gomez",
+     "chiropractor"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "Dr. Rafael Gomez suggests considering other options such as rehab and physical therapy if Jack does not prefer chiropractic treatment",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez suggests considering other options such as rehab and physical therapy if Jack does not prefer chiropractic treatment"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "rehab",
+     "physical therapy",
+     "chiropractor"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "Jack",
+   "target_name": "neck pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0010",
+    "t0012",
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "Jack",
+   "target_name": "ibuprofen",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0005",
+   "source_name": "Jack",
+   "target_name": "headaches",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0002",
+   "source_name": "ibuprofen",
+   "target_name": "neck pain",
+   "relation": "improves",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0002",
+   "source_name": "car accident",
+   "target_name": "neck pain",
+   "relation": "causes",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0013",
+   "source_name": "Jack",
+   "target_name": "football",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0015",
+   "source_name": "Jack",
+   "target_name": "emergency room",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0017",
+   "source_name": "Jack",
+   "target_name": "neck",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0038",
+    "t0042",
+    "t0046"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0018",
+   "source_name": "Jack",
+   "target_name": "swelling",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0019",
+   "source_name": "Jack",
+   "target_name": "bruising",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0020",
+   "source_name": "Jack",
+   "target_name": "positive pain to palpation",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0021",
+   "source_name": "Jack",
+   "target_name": "back",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0007",
+   "source_name": "Jack",
+   "target_name": "shoulder",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0022",
+   "source_name": "Jack",
+   "target_name": "flexion",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0042"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0023",
+   "source_name": "Jack",
+   "target_name": "extension",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0044"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0024",
+   "source_name": "Jack",
+   "target_name": "rotation",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0046"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0025",
+   "source_name": "Jack",
+   "target_name": "lateral bending",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0012",
+   "target": "n0026",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "neck strain",
+   "relation": "has_diagnosis",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0012",
+   "target": "n0027",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "anti-inflammatories",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0012",
+   "target": "n0028",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "flexeril",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0012",
+   "target": "n0029",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "mri",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0030",
+   "source_name": "Jack",
+   "target_name": "concussion",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0031",
+   "source_name": "Jack",
+   "target_name": "whiplash",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0012",
+   "target": "n0032",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "rehab",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0049",
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0012",
+   "target": "n0033",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "chiropractor",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0033",
+   "source_name": "Jack",
+   "target_name": "chiropractor",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0050"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0012",
+   "source_name": "Jack",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 4,
+  "n_entities_pre_merge": 38,
+  "n_nodes": 65,
+  "n_relations": 27,
+  "seconds": 139.2,
+  "n_findings": 31,
+  "n_findings_raw": 32,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0035",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0035",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0036",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0042",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0022",
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0043",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0043",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0043",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0044",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0044",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0045",
+   "target": "n0013",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0046",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0048",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0049",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0050",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0051",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0051",
+   "target": "n0007",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0052",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0052",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0053",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0054",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0055",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0056",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0001",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0001",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0001",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0001",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0029",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0030",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0001",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0001",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0032",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0001",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0001",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0050"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0033",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0050"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  }
+ ]
+}

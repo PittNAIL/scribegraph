@@ -1,0 +1,3069 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "Tyler",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0020",
+    "t0023",
+    "t0024",
+    "t0025"
+   ],
+   "mentions": [
+    "Tyler"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "56-year-old",
+   "type": "OTHER",
+   "attributes": {
+    "note": "age of patient"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "56-year-old"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "male",
+   "type": "OTHER",
+   "attributes": {
+    "note": "gender of patient"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "male"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "difficulty swallowing",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "onset": "four to five weeks",
+    "severity": "sometimes a little painful",
+    "location": "throat",
+    "note": "noticed solids need help pushing down"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0013",
+    "t0025"
+   ],
+   "mentions": [
+    "difficulty swallowing"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "diabetes",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "managing"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0027"
+   ],
+   "mentions": [
+    "diabetes"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "high blood pressure",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "measured_item": "blood pressure",
+    "value": "one twenty over fifty",
+    "unit": "mmHg"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0023",
+    "t0024",
+    "t0029"
+   ],
+   "mentions": [
+    "blood pressure",
+    "high blood pressure"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "four to five weeks",
+   "type": "TIME",
+   "attributes": {
+    "note": "duration of difficulty swallowing"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "four to five weeks"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "throat",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "location of difficulty swallowing"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0025"
+   ],
+   "mentions": [
+    "throat"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "solids",
+   "type": "OTHER",
+   "attributes": {
+    "note": "triggers difficulty swallowing"
+   },
+   "turn_ids": [
+    "t0006",
+    "t0008"
+   ],
+   "mentions": [
+    "solids"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "liquids",
+   "type": "OTHER",
+   "attributes": {
+    "note": "no difficulty with liquids"
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "liquids"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "sandwich",
+   "type": "OTHER",
+   "attributes": {
+    "note": "example of solid food"
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "sandwich"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "steaks",
+   "type": "OTHER",
+   "attributes": {
+    "note": "example of solid food"
+   },
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "steaks"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "yogurt",
+   "type": "OTHER",
+   "attributes": {
+    "note": "example of soft food"
+   },
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "yogurt"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "blood",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "not present"
+   },
+   "turn_ids": [
+    "t0009",
+    "t0011"
+   ],
+   "mentions": [
+    "blood"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0015",
+    "t0020",
+    "t0023",
+    "t0025",
+    "t0027",
+    "t0029",
+    "t0031",
+    "t0033"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "weight loss",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "not present"
+   },
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "weight loss"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "chest pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "not present"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "chest pain"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "shortness of breath",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "not present"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "shortness of breath"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "metformin",
+   "type": "MEDICATION",
+   "attributes": {
+    "dose": "five hundred milligrams",
+    "frequency": "twice a day",
+    "note": "current",
+    "status": "continue"
+   },
+   "turn_ids": [
+    "t0015",
+    "t0021",
+    "t0027"
+   ],
+   "mentions": [
+    "metformin"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "hemoglobin a1c",
+   "type": "LAB_TEST",
+   "attributes": {
+    "value": "seven . four",
+    "note": "last check",
+    "status": "planned",
+    "performer": "Dr. Rafael Gomez"
+   },
+   "turn_ids": [
+    "t0015",
+    "t0023",
+    "t0027"
+   ],
+   "mentions": [
+    "hemoglobin a1c"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "diet",
+   "type": "ACTIVITY",
+   "attributes": {
+    "status": "planned",
+    "note": "improving"
+   },
+   "turn_ids": [
+    "t0015",
+    "t0023"
+   ],
+   "mentions": [
+    "diet"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "exercise",
+   "type": "ACTIVITY",
+   "attributes": {
+    "status": "planned",
+    "note": "improving"
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "exercise"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "blood sugars",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "morning",
+    "note": "checked eighty percent of the time"
+   },
+   "turn_ids": [
+    "t0017",
+    "t0018"
+   ],
+   "mentions": [
+    "blood sugars"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "specialist",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "to evaluate difficulty swallowing"
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "specialist"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "regimen",
+   "type": "ACTIVITY",
+   "attributes": {
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "regimen"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "norvasc",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "continue",
+    "note": "Tyler thinks he's low on it"
+   },
+   "turn_ids": [
+    "t0023",
+    "t0029",
+    "t0030",
+    "t0031"
+   ],
+   "mentions": [
+    "norvasc"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "once a week",
+   "type": "TIME",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "once a week"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "neck",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "examined, no swelling, masses, lymph nodes"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "neck"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "thyroid",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "feels normal"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "thyroid"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "lungs",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "exam clear",
+    "result": "clear"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "lung exam",
+    "lungs"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "heart",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "exam normal, no murmurs",
+    "result": "normal"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "heart",
+    "heart exam"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "belly",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "epigastric tenderness, no masses, significant swelling"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "belly",
+    "belly exam"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "extremities",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "exam normal",
+    "result": "normal"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "extremities",
+    "extremity exam"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "neurological",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "exam fine"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "neurological"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "narrowing",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "throat",
+    "note": "causing difficulty swallowing"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "narrowing"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "stricture",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "esophagus",
+    "note": "possible cause of narrowing"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "stricture"
+   ]
+  },
+  {
+   "id": "n0037",
+   "name": "prilosec",
+   "type": "MEDICATION",
+   "attributes": {
+    "dose": "twenty milligrams",
+    "unit": "mg",
+    "frequency": "once a day",
+    "note": "recommended for reflux",
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "prilosec"
+   ]
+  },
+  {
+   "id": "n0038",
+   "name": "reflux",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "can exacerbate difficulty swallowing"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "reflux"
+   ]
+  },
+  {
+   "id": "n0039",
+   "name": "GI",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "scope",
+    "status": "planned",
+    "note": "recommended for further evaluation"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "GI",
+    "gastroenterology",
+    "gi"
+   ]
+  },
+  {
+   "id": "n0040",
+   "name": "chew foods frequently",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "chewing",
+    "status": "planned",
+    "note": "especially hard foods"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "chew foods frequently"
+   ]
+  },
+  {
+   "id": "n0041",
+   "name": "emergency department",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "visit",
+    "status": "planned",
+    "note": "if food gets stuck"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "emergency department"
+   ]
+  },
+  {
+   "id": "n0042",
+   "name": "lymph nodes",
+   "type": "BODY_PART",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "lymph nodes"
+   ]
+  },
+  {
+   "id": "n0043",
+   "name": "carotid bruit",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "carotid bruit",
+    "value": "no"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "carotid bruit"
+   ]
+  },
+  {
+   "id": "n0044",
+   "name": "epigastric tenderness",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "belly",
+    "note": "some tenderness"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "epigastric tenderness"
+   ]
+  },
+  {
+   "id": "n0045",
+   "name": "neurological exam",
+   "type": "LAB_TEST",
+   "attributes": {
+    "result": "fine"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "neurological exam"
+   ]
+  },
+  {
+   "id": "n0046",
+   "name": "narrowing in throat",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "causing difficulty swallowing"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "narrowing in throat"
+   ]
+  },
+  {
+   "id": "n0047",
+   "name": "scope",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "endoscopy",
+    "status": "planned",
+    "note": "to examine esophagus"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "scope"
+   ]
+  },
+  {
+   "id": "n0048",
+   "name": "blood work",
+   "type": "LAB_TEST",
+   "attributes": {
+    "status": "planned",
+    "performer": "Dr. Rafael Gomez"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "blood work"
+   ]
+  },
+  {
+   "id": "n0049",
+   "name": "kidney function",
+   "type": "LAB_TEST",
+   "attributes": {
+    "status": "planned",
+    "performer": "Dr. Rafael Gomez"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "kidney function"
+   ]
+  },
+  {
+   "id": "n0050",
+   "name": "eye referral",
+   "type": "PROCEDURE",
+   "attributes": {
+    "status": "planned",
+    "intent": "to check Tyler's eyes for retinopathy",
+    "destination": "ophthalmology",
+    "note": "destination for eye referral"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "eye referral",
+    "ophthalmology"
+   ]
+  },
+  {
+   "id": "n0051",
+   "name": "retinopathy",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "reason for eye referral"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "retinopathy"
+   ]
+  },
+  {
+   "id": "n0052",
+   "name": "a month",
+   "type": "TIME",
+   "attributes": {
+    "note": "follow-up appointment"
+   },
+   "turn_ids": [
+    "t0027",
+    "t0029"
+   ],
+   "mentions": [
+    "a month"
+   ]
+  },
+  {
+   "id": "n0053",
+   "name": "patient",
+   "type": "PERSON_PATIENT"
+  },
+  {
+   "id": "n0054",
+   "name": "Patient reports difficulty swallowing for four to five weeks.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "Patient reports difficulty swallowing for four to five weeks."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "difficulty swallowing"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "Difficulty swallowing is described as feeling like something is stuck in the throat.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "Difficulty swallowing is described as feeling like something is stuck in the throat."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "difficulty swallowing",
+     "throat"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "Difficulty swallowing is sometimes painful.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "Difficulty swallowing is sometimes painful."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "difficulty swallowing"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "Difficulty swallowing occurs more with solids than with liquids.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004",
+    "t0008"
+   ],
+   "mentions": [
+    "Difficulty swallowing occurs more with solids than with liquids."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "difficulty swallowing",
+     "solids",
+     "liquids"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "Patient has a past medical history of diabetes.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "Patient has a past medical history of diabetes."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "diabetes"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "Patient has a past medical history of high blood pressure.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "Patient has a past medical history of high blood pressure."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "high blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "Patient reports difficulty swallowing solids only",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "Patient reports difficulty swallowing solids only"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "difficulty swallowing"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "No blood in stools or vomit",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "No blood in stools or vomit"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "No chest pain or shortness of breath associated with difficulty swallowing",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "No chest pain or shortness of breath associated with difficulty swallowing"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chest pain",
+     "shortness of breath"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "No significant weight loss",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "No significant weight loss"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "weight loss"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Dr. Rafael Gomez will examine Tyler's throat",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez will examine Tyler's throat"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Dr. Rafael Gomez"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "Tyler may be referred to a specialist for difficulty swallowing",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "Tyler may be referred to a specialist for difficulty swallowing"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "specialist",
+     "difficulty swallowing"
+    ]
+   }
+  },
+  {
+   "id": "n0066",
+   "name": "Tyler is on metformin 500 mg twice daily",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "Tyler is on metformin 500 mg twice daily"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "metformin"
+    ]
+   }
+  },
+  {
+   "id": "n0067",
+   "name": "Tyler's last hemoglobin A1C was 7.4",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "Tyler's last hemoglobin A1C was 7.4"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hemoglobin a1c"
+    ]
+   }
+  },
+  {
+   "id": "n0068",
+   "name": "Tyler adheres to diabetes medications",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "Tyler adheres to diabetes medications"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "medications",
+     "diabetes"
+    ]
+   }
+  },
+  {
+   "id": "n0069",
+   "name": "Tyler checks blood sugars in the morning about 80% of the time",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Tyler checks blood sugars in the morning about 80% of the time"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood sugars"
+    ]
+   }
+  },
+  {
+   "id": "n0070",
+   "name": "Patient reports Tyler takes medication about eighty percent of the time.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Patient reports Tyler takes medication about eighty percent of the time."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "medication adherence"
+    ]
+   }
+  },
+  {
+   "id": "n0071",
+   "name": "Tyler's blood sugar numbers are within the target range.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "Tyler's blood sugar numbers are within the target range."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood sugar numbers"
+    ]
+   }
+  },
+  {
+   "id": "n0072",
+   "name": "Tyler does not experience nausea, vomiting, or diarrhea from metformin.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "Tyler does not experience nausea, vomiting, or diarrhea from metformin."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "metformin",
+     "side effects"
+    ]
+   }
+  },
+  {
+   "id": "n0073",
+   "name": "Dr. Rafael Gomez plans to repeat Tyler's hemoglobin A1C test.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez plans to repeat Tyler's hemoglobin A1C test."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hemoglobin A1C"
+    ]
+   }
+  },
+  {
+   "id": "n0074",
+   "name": "Tyler has improved diet and follows the regimen.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Tyler has improved diet and follows the regimen."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "diet",
+     "regimen"
+    ]
+   }
+  },
+  {
+   "id": "n0075",
+   "name": "Tyler's blood pressure is currently 120/50 in the office.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Tyler's blood pressure is currently 120/50 in the office."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0076",
+   "name": "Tyler's blood pressure at home is usually within range, occasionally slightly lower.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Tyler's blood pressure at home is usually within range, occasionally slightly lower."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0077",
+   "name": "Tyler's neck is fine.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Tyler's neck is fine."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neck"
+    ]
+   }
+  },
+  {
+   "id": "n0078",
+   "name": "There is no swelling in Tyler's neck.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "There is no swelling in Tyler's neck."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neck"
+    ]
+   }
+  },
+  {
+   "id": "n0079",
+   "name": "Tyler's thyroid feels normal.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Tyler's thyroid feels normal."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "thyroid"
+    ]
+   }
+  },
+  {
+   "id": "n0080",
+   "name": "No masses are felt in Tyler's neck.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "No masses are felt in Tyler's neck."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neck",
+     "lymph nodes"
+    ]
+   }
+  },
+  {
+   "id": "n0081",
+   "name": "No lymph nodes are present in Tyler's neck.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "No lymph nodes are present in Tyler's neck."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neck"
+    ]
+   }
+  },
+  {
+   "id": "n0082",
+   "name": "Tyler's throat looks okay with no masses or swelling.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Tyler's throat looks okay with no masses or swelling."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "throat"
+    ]
+   }
+  },
+  {
+   "id": "n0083",
+   "name": "There is no redness in Tyler's throat.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "There is no redness in Tyler's throat."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "throat"
+    ]
+   }
+  },
+  {
+   "id": "n0084",
+   "name": "No carotid bruit is heard in Tyler.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "No carotid bruit is heard in Tyler."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "carotid bruit"
+    ]
+   }
+  },
+  {
+   "id": "n0085",
+   "name": "Tyler's lung exam is clear.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Tyler's lung exam is clear."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lungs",
+     "lung exam"
+    ]
+   }
+  },
+  {
+   "id": "n0086",
+   "name": "Tyler's heart exam is normal with no murmurs.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Tyler's heart exam is normal with no murmurs."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart",
+     "heart exam"
+    ]
+   }
+  },
+  {
+   "id": "n0087",
+   "name": "Tyler has some epigastric tenderness.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Tyler has some epigastric tenderness."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "belly",
+     "epigastric tenderness"
+    ]
+   }
+  },
+  {
+   "id": "n0088",
+   "name": "No masses or significant swelling are felt in Tyler's abdomen.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "No masses or significant swelling are felt in Tyler's abdomen."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "belly"
+    ]
+   }
+  },
+  {
+   "id": "n0089",
+   "name": "Tyler's back exam is normal.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Tyler's back exam is normal."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back"
+    ]
+   }
+  },
+  {
+   "id": "n0090",
+   "name": "Tyler's extremity exam is normal.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Tyler's extremity exam is normal."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "extremities",
+     "extremity exam"
+    ]
+   }
+  },
+  {
+   "id": "n0091",
+   "name": "Tyler's neurological exam is fine.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Tyler's neurological exam is fine."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neurological",
+     "neurological exam"
+    ]
+   }
+  },
+  {
+   "id": "n0092",
+   "name": "Dr. Rafael Gomez is concerned that Tyler may have a narrowing in the throat.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez is concerned that Tyler may have a narrowing in the throat."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "difficulty swallowing",
+     "narrowing"
+    ]
+   }
+  },
+  {
+   "id": "n0093",
+   "name": "The narrowing in Tyler's throat may be due to a stricture.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "The narrowing in Tyler's throat may be due to a stricture."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "narrowing",
+     "stricture"
+    ]
+   }
+  },
+  {
+   "id": "n0094",
+   "name": "Dr. Rafael Gomez recommends Tyler start on prilosec 20 mg once daily.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez recommends Tyler start on prilosec 20 mg once daily."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "prilosec"
+    ]
+   }
+  },
+  {
+   "id": "n0095",
+   "name": "Dr. Rafael Gomez refers Tyler to gastroenterology for further evaluation.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez refers Tyler to gastroenterology for further evaluation."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "gastroenterology"
+    ]
+   }
+  },
+  {
+   "id": "n0096",
+   "name": "Dr. Rafael Gomez advises Tyler to chew foods frequently and thoroughly.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez advises Tyler to chew foods frequently and thoroughly."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chew foods frequently"
+    ]
+   }
+  },
+  {
+   "id": "n0097",
+   "name": "If Tyler experiences any worsening symptoms, he should contact Dr. Rafael Gomez's office.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "If Tyler experiences any worsening symptoms, he should contact Dr. Rafael Gomez's office."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "worsening symptoms"
+    ]
+   }
+  },
+  {
+   "id": "n0098",
+   "name": "Tyler's neck is fine without swelling.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Tyler's neck is fine without swelling."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neck"
+    ]
+   }
+  },
+  {
+   "id": "n0099",
+   "name": "No carotid bruit is detected in Tyler.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "No carotid bruit is detected in Tyler."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "carotid bruit"
+    ]
+   }
+  },
+  {
+   "id": "n0100",
+   "name": "No masses or significant swelling are found in Tyler's belly exam.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "No masses or significant swelling are found in Tyler's belly exam."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "belly exam"
+    ]
+   }
+  },
+  {
+   "id": "n0101",
+   "name": "Dr. Rafael Gomez suspects a narrowing in Tyler's throat due to difficulty swallowing.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez suspects a narrowing in Tyler's throat due to difficulty swallowing."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "difficulty swallowing",
+     "narrowing in throat"
+    ]
+   }
+  },
+  {
+   "id": "n0102",
+   "name": "Dr. Rafael Gomez refers Tyler to gastroenterology for a scope.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez refers Tyler to gastroenterology for a scope."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "scope",
+     "gastroenterology"
+    ]
+   }
+  },
+  {
+   "id": "n0103",
+   "name": "Dr. Rafael Gomez advises Tyler to chew foods frequently.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez advises Tyler to chew foods frequently."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chew foods frequently"
+    ]
+   }
+  },
+  {
+   "id": "n0104",
+   "name": "Dr. Rafael Gomez will order another hemoglobin A1C for Tyler.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez will order another hemoglobin A1C for Tyler."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hemoglobin a1c"
+    ]
+   }
+  },
+  {
+   "id": "n0105",
+   "name": "Dr. Rafael Gomez will order additional blood work to check Tyler's kidney function.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez will order additional blood work to check Tyler's kidney function."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood work",
+     "kidney function"
+    ]
+   }
+  },
+  {
+   "id": "n0106",
+   "name": "Tyler has not had an eye referral for retinopathy.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Tyler has not had an eye referral for retinopathy."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "eye referral",
+     "retinopathy"
+    ]
+   }
+  },
+  {
+   "id": "n0107",
+   "name": "Dr. Rafael Gomez will provide an eye referral to ophthalmology for Tyler.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez will provide an eye referral to ophthalmology for Tyler."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ophthalmology",
+     "eye referral"
+    ]
+   }
+  },
+  {
+   "id": "n0108",
+   "name": "Tyler will continue taking metformin.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Tyler will continue taking metformin."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "metformin"
+    ]
+   }
+  },
+  {
+   "id": "n0109",
+   "name": "Tyler is scheduled to return in about a month to review blood test results.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Tyler is scheduled to return in about a month to review blood test results."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "a month"
+    ]
+   }
+  },
+  {
+   "id": "n0110",
+   "name": "Tyler is doing well with managing high blood pressure.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "Tyler is doing well with managing high blood pressure."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "high blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0111",
+   "name": "Tyler will continue taking norvasc for high blood pressure.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "Tyler will continue taking norvasc for high blood pressure."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "norvasc",
+     "high blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0112",
+   "name": "Tyler requested a refill for norvasc.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "Tyler requested a refill for norvasc."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "norvasc"
+    ]
+   }
+  },
+  {
+   "id": "n0113",
+   "name": "Dr. Rafael Gomez will send a refill prescription for norvasc to Tyler's pharmacy.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez will send a refill prescription for norvasc to Tyler's pharmacy."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "norvasc",
+     "pharmacy"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "Tyler",
+   "target_name": "difficulty swallowing",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0002",
+    "t0008",
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0005",
+   "source_name": "Tyler",
+   "target_name": "diabetes",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "Tyler",
+   "target_name": "high blood pressure",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0019",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "metformin",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0020",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "hemoglobin a1c",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0021",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "diet",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0022",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "exercise",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0021",
+   "source_name": "Tyler",
+   "target_name": "diet",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0016",
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0022",
+   "source_name": "Tyler",
+   "target_name": "exercise",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0023",
+   "source_name": "Tyler",
+   "target_name": "blood sugars",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0024",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "specialist",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0025",
+   "source_name": "Tyler",
+   "target_name": "regimen",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0025",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "regimen",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0019",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "metformin",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0021",
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0020",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "hemoglobin a1c",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0023",
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0026",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "norvasc",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0023",
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "Tyler",
+   "target_name": "high blood pressure",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0023",
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0006",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "high blood pressure",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0027",
+   "source_name": "Tyler",
+   "target_name": "once a week",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0001",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "Tyler",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0044",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "epigastric tenderness",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0042",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "lymph nodes",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0043",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "carotid bruit",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0035",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "narrowing",
+   "relation": "has_diagnosis",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0036",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "stricture",
+   "relation": "has_diagnosis",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0037",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "prilosec",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0040",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "chew foods frequently",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0037",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "prilosec",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0039",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "GI",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0038",
+   "source_name": "prilosec",
+   "target_name": "reflux",
+   "relation": "indicated_for",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0004",
+   "source_name": "prilosec",
+   "target_name": "difficulty swallowing",
+   "relation": "prevents",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0038",
+   "source_name": "prilosec",
+   "target_name": "reflux",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0042",
+   "source_name": "Tyler",
+   "target_name": "lymph nodes",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0043",
+   "source_name": "Tyler",
+   "target_name": "carotid bruit",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0044",
+   "source_name": "Tyler",
+   "target_name": "epigastric tenderness",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0047",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "scope",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0004",
+   "source_name": "prilosec",
+   "target_name": "difficulty swallowing",
+   "relation": "indicates_severity_of",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0046",
+   "source_name": "prilosec",
+   "target_name": "narrowing in throat",
+   "relation": "indicates_severity_of",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0036",
+   "source_name": "prilosec",
+   "target_name": "stricture",
+   "relation": "indicates_severity_of",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0053",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "patient",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0005",
+   "source_name": "patient",
+   "target_name": "diabetes",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0020",
+   "source_name": "patient",
+   "target_name": "hemoglobin a1c",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0048",
+   "source_name": "patient",
+   "target_name": "blood work",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0049",
+   "source_name": "patient",
+   "target_name": "kidney function",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0050",
+   "source_name": "patient",
+   "target_name": "eye referral",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0019",
+   "source_name": "patient",
+   "target_name": "metformin",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0048",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "blood work",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0049",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "kidney function",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0006",
+   "source_name": "patient",
+   "target_name": "high blood pressure",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0026",
+   "source_name": "patient",
+   "target_name": "norvasc",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0026",
+   "target": "n0006",
+   "source_name": "norvasc",
+   "target_name": "high blood pressure",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0005",
+   "source_name": "retinopathy",
+   "target_name": "diabetes",
+   "relation": "risk_factor_for",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0005",
+   "source_name": "eye referral",
+   "target_name": "diabetes",
+   "relation": "monitors",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 6,
+  "n_entities_pre_merge": 60,
+  "n_nodes": 113,
+  "n_relations": 53,
+  "seconds": 297.5,
+  "n_findings": 60,
+  "n_findings_raw": 69,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0054",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0062",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0062",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0063",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0064",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0066",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0067",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0072",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0073",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0075",
+   "target": "n0006",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0076",
+   "target": "n0006",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0077",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0078",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0079",
+   "target": "n0029",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0080",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0080",
+   "target": "n0042",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0081",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0082",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0083",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0084",
+   "target": "n0043",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0085",
+   "target": "n0030",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0086",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0087",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0087",
+   "target": "n0044",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0088",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0090",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0091",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0091",
+   "target": "n0045",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0092",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0092",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0093",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0093",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0094",
+   "target": "n0037",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0095",
+   "target": "n0039",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0096",
+   "target": "n0040",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0098",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0099",
+   "target": "n0043",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0100",
+   "target": "n0032",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0101",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0101",
+   "target": "n0046",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0102",
+   "target": "n0047",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0102",
+   "target": "n0039",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0103",
+   "target": "n0040",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0104",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0105",
+   "target": "n0048",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0105",
+   "target": "n0049",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0106",
+   "target": "n0050",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0106",
+   "target": "n0051",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0107",
+   "target": "n0050",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0108",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0109",
+   "target": "n0052",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0110",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0111",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0111",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0112",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0113",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  }
+ ]
+}

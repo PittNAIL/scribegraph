@@ -1,0 +1,1328 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "ms. james",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0039"
+   ],
+   "mentions": [
+    "ms. james"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "dr. cooper",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0002",
+    "t0003",
+    "t0037",
+    "t0039"
+   ],
+   "mentions": [
+    "dr. cooper"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "42-year-old",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0003"
+   ],
+   "mentions": [
+    "42-year-old"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "female",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0003"
+   ],
+   "mentions": [
+    "female"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "finger",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "right",
+    "note": "hurt during skiing"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0006",
+    "t0009",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0036"
+   ],
+   "mentions": [
+    "finger",
+    "index finger"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "knee pain",
+   "type": "PROBLEM",
+   "mentions": [
+    "knee pain"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "chronic constipation",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "medical problem"
+   },
+   "turn_ids": [
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026"
+   ],
+   "mentions": [
+    "chronic constipation"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "ibuprofen",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "past",
+    "note": "did not help"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "ibuprofen"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "ice",
+   "type": "ACTIVITY",
+   "attributes": {
+    "status": "past",
+    "note": "not used"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "ice"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "splint",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "status": "past",
+    "note": "not used",
+    "purpose": "to support the right finger"
+   },
+   "turn_ids": [
+    "t0013",
+    "t0037"
+   ],
+   "mentions": [
+    "splint"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "seven",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "pain",
+    "value": "7",
+    "unit": "out of 10",
+    "note": "age at which appendix out"
+   },
+   "turn_ids": [
+    "t0016",
+    "t0028"
+   ],
+   "mentions": [
+    "seven"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "saturday",
+   "type": "TIME",
+   "attributes": {
+    "note": "incident occurred"
+   },
+   "turn_ids": [
+    "t0007",
+    "t0008"
+   ],
+   "mentions": [
+    "saturday"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "five days",
+   "type": "TIME",
+   "attributes": {
+    "note": "duration of pain"
+   },
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "five days"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "double black diamonds",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "skiing",
+    "note": "high difficulty level"
+   },
+   "turn_ids": [
+    "t0006",
+    "t0017"
+   ],
+   "mentions": [
+    "double black diamonds"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "miralax",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "seems to flow nicely"
+   },
+   "turn_ids": [
+    "t0024",
+    "t0025",
+    "t0026"
+   ],
+   "mentions": [
+    "miralax"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "appendix out",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "appendectomy",
+    "status": "past",
+    "performer": "surgeon",
+    "body_site": "appendix",
+    "note": "when ms. james was seven"
+   },
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "appendix out"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "x-ray",
+   "type": "LAB_TEST",
+   "attributes": {
+    "note": "of right hand"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "x-ray"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "right hand",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "normal x-ray"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "right hand"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "joint",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "right",
+    "note": "in the right places"
+   },
+   "turn_ids": [
+    "t0029",
+    "t0033",
+    "t0035",
+    "t0037"
+   ],
+   "mentions": [
+    "distal interphalangeal joint",
+    "joint",
+    "joints"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "bones",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "right",
+    "note": "in the right places"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "bones"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "fractures",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "no fractures"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "fractures"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "sprain",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "distal interphalangeal joint",
+    "side": "right",
+    "body_part": "index finger"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "sprain"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "mobic",
+   "type": "MEDICATION",
+   "attributes": {
+    "dose": "15 milligrams",
+    "unit": "milligrams",
+    "frequency": "once a day",
+    "note": "strong anti-inflammatory"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "mobic"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "15 milligrams",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "dose",
+    "value": "15",
+    "unit": "milligrams"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "15 milligrams"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "once a day",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "frequency",
+    "value": "once",
+    "unit": "day"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "once a day"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "14",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "quantity",
+    "value": "14"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "14"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "two weeks",
+   "type": "TIME",
+   "attributes": {
+    "note": "follow-up appointment"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "two weeks"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "hand therapy",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "therapy",
+    "status": "planned",
+    "note": "if needed"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "hand therapy"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "dragon",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "likely a voice recognition system"
+   },
+   "turn_ids": [
+    "t0039",
+    "t0041"
+   ],
+   "mentions": [
+    "dragon"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "Patient is a 42-year-old female.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0003"
+   ],
+   "mentions": [
+    "Patient is a 42-year-old female."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ms. james"
+    ]
+   }
+  },
+  {
+   "id": "n0031",
+   "name": "Patient injured right index finger while skiing on Saturday.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004",
+    "t0006",
+    "t0008"
+   ],
+   "mentions": [
+    "Patient injured right index finger while skiing on Saturday."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "finger",
+     "index finger"
+    ]
+   }
+  },
+  {
+   "id": "n0032",
+   "name": "Right index finger pain has been present for five days.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "Right index finger pain has been present for five days."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "index finger pain"
+    ]
+   }
+  },
+  {
+   "id": "n0033",
+   "name": "Patient took ibuprofen for the right index finger pain, which did not help.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Patient took ibuprofen for the right index finger pain, which did not help."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ibuprofen",
+     "index finger pain"
+    ]
+   }
+  },
+  {
+   "id": "n0034",
+   "name": "Patient has not iced or splinted the right index finger.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient has not iced or splinted the right index finger."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ice",
+     "splint",
+     "index finger"
+    ]
+   }
+  },
+  {
+   "id": "n0035",
+   "name": "Patient rates the right index finger pain as a seven out of ten.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "Patient rates the right index finger pain as a seven out of ten."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "index finger pain"
+    ]
+   }
+  },
+  {
+   "id": "n0036",
+   "name": "No other injuries occurred during the skiing incident.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "No other injuries occurred during the skiing incident."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "injuries"
+    ]
+   }
+  },
+  {
+   "id": "n0037",
+   "name": "Patient has chronic constipation.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "Patient has chronic constipation."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chronic constipation"
+    ]
+   }
+  },
+  {
+   "id": "n0038",
+   "name": "Patient reports chronic constipation.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "Patient reports chronic constipation."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chronic constipation"
+    ]
+   }
+  },
+  {
+   "id": "n0039",
+   "name": "Patient takes miralax for chronic constipation.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Patient takes miralax for chronic constipation."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "miralax",
+     "chronic constipation"
+    ]
+   }
+  },
+  {
+   "id": "n0040",
+   "name": "Miralax seems to be effective for Patient's chronic constipation.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Miralax seems to be effective for Patient's chronic constipation."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "miralax",
+     "chronic constipation"
+    ]
+   }
+  },
+  {
+   "id": "n0041",
+   "name": "Patient had an appendectomy at age seven.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "Patient had an appendectomy at age seven."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "appendix out",
+     "seven"
+    ]
+   }
+  },
+  {
+   "id": "n0042",
+   "name": "X-ray of Patient's right hand shows normal appearance with no fractures.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "X-ray of Patient's right hand shows normal appearance with no fractures."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "x-ray",
+     "right hand",
+     "fractures"
+    ]
+   }
+  },
+  {
+   "id": "n0043",
+   "name": "Patient experiences pain when the index finger is pushed, pulled, or squeezed.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0030",
+    "t0031",
+    "t0033",
+    "t0035"
+   ],
+   "mentions": [
+    "Patient experiences pain when the index finger is pushed, pulled, or squeezed."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "finger",
+     "joint"
+    ]
+   }
+  },
+  {
+   "id": "n0044",
+   "name": "Patient has a sprain of the distal interphalangeal joint of the right index finger.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Patient has a sprain of the distal interphalangeal joint of the right index finger."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "sprain",
+     "distal interphalangeal joint"
+    ]
+   }
+  },
+  {
+   "id": "n0045",
+   "name": "Clinician will apply a splint to the right index finger.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Clinician will apply a splint to the right index finger."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "splint"
+    ]
+   }
+  },
+  {
+   "id": "n0046",
+   "name": "Patient will be prescribed Mobic at a dose of 15 milligrams once a day for 14 days.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Patient will be prescribed Mobic at a dose of 15 milligrams once a day for 14 days."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "mobic",
+     "15 milligrams",
+     "once a day",
+     "14"
+    ]
+   }
+  },
+  {
+   "id": "n0047",
+   "name": "Patient is scheduled to return in two weeks to see Dr. Cooper.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Patient is scheduled to return in two weeks to see Dr. Cooper."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "dr. cooper",
+     "two weeks"
+    ]
+   }
+  },
+  {
+   "id": "n0048",
+   "name": "Clinician will order the medications and procedures mentioned.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "Clinician will order the medications and procedures mentioned."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "dragon",
+     "medications",
+     "procedures"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "ms. james",
+   "target_name": "dr. cooper",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0003"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0014",
+   "source_name": "ms. james",
+   "target_name": "double black diamonds",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0008",
+   "source_name": "ms. james",
+   "target_name": "ibuprofen",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0009",
+   "source_name": "ms. james",
+   "target_name": "ice",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0010",
+   "source_name": "ms. james",
+   "target_name": "splint",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0007",
+   "source_name": "ms. james",
+   "target_name": "chronic constipation",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0007",
+   "source_name": "ms. james",
+   "target_name": "chronic constipation",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0015",
+   "source_name": "ms. james",
+   "target_name": "miralax",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0016",
+   "source_name": "ms. james",
+   "target_name": "appendix out",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0007",
+   "source_name": "miralax",
+   "target_name": "chronic constipation",
+   "relation": "improves",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0017",
+   "source_name": "ms. james",
+   "target_name": "x-ray",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0021",
+   "source_name": "x-ray",
+   "target_name": "fractures",
+   "relation": "rules_out",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0005",
+   "source_name": "ms. james",
+   "target_name": "finger",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0030",
+    "t0031",
+    "t0034",
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0022",
+   "source_name": "ms. james",
+   "target_name": "sprain",
+   "relation": "has_diagnosis",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0010",
+   "source_name": "ms. james",
+   "target_name": "splint",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0023",
+   "source_name": "ms. james",
+   "target_name": "mobic",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0023",
+   "target": "n0022",
+   "source_name": "mobic",
+   "target_name": "sprain",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0023",
+   "target": "n0029",
+   "source_name": "mobic",
+   "target_name": "dragon",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0041"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0028",
+   "source_name": "ms. james",
+   "target_name": "hand therapy",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0001",
+   "source_name": "dr. cooper",
+   "target_name": "ms. james",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "ms. james",
+   "target_name": "dr. cooper",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 3,
+  "n_entities_pre_merge": 32,
+  "n_nodes": 48,
+  "n_relations": 21,
+  "seconds": 116.8,
+  "n_findings": 19,
+  "n_findings_raw": 19,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0030",
+   "target": "n0001",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0003"
+   ]
+  },
+  {
+   "source": "n0031",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0033",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0034",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0034",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0034",
+   "target": "n0005",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0042",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0042",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0042",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0043",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0030",
+    "t0031",
+    "t0033",
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0043",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033",
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0019",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0045",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0046",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0046",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0046",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0046",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0048",
+   "target": "n0029",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  }
+ ]
+}

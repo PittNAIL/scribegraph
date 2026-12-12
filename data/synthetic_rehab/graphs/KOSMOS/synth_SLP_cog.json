@@ -1,0 +1,313 @@
+{
+ "nodes": [
+  {
+   "id": "synth_rehab_2_n0001",
+   "name": "patient",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "patient_agreement": "will ask the patient's son to quiz the patient.",
+    "name": "patient"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0005",
+    "t0019",
+    "t0020",
+    "t0023",
+    "t0024"
+   ],
+   "mentions": [
+    "patient"
+   ]
+  },
+  {
+   "id": "synth_rehab_2_n0002",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "clinician"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0005",
+    "t0011"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez",
+    "clinician"
+   ]
+  },
+  {
+   "id": "synth_rehab_2_n0003",
+   "name": "memory notebook",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "context": "during visit",
+    "notes": "Patient forgot the memory notebook in the car twice and plans to keep it with their keys."
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0005",
+    "t0019",
+    "t0023"
+   ],
+   "mentions": [
+    "memory notebook"
+   ]
+  },
+  {
+   "id": "synth_rehab_2_n0004",
+   "name": "blood pressure pill (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "indication": "for blood pressure",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "blood pressure pill"
+   ]
+  },
+  {
+   "id": "synth_rehab_2_n0005",
+   "name": "Eliquis",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_raw": "Morning and night",
+    "indication": "for the blood",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0006",
+    "t0007",
+    "t0009"
+   ],
+   "mentions": [
+    "Eliquis",
+    "thinner"
+   ],
+   "cui": "C3530466"
+  },
+  {
+   "id": "synth_rehab_2_n0006",
+   "name": "Storing occupation",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "story recall task",
+    "value_text": "man went to the store to buy milk and bread, but the store was closed",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0011",
+    "t0012",
+    "t0013"
+   ],
+   "mentions": [
+    "store"
+   ],
+   "cui": "C0403098"
+  },
+  {
+   "id": "synth_rehab_2_n0007",
+   "name": "Baker (occupation)",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "story recall task",
+    "value_text": "man went to the bakery instead",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0011",
+    "t0012",
+    "t0015",
+    "t0016"
+   ],
+   "mentions": [
+    "bakery"
+   ],
+   "cui": "C0238749"
+  },
+  {
+   "id": "synth_rehab_2_n0008",
+   "name": "Milk",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "story recall task",
+    "value_text": "milk",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0011",
+    "t0013",
+    "t0014",
+    "t0016"
+   ],
+   "mentions": [
+    "milk"
+   ],
+   "cui": "C2825079"
+  },
+  {
+   "id": "synth_rehab_2_n0009",
+   "name": "Bread",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "story recall task",
+    "value_text": "bread",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0011",
+    "t0016"
+   ],
+   "mentions": [
+    "bread"
+   ],
+   "cui": "C0006138"
+  },
+  {
+   "id": "synth_rehab_2_n0010",
+   "name": "Animals",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "animal naming task",
+    "value_text": "dog, cat, horse, cow, lion, tiger, bear, bird, fish, snake, monkey",
+    "context": "during visit",
+    "notes": "patient named twelve animals this time compared to nine last week"
+   },
+   "turn_ids": [
+    "t0017",
+    "t0018"
+   ],
+   "mentions": [
+    "animals",
+    "bear",
+    "bird",
+    "cat",
+    "cow",
+    "dog",
+    "fish",
+    "horse",
+    "lion",
+    "monkey",
+    "snake",
+    "tiger"
+   ],
+   "cui": "C0003062"
+  },
+  {
+   "id": "synth_rehab_2_n0011",
+   "name": "difficulty speaking when tired",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "temporality": "intermittent",
+    "impact": "hard to concentrate at work",
+    "notes": "Occurs when the patient is tired."
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "tired",
+    "words come slower"
+   ]
+  },
+  {
+   "id": "synth_rehab_2_n0012",
+   "name": "Naming",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "category naming",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_duration": "five minutes a day",
+    "notes": "Practice at home every morning using the memory notebook."
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "category naming"
+   ],
+   "cui": "C0233735"
+  },
+  {
+   "id": "synth_rehab_2_n0013",
+   "name": "son",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "role": "helper in quizzing the patient",
+    "relationship": "son of the patient",
+    "name": "son"
+   },
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "son"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "synth_rehab_2_n0002",
+   "target": "synth_rehab_2_n0003",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "memory notebook",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez is noting the patient's use of the memory notebook during the visit.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0023"
+   ]
+  },
+  {
+   "source": "synth_rehab_2_n0011",
+   "target": "synth_rehab_2_n0002",
+   "source_name": "difficulty speaking when tired",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's difficulty speaking when tired.",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "synth_rehab_2_n0002",
+   "target": "synth_rehab_2_n0012",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "Naming",
+   "relation": "recommended",
+   "explanation": "The clinician recommended the patient practice category naming.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  }
+ ]
+}

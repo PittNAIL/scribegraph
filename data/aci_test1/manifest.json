@@ -1,0 +1,15 @@
+{
+ "dataset": "ACI-Bench test set 1 (MEDIQA-Chat 2023 Task B), 40 encounters, CC BY 4.0",
+ "model": "Qwen2.5-32B-Instruct (AWQ) builds both systems' graphs and writes the notes",
+ "systems": {
+  "ScribeGraph": "ScribeGraph graph (entities, relations, clinical statements)",
+  "KOSMOS": "KOSMOS graph"
+ },
+ "notes": {
+  "<system>_nodes": "note written from the graph's nodes only",
+  "<system>_rels": "note written from nodes and relations"
+ },
+ "scores": "MedCon (QuickUMLS, UMLS 2024AA); FactEHR with a gpt-oss-20B judge (factehr_gptoss, shown) and a Llama-3.3-70B judge (factehr_llama70b)",
+ "faithfulness": "graph items judged by Llama-3.3-70B: supported by the turns they cite, and anywhere in the transcript",
+ "cost": "see cost.json (measured tokens; calls and seconds from the build logs)"
+}

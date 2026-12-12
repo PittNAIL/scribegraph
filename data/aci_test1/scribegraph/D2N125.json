@@ -1,0 +1,2301 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "Mr. Edwards",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0022"
+   ],
+   "mentions": [
+    "Miss Edwards",
+    "Mr. Edwards"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "Dr. Cruz",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "clinician to check on medication effectiveness"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0003",
+    "t0050"
+   ],
+   "mentions": [
+    "Dr. Cruz"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "54-year-old",
+   "type": "OTHER",
+   "attributes": {
+    "note": "male patient"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "54-year-old"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "facial pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "onset": "couple of months ago",
+    "duration": "two or three months",
+    "severity": "severe",
+    "location": "right face, right cheek bone area",
+    "trigger": "certain temperatures, cold, wind",
+    "note": "comes on suddenly, stabbing, excruciating"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0008",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0018",
+    "t0021",
+    "t0022"
+   ],
+   "mentions": [
+    "facial pain"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "stabbing shooting pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "location": "right face, right cheek bone area"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0010"
+   ],
+   "mentions": [
+    "stabbing shooting pain"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "super hot",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "location": "right face, right cheek bone area"
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "super hot"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "numbness",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "location": "face"
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "numbness"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "tingling",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "location": "face",
+    "note": "side effect of medication"
+   },
+   "turn_ids": [
+    "t0007",
+    "t0046"
+   ],
+   "mentions": [
+    "tingling"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "weakness",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "location": "side of the face",
+    "note": "when smiling or doing other things"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "weakness"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "right side",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "right",
+    "note": "pain location"
+   },
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "right side"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "left side",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "left",
+    "note": "no pain"
+   },
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "left side"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "eyes",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "no weakness"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "eyes"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "vision",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "unchanged"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "vision"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "smile",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "smiling",
+    "note": "no weakness",
+    "context": "checking for weakness"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "smile"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "family doctor",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "referred to Dr. Cruz"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0016"
+   ],
+   "mentions": [
+    "family doctor"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "one month",
+   "type": "TIME",
+   "attributes": {
+    "note": "duration of pain"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0006",
+    "t0051",
+    "t0052"
+   ],
+   "mentions": [
+    "couple of months",
+    "one month",
+    "two or three months"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "stabbing severe pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "severity": "excruciating",
+    "status": "current",
+    "note": "happens sometimes"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "stabbing severe pain"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "motrin",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "past",
+    "note": "tried but did not help"
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "ibuprofen",
+    "motrin"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "tiger balm",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "past",
+    "note": "tried but did not help"
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "tiger balm"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "hour",
+   "type": "TIME",
+   "attributes": {
+    "note": "duration of pain episodes"
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "few minutes",
+    "hour"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "neurosurgeon",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "recommended by family doctor"
+   },
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "neurosurgeon"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "multiple sclerosis",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "asked about history"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "multiple sclerosis"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "brain tumors",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "asked about history"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "brain tumors"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "headache",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "occasional, not migraines"
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "headache"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "migraines",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past"
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "migraines"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "tylenol",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "taken for occasional headaches"
+   },
+   "turn_ids": [
+    "t0020",
+    "t0042"
+   ],
+   "mentions": [
+    "medications",
+    "tylenol"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "follow-up",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "exam",
+    "status": "planned",
+    "note": "appointment to check medication effectiveness"
+   },
+   "turn_ids": [
+    "t0022",
+    "t0051",
+    "t0052"
+   ],
+   "mentions": [
+    "follow-up",
+    "physical exam"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "finger",
+   "type": "BODY_PART",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "finger"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "teeth",
+   "type": "BODY_PART",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "teeth"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "ear",
+   "type": "BODY_PART",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "ear"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "cotton tape",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "to check sensation"
+   },
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "cotton tape"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "face",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "right side",
+    "note": "numbness, dull sensation"
+   },
+   "turn_ids": [
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033"
+   ],
+   "mentions": [
+    "face"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "needle",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "to check sharp vs dull sensation"
+   },
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "needle"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "MRI",
+   "type": "LAB_TEST",
+   "attributes": {
+    "note": "already reviewed"
+   },
+   "turn_ids": [
+    "t0034",
+    "t0036"
+   ],
+   "mentions": [
+    "MRI"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "small blood vessel",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "abutting and pinching the trigeminal nerve"
+   },
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "small blood vessel"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "trigeminal nerve",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "nerve from the brainstem to the face"
+   },
+   "turn_ids": [
+    "t0036",
+    "t0038",
+    "t0042",
+    "t0043"
+   ],
+   "mentions": [
+    "trigeminal nerve"
+   ]
+  },
+  {
+   "id": "n0037",
+   "name": "nerve compression",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "causes shooting electrical pain in the face"
+   },
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "nerve compression"
+   ]
+  },
+  {
+   "id": "n0038",
+   "name": "shooting electrical pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "face"
+   },
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "shooting electrical pain"
+   ]
+  },
+  {
+   "id": "n0039",
+   "name": "trigeminal neuralgia",
+   "type": "PROBLEM",
+   "turn_ids": [
+    "t0036",
+    "t0038",
+    "t0039",
+    "t0042",
+    "t0043",
+    "t0044"
+   ],
+   "mentions": [
+    "trigeminal neuralgia"
+   ]
+  },
+  {
+   "id": "n0040",
+   "name": "gabapentin",
+   "type": "MEDICATION",
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "gabapentin"
+   ]
+  },
+  {
+   "id": "n0041",
+   "name": "tegretol",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "planned",
+    "note": "prescribed for pain management"
+   },
+   "turn_ids": [
+    "t0040",
+    "t0044",
+    "t0047",
+    "t0049",
+    "t0050",
+    "t0052"
+   ],
+   "mentions": [
+    "tegretol"
+   ]
+  },
+  {
+   "id": "n0042",
+   "name": "surgery",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "decompression",
+    "body_site": "trigeminal nerve",
+    "note": "considered if medications aren't enough"
+   },
+   "turn_ids": [
+    "t0042",
+    "t0043"
+   ],
+   "mentions": [
+    "surgery"
+   ]
+  },
+  {
+   "id": "n0043",
+   "name": "memory loss",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "potential",
+    "note": "side effect of medication"
+   },
+   "turn_ids": [
+    "t0046"
+   ],
+   "mentions": [
+    "memory loss"
+   ]
+  },
+  {
+   "id": "n0044",
+   "name": "imbalance",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "potential",
+    "note": "side effect of medication"
+   },
+   "turn_ids": [
+    "t0046"
+   ],
+   "mentions": [
+    "imbalance"
+   ]
+  },
+  {
+   "id": "n0045",
+   "name": "dermatologic",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "potential",
+    "note": "side effect of medication"
+   },
+   "turn_ids": [
+    "t0046"
+   ],
+   "mentions": [
+    "dermatologic"
+   ]
+  },
+  {
+   "id": "n0046",
+   "name": "genetic testing",
+   "type": "LAB_TEST",
+   "attributes": {
+    "note": "to ensure safety of tegretol"
+   },
+   "turn_ids": [
+    "t0047"
+   ],
+   "mentions": [
+    "genetic testing"
+   ]
+  },
+  {
+   "id": "n0047",
+   "name": "pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "being treated with tegretol"
+   },
+   "turn_ids": [
+    "t0049",
+    "t0050"
+   ],
+   "mentions": [
+    "pain"
+   ]
+  },
+  {
+   "id": "n0048",
+   "name": "surgical options",
+   "type": "PROCEDURE",
+   "attributes": {
+    "status": "planned",
+    "note": "if tegretol does not work"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "surgical options"
+   ]
+  },
+  {
+   "id": "n0049",
+   "name": "patient",
+   "type": "PERSON_PATIENT"
+  },
+  {
+   "id": "n0050",
+   "name": "Patient is a 54-year-old male",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "Patient is a 54-year-old male"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "age",
+     "gender"
+    ]
+   }
+  },
+  {
+   "id": "n0051",
+   "name": "Patient reports facial pain for two or three months",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004",
+    "t0006"
+   ],
+   "mentions": [
+    "Patient reports facial pain for two or three months"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "facial pain"
+    ]
+   }
+  },
+  {
+   "id": "n0052",
+   "name": "Facial pain is described as stabbing and shooting",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004",
+    "t0006"
+   ],
+   "mentions": [
+    "Facial pain is described as stabbing and shooting"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "facial pain"
+    ]
+   }
+  },
+  {
+   "id": "n0053",
+   "name": "Facial pain is localized to the right cheek bone area",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004",
+    "t0006"
+   ],
+   "mentions": [
+    "Facial pain is localized to the right cheek bone area"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "facial pain"
+    ]
+   }
+  },
+  {
+   "id": "n0054",
+   "name": "Patient denies sensory loss such as numbness or tingling in the affected area",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "Patient denies sensory loss such as numbness or tingling in the affected area"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "numbness",
+     "tingling"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "Patient denies similar symptoms on the left side of the face",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "Patient denies similar symptoms on the left side of the face"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "left side"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "Patient denies weakness on the right side of the face including when smiling or moving eyes",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "Patient denies weakness on the right side of the face including when smiling or moving eyes"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "weakness",
+     "smile",
+     "eyes"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "Patient's vision has not changed",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008",
+    "t0010"
+   ],
+   "mentions": [
+    "Patient's vision has not changed"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "vision"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "Patient does not report weakness on the side of the face when smiling.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient does not report weakness on the side of the face when smiling."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "weakness"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "Patient does not report weakness in the eyes.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient does not report weakness in the eyes."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "weakness"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "Patient experiences stabbing severe pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient experiences stabbing severe pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "stabbing severe pain"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "Facial pain is triggered by certain temperatures and cold conditions.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0011",
+    "t0012"
+   ],
+   "mentions": [
+    "Facial pain is triggered by certain temperatures and cold conditions."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "facial pain"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "Ibuprofen and Motrin have not helped the facial pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "Ibuprofen and Motrin have not helped the facial pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ibuprofen",
+     "motrin",
+     "facial pain"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "Tiger balm has not helped the facial pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "Tiger balm has not helped the facial pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "tiger balm",
+     "facial pain"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Pain episodes last from a few minutes to about an hour.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Pain episodes last from a few minutes to about an hour."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "few minutes",
+     "hour"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "Patient has not been diagnosed with multiple sclerosis or brain tumors.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "Patient has not been diagnosed with multiple sclerosis or brain tumors."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "multiple sclerosis",
+     "brain tumors"
+    ]
+   }
+  },
+  {
+   "id": "n0066",
+   "name": "Patient denies history of multiple sclerosis or brain tumors",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "Patient denies history of multiple sclerosis or brain tumors"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "multiple sclerosis",
+     "brain tumors"
+    ]
+   }
+  },
+  {
+   "id": "n0067",
+   "name": "Patient does not have a history of migraines",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "Patient does not have a history of migraines"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "migraines"
+    ]
+   }
+  },
+  {
+   "id": "n0068",
+   "name": "Occasional headaches are managed with Tylenol and typically resolve",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "Occasional headaches are managed with Tylenol and typically resolve"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "headache",
+     "tylenol"
+    ]
+   }
+  },
+  {
+   "id": "n0069",
+   "name": "Facial pain is severe, rated as a ten out of ten",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "Facial pain is severe, rated as a ten out of ten"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "facial pain"
+    ]
+   }
+  },
+  {
+   "id": "n0070",
+   "name": "Facial pain usually lasts a few minutes but can last up to an hour",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "Facial pain usually lasts a few minutes but can last up to an hour"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "facial pain"
+    ]
+   }
+  },
+  {
+   "id": "n0071",
+   "name": "Patient reports numbness on the right side of the face",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Patient reports numbness on the right side of the face"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "face"
+    ]
+   }
+  },
+  {
+   "id": "n0072",
+   "name": "Patient perceives dull sensation on the right side of the face when poked with a needle",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Patient perceives dull sensation on the right side of the face when poked with a needle"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "needle",
+     "face"
+    ]
+   }
+  },
+  {
+   "id": "n0073",
+   "name": "MRI shows a small blood vessel abutting and potentially pinching the trigeminal nerve.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "MRI shows a small blood vessel abutting and potentially pinching the trigeminal nerve."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "MRI",
+     "small blood vessel",
+     "trigeminal nerve"
+    ]
+   }
+  },
+  {
+   "id": "n0074",
+   "name": "Patient may have trigeminal neuralgia due to nerve compression causing shooting electrical pain in the face.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036",
+    "t0038"
+   ],
+   "mentions": [
+    "Patient may have trigeminal neuralgia due to nerve compression causing shooting electrical pain in the face."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "trigeminal neuralgia",
+     "nerve compression",
+     "shooting electrical pain"
+    ]
+   }
+  },
+  {
+   "id": "n0075",
+   "name": "First-line treatment for trigeminal neuralgia includes medications such as gabapentin or tegretol.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0039",
+    "t0040"
+   ],
+   "mentions": [
+    "First-line treatment for trigeminal neuralgia includes medications such as gabapentin or tegretol."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "gabapentin",
+     "tegretol"
+    ]
+   }
+  },
+  {
+   "id": "n0076",
+   "name": "Tegretol is recommended as the initial medication for treating trigeminal neuralgia.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0044"
+   ],
+   "mentions": [
+    "Tegretol is recommended as the initial medication for treating trigeminal neuralgia."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "tegretol"
+    ]
+   }
+  },
+  {
+   "id": "n0077",
+   "name": "Potential side effects of tegretol include memory loss, tingling, imbalance, and dermatologic issues.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0046"
+   ],
+   "mentions": [
+    "Potential side effects of tegretol include memory loss, tingling, imbalance, and dermatologic issues."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "memory loss",
+     "tingling",
+     "imbalance",
+     "dermatologic"
+    ]
+   }
+  },
+  {
+   "id": "n0078",
+   "name": "Patient experienced skin reaction to tegretol",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0047"
+   ],
+   "mentions": [
+    "Patient experienced skin reaction to tegretol"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "tegretol"
+    ]
+   }
+  },
+  {
+   "id": "n0079",
+   "name": "Tegretol may cause side effects such as memory loss, tingling, and imbalance",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0046"
+   ],
+   "mentions": [
+    "Tegretol may cause side effects such as memory loss, tingling, and imbalance"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "tegretol"
+    ]
+   }
+  },
+  {
+   "id": "n0080",
+   "name": "Genetic testing will be done to ensure safety of tegretol for the patient",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0047"
+   ],
+   "mentions": [
+    "Genetic testing will be done to ensure safety of tegretol for the patient"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "genetic testing",
+     "tegretol"
+    ]
+   }
+  },
+  {
+   "id": "n0081",
+   "name": "Dr. Cruz will prescribe tegretol for the patient",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "Dr. Cruz will prescribe tegretol for the patient"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "tegretol"
+    ]
+   }
+  },
+  {
+   "id": "n0082",
+   "name": "If pain persists after tegretol treatment, surgical options will be considered",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "If pain persists after tegretol treatment, surgical options will be considered"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain",
+     "surgical options"
+    ]
+   }
+  },
+  {
+   "id": "n0083",
+   "name": "Patient will return in one month for follow-up",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Patient will return in one month for follow-up"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "follow-up"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "Mr. Edwards",
+   "target_name": "facial pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0005",
+   "source_name": "Mr. Edwards",
+   "target_name": "stabbing shooting pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "Mr. Edwards",
+   "target_name": "super hot",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0014",
+   "source_name": "Mr. Edwards",
+   "target_name": "smile",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0001",
+   "source_name": "Dr. Cruz",
+   "target_name": "Mr. Edwards",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0001",
+   "source_name": "facial pain",
+   "target_name": "Mr. Edwards",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0002",
+   "source_name": "facial pain",
+   "target_name": "Dr. Cruz",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0010",
+   "source_name": "Mr. Edwards",
+   "target_name": "right side",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0011",
+   "source_name": "Mr. Edwards",
+   "target_name": "left side",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0012",
+   "source_name": "Mr. Edwards",
+   "target_name": "eyes",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0013",
+   "source_name": "Mr. Edwards",
+   "target_name": "vision",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0015",
+   "source_name": "Mr. Edwards",
+   "target_name": "family doctor",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0010",
+   "source_name": "facial pain",
+   "target_name": "right side",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0011",
+   "source_name": "facial pain",
+   "target_name": "left side",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0016",
+   "source_name": "facial pain",
+   "target_name": "one month",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0009",
+   "source_name": "patient",
+   "target_name": "weakness",
+   "relation": "denies_condition",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0004",
+   "source_name": "patient",
+   "target_name": "facial pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0017",
+   "source_name": "patient",
+   "target_name": "stabbing severe pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0010",
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0014",
+   "source_name": "patient",
+   "target_name": "smile",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0018",
+   "source_name": "patient",
+   "target_name": "motrin",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0019",
+   "source_name": "patient",
+   "target_name": "tiger balm",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0049",
+   "source_name": "facial pain",
+   "target_name": "patient",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0013",
+   "source_name": "facial pain",
+   "target_name": "vision",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0012",
+   "source_name": "facial pain",
+   "target_name": "eyes",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0015",
+   "source_name": "patient",
+   "target_name": "family doctor",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0049",
+   "source_name": "family doctor",
+   "target_name": "patient",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0021",
+   "source_name": "family doctor",
+   "target_name": "neurosurgeon",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0022",
+   "source_name": "patient",
+   "target_name": "multiple sclerosis",
+   "relation": "denies_family_history_of",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0023",
+   "source_name": "patient",
+   "target_name": "brain tumors",
+   "relation": "denies_family_history_of",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0022",
+   "source_name": "Mr. Edwards",
+   "target_name": "multiple sclerosis",
+   "relation": "denies_condition",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0023",
+   "source_name": "Mr. Edwards",
+   "target_name": "brain tumors",
+   "relation": "denies_condition",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0024",
+   "source_name": "Mr. Edwards",
+   "target_name": "headache",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0025",
+   "source_name": "Mr. Edwards",
+   "target_name": "migraines",
+   "relation": "denies_condition",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0026",
+   "source_name": "Mr. Edwards",
+   "target_name": "tylenol",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0027",
+   "source_name": "Mr. Edwards",
+   "target_name": "follow-up",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0039",
+   "source_name": "patient",
+   "target_name": "trigeminal neuralgia",
+   "relation": "has_diagnosis",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0035",
+   "target": "n0037",
+   "source_name": "small blood vessel",
+   "target_name": "nerve compression",
+   "relation": "causes",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0038",
+   "source_name": "nerve compression",
+   "target_name": "shooting electrical pain",
+   "relation": "causes",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0039",
+   "source_name": "nerve compression",
+   "target_name": "trigeminal neuralgia",
+   "relation": "supports_diagnosis_of",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0039",
+   "source_name": "tegretol",
+   "target_name": "trigeminal neuralgia",
+   "relation": "indicated_for",
+   "evidence_turn_ids": [
+    "t0044"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0043",
+   "source_name": "tegretol",
+   "target_name": "memory loss",
+   "relation": "causes_adverse_effect",
+   "evidence_turn_ids": [
+    "t0046"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0008",
+   "source_name": "tegretol",
+   "target_name": "tingling",
+   "relation": "causes_adverse_effect",
+   "evidence_turn_ids": [
+    "t0046"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0044",
+   "source_name": "tegretol",
+   "target_name": "imbalance",
+   "relation": "causes_adverse_effect",
+   "evidence_turn_ids": [
+    "t0046"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0045",
+   "source_name": "tegretol",
+   "target_name": "dermatologic",
+   "relation": "causes_adverse_effect",
+   "evidence_turn_ids": [
+    "t0046",
+    "t0047"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0047",
+   "source_name": "patient",
+   "target_name": "pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0047",
+   "source_name": "tegretol",
+   "target_name": "pain",
+   "relation": "indicated_for",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 5,
+  "n_entities_pre_merge": 56,
+  "n_nodes": 83,
+  "n_relations": 46,
+  "seconds": 219.4,
+  "n_findings": 34,
+  "n_findings_raw": 36,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0051",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0054",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0055",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0056",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0056",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0057",
+   "target": "n0013",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0011",
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0018",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0020",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0067",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0070",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0071",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0072",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0072",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0039",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0036",
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0037",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0038",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0075",
+   "target": "n0040",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0075",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "n0076",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0044"
+   ]
+  },
+  {
+   "source": "n0077",
+   "target": "n0043",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0046"
+   ]
+  },
+  {
+   "source": "n0077",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0046"
+   ]
+  },
+  {
+   "source": "n0077",
+   "target": "n0044",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0046"
+   ]
+  },
+  {
+   "source": "n0077",
+   "target": "n0045",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0046"
+   ]
+  },
+  {
+   "source": "n0078",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "n0079",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0080",
+   "target": "n0046",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "n0080",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "n0081",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0082",
+   "target": "n0047",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0082",
+   "target": "n0048",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0083",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  }
+ ]
+}

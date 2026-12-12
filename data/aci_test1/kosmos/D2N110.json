@@ -1,0 +1,1108 @@
+{
+ "nodes": [
+  {
+   "id": "test1_22_n0001",
+   "name": "foot wound",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "a couple of weeks",
+    "body_site": "right foot",
+    "temporality": "persistent",
+    "course": "not getting better",
+    "impact": "stops me from exercising",
+    "notes": "yellow slough present with minimal granulation tissue"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0004",
+    "t0031",
+    "t0033"
+   ],
+   "mentions": [
+    "dorsal aspect",
+    "fifth mtp joint",
+    "granulation tissue",
+    "lateral right foot",
+    "sore",
+    "wound",
+    "yellow slough"
+   ]
+  },
+  {
+   "id": "test1_22_n0002",
+   "name": "diabetes",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "impact": "makes my blood sugar harder to control",
+    "notes": "last hgb a1c was a little over eight"
+   },
+   "turn_ids": [
+    "t0030",
+    "t0035"
+   ],
+   "mentions": [
+    "diabetes"
+   ]
+  },
+  {
+   "id": "test1_22_n0003",
+   "name": "collagenase ointment (new)",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "prescribe collagenase ointment",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "wound",
+    "procedure_location": "outpatient clinic",
+    "procedure_outcome": "until we see the wound shrinking and a nice pink tissue is present"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "collagenase ointment",
+    "debridement"
+   ]
+  },
+  {
+   "id": "test1_22_n0004",
+   "name": "patient",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "wayne",
+    "patient_agreement": "agrees with the recommended medical treatment plan"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "patient",
+    "wayne"
+   ]
+  },
+  {
+   "id": "test1_22_n0005",
+   "name": "clinician",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "primary care doctor",
+    "notes": "referred the patient to the current clinician",
+    "name": "clinician"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0004"
+   ],
+   "mentions": [
+    "clinician",
+    "pcp",
+    "podiatrist"
+   ]
+  },
+  {
+   "id": "test1_22_n0006",
+   "name": "neuropathy",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "foot",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "neuropathy"
+   ]
+  },
+  {
+   "id": "test1_22_n0007",
+   "name": "blister",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "foot",
+    "course": "getting worse",
+    "notes": "developed due to new shoes"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "blister"
+   ]
+  },
+  {
+   "id": "test1_22_n0008",
+   "name": "antibiotics (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "used to take",
+    "indication": "for the wound on the foot"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "antibiotics"
+   ]
+  },
+  {
+   "id": "test1_22_n0009",
+   "name": "fever",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "fever"
+   ]
+  },
+  {
+   "id": "test1_22_n0010",
+   "name": "chills",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "chills"
+   ]
+  },
+  {
+   "id": "test1_22_n0011",
+   "name": "drainage",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "wound"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "drainage"
+   ]
+  },
+  {
+   "id": "test1_22_n0012",
+   "name": "wearing a sock",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "wearing a sock",
+    "activity_context": "when taking off the sock"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "sock"
+   ]
+  },
+  {
+   "id": "test1_22_n0013",
+   "name": "hgb a1c",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "result_value": "a little over eight",
+    "status": "resolved"
+   },
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "eight",
+    "hgb a1c"
+   ]
+  },
+  {
+   "id": "test1_22_n0014",
+   "name": "temperature",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "result_value": "ninety eight . one",
+    "result_unit": "degrees",
+    "interpretation": "normal",
+    "collection_time": "today"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "ninety eight . one",
+    "temperature"
+   ]
+  },
+  {
+   "id": "test1_22_n0015",
+   "name": "heart rate",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "result_value": "seventy two",
+    "result_unit": "bpm",
+    "interpretation": "normal",
+    "collection_time": "today"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "heart rate",
+    "seventy two"
+   ]
+  },
+  {
+   "id": "test1_22_n0016",
+   "name": "respirations",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "result_value": "sixteen",
+    "result_unit": "bpm",
+    "interpretation": "normal",
+    "collection_time": "today"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "respirations",
+    "sixteen"
+   ]
+  },
+  {
+   "id": "test1_22_n0017",
+   "name": "blood pressure",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "result_value": "one ten over sixty five",
+    "result_unit": "mmHg",
+    "interpretation": "normal",
+    "collection_time": "today"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "blood pressure",
+    "one ten over sixty five"
+   ]
+  },
+  {
+   "id": "test1_22_n0018",
+   "name": "foot exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "foot exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "foot",
+    "procedure_performer": "primary care doctor",
+    "procedure_date": "today",
+    "procedure_outcome": "no complications"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "foot exam"
+   ]
+  },
+  {
+   "id": "test1_22_n0019",
+   "name": "erythema",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "erythema"
+   ]
+  },
+  {
+   "id": "test1_22_n0020",
+   "name": "cellulitis",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "cellulitis"
+   ]
+  },
+  {
+   "id": "test1_22_n0021",
+   "name": "fluid collection",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true",
+    "body_site": "foot"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "fluid collection"
+   ]
+  },
+  {
+   "id": "test1_22_n0022",
+   "name": "necrosis",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true",
+    "body_site": "foot"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "necrosis"
+   ]
+  },
+  {
+   "id": "test1_22_n0023",
+   "name": "odor",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "value_text": "no odor",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "odor"
+   ]
+  },
+  {
+   "id": "test1_22_n0024",
+   "name": "bony exposure",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true",
+    "body_site": "foot"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "bony exposure"
+   ]
+  },
+  {
+   "id": "test1_22_n0025",
+   "name": "vascular exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "vascular exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "foot",
+    "procedure_outcome": "no palpable dp or pt pulses but doppler signs are present"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "bilateral femoral",
+    "doppler signs",
+    "dp pulses",
+    "palpable",
+    "popliteal pulses",
+    "pt pulses",
+    "vascular exam"
+   ]
+  },
+  {
+   "id": "test1_22_n0026",
+   "name": "right foot x-ray",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "interpretation": "no evidence of osteomyelitis",
+    "notes": "done before the doctor came into the room"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "right foot x-ray"
+   ]
+  },
+  {
+   "id": "test1_22_n0027",
+   "name": "osteomyelitis",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no evidence",
+    "body_site": "foot",
+    "notes": "related to potential bone infection"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "bone infection",
+    "osteomyelitis"
+   ]
+  },
+  {
+   "id": "test1_22_n0028",
+   "name": "diabetic foot ulcer",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "foot",
+    "notes": "being treated with debridement and collagenase ointment"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "diabetic foot ulcer"
+   ]
+  },
+  {
+   "id": "test1_22_n0029",
+   "name": "ankle brachial index (ABI)",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "notes": "to be ordered to determine the blood supply to the foot"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "ABI",
+    "ankle brachial index"
+   ]
+  },
+  {
+   "id": "test1_22_n0030",
+   "name": "dead tissue",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "debridement",
+    "value_text": "present",
+    "context": "during visit",
+    "notes": "to be removed from the wound"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "dead tissue"
+   ]
+  },
+  {
+   "id": "test1_22_n0031",
+   "name": "collagenase ointment (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "frequency_text": "once daily",
+    "route": "topical",
+    "indication": "for diabetic foot ulcer",
+    "medication_status": "about to start"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "once daily"
+   ]
+  },
+  {
+   "id": "test1_22_n0032",
+   "name": "dry sterile dressing",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "dry sterile dressing",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "wound",
+    "procedure_location": "home"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "dry sterile dressing"
+   ]
+  },
+  {
+   "id": "test1_22_n0033",
+   "name": "surgical shoe",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "wear surgical shoe",
+    "activity_context": "to take pressure off of the area",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "surgical shoe"
+   ]
+  },
+  {
+   "id": "test1_22_n0034",
+   "name": "antibiotics (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "antibiotics"
+   ]
+  },
+  {
+   "id": "test1_22_n0035",
+   "name": "follow-up appointment",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "follow-up appointment",
+    "value_text": "in two weeks",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "two weeks"
+   ]
+  },
+  {
+   "id": "test1_22_n0036",
+   "name": "refer to vascular specialist",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "refer to vascular specialist",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "foot",
+    "notes": "referral contingent upon ABI indicating suboptimal blood supply."
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "refer",
+    "vascular specialist"
+   ]
+  },
+  {
+   "id": "test1_22_n0037",
+   "name": "wound healing",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "wound healing",
+    "value_text": "not optimal",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "wound healing"
+   ]
+  },
+  {
+   "id": "test1_22_n0038",
+   "name": "wound",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "foot",
+    "course": "not improving",
+    "impact": "impacts ability to heal due to uncontrolled diabetes"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "wound"
+   ]
+  },
+  {
+   "id": "test1_22_n0039",
+   "name": "diabetic consult",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "diabetic consult",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "notes": "to discuss dietary modifications and improve HbA1c levels"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "diabetic consult"
+   ]
+  },
+  {
+   "id": "test1_22_n0040",
+   "name": "diet",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "modify diet",
+    "activity_context": "during visit",
+    "activity_status": "planned"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "diet"
+   ]
+  },
+  {
+   "id": "test1_22_n0041",
+   "name": "hemoglobin a1c",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "turn_ids": [
+    "t0030",
+    "t0035"
+   ],
+   "mentions": [
+    "hemoglobin a1c"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_22_n0004",
+   "target": "test1_22_n0005",
+   "source_name": "patient",
+   "target_name": "clinician",
+   "relation": "has_provider",
+   "explanation": "The patient is linked to the clinician as their provider of care.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0004"
+   ]
+  },
+  {
+   "source": "test1_22_n0006",
+   "target": "test1_22_n0007",
+   "source_name": "neuropathy",
+   "target_name": "blister",
+   "relation": "causes",
+   "explanation": "Neuropathy led to the development of a blister on the foot.",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "test1_22_n0026",
+   "target": "test1_22_n0027",
+   "source_name": "right foot x-ray",
+   "target_name": "osteomyelitis",
+   "relation": "rules_out",
+   "explanation": "The x-ray shows no evidence of osteomyelitis, which rules out the condition.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_22_n0029",
+   "target": "test1_22_n0028",
+   "source_name": "ankle brachial index (ABI)",
+   "target_name": "diabetic foot ulcer",
+   "relation": "monitors",
+   "explanation": "The ABI is being ordered to monitor the blood supply to the foot, which is related to the diabetic foot ulcer.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_22_n0031",
+   "target": "test1_22_n0028",
+   "source_name": "collagenase ointment (new)",
+   "target_name": "diabetic foot ulcer",
+   "relation": "indicated_for",
+   "explanation": "Collagenase ointment is indicated for treating the diabetic foot ulcer.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_22_n0004",
+   "target": "test1_22_n0002",
+   "source_name": "patient",
+   "target_name": "diabetes",
+   "relation": "has_condition",
+   "explanation": "The patient is documented as having diabetes.",
+   "evidence_turn_ids": [
+    "t0030",
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_22_n0004",
+   "target": "test1_22_n0003",
+   "source_name": "patient",
+   "target_name": "collagenase ointment (new)",
+   "relation": "has_procedure",
+   "explanation": "The patient is planned to receive a debridement and collagenase ointment application.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_22_n0004",
+   "target": "test1_22_n0006",
+   "source_name": "patient",
+   "target_name": "neuropathy",
+   "relation": "has_condition",
+   "explanation": "The patient is documented as having neuropathy.",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "test1_22_n0004",
+   "target": "test1_22_n0009",
+   "source_name": "patient",
+   "target_name": "fever",
+   "relation": "denies_condition",
+   "explanation": "The patient denies having drainage from the wound.",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_22_n0004",
+   "target": "test1_22_n0013",
+   "source_name": "patient",
+   "target_name": "hgb a1c",
+   "relation": "has_lab_test",
+   "explanation": "The patient's HGB A1C is documented.",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "test1_22_n0004",
+   "target": "test1_22_n0014",
+   "source_name": "patient",
+   "target_name": "temperature",
+   "relation": "has_lab_test",
+   "explanation": "The patient's heart rate is documented.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_22_n0004",
+   "target": "test1_22_n0015",
+   "source_name": "patient",
+   "target_name": "heart rate",
+   "relation": "has_lab_test",
+   "explanation": "The patient's heart rate is documented.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_22_n0004",
+   "target": "test1_22_n0016",
+   "source_name": "patient",
+   "target_name": "respirations",
+   "relation": "has_lab_test",
+   "explanation": "The patient had a respiratory rate measurement taken during the visit.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_22_n0004",
+   "target": "test1_22_n0017",
+   "source_name": "patient",
+   "target_name": "blood pressure",
+   "relation": "has_lab_test",
+   "explanation": "The patient had a blood pressure measurement taken during the visit.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_22_n0004",
+   "target": "test1_22_n0018",
+   "source_name": "patient",
+   "target_name": "foot exam",
+   "relation": "has_procedure",
+   "explanation": "The patient underwent a foot exam during the visit.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_22_n0004",
+   "target": "test1_22_n0019",
+   "source_name": "patient",
+   "target_name": "erythema",
+   "relation": "denies_condition",
+   "explanation": "The patient's foot exam showed no evidence of erythema.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_22_n0004",
+   "target": "test1_22_n0020",
+   "source_name": "patient",
+   "target_name": "cellulitis",
+   "relation": "denies_condition",
+   "explanation": "The patient's foot exam showed no evidence of cellulitis.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_22_n0004",
+   "target": "test1_22_n0021",
+   "source_name": "patient",
+   "target_name": "fluid collection",
+   "relation": "denies_condition",
+   "explanation": "The patient's foot exam showed no evidence of fluid collection.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_22_n0004",
+   "target": "test1_22_n0022",
+   "source_name": "patient",
+   "target_name": "necrosis",
+   "relation": "denies_condition",
+   "explanation": "The patient's foot exam showed no evidence of necrosis.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_22_n0004",
+   "target": "test1_22_n0023",
+   "source_name": "patient",
+   "target_name": "odor",
+   "relation": "has_observation",
+   "explanation": "The patient's foot exam showed no odor.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_22_n0004",
+   "target": "test1_22_n0028",
+   "source_name": "patient",
+   "target_name": "diabetic foot ulcer",
+   "relation": "has_condition",
+   "explanation": "The clinician mentions that Wayne has a diabetic foot ulcer.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_22_n0004",
+   "target": "test1_22_n0029",
+   "source_name": "patient",
+   "target_name": "ankle brachial index (ABI)",
+   "relation": "has_lab_test",
+   "explanation": "The clinician plans to order an ABI for Wayne to determine the blood supply to his foot.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_22_n0004",
+   "target": "test1_22_n0040",
+   "source_name": "patient",
+   "target_name": "diet",
+   "relation": "has_activity",
+   "explanation": "The clinician suggests modifying the patient's diet to improve the hemoglobin A1c level.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_22_n0012",
+   "target": "test1_22_n0005",
+   "source_name": "wearing a sock",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's hemoglobin A1c lab test result.",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "test1_22_n0014",
+   "target": "test1_22_n0005",
+   "source_name": "temperature",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's temperature.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_22_n0015",
+   "target": "test1_22_n0005",
+   "source_name": "heart rate",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's heart rate.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_22_n0016",
+   "target": "test1_22_n0005",
+   "source_name": "respirations",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's respirations.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_22_n0017",
+   "target": "test1_22_n0005",
+   "source_name": "blood pressure",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's blood pressure.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_22_n0005",
+   "target": "test1_22_n0023",
+   "source_name": "clinician",
+   "target_name": "odor",
+   "relation": "has_observation",
+   "explanation": "The clinician noted the absence of odor during the visit.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_22_n0024",
+   "target": "test1_22_n0005",
+   "source_name": "bony exposure",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the results of the vascular exam.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_22_n0026",
+   "target": "test1_22_n0005",
+   "source_name": "right foot x-ray",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the results of the right foot x-ray.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_22_n0034",
+   "target": "test1_22_n0005",
+   "source_name": "antibiotics (current)",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the follow-up appointment.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_22_n0005",
+   "target": "test1_22_n0039",
+   "source_name": "clinician",
+   "target_name": "diabetic consult",
+   "relation": "recommended",
+   "explanation": "The clinician recommended a diabetic consult to the patient.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_22_n0005",
+   "target": "test1_22_n0040",
+   "source_name": "clinician",
+   "target_name": "diet",
+   "relation": "recommended",
+   "explanation": "The clinician recommended modifying the patient's diet.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  }
+ ]
+}

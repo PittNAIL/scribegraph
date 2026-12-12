@@ -1,0 +1,540 @@
+[
+ {
+  "eid": "synth_PT_hip",
+  "dataset": "synthetic_PT",
+  "src": "[doctor] Morning. How did you sleep last night?\n[patient] Not great. The hip was aching around three in the morning, maybe a five out of ten.\n[doctor] Did you take anything for it?\n[patient] The nurse gave me the Tylenol at six. It is about a three now.\n[doctor] Okay. Today we will work on getting in and out of bed, walking with the walker, and we will try two steps if you feel up to it.\n[patient] Alright, but go slow with me.\n[doctor] Remember your hip precautions. No bending past ninety, no crossing your legs. Can you tell me the third one?\n[patient] Don't turn the foot in.\n[doctor] Right. Scoot to the edge of the bed. Lead with your left leg, push down with your hands.\n[patient] Like this?\n[doctor] Good. I have my hand on your belt, I am only steadying you. Now sit up.\n[doctor] Any dizziness?\n[patient] A little, it is passing.\n[doctor] Let us sit for a moment. Your blood pressure is one twelve over seventy.\n[doctor] Now stand. Hands on the bed, not on the walker. Nose over toes, push.\n[patient] Okay, I'm up.\n[doctor] Nice. That was with contact guard only. Now walk to the door with the walker. Walker first, then the right leg, then the left.\n[patient] I keep forgetting which leg.\n[doctor] Bad leg goes with the walker. Try again.\n[patient] Walker, right, left.\n[doctor] Good. We did about forty feet. You needed reminders on the sequence the first few steps, then you had it.\n[doctor] Now the two steps. Up with the good, down with the bad. Hold the rail with your left hand.\n[patient] Up with the good. Okay.\n[doctor] I am holding your belt, you are doing most of the work. That was minimal assist on the steps.\n[patient] That was harder than I thought. I'm tired.\n[doctor] That is normal on day two. Sit and rest. Your plan is ankle pumps and quad sets three times a day, ten each.\n[patient] When do I go home?\n[doctor] If the stairs go well tomorrow, the team is looking at Friday. Your daughter will need to be there the first week.\n[patient] She already said she would stay.\n[doctor] Great. We will practise car transfers tomorrow too.",
+  "turns": [
+   {
+    "turn_id": "t0001",
+    "speaker": "D",
+    "text": "Morning. How did the patient sleep last night?"
+   },
+   {
+    "turn_id": "t0002",
+    "speaker": "P",
+    "text": "Not great. The patient's hip was aching around three in the morning, maybe a five out of ten."
+   },
+   {
+    "turn_id": "t0003",
+    "speaker": "D",
+    "text": "Did the patient take anything for the hip pain?"
+   },
+   {
+    "turn_id": "t0004",
+    "speaker": "P",
+    "text": "The nurse gave the patient the Tylenol at six. The Tylenol is about a three now."
+   },
+   {
+    "turn_id": "t0005",
+    "speaker": "D",
+    "text": "Okay. Today we will work on getting the patient in and out of bed, walking with the walker, and we will try two steps if the patient feels up to it."
+   },
+   {
+    "turn_id": "t0006",
+    "speaker": "P",
+    "text": "Alright, but go slow with the patient."
+   },
+   {
+    "turn_id": "t0007",
+    "speaker": "D",
+    "text": "Remember the patient's hip precautions. No bending past ninety, no crossing the patient's legs. Can the patient tell me the third one?"
+   },
+   {
+    "turn_id": "t0008",
+    "speaker": "P",
+    "text": "Don't turn the patient's foot in."
+   },
+   {
+    "turn_id": "t0009",
+    "speaker": "D",
+    "text": "Right. Scoot to the edge of the bed. Lead with the patient's left leg, push down with the patient's hands."
+   },
+   {
+    "turn_id": "t0010",
+    "speaker": "P",
+    "text": "Like this?"
+   },
+   {
+    "turn_id": "t0011",
+    "speaker": "D",
+    "text": "Good. Dr. Rafael Gomez has his hand on the patient's belt, Dr. Rafael Gomez is only steadying the patient. Now sit up. Any dizziness?"
+   },
+   {
+    "turn_id": "t0012",
+    "speaker": "P",
+    "text": "A little, the dizziness is passing."
+   },
+   {
+    "turn_id": "t0013",
+    "speaker": "D",
+    "text": "Let us sit for a moment. The patient's blood pressure is one twelve over seventy. Now stand. Hands on the bed, not on the walker. Nose over toes, push."
+   },
+   {
+    "turn_id": "t0014",
+    "speaker": "P",
+    "text": "Okay, the patient is up."
+   },
+   {
+    "turn_id": "t0015",
+    "speaker": "D",
+    "text": "Nice. That was with contact guard only. Now walk to the door with the walker. Walker first, then the patient's right leg, then the patient's left."
+   },
+   {
+    "turn_id": "t0016",
+    "speaker": "P",
+    "text": "The patient keeps forgetting which leg."
+   },
+   {
+    "turn_id": "t0017",
+    "speaker": "D",
+    "text": "Bad leg goes with the walker. Try again."
+   },
+   {
+    "turn_id": "t0018",
+    "speaker": "P",
+    "text": "Walker, right, left."
+   },
+   {
+    "turn_id": "t0019",
+    "speaker": "D",
+    "text": "Good. We did about forty feet. The patient needed reminders on the sequence the first few steps, then the patient had it. Now the two steps. Up with the good, down with the bad. Hold the rail with the patient's left hand."
+   },
+   {
+    "turn_id": "t0020",
+    "speaker": "P",
+    "text": "Up with the good. Okay."
+   },
+   {
+    "turn_id": "t0021",
+    "speaker": "D",
+    "text": "Dr. Rafael Gomez is holding the patient's belt, the patient is doing most of the work. That was minimal assist on the steps."
+   },
+   {
+    "turn_id": "t0022",
+    "speaker": "P",
+    "text": "That was harder than the patient thought. The patient is tired."
+   },
+   {
+    "turn_id": "t0023",
+    "speaker": "D",
+    "text": "That is normal on day two. Sit and rest. The patient's plan is ankle pumps and quad sets three times a day, ten each."
+   },
+   {
+    "turn_id": "t0024",
+    "speaker": "P",
+    "text": "When does the patient go home?"
+   },
+   {
+    "turn_id": "t0025",
+    "speaker": "D",
+    "text": "If the stairs go well tomorrow, the team is looking at Friday. The patient's daughter will need to be there the first week."
+   },
+   {
+    "turn_id": "t0026",
+    "speaker": "P",
+    "text": "The patient's daughter already said she would stay."
+   },
+   {
+    "turn_id": "t0027",
+    "speaker": "D",
+    "text": "Great. We will practise car transfers tomorrow too."
+   }
+  ]
+ },
+ {
+  "eid": "synth_OT_stroke",
+  "dataset": "synthetic_OT",
+  "src": "[doctor] Hi, today let's work on getting dressed and on your morning routine at the sink.\n[patient] Okay. My right hand is still clumsy.\n[doctor] How is the arm feeling compared to Monday?\n[patient] A bit stronger. I could hold the cup at breakfast.\n[doctor] Good. Let's start with the shirt. Which arm goes in first?\n[patient] The left?\n[doctor] Think about it. Which arm is harder to move?\n[patient] The right. So the right goes in first.\n[doctor] Exactly, weaker arm first. Go ahead.\n[patient] It's stuck at the elbow.\n[doctor] Pull the sleeve past the elbow with your left hand. Good.\n[doctor] Now the buttons. Take your time.\n[patient] These little buttons are hard.\n[doctor] You got four of five. I helped with the top one. Next time we can try the button hook.\n[doctor] Now let's go to the sink. What is your goal for the morning routine?\n[patient] I want to brush my teeth and shave by myself before my wife wakes up.\n[doctor] Okay. What is your plan to do that safely?\n[patient] Sit on the chair, put everything on the left side so I can reach.\n[doctor] Good plan. Go ahead and set it up.\n[patient] Toothbrush, paste, razor. Okay.\n[doctor] You forgot the cup. What do you need to rinse?\n[patient] Oh, the cup.\n[doctor] Now brush. Use the right hand if you can, the left can help.\n[patient] I can do it with the right but it is slow.\n[doctor] That's fine. How did that go? What would you change tomorrow?\n[patient] Put the cup out the night before. And use the electric razor, the blade is too hard.\n[doctor] Great check. You did the sink routine sitting, with set-up and a couple of reminders.\n[patient] My shoulder is tired now, maybe a four.\n[doctor] We will stop there. Your home exercise is the putty squeezes, ten times, three times a day.",
+  "turns": [
+   {
+    "turn_id": "t0001",
+    "speaker": "D",
+    "text": "Hi, today let's work on getting dressed and on the patient's morning routine at the sink."
+   },
+   {
+    "turn_id": "t0002",
+    "speaker": "P",
+    "text": "Okay. The patient's right hand is still clumsy."
+   },
+   {
+    "turn_id": "t0003",
+    "speaker": "D",
+    "text": "How is the arm feeling compared to Monday?"
+   },
+   {
+    "turn_id": "t0004",
+    "speaker": "P",
+    "text": "A bit stronger. The patient could hold the cup at breakfast."
+   },
+   {
+    "turn_id": "t0005",
+    "speaker": "D",
+    "text": "Good. Let's start with the shirt. Which arm goes in first?"
+   },
+   {
+    "turn_id": "t0006",
+    "speaker": "P",
+    "text": "The left?"
+   },
+   {
+    "turn_id": "t0007",
+    "speaker": "D",
+    "text": "Think about it. Which arm is harder to move?"
+   },
+   {
+    "turn_id": "t0008",
+    "speaker": "P",
+    "text": "The right. So the right arm goes in first."
+   },
+   {
+    "turn_id": "t0009",
+    "speaker": "D",
+    "text": "Exactly, weaker arm first. Go ahead."
+   },
+   {
+    "turn_id": "t0010",
+    "speaker": "P",
+    "text": "The right arm is stuck at the elbow."
+   },
+   {
+    "turn_id": "t0011",
+    "speaker": "D",
+    "text": "Pull the sleeve past the elbow with the patient's left hand. Good. Now the buttons. Take your time."
+   },
+   {
+    "turn_id": "t0012",
+    "speaker": "P",
+    "text": "The little buttons are hard."
+   },
+   {
+    "turn_id": "t0013",
+    "speaker": "D",
+    "text": "The patient got four of five buttons done. Dr. Rafael Gomez helped with the top one. Next time we can try the button hook. Now let's go to the sink. What is the patient's goal for the morning routine?"
+   },
+   {
+    "turn_id": "t0014",
+    "speaker": "P",
+    "text": "The patient wants to brush the patient's teeth and shave by the patient's self before the patient's wife wakes up."
+   },
+   {
+    "turn_id": "t0015",
+    "speaker": "D",
+    "text": "Okay. What is the patient's plan to do that safely?"
+   },
+   {
+    "turn_id": "t0016",
+    "speaker": "P",
+    "text": "Sit on the chair, put everything on the left side so the patient can reach."
+   },
+   {
+    "turn_id": "t0017",
+    "speaker": "D",
+    "text": "Good plan. Go ahead and set it up."
+   },
+   {
+    "turn_id": "t0018",
+    "speaker": "P",
+    "text": "Toothbrush, paste, razor. Okay."
+   },
+   {
+    "turn_id": "t0019",
+    "speaker": "D",
+    "text": "The patient forgot the cup. What does the patient need to rinse?"
+   },
+   {
+    "turn_id": "t0020",
+    "speaker": "P",
+    "text": "Oh, the cup."
+   },
+   {
+    "turn_id": "t0021",
+    "speaker": "D",
+    "text": "Now brush. Use the right hand if the patient can, the left hand can help."
+   },
+   {
+    "turn_id": "t0022",
+    "speaker": "P",
+    "text": "The patient can do it with the right hand but it is slow."
+   },
+   {
+    "turn_id": "t0023",
+    "speaker": "D",
+    "text": "That's fine. How did that go? What would the patient change tomorrow?"
+   },
+   {
+    "turn_id": "t0024",
+    "speaker": "P",
+    "text": "Put the cup out the night before. And use the electric razor, the blade is too hard."
+   },
+   {
+    "turn_id": "t0025",
+    "speaker": "D",
+    "text": "Great check. The patient did the sink routine sitting, with set-up and a couple of reminders."
+   },
+   {
+    "turn_id": "t0026",
+    "speaker": "P",
+    "text": "The patient's shoulder is tired now, maybe a four."
+   },
+   {
+    "turn_id": "t0027",
+    "speaker": "D",
+    "text": "We will stop there. The patient's home exercise is the putty squeezes, ten times, three times a day."
+   }
+  ]
+ },
+ {
+  "eid": "synth_SLP_cog",
+  "dataset": "synthetic_SLP",
+  "src": "[doctor] Good afternoon. Last time we worked on your memory notebook. Did you use it this week?\n[patient] Some days. I forgot it in the car twice.\n[doctor] Okay. What do you think would help you remember to bring it?\n[patient] Maybe keep it with my keys.\n[doctor] That's a good idea. Let's write that in the notebook now.\n[doctor] Can you tell me what medicines you take in the morning?\n[patient] The blood pressure pill and the, uh, the one for the blood. The thinner.\n[doctor] Good. Do you remember the name of the thinner?\n[patient] Eli, eliquis?\n[doctor] Yes, Eliquis. What time do you take it?\n[patient] Morning and night.\n[doctor] Right. Now a story. I will read it, then you tell it back. A man went to the store to buy milk and bread, but the store was closed, so he went to the bakery instead.\n[patient] A man went to buy milk, the store was closed, he went to the bakery.\n[doctor] Good, what did he want to buy?\n[patient] Milk and... I don't remember the second.\n[doctor] Think about the bakery.\n[patient] Bread. Milk and bread.\n[doctor] Yes. You got it with a hint. Now name as many animals as you can in one minute.\n[patient] Dog, cat, horse, cow, lion, tiger, uh, bear, bird, fish, snake, monkey.\n[doctor] Twelve. Last week it was nine.\n[patient] I feel like the words come slower when I'm tired.\n[doctor] That's common. How was your sleep?\n[patient] Better, about seven hours.\n[doctor] For home, use the notebook every morning and practice the category naming, five minutes a day.\n[patient] Okay, I'll ask my son to quiz me.\n[doctor] That's a great plan. Next session is Tuesday.",
+  "turns": [
+   {
+    "turn_id": "t0001",
+    "speaker": "D",
+    "text": "Good afternoon. Last time Dr. Rafael Gomez worked on the patient's memory notebook. Did the patient use the memory notebook this week?"
+   },
+   {
+    "turn_id": "t0002",
+    "speaker": "P",
+    "text": "Some days. The patient forgot the memory notebook in the car twice."
+   },
+   {
+    "turn_id": "t0003",
+    "speaker": "D",
+    "text": "Okay. What does the patient think would help the patient remember to bring the memory notebook?"
+   },
+   {
+    "turn_id": "t0004",
+    "speaker": "P",
+    "text": "Maybe keep the memory notebook with the patient's keys."
+   },
+   {
+    "turn_id": "t0005",
+    "speaker": "D",
+    "text": "That's a good idea. Let's write that in the memory notebook now. Can the patient tell Dr. Rafael Gomez what medicines the patient takes in the morning?"
+   },
+   {
+    "turn_id": "t0006",
+    "speaker": "P",
+    "text": "The blood pressure pill and the, uh, the one for the blood. The thinner."
+   },
+   {
+    "turn_id": "t0007",
+    "speaker": "D",
+    "text": "Good. Does the patient remember the name of the thinner?"
+   },
+   {
+    "turn_id": "t0008",
+    "speaker": "P",
+    "text": "Eli, eliquis?"
+   },
+   {
+    "turn_id": "t0009",
+    "speaker": "D",
+    "text": "Yes, Eliquis. What time does the patient take Eliquis?"
+   },
+   {
+    "turn_id": "t0010",
+    "speaker": "P",
+    "text": "Morning and night."
+   },
+   {
+    "turn_id": "t0011",
+    "speaker": "D",
+    "text": "Right. Now a story. Dr. Rafael Gomez will read the story, then the patient tell the story back. A man went to the store to buy milk and bread, but the store was closed, so the man went to the bakery instead."
+   },
+   {
+    "turn_id": "t0012",
+    "speaker": "P",
+    "text": "A man went to buy milk, the store was closed, the man went to the bakery."
+   },
+   {
+    "turn_id": "t0013",
+    "speaker": "D",
+    "text": "Good, what did the man want to buy?"
+   },
+   {
+    "turn_id": "t0014",
+    "speaker": "P",
+    "text": "Milk and... I don't remember the second item."
+   },
+   {
+    "turn_id": "t0015",
+    "speaker": "D",
+    "text": "Think about the bakery."
+   },
+   {
+    "turn_id": "t0016",
+    "speaker": "P",
+    "text": "Bread. Milk and bread."
+   },
+   {
+    "turn_id": "t0017",
+    "speaker": "D",
+    "text": "Yes. The patient got it with a hint. Now name as many animals as the patient can in one minute."
+   },
+   {
+    "turn_id": "t0018",
+    "speaker": "P",
+    "text": "Dog, cat, horse, cow, lion, tiger, uh, bear, bird, fish, snake, monkey."
+   },
+   {
+    "turn_id": "t0019",
+    "speaker": "D",
+    "text": "Twelve. Last week the patient named nine animals."
+   },
+   {
+    "turn_id": "t0020",
+    "speaker": "P",
+    "text": "The patient feels like the words come slower when the patient is tired."
+   },
+   {
+    "turn_id": "t0021",
+    "speaker": "D",
+    "text": "That's common. How was the patient's sleep?"
+   },
+   {
+    "turn_id": "t0022",
+    "speaker": "P",
+    "text": "Better, about seven hours."
+   },
+   {
+    "turn_id": "t0023",
+    "speaker": "D",
+    "text": "For home, use the memory notebook every morning and practice the category naming, five minutes a day."
+   },
+   {
+    "turn_id": "t0024",
+    "speaker": "P",
+    "text": "Okay, the patient will ask the patient's son to quiz the patient."
+   },
+   {
+    "turn_id": "t0025",
+    "speaker": "D",
+    "text": "That's a great plan. The next session is Tuesday."
+   }
+  ]
+ },
+ {
+  "eid": "synth_PT_balance",
+  "dataset": "synthetic_PT",
+  "src": "[doctor] How have you been since the last visit? Any falls?\n[patient] No falls. One near fall in the kitchen when I turned too fast.\n[doctor] What were you doing?\n[patient] Getting a pan from the cabinet and I turned around quickly.\n[doctor] Okay. Today we'll work on turning and standing balance. Any pain?\n[patient] Lower back, about a two.\n[doctor] Let's start with standing with feet together, eyes open, thirty seconds.\n[patient] That one is easy.\n[doctor] Now eyes closed. I'm right next to you.\n[patient] Whoa, that's harder. I'm swaying.\n[doctor] You held it about fifteen seconds. Now let's practise turning. Take small steps when you turn, don't pivot on one foot.\n[patient] Small steps. Okay.\n[doctor] What could you do in the kitchen next time?\n[patient] Slow down and take small steps when I turn. Maybe keep the pan on the counter.\n[doctor] Both good ideas. Now sit to stand from the chair, no hands, ten times.\n[patient] Okay, one, two... ten. My legs are burning.\n[doctor] That took twenty two seconds. Last month it was thirty.\n[patient] That's better, right?\n[doctor] Yes, that is real progress. Now walk the hallway and turn your head side to side as you walk.\n[patient] It makes me a bit dizzy.\n[doctor] Let's do it slower. I'm holding your gait belt lightly.\n[doctor] Your home program: feet together balance at the counter, sit to stand ten times twice a day, and walking every day.\n[patient] I can walk with my neighbour in the mornings.\n[doctor] Perfect. We'll see you in two weeks.",
+  "turns": [
+   {
+    "turn_id": "t0001",
+    "speaker": "D",
+    "text": "How has the patient been since the last visit? Any falls?"
+   },
+   {
+    "turn_id": "t0002",
+    "speaker": "P",
+    "text": "No falls. One near fall in the kitchen when the patient turned too fast."
+   },
+   {
+    "turn_id": "t0003",
+    "speaker": "D",
+    "text": "What was the patient doing?"
+   },
+   {
+    "turn_id": "t0004",
+    "speaker": "P",
+    "text": "Getting a pan from the cabinet and the patient turned around quickly."
+   },
+   {
+    "turn_id": "t0005",
+    "speaker": "D",
+    "text": "Okay. Today we'll work on turning and standing balance. Any pain?"
+   },
+   {
+    "turn_id": "t0006",
+    "speaker": "P",
+    "text": "Lower back, about a two."
+   },
+   {
+    "turn_id": "t0007",
+    "speaker": "D",
+    "text": "Let's start with standing with feet together, eyes open, thirty seconds."
+   },
+   {
+    "turn_id": "t0008",
+    "speaker": "P",
+    "text": "That one is easy."
+   },
+   {
+    "turn_id": "t0009",
+    "speaker": "D",
+    "text": "Now eyes closed. Dr. Rafael Gomez is right next to the patient."
+   },
+   {
+    "turn_id": "t0010",
+    "speaker": "P",
+    "text": "Whoa, that's harder. The patient is swaying."
+   },
+   {
+    "turn_id": "t0011",
+    "speaker": "D",
+    "text": "The patient held it about fifteen seconds. Now let's practise turning. Take small steps when the patient turn, don't pivot on one foot."
+   },
+   {
+    "turn_id": "t0012",
+    "speaker": "P",
+    "text": "Small steps. Okay."
+   },
+   {
+    "turn_id": "t0013",
+    "speaker": "D",
+    "text": "What could the patient do in the kitchen next time?"
+   },
+   {
+    "turn_id": "t0014",
+    "speaker": "P",
+    "text": "Slow down and take small steps when the patient turn. Maybe keep the pan on the counter."
+   },
+   {
+    "turn_id": "t0015",
+    "speaker": "D",
+    "text": "Both good ideas. Now sit to stand from the chair, no hands, ten times."
+   },
+   {
+    "turn_id": "t0016",
+    "speaker": "P",
+    "text": "Okay, one, two... ten. The patient's legs are burning."
+   },
+   {
+    "turn_id": "t0017",
+    "speaker": "D",
+    "text": "That took twenty two seconds. Last month the patient's sit to stand took thirty seconds."
+   },
+   {
+    "turn_id": "t0018",
+    "speaker": "P",
+    "text": "That's better, right?"
+   },
+   {
+    "turn_id": "t0019",
+    "speaker": "D",
+    "text": "Yes, that is real progress. Now walk the hallway and turn the patient's head side to side as the patient walk."
+   },
+   {
+    "turn_id": "t0020",
+    "speaker": "P",
+    "text": "Walking the hallway and turning the patient's head makes the patient a bit dizzy."
+   },
+   {
+    "turn_id": "t0021",
+    "speaker": "D",
+    "text": "Let's do it slower. Dr. Rafael Gomez is holding the patient's gait belt lightly. The patient's home program: feet together balance at the counter, sit to stand ten times twice a day, and walking every day."
+   },
+   {
+    "turn_id": "t0022",
+    "speaker": "P",
+    "text": "The patient can walk with the patient's neighbour in the mornings."
+   },
+   {
+    "turn_id": "t0023",
+    "speaker": "D",
+    "text": "Perfect. Dr. Rafael Gomez will see the patient in two weeks."
+   }
+  ]
+ }
+]

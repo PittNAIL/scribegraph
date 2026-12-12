@@ -1,0 +1,281 @@
+{
+ "nodes": [
+  {
+   "id": "synth_rehab_3_n0001",
+   "name": "patient",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "patient_agreement": "will follow up in 2 weeks or sooner if symptoms worsen",
+    "name": "patient"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0005",
+    "t0006",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0016",
+    "t0017",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023"
+   ],
+   "mentions": [
+    "burning",
+    "patient",
+    "swaying"
+   ]
+  },
+  {
+   "id": "synth_rehab_3_n0002",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "physician"
+   },
+   "turn_ids": [
+    "t0009",
+    "t0021",
+    "t0023"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez"
+   ]
+  },
+  {
+   "id": "synth_rehab_3_n0003",
+   "name": "Follow-up visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "follow-up visit",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_location": "outpatient clinic",
+    "procedure_date": "today"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "follow-up visit"
+   ],
+   "cui": "C0589121"
+  },
+  {
+   "id": "synth_rehab_3_n0004",
+   "name": "Falls",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true",
+    "temporality": "intermittent",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002"
+   ],
+   "mentions": [
+    "falls",
+    "near fall"
+   ],
+   "cui": "C0085639"
+  },
+  {
+   "id": "synth_rehab_3_n0005",
+   "name": "Low back pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "lower back",
+    "severity": "mild",
+    "onset": "about a two"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0006"
+   ],
+   "mentions": [
+    "Lower back",
+    "pain",
+    "two"
+   ],
+   "cui": "C0024031"
+  },
+  {
+   "id": "synth_rehab_3_n0006",
+   "name": "Dizziness",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "severity": "mild",
+    "temporality": "intermittent",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "dizzy"
+   ],
+   "cui": "C0012833"
+  },
+  {
+   "id": "synth_rehab_3_n0007",
+   "name": "feet together balance at the counter",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "feet together balance at the counter",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_location": "home"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "counter",
+    "feet together balance"
+   ]
+  },
+  {
+   "id": "synth_rehab_3_n0008",
+   "name": "sit to stand ten times twice a day",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "sit to stand ten times twice a day",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "sit to stand",
+    "ten times",
+    "twice a day"
+   ]
+  },
+  {
+   "id": "synth_rehab_3_n0009",
+   "name": "Walking (qualifier value)",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "walking",
+    "activity_frequency": "daily",
+    "activity_context": "home program"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "walking every day"
+   ],
+   "cui": "C0080331"
+  }
+ ],
+ "relations": [
+  {
+   "source": "synth_rehab_3_n0001",
+   "target": "synth_rehab_3_n0002",
+   "source_name": "patient",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "has_provider",
+   "explanation": "Dr. Rafael Gomez is the clinician providing care to the patient.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "synth_rehab_3_n0001",
+   "target": "synth_rehab_3_n0004",
+   "source_name": "patient",
+   "target_name": "Falls",
+   "relation": "has_symptom",
+   "explanation": "The patient reports feeling dizzy while walking the hallway and turning their head.",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "synth_rehab_3_n0006",
+   "target": "synth_rehab_3_n0002",
+   "source_name": "Dizziness",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents that the patient feels dizzy while walking the hallway and turning their head.",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "synth_rehab_3_n0002",
+   "target": "synth_rehab_3_n0007",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "feet together balance at the counter",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends the patient perform the 'feet together balance at the counter' procedure as part of the home program.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "synth_rehab_3_n0002",
+   "target": "synth_rehab_3_n0008",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "sit to stand ten times twice a day",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends the patient perform the 'sit to stand ten times twice a day' procedure as part of the home program.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "synth_rehab_3_n0002",
+   "target": "synth_rehab_3_n0009",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "Walking (qualifier value)",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends the patient perform the 'walking every day' activity as part of the home program.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "synth_rehab_3_n0001",
+   "target": "synth_rehab_3_n0005",
+   "source_name": "patient",
+   "target_name": "Low back pain",
+   "relation": "has_symptom",
+   "explanation": "The patient reports lower back pain.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "synth_rehab_3_n0003",
+   "target": "synth_rehab_3_n0002",
+   "source_name": "Follow-up visit",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents the follow-up visit.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0023"
+   ]
+  }
+ ]
+}

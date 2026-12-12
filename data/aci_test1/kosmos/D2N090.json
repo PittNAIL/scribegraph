@@ -1,0 +1,939 @@
+{
+ "nodes": [
+  {
+   "id": "test1_2_n0001",
+   "name": "Albert",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Albert",
+    "age": "62 years",
+    "gender": "male",
+    "role": "patient",
+    "relationship": "has a wife and a mother",
+    "notes": "was in the emergency room for follow-up."
+   },
+   "turn_ids": [
+    "t0001",
+    "t0003",
+    "t0005",
+    "t0008",
+    "t0014",
+    "t0042"
+   ],
+   "mentions": [
+    "62-year-old",
+    "albert",
+    "male",
+    "mother",
+    "patient",
+    "wife"
+   ]
+  },
+  {
+   "id": "test1_2_n0002",
+   "name": "Clinician",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Clinician",
+    "role": "primary care doctor",
+    "notes": "mentioned a nurse and Dr. Reyes."
+   },
+   "turn_ids": [
+    "t0001",
+    "t0003",
+    "t0043",
+    "t0073"
+   ],
+   "mentions": [
+    "clinician",
+    "dr. reyes",
+    "nurse"
+   ]
+  },
+  {
+   "id": "test1_2_n0003",
+   "name": "physical exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "physical exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "heart, lungs, lower extremities",
+    "procedure_outcome": "no distress, no carotid bruits, slight 2/6 systolic ejection murmur, lungs clear, 1+ edema in lower extremities"
+   },
+   "turn_ids": [
+    "t0053",
+    "t0055",
+    "t0057"
+   ],
+   "mentions": [
+    "edema",
+    "heart exam",
+    "lower extremities",
+    "lungs",
+    "physical exam"
+   ]
+  },
+  {
+   "id": "test1_2_n0004",
+   "name": "blood sugar (high)",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "blood sugar reading",
+    "value_text": "elevated blood sugar",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0008",
+    "t0010",
+    "t0061"
+   ],
+   "mentions": [
+    "162",
+    "blood sugar",
+    "glucose",
+    "high"
+   ]
+  },
+  {
+   "id": "test1_2_n0005",
+   "name": "depression",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "year-and-a-half ago",
+    "temporality": "intermittent",
+    "duration": "year-and-a-half",
+    "impact": "has moments but generally manageable with relaxation time."
+   },
+   "turn_ids": [
+    "t0005",
+    "t0035",
+    "t0071"
+   ],
+   "mentions": [
+    "depression"
+   ]
+  },
+  {
+   "id": "test1_2_n0006",
+   "name": "kidney transplant",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "resolved",
+    "course": "stable"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0073"
+   ],
+   "mentions": [
+    "kidney function",
+    "kidney transplant"
+   ]
+  },
+  {
+   "id": "test1_2_n0007",
+   "name": "Follow-up Visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "follow-up visit"
+   ]
+  },
+  {
+   "id": "test1_2_n0008",
+   "name": "Type 2 Diabetes",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active"
+   },
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "type 2 diabetes"
+   ]
+  },
+  {
+   "id": "test1_2_n0009",
+   "name": "emergency room follow-up",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "emergency room follow-up",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "therapeutic",
+    "procedure_location": "outpatient clinic",
+    "procedure_date": "today"
+   },
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "emergency room follow-up"
+   ]
+  },
+  {
+   "id": "test1_2_n0010",
+   "name": "hospital stay",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "hospital stay",
+    "procedure_subject": "the patient's mother",
+    "procedure_status": "completed",
+    "procedure_duration": "last week"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "hospital"
+   ]
+  },
+  {
+   "id": "test1_2_n0011",
+   "name": "fall",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "fall",
+    "activity_context": "she had a bit of a fall and had to do a hip replacement",
+    "activity_status": "former",
+    "activity_duration": "past week"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "fall"
+   ]
+  },
+  {
+   "id": "test1_2_n0012",
+   "name": "hip replacement",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "hip replacement",
+    "procedure_subject": "the patient's mother",
+    "procedure_status": "completed",
+    "procedure_body_site": "hip",
+    "procedure_date": "last week",
+    "procedure_outcome": "tolerated well"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "hip replacement"
+   ]
+  },
+  {
+   "id": "test1_2_n0013",
+   "name": "eating habits",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "grabbing meals at the cafeteria or picking up fast food",
+    "activity_status": "current",
+    "activity_duration": "past week"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "cafeteria",
+    "fast food"
+   ]
+  },
+  {
+   "id": "test1_2_n0014",
+   "name": "dr. reyes",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "dr. reyes",
+    "role": "clinician"
+   },
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "dr. reyes"
+   ]
+  },
+  {
+   "id": "test1_2_n0015",
+   "name": "kidney function",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "kidney function",
+    "value_text": "good",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "kidney function"
+   ]
+  },
+  {
+   "id": "test1_2_n0016",
+   "name": "meditation",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "meditation",
+    "activity_start_date": "recently",
+    "activity_status": "current",
+    "activity_duration": "at least for a couple more months",
+    "notes": "my wife got me into meditation"
+   },
+   "turn_ids": [
+    "t0042"
+   ],
+   "mentions": [
+    "meditation"
+   ]
+  },
+  {
+   "id": "test1_2_n0017",
+   "name": "chest pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "yes"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "chest pain"
+   ]
+  },
+  {
+   "id": "test1_2_n0018",
+   "name": "shortness of breath",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "yes"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "shortness of breath"
+   ]
+  },
+  {
+   "id": "test1_2_n0019",
+   "name": "lightheadedness",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "yes"
+   },
+   "turn_ids": [
+    "t0047"
+   ],
+   "mentions": [
+    "dizziness",
+    "lightheadedness"
+   ]
+  },
+  {
+   "id": "test1_2_n0020",
+   "name": "vital signs",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "interpretation": "normal",
+    "status": "active"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "blood pressure",
+    "heart rate",
+    "pulse ox",
+    "vital signs"
+   ]
+  },
+  {
+   "id": "test1_2_n0021",
+   "name": "carotid bruits",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "carotid bruits",
+    "value_text": "not appreciated",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "carotid bruits"
+   ]
+  },
+  {
+   "id": "test1_2_n0022",
+   "name": "systolic ejection murmur",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "systolic ejection murmur",
+    "value_text": "slight 2/6 systolic ejection murmur",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "systolic ejection murmur"
+   ]
+  },
+  {
+   "id": "test1_2_n0023",
+   "name": "hemoglobin a1c (current)",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "result_value": "8",
+    "interpretation": "high",
+    "collection_time": "current"
+   },
+   "turn_ids": [
+    "t0063"
+   ],
+   "mentions": [
+    "8",
+    "diabetes labs",
+    "hemoglobin a1c"
+   ]
+  },
+  {
+   "id": "test1_2_n0024",
+   "name": "hyperglycemia",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "impact": "makes my blood sugar harder to control"
+   },
+   "turn_ids": [
+    "t0069"
+   ],
+   "mentions": [
+    "hyperglycemia"
+   ]
+  },
+  {
+   "id": "test1_2_n0025",
+   "name": "Lantus (updated)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "20",
+    "dose_unit": "units",
+    "dose_raw": "20 units",
+    "frequency_text": "at night",
+    "route": "injection",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0069"
+   ],
+   "mentions": [
+    "20 units",
+    "lantus",
+    "night"
+   ]
+  },
+  {
+   "id": "test1_2_n0026",
+   "name": "hemoglobin a1c",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "planned",
+    "notes": "to be ordered in a couple of months"
+   },
+   "turn_ids": [
+    "t0071"
+   ],
+   "mentions": [
+    "hemoglobin a1c"
+   ]
+  },
+  {
+   "id": "test1_2_n0027",
+   "name": "meditation",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "meditation",
+    "activity_status": "current",
+    "activity_context": "for managing depression"
+   },
+   "turn_ids": [
+    "t0071"
+   ],
+   "mentions": [
+    "meditation"
+   ]
+  },
+  {
+   "id": "test1_2_n0028",
+   "name": "medication (discontinued)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "not currently taking"
+   },
+   "turn_ids": [
+    "t0071"
+   ],
+   "mentions": [
+    "medication"
+   ]
+  },
+  {
+   "id": "test1_2_n0029",
+   "name": "therapy (discontinued)",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_status": "not currently undergoing",
+    "procedure_type": "therapy"
+   },
+   "turn_ids": [
+    "t0071"
+   ],
+   "mentions": [
+    "therapy"
+   ]
+  },
+  {
+   "id": "test1_2_n0030",
+   "name": "immunosuppression medications (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking",
+    "indication": "for managing kidney transplant"
+   },
+   "turn_ids": [
+    "t0073"
+   ],
+   "mentions": [
+    "immunosuppression medications"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_2_n0001",
+   "target": "test1_2_n0002",
+   "source_name": "Albert",
+   "target_name": "Clinician",
+   "relation": "has_provider",
+   "explanation": "The clinician is providing care to Albert, the patient.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0005"
+   ]
+  },
+  {
+   "source": "test1_2_n0001",
+   "target": "test1_2_n0004",
+   "source_name": "Albert",
+   "target_name": "blood sugar (high)",
+   "relation": "has_observation",
+   "explanation": "Albert has an observation of high blood sugar.",
+   "evidence_turn_ids": [
+    "t0008",
+    "t0010",
+    "t0061",
+    "t0062"
+   ]
+  },
+  {
+   "source": "test1_2_n0001",
+   "target": "test1_2_n0005",
+   "source_name": "Albert",
+   "target_name": "depression",
+   "relation": "has_condition",
+   "explanation": "Albert has a documented condition of depression.",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0035",
+    "t0071"
+   ]
+  },
+  {
+   "source": "test1_2_n0001",
+   "target": "test1_2_n0006",
+   "source_name": "Albert",
+   "target_name": "kidney transplant",
+   "relation": "has_condition",
+   "explanation": "Albert has a documented condition of kidney transplant.",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0073"
+   ]
+  },
+  {
+   "source": "test1_2_n0001",
+   "target": "test1_2_n0007",
+   "source_name": "Albert",
+   "target_name": "Follow-up Visit",
+   "relation": "has_procedure",
+   "explanation": "Albert had an emergency room follow-up procedure.",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "test1_2_n0001",
+   "target": "test1_2_n0008",
+   "source_name": "Albert",
+   "target_name": "Type 2 Diabetes",
+   "relation": "has_condition",
+   "explanation": "Albert has a documented condition of Type 2 Diabetes.",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "test1_2_n0001",
+   "target": "test1_2_n0016",
+   "source_name": "Albert",
+   "target_name": "meditation",
+   "relation": "has_activity",
+   "explanation": "Albert has an activity of meditation.",
+   "evidence_turn_ids": [
+    "t0042"
+   ]
+  },
+  {
+   "source": "test1_2_n0006",
+   "target": "test1_2_n0002",
+   "source_name": "kidney transplant",
+   "target_name": "Clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's kidney transplant status.",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "test1_2_n0002",
+   "target": "test1_2_n0016",
+   "source_name": "Clinician",
+   "target_name": "meditation",
+   "relation": "recommended",
+   "explanation": "The clinician recommended continuing meditation for managing depression.",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  },
+  {
+   "source": "test1_2_n0026",
+   "target": "test1_2_n0005",
+   "source_name": "hemoglobin a1c",
+   "target_name": "depression",
+   "relation": "monitors",
+   "explanation": "The hemoglobin A1C test monitors the patient's depression.",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  },
+  {
+   "source": "test1_2_n0001",
+   "target": "test1_2_n0014",
+   "source_name": "Albert",
+   "target_name": "dr. reyes",
+   "relation": "has_provider",
+   "explanation": "Albert has Dr. Reyes as his provider.",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "test1_2_n0001",
+   "target": "test1_2_n0015",
+   "source_name": "Albert",
+   "target_name": "kidney function",
+   "relation": "has_observation",
+   "explanation": "Albert's kidney function was observed to be good during the visit.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_2_n0001",
+   "target": "test1_2_n0017",
+   "source_name": "Albert",
+   "target_name": "chest pain",
+   "relation": "denies_condition",
+   "explanation": "Albert denied having chest pain.",
+   "evidence_turn_ids": [
+    "t0045",
+    "t0046"
+   ]
+  },
+  {
+   "source": "test1_2_n0001",
+   "target": "test1_2_n0020",
+   "source_name": "Albert",
+   "target_name": "vital signs",
+   "relation": "has_lab_test",
+   "explanation": "Patient Albert's vital signs were checked during the visit.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_2_n0001",
+   "target": "test1_2_n0021",
+   "source_name": "Albert",
+   "target_name": "carotid bruits",
+   "relation": "has_observation",
+   "explanation": "Clinician noted that carotid bruits were not appreciated during the visit.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_2_n0001",
+   "target": "test1_2_n0027",
+   "source_name": "Albert",
+   "target_name": "meditation",
+   "relation": "denies_activity",
+   "explanation": "Patient Albert is not currently taking any additional medications for his depression.",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  },
+  {
+   "source": "test1_2_n0001",
+   "target": "test1_2_n0030",
+   "source_name": "Albert",
+   "target_name": "immunosuppression medications (current)",
+   "relation": "has_medication",
+   "explanation": "The clinician mentions that Albert is currently taking immunosuppression medications for his kidney transplant.",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "test1_2_n0003",
+   "target": "test1_2_n0002",
+   "source_name": "physical exam",
+   "target_name": "Clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documents the physical exam findings during the encounter.",
+   "evidence_turn_ids": [
+    "t0053",
+    "t0055",
+    "t0057"
+   ]
+  },
+  {
+   "source": "test1_2_n0004",
+   "target": "test1_2_n0002",
+   "source_name": "blood sugar (high)",
+   "target_name": "Clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documents the patient's high blood sugar during the visit.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_2_n0005",
+   "target": "test1_2_n0002",
+   "source_name": "depression",
+   "target_name": "Clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documents the patient's active depression during the visit.",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  },
+  {
+   "source": "test1_2_n0008",
+   "target": "test1_2_n0002",
+   "source_name": "Type 2 Diabetes",
+   "target_name": "Clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documents the patient's Type 2 Diabetes during the visit.",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "test1_2_n0015",
+   "target": "test1_2_n0002",
+   "source_name": "kidney function",
+   "target_name": "Clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documents the patient's good kidney function during the visit.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_2_n0002",
+   "target": "test1_2_n0021",
+   "source_name": "Clinician",
+   "target_name": "carotid bruits",
+   "relation": "has_observation",
+   "explanation": "The clinician noted that the patient's hemoglobin A1c was about 8, which is high.",
+   "evidence_turn_ids": [
+    "t0063"
+   ]
+  },
+  {
+   "source": "test1_2_n0002",
+   "target": "test1_2_n0023",
+   "source_name": "Clinician",
+   "target_name": "hemoglobin a1c (current)",
+   "relation": "ordered_test",
+   "explanation": "The clinician ordered a hemoglobin A1c test for the patient.",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  },
+  {
+   "source": "test1_2_n0005",
+   "target": "test1_2_n0014",
+   "source_name": "depression",
+   "target_name": "dr. reyes",
+   "relation": "documented_by",
+   "explanation": "Dr. Reyes is managing the patient's immunosuppression medications, which implies he is involved in documenting the kidney transplant condition.",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "test1_2_n0014",
+   "target": "test1_2_n0015",
+   "source_name": "dr. reyes",
+   "target_name": "kidney function",
+   "relation": "has_observation",
+   "explanation": "Dr. Reyes notes that the patient's kidney function is good during the visit.",
+   "evidence_turn_ids": [
+    "t0033",
+    "t0034"
+   ]
+  },
+  {
+   "source": "test1_2_n0016",
+   "target": "test1_2_n0014",
+   "source_name": "meditation",
+   "target_name": "dr. reyes",
+   "relation": "documented_by",
+   "explanation": "Dr. Reyes documents that the patient is currently practicing meditation.",
+   "evidence_turn_ids": [
+    "t0042"
+   ]
+  },
+  {
+   "source": "test1_2_n0020",
+   "target": "test1_2_n0014",
+   "source_name": "vital signs",
+   "target_name": "dr. reyes",
+   "relation": "documented_by",
+   "explanation": "Dr. Reyes documents that the patient's vital signs are normal during the visit.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_2_n0014",
+   "target": "test1_2_n0021",
+   "source_name": "dr. reyes",
+   "target_name": "carotid bruits",
+   "relation": "denies_observation",
+   "explanation": "Dr. Reyes notes that carotid bruits are not appreciated during the visit.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_2_n0014",
+   "target": "test1_2_n0022",
+   "source_name": "dr. reyes",
+   "target_name": "systolic ejection murmur",
+   "relation": "has_observation",
+   "explanation": "Dr. Reyes notes that the patient has a slight 2/6 systolic ejection murmur during the visit.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_2_n0023",
+   "target": "test1_2_n0014",
+   "source_name": "hemoglobin a1c (current)",
+   "target_name": "dr. reyes",
+   "relation": "documented_by",
+   "explanation": "Dr. Reyes documents that the patient has active hyperglycemia based on recent labs.",
+   "evidence_turn_ids": [
+    "t0069"
+   ]
+  },
+  {
+   "source": "test1_2_n0014",
+   "target": "test1_2_n0028",
+   "source_name": "dr. reyes",
+   "target_name": "medication (discontinued)",
+   "relation": "recommended",
+   "explanation": "Dr. Reyes recommends holding off on medication for the patient's depression.",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  },
+  {
+   "source": "test1_2_n0014",
+   "target": "test1_2_n0029",
+   "source_name": "dr. reyes",
+   "target_name": "therapy (discontinued)",
+   "relation": "recommended",
+   "explanation": "Dr. Reyes recommends holding off on therapy for the patient's depression.",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  },
+  {
+   "source": "test1_2_n0030",
+   "target": "test1_2_n0014",
+   "source_name": "immunosuppression medications (current)",
+   "target_name": "dr. reyes",
+   "relation": "documented_by",
+   "explanation": "Dr. Reyes documents that the patient is currently taking immunosuppression medications.",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1180 @@
+{
+ "nodes": [
+  {
+   "id": "test1_5_n0001",
+   "name": "Lawrence",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Lawrence",
+    "age": "62 years",
+    "gender": "male",
+    "role": "patient",
+    "notes": "Swelling up, feeling lethargic, attended house parties, ate salty foods."
+   },
+   "turn_ids": [
+    "t0001",
+    "t0007",
+    "t0063",
+    "t0065"
+   ],
+   "mentions": [
+    "62-year-old",
+    "lawrence",
+    "male",
+    "patient"
+   ]
+  },
+  {
+   "id": "test1_5_n0002",
+   "name": "Clinician",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "primary care doctor",
+    "notes": "Discussed follow-up with endocrinologist for type i diabetes, referred to psychiatry for depression.",
+    "name": "Clinician"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0061"
+   ],
+   "mentions": [
+    "clinician",
+    "endocrinologist",
+    "psychiatry"
+   ]
+  },
+  {
+   "id": "test1_5_n0003",
+   "name": "Type I Diabetes",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "persistent",
+    "impact": "makes my blood sugar harder to control",
+    "notes": "Uses an insulin pump."
+   },
+   "turn_ids": [
+    "t0007",
+    "t0019",
+    "t0061"
+   ],
+   "mentions": [
+    "diabetes",
+    "insulin pump",
+    "type i diabetes"
+   ]
+  },
+  {
+   "id": "test1_5_n0004",
+   "name": "Depression",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "duration": "year and a half",
+    "temporality": "intermittent",
+    "impact": "hard to concentrate at work",
+    "notes": "Patient prefers natural solutions and is not ready to try medications."
+   },
+   "turn_ids": [
+    "t0007",
+    "t0025",
+    "t0026",
+    "t0061"
+   ],
+   "mentions": [
+    "depression"
+   ],
+   "cui": "C0011581"
+  },
+  {
+   "id": "test1_5_n0005",
+   "name": "Reflux",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "intermittent",
+    "notes": "Previously treated with omeprazole."
+   },
+   "turn_ids": [
+    "t0007",
+    "t0031",
+    "t0043"
+   ],
+   "mentions": [
+    "belly pain",
+    "reflux"
+   ]
+  },
+  {
+   "id": "test1_5_n0006",
+   "name": "Shortness of Breath",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "about a month ago",
+    "temporality": "intermittent",
+    "impact": "wakes me up at night",
+    "notes": "associated with acute heart failure exacerbation"
+   },
+   "turn_ids": [
+    "t0007",
+    "t0008",
+    "t0013",
+    "t0039",
+    "t0055"
+   ],
+   "mentions": [
+    "shortness of breath",
+    "swelling"
+   ]
+  },
+  {
+   "id": "test1_5_n0007",
+   "name": "swelling",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "about a month ago",
+    "severity": "mild",
+    "temporality": "intermittent",
+    "body_site": "legs",
+    "duration": "past 10 days",
+    "notes": "linked to eating salty foods"
+   },
+   "turn_ids": [
+    "t0008",
+    "t0013",
+    "t0016"
+   ],
+   "mentions": [
+    "stiff",
+    "swelling",
+    "uncomfortable"
+   ]
+  },
+  {
+   "id": "test1_5_n0008",
+   "name": "uncomfortable and stiff",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "about a month ago",
+    "severity": "mild",
+    "temporality": "intermittent",
+    "impact": "takes me a little while to adjust to walking when i get up",
+    "notes": "occurs when waking up in the morning"
+   },
+   "turn_ids": [
+    "t0016",
+    "t0023"
+   ],
+   "mentions": [
+    "chocolate bars",
+    "stiff",
+    "uncomfortable"
+   ]
+  },
+  {
+   "id": "test1_5_n0009",
+   "name": "Follow-up Visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "follow-up visit"
+   ]
+  },
+  {
+   "id": "test1_5_n0010",
+   "name": "Congestive Heart Failure",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "chronic",
+    "negation": "false"
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "congestive heart failure"
+   ]
+  },
+  {
+   "id": "test1_5_n0011",
+   "name": "eating salty foods",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "eating salty foods",
+    "activity_context": "socially",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "salty foods"
+   ]
+  },
+  {
+   "id": "test1_5_n0012",
+   "name": "lethargic",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "intermittent",
+    "impact": "hard to concentrate at work"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "lethargic"
+   ]
+  },
+  {
+   "id": "test1_5_n0013",
+   "name": "lying flat",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "lying flat",
+    "activity_context": "in bed",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "lying flat"
+   ]
+  },
+  {
+   "id": "test1_5_n0014",
+   "name": "acute shortness of breath",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "about a week ago",
+    "temporality": "intermittent",
+    "impact": "wakes me up at night"
+   },
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "acutely short of breath"
+   ]
+  },
+  {
+   "id": "test1_5_n0015",
+   "name": "blood sugar levels",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "blood sugar levels",
+    "value_text": "okay",
+    "context": "during the working week"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "blood sugars"
+   ]
+  },
+  {
+   "id": "test1_5_n0016",
+   "name": "stretches outdoors",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "stretches outdoors",
+    "activity_frequency": "every morning",
+    "activity_context": "during summer",
+    "activity_status": "former"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "stretches outdoors"
+   ]
+  },
+  {
+   "id": "test1_5_n0017",
+   "name": "medications (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "none"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "medications"
+   ]
+  },
+  {
+   "id": "test1_5_n0018",
+   "name": "red bull and caffeine",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "consuming red bull and caffeine",
+    "activity_status": "cutting down"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "omeprazole"
+   ]
+  },
+  {
+   "id": "test1_5_n0019",
+   "name": "red bull and caffeine",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "caffeine",
+    "red bull"
+   ]
+  },
+  {
+   "id": "test1_5_n0020",
+   "name": "alcohol intake",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "alcohol intake",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "alcohol intake"
+   ]
+  },
+  {
+   "id": "test1_5_n0021",
+   "name": "depression",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "depression"
+   ]
+  },
+  {
+   "id": "test1_5_n0022",
+   "name": "review of system sheet",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_status": "completed",
+    "procedure_subject": "the patient",
+    "procedure_intent": "screening"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "review of system sheet"
+   ]
+  },
+  {
+   "id": "test1_5_n0023",
+   "name": "chest pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "chest pain"
+   ]
+  },
+  {
+   "id": "test1_5_n0024",
+   "name": "fever",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "fever"
+   ]
+  },
+  {
+   "id": "test1_5_n0025",
+   "name": "chills",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "chills"
+   ]
+  },
+  {
+   "id": "test1_5_n0026",
+   "name": "cough",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "cough"
+   ]
+  },
+  {
+   "id": "test1_5_n0027",
+   "name": "vital signs",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "interpretation": "normal"
+   },
+   "turn_ids": [
+    "t0047"
+   ],
+   "mentions": [
+    "oxygenation level",
+    "pulse ox",
+    "vital signs"
+   ]
+  },
+  {
+   "id": "test1_5_n0028",
+   "name": "neck exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_status": "completed",
+    "procedure_body_site": "neck",
+    "procedure_outcome": "no complications"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "carotid bruits",
+    "jugular venous distension",
+    "neck exam"
+   ]
+  },
+  {
+   "id": "test1_5_n0029",
+   "name": "heart exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_status": "completed",
+    "procedure_body_site": "heart",
+    "procedure_outcome": "tolerated well"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "heart exam",
+    "systolic ejection murmur"
+   ]
+  },
+  {
+   "id": "test1_5_n0030",
+   "name": "lung exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_status": "completed",
+    "procedure_body_site": "lung",
+    "procedure_outcome": "tolerated well"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "bases",
+    "bilaterally",
+    "crackles",
+    "lung exam"
+   ]
+  },
+  {
+   "id": "test1_5_n0031",
+   "name": "lower extremity exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "lower extremity",
+    "procedure_outcome": "1+ pitting edema",
+    "notes": "indicates fluid retention"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "lower extremity exam",
+    "pitting edema"
+   ]
+  },
+  {
+   "id": "test1_5_n0032",
+   "name": "fluid retention",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "persistent",
+    "body_site": "lower extremity",
+    "notes": "likely due to dietary indiscretion"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "fluid retention"
+   ]
+  },
+  {
+   "id": "test1_5_n0033",
+   "name": "dietary indiscretion",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "dietary indiscretion",
+    "activity_status": "current",
+    "notes": "linked to fluid retention"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "dietary indiscretion"
+   ]
+  },
+  {
+   "id": "test1_5_n0034",
+   "name": "chest x-ray",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "interpretation": "normal",
+    "collection_time": "before we came in",
+    "notes": "no evidence of airspace disease"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "chest x-ray"
+   ]
+  },
+  {
+   "id": "test1_5_n0035",
+   "name": "labs",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "interpretation": "normal",
+    "notes": "white blood cell count not elevated"
+   },
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "labs",
+    "white blood cell count"
+   ]
+  },
+  {
+   "id": "test1_5_n0036",
+   "name": "pneumonia",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no pneumonia"
+   },
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "pneumonia"
+   ]
+  },
+  {
+   "id": "test1_5_n0037",
+   "name": "acute heart failure exacerbation",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "not specified",
+    "severity": "not specified",
+    "temporality": "not specified",
+    "impact": "shortness of breath"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "acute heart failure exacerbation"
+   ]
+  },
+  {
+   "id": "test1_5_n0038",
+   "name": "lasix (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "40",
+    "dose_unit": "milligrams",
+    "dose_raw": "40 milligrams a day",
+    "frequency_text": "daily",
+    "route": "oral",
+    "medication_status": "about to start"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "40 milligrams a day",
+    "lasix"
+   ]
+  },
+  {
+   "id": "test1_5_n0039",
+   "name": "emergency room",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "visit",
+    "procedure_location": "emergency room",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic"
+   },
+   "turn_ids": [
+    "t0057"
+   ],
+   "mentions": [
+    "emergency room"
+   ]
+  },
+  {
+   "id": "test1_5_n0040",
+   "name": "intravenous diuretics (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "route": "intravenous",
+    "medication_status": "planned"
+   },
+   "turn_ids": [
+    "t0057"
+   ],
+   "mentions": [
+    "intravenous diuretics"
+   ]
+  },
+  {
+   "id": "test1_5_n0041",
+   "name": "hemoglobin a1c",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "planned",
+    "notes": "ordered for a month or so later to see if adjustments are needed"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "hemoglobin a1c"
+   ]
+  },
+  {
+   "id": "test1_5_n0042",
+   "name": "eye exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_status": "planned",
+    "procedure_intent": "screening",
+    "notes": "to ensure a recent eye exam for diabetes management"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "eye exam"
+   ]
+  },
+  {
+   "id": "test1_5_n0043",
+   "name": "reflux (current)",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "persistent",
+    "notes": "continuing treatment with omeprazole"
+   },
+   "turn_ids": [
+    "t0063"
+   ],
+   "mentions": [
+    "20 milligrams",
+    "day",
+    "omeprazole",
+    "reflux"
+   ]
+  },
+  {
+   "id": "test1_5_n0044",
+   "name": "shortness of breath",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "intermittent",
+    "impact": "causes patient to call if there are any issues",
+    "notes": "monitoring for breathing problems"
+   },
+   "turn_ids": [
+    "t0065"
+   ],
+   "mentions": [
+    "breathing"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_5_n0001",
+   "target": "test1_5_n0002",
+   "source_name": "Lawrence",
+   "target_name": "Clinician",
+   "relation": "has_provider",
+   "explanation": "The clinician is providing care to Lawrence.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0007"
+   ]
+  },
+  {
+   "source": "test1_5_n0001",
+   "target": "test1_5_n0003",
+   "source_name": "Lawrence",
+   "target_name": "Type I Diabetes",
+   "relation": "has_condition",
+   "explanation": "Lawrence has type I diabetes.",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "test1_5_n0001",
+   "target": "test1_5_n0004",
+   "source_name": "Lawrence",
+   "target_name": "Depression",
+   "relation": "has_condition",
+   "explanation": "Lawrence has depression.",
+   "evidence_turn_ids": [
+    "t0007",
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_5_n0001",
+   "target": "test1_5_n0005",
+   "source_name": "Lawrence",
+   "target_name": "Reflux",
+   "relation": "has_condition",
+   "explanation": "Lawrence has reflux.",
+   "evidence_turn_ids": [
+    "t0007",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_5_n0001",
+   "target": "test1_5_n0006",
+   "source_name": "Lawrence",
+   "target_name": "Shortness of Breath",
+   "relation": "has_symptom",
+   "explanation": "Lawrence reports swelling as a symptom.",
+   "evidence_turn_ids": [
+    "t0008",
+    "t0013"
+   ]
+  },
+  {
+   "source": "test1_5_n0001",
+   "target": "test1_5_n0043",
+   "source_name": "Lawrence",
+   "target_name": "reflux (current)",
+   "relation": "has_condition",
+   "explanation": "Lawrence has reflux and is continuing treatment with omeprazole.",
+   "evidence_turn_ids": [
+    "t0063"
+   ]
+  },
+  {
+   "source": "test1_5_n0002",
+   "target": "test1_5_n0041",
+   "source_name": "Clinician",
+   "target_name": "hemoglobin a1c",
+   "relation": "ordered_test",
+   "explanation": "The clinician ordered a hemoglobin a1c test for the patient.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_5_n0041",
+   "target": "test1_5_n0003",
+   "source_name": "hemoglobin a1c",
+   "target_name": "Type I Diabetes",
+   "relation": "monitors",
+   "explanation": "The hemoglobin a1c test is used to monitor the patient's Type I Diabetes.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_5_n0038",
+   "target": "test1_5_n0006",
+   "source_name": "lasix (new)",
+   "target_name": "Shortness of Breath",
+   "relation": "indicated_for",
+   "explanation": "Lasix is indicated for treating shortness of breath associated with acute heart failure exacerbation.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_5_n0035",
+   "target": "test1_5_n0036",
+   "source_name": "labs",
+   "target_name": "pneumonia",
+   "relation": "rules_out",
+   "explanation": "The 'labs' showing no elevated white blood cell count rule out 'pneumonia'.",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "test1_5_n0001",
+   "target": "test1_5_n0008",
+   "source_name": "Lawrence",
+   "target_name": "uncomfortable and stiff",
+   "relation": "has_symptom",
+   "explanation": "Lawrence reports being uncomfortable and stiff when waking up in the morning.",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "test1_5_n0001",
+   "target": "test1_5_n0013",
+   "source_name": "Lawrence",
+   "target_name": "lying flat",
+   "relation": "denies_activity",
+   "explanation": "Lawrence denies having problems lying flat in bed.",
+   "evidence_turn_ids": [
+    "t0015",
+    "t0016"
+   ]
+  },
+  {
+   "source": "test1_5_n0001",
+   "target": "test1_5_n0014",
+   "source_name": "Lawrence",
+   "target_name": "acute shortness of breath",
+   "relation": "has_symptom",
+   "explanation": "Lawrence mentions experiencing acute shortness of breath once about a week ago.",
+   "evidence_turn_ids": [
+    "t0017",
+    "t0018"
+   ]
+  },
+  {
+   "source": "test1_5_n0001",
+   "target": "test1_5_n0015",
+   "source_name": "Lawrence",
+   "target_name": "blood sugar levels",
+   "relation": "has_observation",
+   "explanation": "Lawrence reports that his blood sugar levels are okay during the working week.",
+   "evidence_turn_ids": [
+    "t0021",
+    "t0022"
+   ]
+  },
+  {
+   "source": "test1_5_n0001",
+   "target": "test1_5_n0019",
+   "source_name": "Lawrence",
+   "target_name": "red bull and caffeine",
+   "relation": "has_activity",
+   "explanation": "Lawrence mentions that he is currently consuming Red Bull and caffeine, but is cutting down.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_5_n0001",
+   "target": "test1_5_n0023",
+   "source_name": "Lawrence",
+   "target_name": "chest pain",
+   "relation": "denies_condition",
+   "explanation": "The patient denied having chest pain when asked by the clinician.",
+   "evidence_turn_ids": [
+    "t0041",
+    "t0042"
+   ]
+  },
+  {
+   "source": "test1_5_n0001",
+   "target": "test1_5_n0024",
+   "source_name": "Lawrence",
+   "target_name": "fever",
+   "relation": "denies_condition",
+   "explanation": "The patient denied having fever when asked by the clinician.",
+   "evidence_turn_ids": [
+    "t0041",
+    "t0042"
+   ]
+  },
+  {
+   "source": "test1_5_n0001",
+   "target": "test1_5_n0025",
+   "source_name": "Lawrence",
+   "target_name": "chills",
+   "relation": "denies_condition",
+   "explanation": "The patient denied having chills when asked by the clinician.",
+   "evidence_turn_ids": [
+    "t0041",
+    "t0042"
+   ]
+  },
+  {
+   "source": "test1_5_n0001",
+   "target": "test1_5_n0028",
+   "source_name": "Lawrence",
+   "target_name": "neck exam",
+   "relation": "has_procedure",
+   "explanation": "The patient underwent a heart exam.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_5_n0001",
+   "target": "test1_5_n0029",
+   "source_name": "Lawrence",
+   "target_name": "heart exam",
+   "relation": "has_procedure",
+   "explanation": "The patient underwent a lung exam.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_5_n0001",
+   "target": "test1_5_n0030",
+   "source_name": "Lawrence",
+   "target_name": "lung exam",
+   "relation": "has_procedure",
+   "explanation": "The patient underwent a lower extremity exam.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_5_n0001",
+   "target": "test1_5_n0035",
+   "source_name": "Lawrence",
+   "target_name": "labs",
+   "relation": "has_lab_test",
+   "explanation": "The patient Lawrence has had labs done, which are referenced by the clinician.",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "test1_5_n0001",
+   "target": "test1_5_n0037",
+   "source_name": "Lawrence",
+   "target_name": "acute heart failure exacerbation",
+   "relation": "has_condition",
+   "explanation": "The clinician assesses that Lawrence has an acute heart failure exacerbation.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_5_n0001",
+   "target": "test1_5_n0038",
+   "source_name": "Lawrence",
+   "target_name": "lasix (new)",
+   "relation": "has_medication",
+   "explanation": "The clinician plans to prescribe Lasix (furosemide) to Lawrence.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_5_n0001",
+   "target": "test1_5_n0039",
+   "source_name": "Lawrence",
+   "target_name": "emergency room",
+   "relation": "has_procedure",
+   "explanation": "The clinician suggests that Lawrence should go to the emergency room if his condition worsens.",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  },
+  {
+   "source": "test1_5_n0001",
+   "target": "test1_5_n0040",
+   "source_name": "Lawrence",
+   "target_name": "intravenous diuretics (new)",
+   "relation": "has_medication",
+   "explanation": "The clinician plans to order intravenous diuretics for Lawrence.",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  },
+  {
+   "source": "test1_5_n0001",
+   "target": "test1_5_n0042",
+   "source_name": "Lawrence",
+   "target_name": "eye exam",
+   "relation": "has_procedure",
+   "explanation": "The clinician plans to ensure Lawrence has a recent eye exam.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_5_n0001",
+   "target": "test1_5_n0044",
+   "source_name": "Lawrence",
+   "target_name": "shortness of breath",
+   "relation": "has_symptom",
+   "explanation": "Lawrence reports shortness of breath as a symptom.",
+   "evidence_turn_ids": [
+    "t0007",
+    "t0039",
+    "t0055",
+    "t0065"
+   ]
+  },
+  {
+   "source": "test1_5_n0022",
+   "target": "test1_5_n0002",
+   "source_name": "review of system sheet",
+   "target_name": "Clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the review of system sheet during the encounter.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_5_n0002",
+   "target": "test1_5_n0034",
+   "source_name": "Clinician",
+   "target_name": "chest x-ray",
+   "relation": "ordered_test",
+   "explanation": "The clinician ordered a chest x-ray for the patient.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_5_n0002",
+   "target": "test1_5_n0035",
+   "source_name": "Clinician",
+   "target_name": "labs",
+   "relation": "ordered_test",
+   "explanation": "The clinician ordered some labs for the patient.",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "test1_5_n0002",
+   "target": "test1_5_n0036",
+   "source_name": "Clinician",
+   "target_name": "pneumonia",
+   "relation": "diagnosed",
+   "explanation": "The clinician diagnosed the patient with an acute heart failure exacerbation.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_5_n0002",
+   "target": "test1_5_n0038",
+   "source_name": "Clinician",
+   "target_name": "lasix (new)",
+   "relation": "prescribed",
+   "explanation": "The clinician prescribed Lasix (furosemide) to the patient.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_5_n0002",
+   "target": "test1_5_n0039",
+   "source_name": "Clinician",
+   "target_name": "emergency room",
+   "relation": "recommended",
+   "explanation": "The clinician recommended intravenous diuretics if the patient's condition worsens.",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  }
+ ]
+}

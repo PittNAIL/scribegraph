@@ -1,0 +1,1343 @@
+{
+ "nodes": [
+  {
+   "id": "test1_10_n0001",
+   "name": "Jose James",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Jose James",
+    "age": "64 years",
+    "role": "patient",
+    "hobbies": "lifting weights",
+    "relationship": "retired from office job",
+    "patient_agreement": "agrees with the recommended medical treatment plan",
+    "notes": "walks 30 minutes daily with wife"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031"
+   ],
+   "mentions": [
+    "9/29/1957",
+    "jose james",
+    "new patient",
+    "patient",
+    "wife"
+   ]
+  },
+  {
+   "id": "test1_10_n0002",
+   "name": "Doctor Isabella",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Doctor Isabella",
+    "role": "primary care doctor"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0012",
+    "t0014",
+    "t0019",
+    "t0028",
+    "t0029",
+    "t0031"
+   ],
+   "mentions": [
+    "deformity",
+    "doc",
+    "doctor isabella"
+   ]
+  },
+  {
+   "id": "test1_10_n0003",
+   "name": "Impingement Syndrome of Left Shoulder",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "five months ago",
+    "severity": "severe",
+    "temporality": "persistent",
+    "body_site": "left shoulder",
+    "course": "stable",
+    "duration": "five months",
+    "impact": "stops him from exercising"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0027",
+    "t0031"
+   ],
+   "mentions": [
+    "elbow",
+    "impingement syndrome",
+    "left shoulder",
+    "shoulder"
+   ]
+  },
+  {
+   "id": "test1_10_n0004",
+   "name": "Physical Therapy (New)",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "physical therapy",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "left shoulder",
+    "procedure_location": "physical therapy clinic"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0027",
+    "t0031"
+   ],
+   "mentions": [
+    "exercises",
+    "follow-up visit",
+    "home",
+    "physical therapy",
+    "therapy",
+    "two days per week",
+    "two sessions per week"
+   ]
+  },
+  {
+   "id": "test1_10_n0005",
+   "name": "Physical Exam of Upper Extremity",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "physical exam",
+    "value_text": "normal proximal and distal upper extremity strength, intact median radial ulnar sensation, abduction to 90 degrees",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "abduction to 90 degrees",
+    "deformity",
+    "distal",
+    "empty can test",
+    "erythema",
+    "hawkins-kennedy",
+    "median",
+    "neer's test",
+    "proximal",
+    "radial",
+    "sensation",
+    "tender space",
+    "ulnar",
+    "upper extremity strength",
+    "warmth"
+   ]
+  },
+  {
+   "id": "test1_10_n0006",
+   "name": "left shoulder pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "about five months ago",
+    "severity": "severe",
+    "temporality": "persistent",
+    "body_site": "left shoulder",
+    "duration": "about five months",
+    "impact": "stops jose james from exercising",
+    "notes": "pain worsens when lifting weights"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0005"
+   ],
+   "mentions": [
+    "left shoulder"
+   ]
+  },
+  {
+   "id": "test1_10_n0007",
+   "name": "left elbow pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "about five months ago",
+    "severity": "severe",
+    "temporality": "persistent",
+    "body_site": "left elbow",
+    "duration": "about five months"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0005"
+   ],
+   "mentions": [
+    "elbow",
+    "left elbow"
+   ]
+  },
+  {
+   "id": "test1_10_n0008",
+   "name": "falling on stairs",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "falling on stairs",
+    "activity_context": "going up the stairs",
+    "activity_status": "resolved",
+    "activity_start_date": "recently",
+    "notes": "the stairs were icy"
+   },
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "stairs"
+   ]
+  },
+  {
+   "id": "test1_10_n0009",
+   "name": "left shoulder pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "severity": "severe",
+    "temporality": "persistent",
+    "body_site": "left shoulder",
+    "impact": "stops jose james from exercising",
+    "notes": "pain worsens when lifting weights"
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "left shoulder"
+   ]
+  },
+  {
+   "id": "test1_10_n0010",
+   "name": "wrist pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "about five months ago",
+    "severity": "severe",
+    "temporality": "persistent",
+    "body_site": "wrist",
+    "duration": "about five months"
+   },
+   "turn_ids": [
+    "t0006",
+    "t0007"
+   ],
+   "mentions": [
+    "shoulder",
+    "wrist"
+   ]
+  },
+  {
+   "id": "test1_10_n0011",
+   "name": "lifting weights",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "lifting weights",
+    "activity_frequency": "two days a week",
+    "activity_amount": "15 or 20 pounds",
+    "activity_status": "current",
+    "notes": "Frustrated due to inability to lift heavier weights."
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "weights"
+   ]
+  },
+  {
+   "id": "test1_10_n0012",
+   "name": "exercise",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "exercise",
+    "activity_status": "current",
+    "notes": "Stopped going to the gym due to pain."
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "exercise"
+   ]
+  },
+  {
+   "id": "test1_10_n0013",
+   "name": "walking",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "walking",
+    "activity_frequency": "almost every day",
+    "activity_amount": "30 minutes",
+    "activity_start_date": "since jose james retired from jose james's office job last year",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "walking"
+   ]
+  },
+  {
+   "id": "test1_10_n0014",
+   "name": "pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "over the past one to two weeks",
+    "temporality": "persistent",
+    "impact": "stops jose james from exercising",
+    "notes": "Worse when lifting weights."
+   },
+   "turn_ids": [
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0012",
+    "t0014",
+    "t0015",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0025",
+    "t0026",
+    "t0027"
+   ],
+   "mentions": [
+    "pain"
+   ]
+  },
+  {
+   "id": "test1_10_n0015",
+   "name": "jose james",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "role": "patient",
+    "hobbies": "exercise, walking",
+    "occupation": "retired from office job",
+    "relationship": "married",
+    "patient_agreement": "has not taken anything for the pain, has iced a bit",
+    "name": "jose james"
+   },
+   "turn_ids": [
+    "t0010",
+    "t0011",
+    "t0012"
+   ],
+   "mentions": [
+    "jose james"
+   ]
+  },
+  {
+   "id": "test1_10_n0016",
+   "name": "pain in left shoulder and elbow",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "over the past one to two weeks",
+    "severity": "severe",
+    "temporality": "persistent",
+    "body_site": "left shoulder and elbow",
+    "impact": "stops jose james from hitting the gym"
+   },
+   "turn_ids": [
+    "t0011",
+    "t0012"
+   ],
+   "mentions": [
+    "pain"
+   ]
+  },
+  {
+   "id": "test1_10_n0017",
+   "name": "iced",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "icing",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "pain relief",
+    "procedure_body_site": "left shoulder and elbow",
+    "procedure_outcome": "helped a bit"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "iced"
+   ]
+  },
+  {
+   "id": "test1_10_n0018",
+   "name": "exercise",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "exercise",
+    "activity_status": "former",
+    "activity_end_date": "over the past one to two weeks"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "exercise"
+   ]
+  },
+  {
+   "id": "test1_10_n0019",
+   "name": "ice",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "application of ice",
+    "context": "for pain relief",
+    "value_text": "some ice"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "ice"
+   ]
+  },
+  {
+   "id": "test1_10_n0020",
+   "name": "jose james",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "role": "patient",
+    "hobbies": "exercise",
+    "notes": "retired from office job",
+    "name": "jose james"
+   },
+   "turn_ids": [
+    "t0013",
+    "t0014"
+   ],
+   "mentions": [
+    "jose james"
+   ]
+  },
+  {
+   "id": "test1_10_n0021",
+   "name": "pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "false",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "pain"
+   ]
+  },
+  {
+   "id": "test1_10_n0022",
+   "name": "numbness",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0013",
+    "t0014"
+   ],
+   "mentions": [
+    "numbness"
+   ]
+  },
+  {
+   "id": "test1_10_n0023",
+   "name": "tingling",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0013",
+    "t0014"
+   ],
+   "mentions": [
+    "tingling"
+   ]
+  },
+  {
+   "id": "test1_10_n0024",
+   "name": "wrist pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "false",
+    "body_site": "wrist",
+    "notes": "wrist pain due to shoulder impingement syndrome"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "wrist"
+   ]
+  },
+  {
+   "id": "test1_10_n0025",
+   "name": "fall",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_context": "when someone has a fall",
+    "notes": "resulted in shoulder impingement syndrome"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "fall"
+   ]
+  },
+  {
+   "id": "test1_10_n0026",
+   "name": "Doctor Isabella",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Doctor Isabella",
+    "role": "primary care doctor"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "doctor isabella"
+   ]
+  },
+  {
+   "id": "test1_10_n0027",
+   "name": "cortisone injection",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "cortisone injection",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "pain relief",
+    "procedure_body_site": "shoulder"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "cortisone injection"
+   ]
+  },
+  {
+   "id": "test1_10_n0028",
+   "name": "shoulder pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "shoulder",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "shoulder"
+   ]
+  },
+  {
+   "id": "test1_10_n0029",
+   "name": "referral",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "referral",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_location": "outpatient clinic"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "referral"
+   ]
+  },
+  {
+   "id": "test1_10_n0030",
+   "name": "shoulder pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "shoulder",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0025",
+    "t0027"
+   ],
+   "mentions": [
+    "pain",
+    "shoulder"
+   ]
+  },
+  {
+   "id": "test1_10_n0031",
+   "name": "referral to dr. martha rivera",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "referral",
+    "procedure_subject": "jose james",
+    "procedure_status": "requested",
+    "procedure_intent": "therapeutic",
+    "procedure_performer": "primary care doctor",
+    "procedure_location": "outpatient clinic",
+    "notes": "to be in physical therapy two days per week"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "dr. martha rivera",
+    "referral"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_10_n0001",
+   "target": "test1_10_n0002",
+   "source_name": "Jose James",
+   "target_name": "Doctor Isabella",
+   "relation": "has_provider",
+   "explanation": "Doctor Isabella is the provider for Jose James.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_10_n0001",
+   "target": "test1_10_n0003",
+   "source_name": "Jose James",
+   "target_name": "Impingement Syndrome of Left Shoulder",
+   "relation": "has_condition",
+   "explanation": "Jose James is documented as having impingement syndrome of the left shoulder.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_10_n0001",
+   "target": "test1_10_n0004",
+   "source_name": "Jose James",
+   "target_name": "Physical Therapy (New)",
+   "relation": "has_procedure",
+   "explanation": "Jose James is scheduled for physical therapy.",
+   "evidence_turn_ids": [
+    "t0021",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_10_n0001",
+   "target": "test1_10_n0005",
+   "source_name": "Jose James",
+   "target_name": "Physical Exam of Upper Extremity",
+   "relation": "has_observation",
+   "explanation": "Jose James had a physical exam of the upper extremity.",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "test1_10_n0001",
+   "target": "test1_10_n0006",
+   "source_name": "Jose James",
+   "target_name": "left shoulder pain",
+   "relation": "has_symptom",
+   "explanation": "Jose James reports left shoulder pain.",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0007"
+   ]
+  },
+  {
+   "source": "test1_10_n0001",
+   "target": "test1_10_n0010",
+   "source_name": "Jose James",
+   "target_name": "wrist pain",
+   "relation": "has_symptom",
+   "explanation": "Jose James reports wrist pain.",
+   "evidence_turn_ids": [
+    "t0006",
+    "t0007"
+   ]
+  },
+  {
+   "source": "test1_10_n0001",
+   "target": "test1_10_n0011",
+   "source_name": "Jose James",
+   "target_name": "lifting weights",
+   "relation": "denies_activity",
+   "explanation": "Jose James has stopped lifting weights due to pain.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_10_n0001",
+   "target": "test1_10_n0012",
+   "source_name": "Jose James",
+   "target_name": "exercise",
+   "relation": "has_activity",
+   "explanation": "Jose James performs exercise.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_10_n0001",
+   "target": "test1_10_n0013",
+   "source_name": "Jose James",
+   "target_name": "walking",
+   "relation": "has_activity",
+   "explanation": "Jose James walks 30 minutes almost every day.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_10_n0001",
+   "target": "test1_10_n0014",
+   "source_name": "Jose James",
+   "target_name": "pain",
+   "relation": "has_symptom",
+   "explanation": "Jose James reports pain as a symptom.",
+   "evidence_turn_ids": [
+    "t0008",
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_10_n0001",
+   "target": "test1_10_n0016",
+   "source_name": "Jose James",
+   "target_name": "pain in left shoulder and elbow",
+   "relation": "has_symptom",
+   "explanation": "Jose James reports pain in his left shoulder and elbow as a symptom.",
+   "evidence_turn_ids": [
+    "t0011",
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_10_n0001",
+   "target": "test1_10_n0025",
+   "source_name": "Jose James",
+   "target_name": "fall",
+   "relation": "has_activity",
+   "explanation": "Jose James had a fall.",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "test1_10_n0001",
+   "target": "test1_10_n0026",
+   "source_name": "Jose James",
+   "target_name": "Doctor Isabella",
+   "relation": "has_provider",
+   "explanation": "Jose James is being seen by Doctor Isabella.",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "test1_10_n0001",
+   "target": "test1_10_n0027",
+   "source_name": "Jose James",
+   "target_name": "cortisone injection",
+   "relation": "has_procedure",
+   "explanation": "Jose James is planned to receive a cortisone injection.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_10_n0001",
+   "target": "test1_10_n0028",
+   "source_name": "Jose James",
+   "target_name": "shoulder pain",
+   "relation": "has_symptom",
+   "explanation": "Jose James reports shoulder pain as a symptom.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_10_n0001",
+   "target": "test1_10_n0029",
+   "source_name": "Jose James",
+   "target_name": "referral",
+   "relation": "has_procedure",
+   "explanation": "Jose James is planned to receive a referral.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_10_n0001",
+   "target": "test1_10_n0030",
+   "source_name": "Jose James",
+   "target_name": "shoulder pain",
+   "relation": "has_symptom",
+   "explanation": "Jose James reports shoulder pain as a symptom.",
+   "evidence_turn_ids": [
+    "t0025",
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_10_n0001",
+   "target": "test1_10_n0031",
+   "source_name": "Jose James",
+   "target_name": "referral to dr. martha rivera",
+   "relation": "has_procedure",
+   "explanation": "Jose James is planned to receive a referral to Dr. Martha Rivera.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_10_n0002",
+   "target": "test1_10_n0003",
+   "source_name": "Doctor Isabella",
+   "target_name": "Impingement Syndrome of Left Shoulder",
+   "relation": "diagnosed",
+   "explanation": "Doctor Isabella diagnosed Jose James with Impingement Syndrome of Left Shoulder.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_10_n0002",
+   "target": "test1_10_n0004",
+   "source_name": "Doctor Isabella",
+   "target_name": "Physical Therapy (New)",
+   "relation": "recommended",
+   "explanation": "Doctor Isabella recommends physical therapy for the patient's shoulder pain.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_10_n0002",
+   "target": "test1_10_n0005",
+   "source_name": "Doctor Isabella",
+   "target_name": "Physical Exam of Upper Extremity",
+   "relation": "has_observation",
+   "explanation": "Doctor Isabella documents the physical exam findings of the patient's upper extremity.",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "test1_10_n0015",
+   "target": "test1_10_n0016",
+   "source_name": "jose james",
+   "target_name": "pain in left shoulder and elbow",
+   "relation": "has_condition",
+   "explanation": "Jose James has pain in the left shoulder and elbow.",
+   "evidence_turn_ids": [
+    "t0011",
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_10_n0015",
+   "target": "test1_10_n0017",
+   "source_name": "jose james",
+   "target_name": "iced",
+   "relation": "has_procedure",
+   "explanation": "Jose James has applied ice for pain relief.",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_10_n0015",
+   "target": "test1_10_n0018",
+   "source_name": "jose james",
+   "target_name": "exercise",
+   "relation": "denies_activity",
+   "explanation": "Jose James has stopped exercising due to pain.",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_10_n0020",
+   "target": "test1_10_n0021",
+   "source_name": "jose james",
+   "target_name": "pain",
+   "relation": "has_symptom",
+   "explanation": "The patient reports pain.",
+   "evidence_turn_ids": [
+    "t0012",
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_10_n0020",
+   "target": "test1_10_n0022",
+   "source_name": "jose james",
+   "target_name": "numbness",
+   "relation": "denies_condition",
+   "explanation": "The patient denies numbness in response to the clinician's screening question.",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_10_n0020",
+   "target": "test1_10_n0023",
+   "source_name": "jose james",
+   "target_name": "tingling",
+   "relation": "denies_condition",
+   "explanation": "The patient denies tingling in response to the clinician's screening question.",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_10_n0001",
+   "target": "test1_10_n0018",
+   "source_name": "Jose James",
+   "target_name": "exercise",
+   "relation": "denies_activity",
+   "explanation": "Jose James has stopped exercising due to pain.",
+   "evidence_turn_ids": [
+    "t0010",
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_10_n0001",
+   "target": "test1_10_n0021",
+   "source_name": "Jose James",
+   "target_name": "pain",
+   "relation": "denies_condition",
+   "explanation": "Jose James explicitly denies having numbness.",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_10_n0001",
+   "target": "test1_10_n0022",
+   "source_name": "Jose James",
+   "target_name": "numbness",
+   "relation": "denies_condition",
+   "explanation": "Jose James explicitly denies having tingling.",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_10_n0002",
+   "target": "test1_10_n0011",
+   "source_name": "Doctor Isabella",
+   "target_name": "lifting weights",
+   "relation": "recommended",
+   "explanation": "Doctor Isabella recommended lifting weights as part of the physical therapy plan.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_10_n0002",
+   "target": "test1_10_n0012",
+   "source_name": "Doctor Isabella",
+   "target_name": "exercise",
+   "relation": "recommended",
+   "explanation": "Doctor Isabella recommended walking as part of the physical therapy plan.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_10_n0002",
+   "target": "test1_10_n0027",
+   "source_name": "Doctor Isabella",
+   "target_name": "cortisone injection",
+   "relation": "recommended",
+   "explanation": "Doctor Isabella recommended a cortisone injection as a potential treatment.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_10_n0015",
+   "target": "test1_10_n0003",
+   "source_name": "jose james",
+   "target_name": "Impingement Syndrome of Left Shoulder",
+   "relation": "has_condition",
+   "explanation": "Jose James is documented as having Impingement Syndrome of the Left Shoulder.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_10_n0015",
+   "target": "test1_10_n0004",
+   "source_name": "jose james",
+   "target_name": "Physical Therapy (New)",
+   "relation": "has_procedure",
+   "explanation": "Jose James is scheduled to undergo physical therapy as part of the treatment plan.",
+   "evidence_turn_ids": [
+    "t0021",
+    "t0022",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_10_n0015",
+   "target": "test1_10_n0005",
+   "source_name": "jose james",
+   "target_name": "Physical Exam of Upper Extremity",
+   "relation": "has_observation",
+   "explanation": "Jose James had a physical exam of the upper extremity during the visit.",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "test1_10_n0015",
+   "target": "test1_10_n0006",
+   "source_name": "jose james",
+   "target_name": "left shoulder pain",
+   "relation": "has_condition",
+   "explanation": "Jose James has left shoulder pain that has been persistent for about five months.",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0019"
+   ]
+  },
+  {
+   "source": "test1_10_n0015",
+   "target": "test1_10_n0021",
+   "source_name": "jose james",
+   "target_name": "pain",
+   "relation": "has_condition",
+   "explanation": "Jose James has wrist pain that has been persistent for about five months.",
+   "evidence_turn_ids": [
+    "t0006",
+    "t0007",
+    "t0019"
+   ]
+  },
+  {
+   "source": "test1_10_n0015",
+   "target": "test1_10_n0026",
+   "source_name": "jose james",
+   "target_name": "Doctor Isabella",
+   "relation": "has_provider",
+   "explanation": "Jose James is being seen by Doctor Isabella.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0019"
+   ]
+  },
+  {
+   "source": "test1_10_n0015",
+   "target": "test1_10_n0028",
+   "source_name": "jose james",
+   "target_name": "shoulder pain",
+   "relation": "has_condition",
+   "explanation": "Doctor Isabella assessed that jose james has impingement syndrome of the left shoulder.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_10_n0015",
+   "target": "test1_10_n0030",
+   "source_name": "jose james",
+   "target_name": "shoulder pain",
+   "relation": "has_condition",
+   "explanation": "Jose James has shoulder pain, which is a symptom of the impingement syndrome.",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0019",
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_10_n0020",
+   "target": "test1_10_n0003",
+   "source_name": "jose james",
+   "target_name": "Impingement Syndrome of Left Shoulder",
+   "relation": "has_condition",
+   "explanation": "Doctor Isabella assessed that jose james has impingement syndrome of the left shoulder.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_10_n0020",
+   "target": "test1_10_n0004",
+   "source_name": "jose james",
+   "target_name": "Physical Therapy (New)",
+   "relation": "has_procedure",
+   "explanation": "Jose James is planned to undergo physical therapy.",
+   "evidence_turn_ids": [
+    "t0021",
+    "t0022",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_10_n0020",
+   "target": "test1_10_n0006",
+   "source_name": "jose james",
+   "target_name": "left shoulder pain",
+   "relation": "has_condition",
+   "explanation": "Jose James has left elbow pain.",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0005"
+   ]
+  },
+  {
+   "source": "test1_10_n0020",
+   "target": "test1_10_n0009",
+   "source_name": "jose james",
+   "target_name": "left shoulder pain",
+   "relation": "has_condition",
+   "explanation": "Jose James has left shoulder pain.",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "test1_10_n0020",
+   "target": "test1_10_n0010",
+   "source_name": "jose james",
+   "target_name": "wrist pain",
+   "relation": "has_symptom",
+   "explanation": "Jose James reports pain in his wrist, which is a symptom.",
+   "evidence_turn_ids": [
+    "t0006",
+    "t0019"
+   ]
+  },
+  {
+   "source": "test1_10_n0020",
+   "target": "test1_10_n0011",
+   "source_name": "jose james",
+   "target_name": "lifting weights",
+   "relation": "denies_activity",
+   "explanation": "Jose James has stopped lifting weights due to pain.",
+   "evidence_turn_ids": [
+    "t0008",
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_10_n0020",
+   "target": "test1_10_n0012",
+   "source_name": "jose james",
+   "target_name": "exercise",
+   "relation": "has_activity",
+   "explanation": "Jose James continues to walk almost every day.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_10_n0020",
+   "target": "test1_10_n0027",
+   "source_name": "jose james",
+   "target_name": "cortisone injection",
+   "relation": "has_procedure",
+   "explanation": "Cortisone injection is a planned procedure for Jose James if physical therapy does not help.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_10_n0020",
+   "target": "test1_10_n0031",
+   "source_name": "jose james",
+   "target_name": "referral to dr. martha rivera",
+   "relation": "has_procedure",
+   "explanation": "The patient is scheduled for a referral to Dr. Martha Rivera for physical therapy.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_10_n0026",
+   "target": "test1_10_n0004",
+   "source_name": "Doctor Isabella",
+   "target_name": "Physical Therapy (New)",
+   "relation": "recommended",
+   "explanation": "Doctor Isabella recommends physical therapy for the patient.",
+   "evidence_turn_ids": [
+    "t0021",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_10_n0019",
+   "target": "test1_10_n0026",
+   "source_name": "ice",
+   "target_name": "Doctor Isabella",
+   "relation": "documented_by",
+   "explanation": "Doctor Isabella documented the absence of numbness based on the patient's response.",
+   "evidence_turn_ids": [
+    "t0013",
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_10_n0021",
+   "target": "test1_10_n0026",
+   "source_name": "pain",
+   "target_name": "Doctor Isabella",
+   "relation": "documented_by",
+   "explanation": "Doctor Isabella documented the absence of tingling based on the patient's response.",
+   "evidence_turn_ids": [
+    "t0013",
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_10_n0028",
+   "target": "test1_10_n0026",
+   "source_name": "shoulder pain",
+   "target_name": "Doctor Isabella",
+   "relation": "documented_by",
+   "explanation": "Doctor Isabella documented the shoulder pain based on the patient's responses.",
+   "evidence_turn_ids": [
+    "t0012",
+    "t0019",
+    "t0025",
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_10_n0030",
+   "target": "test1_10_n0026",
+   "source_name": "shoulder pain",
+   "target_name": "Doctor Isabella",
+   "relation": "documented_by",
+   "explanation": "Doctor Isabella documented the shoulder pain based on the patient's responses.",
+   "evidence_turn_ids": [
+    "t0012",
+    "t0019",
+    "t0025",
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_10_n0026",
+   "target": "test1_10_n0031",
+   "source_name": "Doctor Isabella",
+   "target_name": "referral to dr. martha rivera",
+   "relation": "recommended",
+   "explanation": "Doctor Isabella recommended a referral to Dr. Martha Rivera for physical therapy.",
+   "evidence_turn_ids": [
+    "t0023",
+    "t0031"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1134 @@
+{
+ "nodes": [
+  {
+   "id": "test1_34_n0001",
+   "name": "Kyle",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Kyle",
+    "role": "patient",
+    "hobbies": "biking",
+    "notes": "has horses and buys four hundred bales of hay a day, has a history of smoking"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0005",
+    "t0006",
+    "t0009",
+    "t0010",
+    "t0013",
+    "t0014",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032"
+   ],
+   "mentions": [
+    "Kyle",
+    "patient"
+   ]
+  },
+  {
+   "id": "test1_34_n0002",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "physician",
+    "hobbies": "biking",
+    "notes": "mentioned having a track seventy one hundred hybrid bike"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0003",
+    "t0027",
+    "t0029",
+    "t0031",
+    "t0032"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez"
+   ]
+  },
+  {
+   "id": "test1_34_n0003",
+   "name": "chest x-ray",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "interpretation": "found a lung nodule",
+    "collection_time": "before Kyle came in to see Dr. Rafael Gomez"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "CAT scan",
+    "chest x-ray"
+   ]
+  },
+  {
+   "id": "test1_34_n0004",
+   "name": "respiratory exam",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "Respiration rate",
+    "value_text": "sixteen",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle's lungs",
+    "Kyle's skin",
+    "O2 saturation",
+    "Respiration rate",
+    "afebrile",
+    "clear",
+    "dry",
+    "equal bilateral",
+    "ninety eight percent",
+    "pink",
+    "sixteen",
+    "warm"
+   ]
+  },
+  {
+   "id": "test1_34_n0005",
+   "name": "cardiovascular exam",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "heart rate and rhythm",
+    "value_text": "regular",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle's heart",
+    "extra beats",
+    "murmurs",
+    "regular"
+   ]
+  },
+  {
+   "id": "test1_34_n0006",
+   "name": "rheumatoid arthritis",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "body_site": "knuckles",
+    "impact": "stops me from exercising",
+    "notes": "Patient has swelling on the third digit of each hand."
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "benign lung nodule",
+    "rheumatoid arthritis"
+   ]
+  },
+  {
+   "id": "test1_34_n0007",
+   "name": "family history of breast cancer",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "resolved",
+    "notes": "Kyle's mother had breast cancer but is doing well now."
+   },
+   "turn_ids": [
+    "t0024",
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle's mom",
+    "breast cancer",
+    "hospital",
+    "lung cancer"
+   ]
+  },
+  {
+   "id": "test1_34_n0008",
+   "name": "chest CT",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "result_value": "solitary two centimeter nodule",
+    "interpretation": "normal",
+    "collection_time": "before Kyle came in to see Dr. Rafael Gomez",
+    "notes": "The nodule is smooth in appearance and there is no evidence of emphysematous disease."
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "chest CT",
+    "two centimeter nodule"
+   ]
+  },
+  {
+   "id": "test1_34_n0009",
+   "name": "cough",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "when Kyle was loading some hay",
+    "duration": "about three months",
+    "temporality": "intermittent",
+    "course": "improving",
+    "impact": "stops me from exercising",
+    "notes": "Cough started after exposure to hay dust and resolved after getting a cold."
+   },
+   "turn_ids": [
+    "t0002",
+    "t0005",
+    "t0006"
+   ],
+   "mentions": [
+    "cough"
+   ]
+  },
+  {
+   "id": "test1_34_n0010",
+   "name": "bronchitis",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "resolved",
+    "onset": "about a month ago",
+    "notes": "Diagnosed by primary care physician due to cough."
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "bronchitis"
+   ]
+  },
+  {
+   "id": "test1_34_n0011",
+   "name": "pneumonia",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "pneumonia"
+   ]
+  },
+  {
+   "id": "test1_34_n0012",
+   "name": "lung nodule",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "chest",
+    "notes": "Found during a chest x-ray and confirmed by a CAT scan."
+   },
+   "turn_ids": [
+    "t0002",
+    "t0027"
+   ],
+   "mentions": [
+    "lung nodule"
+   ]
+  },
+  {
+   "id": "test1_34_n0013",
+   "name": "nervous",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "severity": "mild",
+    "temporality": "intermittent",
+    "notes": "Nervousness related to the diagnosis of a lung nodule and upcoming medical procedures."
+   },
+   "turn_ids": [
+    "t0003"
+   ],
+   "mentions": [
+    "nervous"
+   ]
+  },
+  {
+   "id": "test1_34_n0014",
+   "name": "primary care physician",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "primary care doctor",
+    "name": "primary care physician"
+   },
+   "turn_ids": [
+    "t0003",
+    "t0005"
+   ],
+   "mentions": [
+    "primary care physician"
+   ]
+  },
+  {
+   "id": "test1_34_n0015",
+   "name": "hay",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "loading hay",
+    "activity_amount": "four hundred bales a day",
+    "activity_context": "when working with horses"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "hay"
+   ]
+  },
+  {
+   "id": "test1_34_n0016",
+   "name": "horses",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "Kyle has horses",
+    "value_text": "Kyle buys four hundred bales a day",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "horses"
+   ]
+  },
+  {
+   "id": "test1_34_n0017",
+   "name": "cold",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "After Kyle first noticed the cough",
+    "status": "resolved"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "cold"
+   ]
+  },
+  {
+   "id": "test1_34_n0018",
+   "name": "blood pressure",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "result_value": "124/76",
+    "result_unit": "mmHg",
+    "interpretation": "normal",
+    "collection_time": "today"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Blood pressure",
+    "one twenty four over seventy six"
+   ]
+  },
+  {
+   "id": "test1_34_n0019",
+   "name": "heart rate",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "result_value": "70",
+    "result_unit": "bpm",
+    "interpretation": "normal",
+    "collection_time": "today"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Heart rate",
+    "seventy"
+   ]
+  },
+  {
+   "id": "test1_34_n0020",
+   "name": "clicks",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "listening to Kyle's heart",
+    "value_text": "negative for clicks",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "clicks"
+   ]
+  },
+  {
+   "id": "test1_34_n0021",
+   "name": "rubs",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "listening to Kyle's heart",
+    "value_text": "no rubs",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "rubs"
+   ]
+  },
+  {
+   "id": "test1_34_n0022",
+   "name": "edema (lower extremities)",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true",
+    "body_site": "lower extremities"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "edema",
+    "lower extremities"
+   ]
+  },
+  {
+   "id": "test1_34_n0023",
+   "name": "swelling (knuckles)",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "body_site": "knuckles",
+    "notes": "on the third digit on each hand, which can be normal for somebody who has rheumatoid arthritis"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "knuckles",
+    "swelling",
+    "third digit"
+   ]
+  },
+  {
+   "id": "test1_34_n0024",
+   "name": "physical exam",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "quick physical exam",
+    "value_text": "vital signs look good, no fever, lungs clear, heart rate and rhythm regular, no clicks, rubs, or murmurs, pulses intact, capillary refill brisk",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "brisk",
+    "capillary refill",
+    "intact",
+    "pulses"
+   ]
+  },
+  {
+   "id": "test1_34_n0025",
+   "name": "lateral aspect of the right upper lobe",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "chest CT result location",
+    "value_text": "solitary two centimeter nodule",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "lateral aspect of the right upper lobe"
+   ]
+  },
+  {
+   "id": "test1_34_n0026",
+   "name": "smooth",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "lung nodule appearance",
+    "value_text": "smooth",
+    "context": "during visit",
+    "notes": "no evidence of emphysematous disease present"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "smooth"
+   ]
+  },
+  {
+   "id": "test1_34_n0027",
+   "name": "emphysematous disease",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no evidence of",
+    "body_site": "lungs",
+    "notes": "during review of chest CT results"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "emphysematous disease"
+   ]
+  },
+  {
+   "id": "test1_34_n0028",
+   "name": "PFT (pulmonary function test)",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "ordered",
+    "notes": "to check and establish baseline for lung function"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "PFT",
+    "pulmonary function test"
+   ]
+  },
+  {
+   "id": "test1_34_n0029",
+   "name": "PET CT",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "scheduled",
+    "notes": "to determine if lung nodule is metabolically active"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "PET CT"
+   ]
+  },
+  {
+   "id": "test1_34_n0030",
+   "name": "cancer",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "potential",
+    "body_site": "right upper lobe lung nodule",
+    "notes": "based on PET CT results"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "cancer"
+   ]
+  },
+  {
+   "id": "test1_34_n0031",
+   "name": "inflammatory",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "temporality": "persistent",
+    "body_site": "lung",
+    "notes": "The inflammatory condition is associated with the lung nodule."
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "inflammatory"
+   ]
+  },
+  {
+   "id": "test1_34_n0032",
+   "name": "video-assisted thoracoscopy",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "video-assisted thoracoscopy",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "right upper lobe",
+    "procedure_approach": "minimally invasive",
+    "procedure_duration": "about an hour and a half",
+    "notes": "Three small incisions will be made on the side of the right chest. The patient will be under general anesthesia."
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "camera",
+    "general anesthesia",
+    "right chest",
+    "scope",
+    "three small incisions",
+    "video-assisted thoracoscopy"
+   ]
+  },
+  {
+   "id": "test1_34_n0033",
+   "name": "lung nodule",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "right upper lobe",
+    "notes": "The lung nodule is smooth in appearance and could be either cancerous or inflammatory."
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "lung nodule"
+   ]
+  },
+  {
+   "id": "test1_34_n0034",
+   "name": "chest tube",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "chest tube insertion",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_body_site": "chest",
+    "procedure_duration": "until the following day",
+    "notes": "The chest tube will be inserted post-procedure and removed at the bedside the following day."
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "chest tube"
+   ]
+  },
+  {
+   "id": "test1_34_n0035",
+   "name": "bedside",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "context": "post-procedure",
+    "notes": "The chest tube will be removed at the bedside the following day after the procedure."
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "bedside"
+   ]
+  },
+  {
+   "id": "test1_34_n0036",
+   "name": "smoking history",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_status": "former"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "smoking history"
+   ]
+  },
+  {
+   "id": "test1_34_n0037",
+   "name": "rheumatologist",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "rheumatologist",
+    "name": "rheumatologist"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "rheumatologist"
+   ]
+  },
+  {
+   "id": "test1_34_n0038",
+   "name": "medication therapy",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "medication therapy",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "medication therapy"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_34_n0001",
+   "target": "test1_34_n0002",
+   "source_name": "Kyle",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "has_provider",
+   "explanation": "Dr. Rafael Gomez is Kyle's provider.",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0001",
+   "target": "test1_34_n0003",
+   "source_name": "Kyle",
+   "target_name": "chest x-ray",
+   "relation": "has_lab_test",
+   "explanation": "Kyle had a chest CT before coming in to see Dr. Rafael Gomez.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0001",
+   "target": "test1_34_n0004",
+   "source_name": "Kyle",
+   "target_name": "respiratory exam",
+   "relation": "has_observation",
+   "explanation": "Kyle's respiration rate was checked during the visit.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0001",
+   "target": "test1_34_n0005",
+   "source_name": "Kyle",
+   "target_name": "cardiovascular exam",
+   "relation": "has_observation",
+   "explanation": "Kyle's heart rate and rhythm were checked during the visit.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0001",
+   "target": "test1_34_n0006",
+   "source_name": "Kyle",
+   "target_name": "rheumatoid arthritis",
+   "relation": "has_family_history_of",
+   "explanation": "Kyle's mother had breast cancer, indicating a family history.",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "test1_34_n0001",
+   "target": "test1_34_n0007",
+   "source_name": "Kyle",
+   "target_name": "family history of breast cancer",
+   "relation": "has_condition",
+   "explanation": "Kyle has a lung nodule as indicated by the chest CT.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0001",
+   "target": "test1_34_n0009",
+   "source_name": "Kyle",
+   "target_name": "cough",
+   "relation": "denies_condition",
+   "explanation": "Kyle denied having a history of pneumonia.",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_34_n0001",
+   "target": "test1_34_n0010",
+   "source_name": "Kyle",
+   "target_name": "bronchitis",
+   "relation": "has_condition",
+   "explanation": "Kyle has a lung nodule as indicated by the chest CT.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0001",
+   "target": "test1_34_n0011",
+   "source_name": "Kyle",
+   "target_name": "pneumonia",
+   "relation": "has_condition",
+   "explanation": "Kyle has a lung nodule as indicated by the chest CT.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0001",
+   "target": "test1_34_n0012",
+   "source_name": "Kyle",
+   "target_name": "lung nodule",
+   "relation": "has_condition",
+   "explanation": "Kyle is experiencing nervousness related to the lung nodule and upcoming procedures.",
+   "evidence_turn_ids": [
+    "t0003",
+    "t0028"
+   ]
+  },
+  {
+   "source": "test1_34_n0001",
+   "target": "test1_34_n0015",
+   "source_name": "Kyle",
+   "target_name": "hay",
+   "relation": "has_activity",
+   "explanation": "Kyle has horses and buys four hundred bales of hay a day, indicating an activity related to handling horses and hay.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_34_n0001",
+   "target": "test1_34_n0020",
+   "source_name": "Kyle",
+   "target_name": "clicks",
+   "relation": "denies_observation",
+   "explanation": "Kyle's heart was listened to and no rubs were heard, indicating a denial of the presence of rubs.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0001",
+   "target": "test1_34_n0022",
+   "source_name": "Kyle",
+   "target_name": "edema (lower extremities)",
+   "relation": "has_condition",
+   "explanation": "Kyle has swelling in the knuckles, which is noted during the visit.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0001",
+   "target": "test1_34_n0026",
+   "source_name": "Kyle",
+   "target_name": "smooth",
+   "relation": "has_observation",
+   "explanation": "The clinician describes the lung nodule as smooth during the visit.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0001",
+   "target": "test1_34_n0027",
+   "source_name": "Kyle",
+   "target_name": "emphysematous disease",
+   "relation": "denies_condition",
+   "explanation": "The clinician states there is no evidence of emphysematous disease present, implying Kyle denies having it.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0001",
+   "target": "test1_34_n0028",
+   "source_name": "Kyle",
+   "target_name": "PFT (pulmonary function test)",
+   "relation": "has_lab_test",
+   "explanation": "The clinician plans to schedule a PET CT for Kyle.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0003",
+   "target": "test1_34_n0002",
+   "source_name": "chest x-ray",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the respiratory exam findings.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0005",
+   "target": "test1_34_n0002",
+   "source_name": "cardiovascular exam",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the cardiovascular exam findings.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0007",
+   "target": "test1_34_n0002",
+   "source_name": "family history of breast cancer",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the chest CT findings.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0002",
+   "target": "test1_34_n0020",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "clicks",
+   "relation": "denies_observation",
+   "explanation": "Dr. Rafael Gomez documented that there were no clicks heard while listening to the patient's heart.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0002",
+   "target": "test1_34_n0021",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "rubs",
+   "relation": "denies_observation",
+   "explanation": "Dr. Rafael Gomez documented that there were no rubs heard while listening to the patient's heart.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0002",
+   "target": "test1_34_n0024",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "physical exam",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez documented the results of the physical exam.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0002",
+   "target": "test1_34_n0025",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "lateral aspect of the right upper lobe",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez documented the location of the lung nodule as seen on the chest CT.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0002",
+   "target": "test1_34_n0026",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "smooth",
+   "relation": "denies_observation",
+   "explanation": "Dr. Rafael Gomez documented that there was no evidence of emphysematous disease present.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0002",
+   "target": "test1_34_n0028",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "PFT (pulmonary function test)",
+   "relation": "ordered_test",
+   "explanation": "Dr. Rafael Gomez ordered the PFT (pulmonary function test) for the patient.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0002",
+   "target": "test1_34_n0029",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "PET CT",
+   "relation": "ordered_test",
+   "explanation": "Dr. Rafael Gomez ordered a PET CT for Kyle.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0002",
+   "target": "test1_34_n0032",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "video-assisted thoracoscopy",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommended video-assisted thoracoscopy for Kyle.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0036",
+   "target": "test1_34_n0002",
+   "source_name": "smoking history",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that Kyle should continue to follow up with the rheumatologist.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0003",
+   "target": "test1_34_n0012",
+   "source_name": "chest x-ray",
+   "target_name": "lung nodule",
+   "relation": "supports_diagnosis_of",
+   "explanation": "The chest x-ray found a lung nodule, supporting its presence.",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "test1_34_n0008",
+   "target": "test1_34_n0030",
+   "source_name": "chest CT",
+   "target_name": "cancer",
+   "relation": "consistent_with",
+   "explanation": "The chest CT findings are consistent with the possibility of cancer.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0008",
+   "target": "test1_34_n0031",
+   "source_name": "chest CT",
+   "target_name": "inflammatory",
+   "relation": "consistent_with",
+   "explanation": "The chest CT findings are consistent with the possibility of an inflammatory condition.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0009",
+   "target": "test1_34_n0010",
+   "source_name": "cough",
+   "target_name": "bronchitis",
+   "relation": "causes",
+   "explanation": "The cough caused bronchitis.",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0005"
+   ]
+  },
+  {
+   "source": "test1_34_n0028",
+   "target": "test1_34_n0033",
+   "source_name": "PFT (pulmonary function test)",
+   "target_name": "lung nodule",
+   "relation": "monitors",
+   "explanation": "The PFT is ordered to check and establish a baseline for lung function, which monitors the lung nodule.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0029",
+   "target": "test1_34_n0030",
+   "source_name": "PET CT",
+   "target_name": "cancer",
+   "relation": "supports_diagnosis_of",
+   "explanation": "The PET CT is ordered to determine if the lung nodule is metabolically active, which can suggest cancer.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0029",
+   "target": "test1_34_n0031",
+   "source_name": "PET CT",
+   "target_name": "inflammatory",
+   "relation": "supports_diagnosis_of",
+   "explanation": "The PET CT is ordered to determine if the lung nodule is metabolically active, which can suggest inflammation.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0029",
+   "target": "test1_34_n0033",
+   "source_name": "PET CT",
+   "target_name": "lung nodule",
+   "relation": "supports_diagnosis_of",
+   "explanation": "The PET CT is ordered to determine if the lung nodule is metabolically active, which can suggest cancer or inflammation.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_34_n0038",
+   "target": "test1_34_n0037",
+   "source_name": "medication therapy",
+   "target_name": "rheumatologist",
+   "relation": "documented_by",
+   "explanation": "The 'medication therapy' is documented by the 'rheumatologist'.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  }
+ ]
+}

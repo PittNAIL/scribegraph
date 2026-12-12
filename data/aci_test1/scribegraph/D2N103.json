@@ -1,0 +1,2132 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "Melissa Sanchez",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0003",
+    "t0004",
+    "t0006",
+    "t0010",
+    "t0012",
+    "t0014",
+    "t0018",
+    "t0019",
+    "t0028",
+    "t0033",
+    "t0035",
+    "t0037",
+    "t0039",
+    "t0040",
+    "t0042",
+    "t0043",
+    "t0045"
+   ],
+   "mentions": [
+    "Melissa Sanchez",
+    "Ms. Sanchez"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "Dr. Hughes",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0019",
+    "t0021",
+    "t0023",
+    "t0029",
+    "t0035",
+    "t0039",
+    "t0041",
+    "t0043",
+    "t0044"
+   ],
+   "mentions": [
+    "Dr. Hughes"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "9/23/1962",
+   "type": "TIME",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "9/23/1962"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "heart valves",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "mitral valve repair",
+    "status": "past",
+    "onset": "8/3/2020"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0033"
+   ],
+   "mentions": [
+    "heart valves",
+    "mitral valve repair"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "8/3/2020",
+   "type": "TIME",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "8/3/2020"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "followup",
+   "type": "TIME",
+   "attributes": {
+    "note": "in about six to nine months"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0043"
+   ],
+   "mentions": [
+    "follow-up",
+    "followup"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "9/17",
+   "type": "TIME",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "9/17"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "cardiac",
+   "type": "BODY_PART",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "cardiac"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "medication",
+   "type": "MEDICATION",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "medication"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "ecg",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "note": "taken earlier today",
+    "measured_item": "heart rhythm",
+    "value": "irregularly irregular"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0023",
+    "t0029",
+    "t0035"
+   ],
+   "mentions": [
+    "ecg",
+    "no s3",
+    "rhythm is irregularly irregular",
+    "s1 slightly accentuated"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "12/26/2020",
+   "type": "TIME",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "12/26/2020"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "atrial fibrillation",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "explained as cause of irregular heart rhythm",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0025",
+    "t0035"
+   ],
+   "mentions": [
+    "afib",
+    "atrial fibrillation"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "controlled ventricular response",
+   "type": "PROBLEM",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "controlled ventricular response"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "t-wave inversion",
+   "type": "PROBLEM",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "t-wave inversion"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "mitral regurgitation",
+   "type": "PROBLEM",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "mitral regurgitation"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "diabetes",
+   "type": "PROBLEM",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "diabetes"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "asthma",
+   "type": "PROBLEM",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "asthma"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "recurrent chest discomfort",
+   "type": "PROBLEM",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "recurrent chest discomfort"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "coronary artery disease",
+   "type": "PROBLEM",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "coronary artery disease"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "surgery",
+   "type": "PROCEDURE",
+   "attributes": {
+    "status": "past",
+    "note": "recovering nicely"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0033"
+   ],
+   "mentions": [
+    "surgery"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "chest pains",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "onset": "sometimes",
+    "duration": "only a few minutes",
+    "frequency": "a couple times a month",
+    "severity": "not specified",
+    "location": "chest"
+   },
+   "turn_ids": [
+    "t0006",
+    "t0008",
+    "t0010",
+    "t0011"
+   ],
+   "mentions": [
+    "chest pains"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "breathing gets shallow",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "related to chest pains"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "breathing gets shallow"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "exerting herself",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "exertion",
+    "status": "current",
+    "note": "triggers chest pains"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "exerting herself"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "slows down",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "slowing down",
+    "status": "current",
+    "note": "helps with chest pains"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "slows down"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "coumadin",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "being taken by Melissa Sanchez",
+    "dose": "four milligrams",
+    "frequency": "daily"
+   },
+   "turn_ids": [
+    "t0015",
+    "t0035"
+   ],
+   "mentions": [
+    "coumadin"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "lasix",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "being taken by Melissa Sanchez",
+    "dose": "four milligrams",
+    "frequency": "daily"
+   },
+   "turn_ids": [
+    "t0016",
+    "t0035"
+   ],
+   "mentions": [
+    "lasix"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "atenolol",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "being taken by Melissa Sanchez",
+    "dose": "50 milligrams",
+    "frequency": "daily"
+   },
+   "turn_ids": [
+    "t0016",
+    "t0018",
+    "t0035",
+    "t0036"
+   ],
+   "mentions": [
+    "atenolol"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "reminder app",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "medication adherence",
+    "status": "current",
+    "note": "used by Melissa Sanchez"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "reminder app"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "a few minutes",
+   "type": "TIME",
+   "attributes": {
+    "note": "duration of chest pains episodes"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "a few minutes"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "a couple weeks",
+   "type": "TIME",
+   "attributes": {
+    "note": "time between chest pains episodes"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "a couple weeks"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "a couple times a month",
+   "type": "TIME",
+   "attributes": {
+    "note": "frequency of chest pains episodes"
+   },
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "a couple times a month"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "irritable",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "initial side effect from atenolol"
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "irritable"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "physical exam",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "physical exam",
+    "status": "planned",
+    "note": "to be performed by Dr. Hughes"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "physical exam"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "head and neck",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "no jvd detected"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "head and neck"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "jvd",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "jugular venous distention",
+    "value": "not detected",
+    "note": "checked during physical exam"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "jvd"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "lungs",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "reduced breath sounds, auscultation and percussion clear"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "lungs"
+   ]
+  },
+  {
+   "id": "n0037",
+   "name": "heart",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "rhythm is irregularly irregular"
+   },
+   "turn_ids": [
+    "t0023",
+    "t0029"
+   ],
+   "mentions": [
+    "heart"
+   ]
+  },
+  {
+   "id": "n0038",
+   "name": "belly",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "Dr. Hughes is going to touch"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "belly"
+   ]
+  },
+  {
+   "id": "n0039",
+   "name": "s1",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "heart sound",
+    "value": "slightly accentuated"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "s1"
+   ]
+  },
+  {
+   "id": "n0040",
+   "name": "feet",
+   "type": "BODY_PART",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "feet"
+   ]
+  },
+  {
+   "id": "n0041",
+   "name": "trace peripheral edema",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "edema",
+    "body_site": "extremities"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "trace peripheral edema"
+   ]
+  },
+  {
+   "id": "n0042",
+   "name": "six to nine months",
+   "type": "TIME",
+   "turn_ids": [
+    "t0043"
+   ],
+   "mentions": [
+    "six to nine months"
+   ]
+  },
+  {
+   "id": "n0043",
+   "name": "Patient reports feeling better after mitral valve repair surgery.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "Patient reports feeling better after mitral valve repair surgery."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "mitral valve repair",
+     "surgery"
+    ]
+   }
+  },
+  {
+   "id": "n0044",
+   "name": "Patient had a rough time before mitral valve repair surgery.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "Patient had a rough time before mitral valve repair surgery."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "mitral valve repair",
+     "surgery"
+    ]
+   }
+  },
+  {
+   "id": "n0045",
+   "name": "Patient has a history of mitral regurgitation.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "Patient has a history of mitral regurgitation."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "mitral regurgitation"
+    ]
+   }
+  },
+  {
+   "id": "n0046",
+   "name": "Patient has a history of atrial fibrillation.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "Patient has a history of atrial fibrillation."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "atrial fibrillation"
+    ]
+   }
+  },
+  {
+   "id": "n0047",
+   "name": "Patient has a history of diabetes.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "Patient has a history of diabetes."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "diabetes"
+    ]
+   }
+  },
+  {
+   "id": "n0048",
+   "name": "Patient has a history of asthma.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "Patient has a history of asthma."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "asthma"
+    ]
+   }
+  },
+  {
+   "id": "n0049",
+   "name": "Patient has a history of recurrent chest discomfort with negative cardiac workup for coronary artery disease.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "Patient has a history of recurrent chest discomfort with negative cardiac workup for coronary artery disease."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "recurrent chest discomfort",
+     "coronary artery disease"
+    ]
+   }
+  },
+  {
+   "id": "n0050",
+   "name": "Patient's cardiac status was assessed as good during the previous follow-up on 9/17.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "Patient's cardiac status was assessed as good during the previous follow-up on 9/17."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "cardiac",
+     "follow-up"
+    ]
+   }
+  },
+  {
+   "id": "n0051",
+   "name": "Patient's medication regimen was continued as per Dr. Hughes' recommendation.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "Patient's medication regimen was continued as per Dr. Hughes' recommendation."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "medication"
+    ]
+   }
+  },
+  {
+   "id": "n0052",
+   "name": "ECG taken on 12/26/2020 shows atrial fibrillation with a controlled ventricular response and t-wave inversion anteriorly.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "ECG taken on 12/26/2020 shows atrial fibrillation with a controlled ventricular response and t-wave inversion anteriorly."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ecg",
+     "atrial fibrillation",
+     "controlled ventricular response",
+     "t-wave inversion"
+    ]
+   }
+  },
+  {
+   "id": "n0053",
+   "name": "Melissa Sanchez experiences chest pains intermittently.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Melissa Sanchez experiences chest pains intermittently."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chest pains"
+    ]
+   }
+  },
+  {
+   "id": "n0054",
+   "name": "Chest pains episodes last only a few minutes.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "Chest pains episodes last only a few minutes."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chest pains"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "Chest pains disappear for a couple of weeks between episodes.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Chest pains disappear for a couple of weeks between episodes."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chest pains"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "Chest pains occur a couple of times a month.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "Chest pains occur a couple of times a month."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "chest pains"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "Melissa Sanchez experiences shallow breathing during chest pains.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Melissa Sanchez experiences shallow breathing during chest pains."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "breathing gets shallow"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "Melissa Sanchez manages chest pains by slowing down and avoiding exertion.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006",
+    "t0010"
+   ],
+   "mentions": [
+    "Melissa Sanchez manages chest pains by slowing down and avoiding exertion."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chest pains",
+     "exerting herself",
+     "slows down"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "Melissa Sanchez is taking coumadin, lasix, and atenolol.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "Melissa Sanchez is taking coumadin, lasix, and atenolol."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "coumadin",
+     "lasix",
+     "atenolol"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "Melissa Sanchez uses a reminder app to manage medication adherence.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Melissa Sanchez uses a reminder app to manage medication adherence."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "reminder app"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "Patient reports that atenolol initially caused irritability, but Patient has adapted to it.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Patient reports that atenolol initially caused irritability, but Patient has adapted to it."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "atenolol",
+     "irritability"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "Physical exam of head and neck shows no jugular venous distention (JVD).",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Physical exam of head and neck shows no jugular venous distention (JVD)."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "head and neck",
+     "jvd"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "Lungs have reduced breath sounds, but auscultation and percussion are clear.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Lungs have reduced breath sounds, but auscultation and percussion are clear."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lungs"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Heart rhythm is described as irregularly irregular, consistent with atrial fibrillation.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023",
+    "t0025"
+   ],
+   "mentions": [
+    "Heart rhythm is described as irregularly irregular, consistent with atrial fibrillation."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart",
+     "rhythm is irregularly irregular",
+     "atrial fibrillation"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "S1 heart sound is slightly accentuated, no S3 gallop heard.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "S1 heart sound is slightly accentuated, no S3 gallop heard."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "s1 slightly accentuated",
+     "no s3"
+    ]
+   }
+  },
+  {
+   "id": "n0066",
+   "name": "Patient has a slightly accentuated s1 without an s3.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "Patient has a slightly accentuated s1 without an s3."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "s1",
+     "no s3"
+    ]
+   }
+  },
+  {
+   "id": "n0067",
+   "name": "Patient denies abdominal pain upon palpation.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "Patient denies abdominal pain upon palpation."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "belly"
+    ]
+   }
+  },
+  {
+   "id": "n0068",
+   "name": "Patient denies foot pain upon palpation.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "Patient denies foot pain upon palpation."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "feet"
+    ]
+   }
+  },
+  {
+   "id": "n0069",
+   "name": "Patient has trace peripheral edema on extremities.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Patient has trace peripheral edema on extremities."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "trace peripheral edema"
+    ]
+   }
+  },
+  {
+   "id": "n0070",
+   "name": "Patient's heart valves are functioning well.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Patient's heart valves are functioning well."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart valves"
+    ]
+   }
+  },
+  {
+   "id": "n0071",
+   "name": "Patient is recovering well from recent surgery.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Patient is recovering well from recent surgery."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "surgery"
+    ]
+   }
+  },
+  {
+   "id": "n0072",
+   "name": "Patient's ECG shows atrial fibrillation (a-fib).",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "Patient's ECG shows atrial fibrillation (a-fib)."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "afib",
+     "ecg"
+    ]
+   }
+  },
+  {
+   "id": "n0073",
+   "name": "Patient's a-fib is well-controlled with medication.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "Patient's a-fib is well-controlled with medication."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "afib"
+    ]
+   }
+  },
+  {
+   "id": "n0074",
+   "name": "Patient is taking coumadin, 4 mg daily.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "Patient is taking coumadin, 4 mg daily."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "coumadin"
+    ]
+   }
+  },
+  {
+   "id": "n0075",
+   "name": "Patient is taking lasix, 4 mg daily.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "Patient is taking lasix, 4 mg daily."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lasix"
+    ]
+   }
+  },
+  {
+   "id": "n0076",
+   "name": "Patient is taking atenolol, 50 mg daily.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "Patient is taking atenolol, 50 mg daily."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "atenolol"
+    ]
+   }
+  },
+  {
+   "id": "n0077",
+   "name": "Clinician plans to continue current medications.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0043"
+   ],
+   "mentions": [
+    "Clinician plans to continue current medications."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "coumadin",
+     "lasix",
+     "atenolol"
+    ]
+   }
+  },
+  {
+   "id": "n0078",
+   "name": "Clinician advises patient to stay active.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0043"
+   ],
+   "mentions": [
+    "Clinician advises patient to stay active."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "activity"
+    ]
+   }
+  },
+  {
+   "id": "n0079",
+   "name": "Follow-up appointment scheduled in six to nine months.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0043"
+   ],
+   "mentions": [
+    "Follow-up appointment scheduled in six to nine months."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "followup"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "Melissa Sanchez",
+   "target_name": "heart valves",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0001",
+   "source_name": "Dr. Hughes",
+   "target_name": "Melissa Sanchez",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0019",
+    "t0029",
+    "t0031",
+    "t0033",
+    "t0035",
+    "t0039",
+    "t0043"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0015",
+   "source_name": "Melissa Sanchez",
+   "target_name": "mitral regurgitation",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0012",
+   "source_name": "Melissa Sanchez",
+   "target_name": "atrial fibrillation",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0016",
+   "source_name": "Melissa Sanchez",
+   "target_name": "diabetes",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0017",
+   "source_name": "Melissa Sanchez",
+   "target_name": "asthma",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0018",
+   "source_name": "Melissa Sanchez",
+   "target_name": "recurrent chest discomfort",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0019",
+   "source_name": "Melissa Sanchez",
+   "target_name": "coronary artery disease",
+   "relation": "denies_condition",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0020",
+   "source_name": "Melissa Sanchez",
+   "target_name": "surgery",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0010",
+   "source_name": "Dr. Hughes",
+   "target_name": "ecg",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0023",
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0010",
+   "target": "n0012",
+   "source_name": "ecg",
+   "target_name": "atrial fibrillation",
+   "relation": "supports_diagnosis_of",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0010",
+   "target": "n0013",
+   "source_name": "ecg",
+   "target_name": "controlled ventricular response",
+   "relation": "consistent_with",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0010",
+   "target": "n0014",
+   "source_name": "ecg",
+   "target_name": "t-wave inversion",
+   "relation": "consistent_with",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0021",
+   "source_name": "Melissa Sanchez",
+   "target_name": "chest pains",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0022",
+   "source_name": "Melissa Sanchez",
+   "target_name": "breathing gets shallow",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0023",
+   "source_name": "Melissa Sanchez",
+   "target_name": "exerting herself",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0024",
+   "source_name": "Melissa Sanchez",
+   "target_name": "slows down",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0025",
+   "source_name": "Melissa Sanchez",
+   "target_name": "coumadin",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0026",
+   "source_name": "Melissa Sanchez",
+   "target_name": "lasix",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0027",
+   "source_name": "Melissa Sanchez",
+   "target_name": "atenolol",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0032",
+   "source_name": "Melissa Sanchez",
+   "target_name": "irritable",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0033",
+   "source_name": "Melissa Sanchez",
+   "target_name": "physical exam",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0010",
+   "target": "n0002",
+   "source_name": "ecg",
+   "target_name": "Dr. Hughes",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0010",
+   "target": "n0012",
+   "source_name": "ecg",
+   "target_name": "atrial fibrillation",
+   "relation": "causes",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0027",
+   "target": "n0032",
+   "source_name": "atenolol",
+   "target_name": "irritable",
+   "relation": "causes_adverse_effect",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0010",
+   "source_name": "Melissa Sanchez",
+   "target_name": "ecg",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0041",
+   "source_name": "Melissa Sanchez",
+   "target_name": "trace peripheral edema",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0020",
+   "source_name": "Melissa Sanchez",
+   "target_name": "surgery",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0012",
+   "target": "n0002",
+   "source_name": "atrial fibrillation",
+   "target_name": "Dr. Hughes",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0012",
+   "target": "n0010",
+   "source_name": "atrial fibrillation",
+   "target_name": "ecg",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0025",
+   "target": "n0001",
+   "source_name": "coumadin",
+   "target_name": "Melissa Sanchez",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0026",
+   "target": "n0001",
+   "source_name": "lasix",
+   "target_name": "Melissa Sanchez",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0027",
+   "target": "n0001",
+   "source_name": "atenolol",
+   "target_name": "Melissa Sanchez",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0035",
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0010",
+   "target": "n0001",
+   "source_name": "ecg",
+   "target_name": "Melissa Sanchez",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0006",
+   "target": "n0001",
+   "source_name": "followup",
+   "target_name": "Melissa Sanchez",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0043"
+   ]
+  },
+  {
+   "source": "n0042",
+   "target": "n0001",
+   "source_name": "six to nine months",
+   "target_name": "Melissa Sanchez",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0043"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 4,
+  "n_entities_pre_merge": 49,
+  "n_nodes": 79,
+  "n_relations": 36,
+  "seconds": 169.0,
+  "n_findings": 37,
+  "n_findings_raw": 37,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0043",
+   "target": "n0004",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0043",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0004",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0044",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0045",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0046",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0048",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0006",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0013",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0011"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006",
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0059",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0037",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0010",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0010",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0039",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0010",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0067",
+   "target": "n0038",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0068",
+   "target": "n0040",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0069",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0070",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0071",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0072",
+   "target": "n0012",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0072",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0012",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0075",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0076",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0077",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0077",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0077",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0079",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0043"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1218 @@
+{
+ "nodes": [
+  {
+   "id": "test1_14_n0001",
+   "name": "Kelly Wood",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Kelly Wood",
+    "age": "44 years",
+    "role": "patient",
+    "notes": "Passed two kidney stones last week, one still present."
+   },
+   "turn_ids": [
+    "t0001",
+    "t0011",
+    "t0027"
+   ],
+   "mentions": [
+    "kelly wood",
+    "mrs. wood",
+    "patient"
+   ]
+  },
+  {
+   "id": "test1_14_n0002",
+   "name": "Renal Ultrasound",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "renal ultrasound",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "kidney",
+    "procedure_location": "outpatient clinic",
+    "procedure_date": "today",
+    "procedure_outcome": "no complications"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0004"
+   ],
+   "mentions": [
+    "appointment",
+    "renal ultrasound"
+   ]
+  },
+  {
+   "id": "test1_14_n0003",
+   "name": "Urine Dipstick",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "specimen": "urine",
+    "collection_time": "today",
+    "interpretation": "normal",
+    "notes": "Trace amount of blood in the urine."
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "0.2",
+    "1.020",
+    "5.5",
+    "bilirubin",
+    "clear",
+    "glucose",
+    "ketone",
+    "leukocytes",
+    "nitrates",
+    "ph",
+    "protein",
+    "specific gravity",
+    "trace",
+    "urine dipstick",
+    "urobilinogen",
+    "yellow"
+   ]
+  },
+  {
+   "id": "test1_14_n0004",
+   "name": "left kidney stone",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "past six weeks",
+    "temporality": "episodic",
+    "body_site": "left kidney",
+    "severity": "severe",
+    "duration": "six weeks",
+    "impact": "constantly having to pee and it hurt something terrible"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0003"
+   ],
+   "mentions": [
+    "left kidney",
+    "left renal stone",
+    "stone"
+   ]
+  },
+  {
+   "id": "test1_14_n0005",
+   "name": "blood in urine",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "observation of blood in urine",
+    "value_text": "trace amount of blood in the urine",
+    "context": "during visit",
+    "notes": "Due to kidney stones, nearly subsided."
+   },
+   "turn_ids": [
+    "t0001",
+    "t0011",
+    "t0027"
+   ],
+   "mentions": [
+    "blood",
+    "blood in your urine",
+    "hematuria"
+   ]
+  },
+  {
+   "id": "test1_14_n0006",
+   "name": "pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "severity": "severe",
+    "temporality": "intermittent",
+    "impact": "stops me from exercising",
+    "notes": "related to kidney stones"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0013",
+    "t0025"
+   ],
+   "mentions": [
+    "10",
+    "eight",
+    "hurt",
+    "kidney stones",
+    "pain",
+    "severe pain",
+    "zero"
+   ]
+  },
+  {
+   "id": "test1_14_n0007",
+   "name": "flank pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true",
+    "notes": "resolved after passing kidney stones"
+   },
+   "turn_ids": [
+    "t0007",
+    "t0027"
+   ],
+   "mentions": [
+    "flank pain"
+   ]
+  },
+  {
+   "id": "test1_14_n0008",
+   "name": "kidney stones",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "past few weeks",
+    "severity": "severe",
+    "temporality": "intermittent",
+    "body_site": "left kidney",
+    "course": "improving",
+    "reaction": "bright red urine",
+    "impact": "stops me from exercising",
+    "notes": "passed two stones last week"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0011",
+    "t0013"
+   ],
+   "mentions": [
+    "kidney stone",
+    "kidney stones",
+    "last week",
+    "stones",
+    "two"
+   ]
+  },
+  {
+   "id": "test1_14_n0009",
+   "name": "water consumption",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "drinking water",
+    "activity_amount": "125 ounces",
+    "activity_status": "current",
+    "activity_context": "daily",
+    "notes": "recommended to avoid sugary drinks"
+   },
+   "turn_ids": [
+    "t0014",
+    "t0016",
+    "t0017"
+   ],
+   "mentions": [
+    "125 ounces",
+    "250 pounds",
+    "water"
+   ]
+  },
+  {
+   "id": "test1_14_n0010",
+   "name": "mountain dew consumption",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "drinking mountain dew",
+    "activity_status": "current",
+    "activity_context": "daily",
+    "notes": "advised to avoid"
+   },
+   "turn_ids": [
+    "t0014",
+    "t0017"
+   ],
+   "mentions": [
+    "mountain dew"
+   ]
+  },
+  {
+   "id": "test1_14_n0011",
+   "name": "Clinician",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "primary care doctor",
+    "name": "Clinician"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "clinician"
+   ]
+  },
+  {
+   "id": "test1_14_n0012",
+   "name": "Follow-up Visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "follow-up visit",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "kidney",
+    "procedure_location": "outpatient clinic"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "follow-up visit"
+   ]
+  },
+  {
+   "id": "test1_14_n0013",
+   "name": "Hematuria",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "not specified",
+    "severity": "trace",
+    "temporality": "not specified",
+    "body_site": "urine",
+    "course": "not specified",
+    "duration": "not specified",
+    "impact": "not specified"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "hematuria"
+   ],
+   "cui": "C0018965"
+  },
+  {
+   "id": "test1_14_n0014",
+   "name": "right kidney size",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "renal ultrasound impression",
+    "value_text": "10 cm in length by five centimeter wide",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "10 cm",
+    "five centimeter",
+    "right kidney"
+   ]
+  },
+  {
+   "id": "test1_14_n0015",
+   "name": "left kidney size",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "renal ultrasound impression",
+    "value_text": "10.8 centimeters in length and five centimeters wide",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "10.8 centimeters",
+    "left kidney",
+    "six millimeter"
+   ]
+  },
+  {
+   "id": "test1_14_n0016",
+   "name": "stones",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "left kidney",
+    "negation": "false",
+    "notes": "six millimeter left renal stone non-obstructing"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "stones"
+   ]
+  },
+  {
+   "id": "test1_14_n0017",
+   "name": "masses",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "masses"
+   ]
+  },
+  {
+   "id": "test1_14_n0018",
+   "name": "hydronephrosis",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "hydronephrosis"
+   ]
+  },
+  {
+   "id": "test1_14_n0019",
+   "name": "intact",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "trace amount of blood in the urine",
+    "value_text": "intact"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "intact"
+   ]
+  },
+  {
+   "id": "test1_14_n0020",
+   "name": "non-obstructing",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "left renal stone",
+    "value_text": "non-obstructing"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "non-obstructing",
+    "obstructing"
+   ]
+  },
+  {
+   "id": "test1_14_n0021",
+   "name": "urine volume",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "urine volume",
+    "value_text": "533 milliliters pre-void and 0 milliliters post-void",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "0 milliliters",
+    "533 milliliters",
+    "post-void",
+    "pre-void"
+   ]
+  },
+  {
+   "id": "test1_14_n0022",
+   "name": "hematuria",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "past six weeks",
+    "temporality": "episodic",
+    "body_site": "kidney",
+    "impact": "constant need to pee and painful urination"
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "bright red urine"
+   ]
+  },
+  {
+   "id": "test1_14_n0023",
+   "name": "urination frequency",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "urination frequency",
+    "activity_frequency": "constantly",
+    "activity_duration": "last week",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "pee"
+   ]
+  },
+  {
+   "id": "test1_14_n0024",
+   "name": "stones",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "kidney",
+    "course": "improving",
+    "notes": "patient passed stones"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "stones"
+   ]
+  },
+  {
+   "id": "test1_14_n0025",
+   "name": "alavert (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "10",
+    "dose_unit": "milligrams",
+    "frequency_text": "a day",
+    "route": "oral",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "10 milligrams",
+    "alavert"
+   ]
+  },
+  {
+   "id": "test1_14_n0026",
+   "name": "left kidney",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "stone presence",
+    "value_text": "one stone present",
+    "context": "during visit",
+    "notes": "not obstructing or causing pain"
+   },
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "left kidney"
+   ]
+  },
+  {
+   "id": "test1_14_n0027",
+   "name": "dehydration",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "lack of adequate water intake",
+    "activity_context": "risk factor for kidney stones",
+    "notes": "patient drinks more Mountain Dew than water"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "dehydration"
+   ]
+  },
+  {
+   "id": "test1_14_n0028",
+   "name": "family history of unspecified condition",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "notes": "mentioned as a risk factor for kidney stones"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "family history"
+   ]
+  },
+  {
+   "id": "test1_14_n0029",
+   "name": "certain foods",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "consumption of specific dietary items",
+    "activity_context": "risk factor for kidney stones",
+    "notes": "specific foods not detailed"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "certain foods"
+   ]
+  },
+  {
+   "id": "test1_14_n0030",
+   "name": "digestive tract disease",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "notes": "mentioned as a risk factor for kidney stones"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "digestive tract disease"
+   ]
+  },
+  {
+   "id": "test1_14_n0031",
+   "name": "medical conditions",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "medical conditions"
+   ]
+  },
+  {
+   "id": "test1_14_n0032",
+   "name": "bleeding",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "temporality": "intermittent",
+    "negation": "true",
+    "impact": "you should go to the emergency room"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "bleeding"
+   ]
+  },
+  {
+   "id": "test1_14_n0033",
+   "name": "urine",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "observation of color and presence of blood",
+    "value_text": "bright red blood",
+    "context": "during severe pain"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "urine"
+   ]
+  },
+  {
+   "id": "test1_14_n0034",
+   "name": "emergency room visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "visit",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "diagnostic",
+    "procedure_location": "emergency room",
+    "notes": "for severe pain or bright red blood in urine"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "emergency room"
+   ]
+  },
+  {
+   "id": "test1_14_n0035",
+   "name": "physical exam of abdomen",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "physical exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "abdomen",
+    "procedure_outcome": "no flank pain"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "update pe abdomen"
+   ]
+  },
+  {
+   "id": "test1_14_n0036",
+   "name": "vaginal exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "vaginal exam",
+    "procedure_status": "completed",
+    "procedure_outcome": "no complications",
+    "procedure_subject": "the patient",
+    "procedure_body_site": "vagina"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "normal vaginal exam"
+   ]
+  },
+  {
+   "id": "test1_14_n0037",
+   "name": "chronic urolithiasis",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "chronic"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "chronic urolithiasis"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_14_n0001",
+   "target": "test1_14_n0002",
+   "source_name": "Kelly Wood",
+   "target_name": "Renal Ultrasound",
+   "relation": "has_procedure",
+   "explanation": "Mrs. Wood underwent a renal ultrasound.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_14_n0001",
+   "target": "test1_14_n0003",
+   "source_name": "Kelly Wood",
+   "target_name": "Urine Dipstick",
+   "relation": "has_lab_test",
+   "explanation": "Mrs. Wood had a urine dipstick test.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_14_n0001",
+   "target": "test1_14_n0004",
+   "source_name": "Kelly Wood",
+   "target_name": "left kidney stone",
+   "relation": "denies_condition",
+   "explanation": "Mrs. Wood denied having flank pain now.",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "test1_14_n0001",
+   "target": "test1_14_n0005",
+   "source_name": "Kelly Wood",
+   "target_name": "blood in urine",
+   "relation": "has_observation",
+   "explanation": "Mrs. Wood had an observation of blood in her urine.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0011"
+   ]
+  },
+  {
+   "source": "test1_14_n0001",
+   "target": "test1_14_n0007",
+   "source_name": "Kelly Wood",
+   "target_name": "flank pain",
+   "relation": "has_condition",
+   "explanation": "Mrs. Wood has a history of kidney stones.",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0011"
+   ]
+  },
+  {
+   "source": "test1_14_n0001",
+   "target": "test1_14_n0011",
+   "source_name": "Kelly Wood",
+   "target_name": "Clinician",
+   "relation": "has_provider",
+   "explanation": "Mrs. Wood is linked to her clinician.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_14_n0001",
+   "target": "test1_14_n0014",
+   "source_name": "Kelly Wood",
+   "target_name": "right kidney size",
+   "relation": "has_observation",
+   "explanation": "Mrs. Wood's left kidney size was observed.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_14_n0001",
+   "target": "test1_14_n0016",
+   "source_name": "Kelly Wood",
+   "target_name": "stones",
+   "relation": "has_condition",
+   "explanation": "Mrs. Wood has a left renal stone.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_14_n0001",
+   "target": "test1_14_n0017",
+   "source_name": "Kelly Wood",
+   "target_name": "masses",
+   "relation": "denies_condition",
+   "explanation": "The clinician mentions 'no stones, masses or hydronephrosis' in the renal ultrasound impression, implying the patient does not have masses.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_14_n0001",
+   "target": "test1_14_n0018",
+   "source_name": "Kelly Wood",
+   "target_name": "hydronephrosis",
+   "relation": "denies_condition",
+   "explanation": "The clinician mentions 'no stones, masses or hydronephrosis' in the renal ultrasound impression, implying the patient does not have hydronephrosis.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_14_n0001",
+   "target": "test1_14_n0019",
+   "source_name": "Kelly Wood",
+   "target_name": "intact",
+   "relation": "has_observation",
+   "explanation": "The patient's urine dipstick results show that the urine is intact.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_14_n0001",
+   "target": "test1_14_n0020",
+   "source_name": "Kelly Wood",
+   "target_name": "non-obstructing",
+   "relation": "has_observation",
+   "explanation": "The patient has a left renal stone that is non-obstructing.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0011"
+   ]
+  },
+  {
+   "source": "test1_14_n0001",
+   "target": "test1_14_n0021",
+   "source_name": "Kelly Wood",
+   "target_name": "urine volume",
+   "relation": "has_observation",
+   "explanation": "The physical exam of the abdomen shows no flank pain.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_14_n0004",
+   "target": "test1_14_n0006",
+   "source_name": "left kidney stone",
+   "target_name": "pain",
+   "relation": "associated_with",
+   "explanation": "The left kidney stone is associated with kidney stones in general.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0011"
+   ]
+  },
+  {
+   "source": "test1_14_n0004",
+   "target": "test1_14_n0021",
+   "source_name": "left kidney stone",
+   "target_name": "urine volume",
+   "relation": "causes",
+   "explanation": "The 'left kidney stone' causes 'hematuria' as indicated by the clinician in the context.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0011"
+   ]
+  },
+  {
+   "source": "test1_14_n0004",
+   "target": "test1_14_n0022",
+   "source_name": "left kidney stone",
+   "target_name": "hematuria",
+   "relation": "causes",
+   "explanation": "The 'left kidney stone' causes increased 'urination frequency' as indicated by the patient in the context.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0004"
+   ]
+  },
+  {
+   "source": "test1_14_n0006",
+   "target": "test1_14_n0008",
+   "source_name": "pain",
+   "target_name": "kidney stones",
+   "relation": "causes",
+   "explanation": "Kidney stones can cause pain.",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0013"
+   ]
+  },
+  {
+   "source": "test1_14_n0028",
+   "target": "test1_14_n0006",
+   "source_name": "family history of unspecified condition",
+   "target_name": "pain",
+   "relation": "risk_factor_for",
+   "explanation": "Family history is mentioned as a risk factor for kidney stones, which can cause pain.",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "test1_14_n0030",
+   "target": "test1_14_n0006",
+   "source_name": "digestive tract disease",
+   "target_name": "pain",
+   "relation": "risk_factor_for",
+   "explanation": "Digestive tract disease is mentioned as a risk factor for kidney stones, which can cause pain.",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "test1_14_n0008",
+   "target": "test1_14_n0022",
+   "source_name": "kidney stones",
+   "target_name": "hematuria",
+   "relation": "causes",
+   "explanation": "Kidney stones are known to cause hematuria.",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0011"
+   ]
+  },
+  {
+   "source": "test1_14_n0028",
+   "target": "test1_14_n0008",
+   "source_name": "family history of unspecified condition",
+   "target_name": "kidney stones",
+   "relation": "risk_factor_for",
+   "explanation": "Family history is mentioned as a risk factor for kidney stones.",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "test1_14_n0030",
+   "target": "test1_14_n0008",
+   "source_name": "digestive tract disease",
+   "target_name": "kidney stones",
+   "relation": "risk_factor_for",
+   "explanation": "Digestive tract disease is mentioned as a risk factor for kidney stones.",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "test1_14_n0011",
+   "target": "test1_14_n0012",
+   "source_name": "Clinician",
+   "target_name": "Follow-up Visit",
+   "relation": "recommended",
+   "explanation": "The clinician recommends a follow-up visit.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_14_n0011",
+   "target": "test1_14_n0014",
+   "source_name": "Clinician",
+   "target_name": "right kidney size",
+   "relation": "has_observation",
+   "explanation": "The clinician documents the size of the right kidney.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_14_n0011",
+   "target": "test1_14_n0015",
+   "source_name": "Clinician",
+   "target_name": "left kidney size",
+   "relation": "has_observation",
+   "explanation": "The clinician documents the size of the left kidney.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_14_n0011",
+   "target": "test1_14_n0019",
+   "source_name": "Clinician",
+   "target_name": "intact",
+   "relation": "has_observation",
+   "explanation": "The clinician documented that the trace amount of blood in the urine is intact.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_14_n0011",
+   "target": "test1_14_n0020",
+   "source_name": "Clinician",
+   "target_name": "non-obstructing",
+   "relation": "has_observation",
+   "explanation": "The clinician documented that the left renal stone is non-obstructing.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0003"
+   ]
+  },
+  {
+   "source": "test1_14_n0021",
+   "target": "test1_14_n0011",
+   "source_name": "urine volume",
+   "target_name": "Clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the urine volume during the visit.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_14_n0030",
+   "target": "test1_14_n0031",
+   "source_name": "digestive tract disease",
+   "target_name": "medical conditions",
+   "relation": "risk_factor_for",
+   "explanation": "The clinician mentions that digestive tract disease and medical conditions are among the factors that increase the risk for kidney stones.",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "test1_14_n0001",
+   "target": "test1_14_n0006",
+   "source_name": "Kelly Wood",
+   "target_name": "pain",
+   "relation": "has_symptom",
+   "explanation": "Mrs. Wood reports experiencing pain related to kidney stones.",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_14_n0001",
+   "target": "test1_14_n0009",
+   "source_name": "Kelly Wood",
+   "target_name": "water consumption",
+   "relation": "has_activity",
+   "explanation": "Mrs. Wood is advised to consume 125 ounces of water daily.",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "test1_14_n0001",
+   "target": "test1_14_n0010",
+   "source_name": "Kelly Wood",
+   "target_name": "mountain dew consumption",
+   "relation": "has_activity",
+   "explanation": "Mrs. Wood currently consumes Mountain Dew regularly.",
+   "evidence_turn_ids": [
+    "t0014",
+    "t0017"
+   ]
+  },
+  {
+   "source": "test1_14_n0001",
+   "target": "test1_14_n0022",
+   "source_name": "Kelly Wood",
+   "target_name": "hematuria",
+   "relation": "has_symptom",
+   "explanation": "Patient Kelly Wood reports having hematuria (bright red urine) which is a symptom.",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "test1_14_n0001",
+   "target": "test1_14_n0023",
+   "source_name": "Kelly Wood",
+   "target_name": "urination frequency",
+   "relation": "has_activity",
+   "explanation": "Patient Kelly Wood reports increased urination frequency.",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "test1_14_n0001",
+   "target": "test1_14_n0024",
+   "source_name": "Kelly Wood",
+   "target_name": "stones",
+   "relation": "has_condition",
+   "explanation": "Patient Kelly Wood has a kidney stone, which is a condition.",
+   "evidence_turn_ids": [
+    "t0008",
+    "t0011"
+   ]
+  },
+  {
+   "source": "test1_14_n0001",
+   "target": "test1_14_n0025",
+   "source_name": "Kelly Wood",
+   "target_name": "alavert (current)",
+   "relation": "has_medication",
+   "explanation": "Patient Kelly Wood is currently taking Alavert.",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "test1_14_n0001",
+   "target": "test1_14_n0027",
+   "source_name": "Kelly Wood",
+   "target_name": "dehydration",
+   "relation": "has_activity",
+   "explanation": "Patient Kelly Wood drinks more Mountain Dew than water, indicating a lack of adequate hydration.",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_14_n0001",
+   "target": "test1_14_n0028",
+   "source_name": "Kelly Wood",
+   "target_name": "family history of unspecified condition",
+   "relation": "has_family_history_of",
+   "explanation": "Clinician mentions family history as a risk factor for kidney stones, implying patient has a family history of some unspecified condition.",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "test1_14_n0011",
+   "target": "test1_14_n0009",
+   "source_name": "Clinician",
+   "target_name": "water consumption",
+   "relation": "recommended",
+   "explanation": "The clinician recommends increasing water consumption to avoid kidney stones.",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "test1_14_n0011",
+   "target": "test1_14_n0026",
+   "source_name": "Clinician",
+   "target_name": "left kidney",
+   "relation": "has_observation",
+   "explanation": "The clinician notes that the patient has a family history of kidney stones.",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "test1_14_n0032",
+   "target": "test1_14_n0011",
+   "source_name": "bleeding",
+   "target_name": "Clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the scenario where the patient should go to the emergency room if they experience severe pain or bright red blood in their urine.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_14_n0033",
+   "target": "test1_14_n0011",
+   "source_name": "urine",
+   "target_name": "Clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the observation of urine, specifically mentioning the scenario of bright red blood in the urine.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_14_n0034",
+   "target": "test1_14_n0011",
+   "source_name": "emergency room visit",
+   "target_name": "Clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the physical exam of the abdomen, noting no flank pain.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_14_n0035",
+   "target": "test1_14_n0011",
+   "source_name": "physical exam of abdomen",
+   "target_name": "Clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the normal vaginal exam.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2544 @@
+{
+ "nodes": [
+  {
+   "id": "test1_12_n0001",
+   "name": "Dr. Juan Price",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Juan Price",
+    "role": "primary care doctor"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0015",
+    "t0021",
+    "t0027",
+    "t0029",
+    "t0030"
+   ],
+   "mentions": [
+    "Dr. Juan Price",
+    "clinician",
+    "comodonal",
+    "mild to moderate acne"
+   ]
+  },
+  {
+   "id": "test1_12_n0002",
+   "name": "acne (face)",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "about two years ago",
+    "severity": "mild to moderate",
+    "temporality": "persistent",
+    "body_site": "face",
+    "duration": "two years",
+    "impact": "stops Kayla Ward from exercising"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0007",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030"
+   ],
+   "mentions": [
+    "Persa-Gel",
+    "acne",
+    "face"
+   ]
+  },
+  {
+   "id": "test1_12_n0003",
+   "name": "Persa-Gel (current)",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "using Persa-Gel",
+    "activity_frequency": "daily",
+    "activity_context": "after exercise",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0003",
+    "t0010"
+   ],
+   "mentions": [
+    "Persa-Gel",
+    "basketball",
+    "tap",
+    "volleyball"
+   ]
+  },
+  {
+   "id": "test1_12_n0004",
+   "name": "ELF facial cleanser (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "route": "topical",
+    "medication_status": "currently taking",
+    "indication": "for acne"
+   },
+   "turn_ids": [
+    "t0010",
+    "t0012"
+   ],
+   "mentions": [
+    "ELF cleanser",
+    "ELF facial cleanser",
+    "Super Clarity Cleanser"
+   ]
+  },
+  {
+   "id": "test1_12_n0005",
+   "name": "mild to moderate acne, mostly comodonal with a small inflammatory component",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "severity": "mild to moderate",
+    "body_site": "face",
+    "course": "stable",
+    "duration": "two years"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "comodonal",
+    "inflammatory component",
+    "mild to moderate acne"
+   ]
+  },
+  {
+   "id": "test1_12_n0006",
+   "name": "benign moles",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "arms, legs, back, abdomen",
+    "temporality": "persistent",
+    "notes": "all look normal with no worrisome features"
+   },
+   "turn_ids": [
+    "t0021",
+    "t0025"
+   ],
+   "mentions": [
+    "abdomen",
+    "arms",
+    "back",
+    "benign moles",
+    "benign nevi",
+    "legs"
+   ]
+  },
+  {
+   "id": "test1_12_n0007",
+   "name": "Adapalene (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_raw": "0.1% cream",
+    "route": "topical",
+    "medication_status": "about to start",
+    "indication": "for acne",
+    "notes": "apply in a thin layer to the areas generally gets acne, start off a few nights a week and slowly work up to every night"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "0.1% cream",
+    "Adapalene"
+   ]
+  },
+  {
+   "id": "test1_12_n0008",
+   "name": "Kayla Ward",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Kayla Ward",
+    "age": "16 years",
+    "role": "patient",
+    "hobbies": "plays basketball and volleyball and tap",
+    "location": "lives with her parents and sister",
+    "patient_agreement": "agrees with the recommended medical treatment plan"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030"
+   ],
+   "mentions": [
+    "Kayla Ward",
+    "patient"
+   ]
+  },
+  {
+   "id": "test1_12_n0009",
+   "name": "follow-up visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "follow-up visit",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_date": "in six months"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "follow-up visit"
+   ]
+  },
+  {
+   "id": "test1_12_n0010",
+   "name": "itching",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "itching"
+   ]
+  },
+  {
+   "id": "test1_12_n0011",
+   "name": "bleeding",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "bleeding"
+   ]
+  },
+  {
+   "id": "test1_12_n0012",
+   "name": "pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "pain"
+   ]
+  },
+  {
+   "id": "test1_12_n0013",
+   "name": "Kayla Ward (patient)",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Kayla Ward",
+    "age": "15 years",
+    "hobbies": "plays basketball and volleyball and tap",
+    "location": "lives with her parents and sister",
+    "relationship": "has a sister and parents",
+    "notes": "has a dog, bird, and bunnies"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "parents",
+    "sister"
+   ]
+  },
+  {
+   "id": "test1_12_n0014",
+   "name": "pet activities",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "has pets",
+    "activity_context": "lives with her parents and sister",
+    "activity_status": "current",
+    "notes": "has a dog, bird, and bunnies"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "bird",
+    "bunnies",
+    "dog"
+   ]
+  },
+  {
+   "id": "test1_12_n0015",
+   "name": "grades",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "school grade",
+    "value_text": "7th grade",
+    "context": "during current school year"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "7th grade"
+   ]
+  },
+  {
+   "id": "test1_12_n0016",
+   "name": "sunscreen (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_raw": "SPF 30",
+    "route": "topical",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "SPF 30",
+    "sunscreen"
+   ]
+  },
+  {
+   "id": "test1_12_n0017",
+   "name": "Kayla Ward",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Kayla Ward",
+    "age": "15 years",
+    "hobbies": "plays basketball and volleyball and tap"
+   },
+   "turn_ids": [
+    "t0003",
+    "t0007",
+    "t0009",
+    "t0010"
+   ],
+   "mentions": [
+    "Kayla Ward"
+   ]
+  },
+  {
+   "id": "test1_12_n0018",
+   "name": "toner (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "route": "topical",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "toner"
+   ]
+  },
+  {
+   "id": "test1_12_n0019",
+   "name": "Kayla Ward",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Kayla Ward",
+    "role": "patient"
+   },
+   "turn_ids": [
+    "t0013",
+    "t0014",
+    "t0015"
+   ],
+   "mentions": [
+    "Kayla Ward"
+   ]
+  },
+  {
+   "id": "test1_12_n0020",
+   "name": "Kayla Ward",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Kayla Ward",
+    "role": "patient"
+   },
+   "turn_ids": [
+    "t0017",
+    "t0019",
+    "t0021"
+   ],
+   "mentions": [
+    "Kayla Ward"
+   ]
+  },
+  {
+   "id": "test1_12_n0021",
+   "name": "Kayla Ward",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Kayla Ward",
+    "role": "patient",
+    "notes": "Has been doing a good job with the facial care regimen but it doesn't seem to help as much as desired."
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "Mrs. Ward"
+   ]
+  },
+  {
+   "id": "test1_12_n0022",
+   "name": "sweating",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "sweating",
+    "activity_context": "during school sports"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "sweating"
+   ]
+  },
+  {
+   "id": "test1_12_n0023",
+   "name": "facial care regimen",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "facial care regimen",
+    "procedure_subject": "Kayla Ward",
+    "procedure_status": "in progress",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "face",
+    "procedure_outcome": "does not seem to help as much as we wanted"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "facial care regimen"
+   ]
+  },
+  {
+   "id": "test1_12_n0024",
+   "name": "skin-colored papules",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "trunk and extremities"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "skin-colored papules"
+   ]
+  },
+  {
+   "id": "test1_12_n0025",
+   "name": "open and closed comedones",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "face"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "Open",
+    "closed comedones"
+   ]
+  },
+  {
+   "id": "test1_12_n0026",
+   "name": "erythematous papules",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "about two years ago",
+    "body_site": "face",
+    "temporality": "persistent",
+    "severity": "mild to moderate",
+    "impact": "stops Kayla Ward from exercising"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "erythematous papules"
+   ]
+  },
+  {
+   "id": "test1_12_n0027",
+   "name": "Kayla Ward",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Kayla Ward",
+    "role": "patient",
+    "patient_agreement": "agrees with the recommended medical treatment plan"
+   },
+   "turn_ids": [
+    "t0021",
+    "t0022",
+    "t0023"
+   ],
+   "mentions": [
+    "Kayla Ward"
+   ]
+  },
+  {
+   "id": "test1_12_n0028",
+   "name": "topical therapy",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "topical therapy",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "face",
+    "procedure_approach": "topical",
+    "procedure_performer": "primary care doctor",
+    "procedure_location": "at home",
+    "procedure_outcome": "not stated"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "topical therapy"
+   ]
+  },
+  {
+   "id": "test1_12_n0029",
+   "name": "mild cleanser (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "route": "topical",
+    "medication_status": "about to start"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "mild cleanser"
+   ]
+  },
+  {
+   "id": "test1_12_n0030",
+   "name": "moisturizer (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "route": "topical",
+    "medication_status": "about to start",
+    "indication": "for acne"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "moisturizer"
+   ]
+  },
+  {
+   "id": "test1_12_n0031",
+   "name": "sunscreen (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_raw": "SPF 30 or higher",
+    "route": "topical",
+    "medication_status": "about to start",
+    "notes": "To be used when outside due to atopic retinoid causing sensitivity."
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "SPF 30",
+    "sunscreen"
+   ]
+  },
+  {
+   "id": "test1_12_n0032",
+   "name": "Clean & Clear Persa-Gel (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "route": "topical",
+    "medication_status": "about to start",
+    "notes": "Alternative option if Adapalene is too expensive or not covered by insurance."
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Clean & Clear Persa-Gel",
+    "gel"
+   ]
+  },
+  {
+   "id": "test1_12_n0033",
+   "name": "sensitivity",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "intermittent",
+    "body_site": "face",
+    "notes": "Caused by atopic retinoid."
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "sensitivity"
+   ]
+  },
+  {
+   "id": "test1_12_n0034",
+   "name": "dryness",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "potential",
+    "temporality": "intermittent",
+    "body_site": "face",
+    "notes": "Potential side effect of Adapalene."
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "dryness"
+   ]
+  },
+  {
+   "id": "test1_12_n0035",
+   "name": "irritation",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "potential",
+    "temporality": "intermittent",
+    "body_site": "face",
+    "notes": "Potential side effect of Adapalene."
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "irritation"
+   ]
+  },
+  {
+   "id": "test1_12_n0036",
+   "name": "Kayla Ward",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Kayla Ward",
+    "role": "patient",
+    "patient_agreement": "agrees with the recommended medical treatment plan"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Kayla Ward"
+   ]
+  },
+  {
+   "id": "test1_12_n0037",
+   "name": "follow-up in six months",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "follow-up",
+    "activity_duration": "six months",
+    "activity_context": "during the next visit"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "six months"
+   ]
+  },
+  {
+   "id": "test1_12_n0038",
+   "name": "Kayla Ward",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Kayla Ward",
+    "role": "patient",
+    "patient_agreement": "agrees with the recommended medical treatment plan"
+   },
+   "turn_ids": [
+    "t0027",
+    "t0029"
+   ],
+   "mentions": [
+    "Kayla Ward"
+   ]
+  },
+  {
+   "id": "test1_12_n0039",
+   "name": "mother",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "relationship": "mother of Kayla Ward",
+    "name": "mother"
+   },
+   "turn_ids": [
+    "t0027",
+    "t0029"
+   ],
+   "mentions": [
+    "mother"
+   ]
+  },
+  {
+   "id": "test1_12_n0040",
+   "name": "questions and concerns",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "questions and concerns",
+    "context": "before their next visit"
+   },
+   "turn_ids": [
+    "t0027",
+    "t0029"
+   ],
+   "mentions": [
+    "concerns",
+    "questions"
+   ]
+  },
+  {
+   "id": "test1_12_n0041",
+   "name": "next visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_status": "planned",
+    "procedure_subject": "Kayla Ward and her mother",
+    "procedure_date": "before their next visit"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "next visit"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_12_n0011",
+   "target": "test1_12_n0001",
+   "source_name": "bleeding",
+   "target_name": "Dr. Juan Price",
+   "relation": "documented_by",
+   "explanation": "Dr. Juan Price documents the absence of pain as part of Kayla Ward's acne.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0015",
+   "target": "test1_12_n0001",
+   "source_name": "grades",
+   "target_name": "Dr. Juan Price",
+   "relation": "documented_by",
+   "explanation": "Dr. Juan Price documents Kayla Ward's grades during the encounter.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0016",
+   "target": "test1_12_n0001",
+   "source_name": "sunscreen (current)",
+   "target_name": "Dr. Juan Price",
+   "relation": "documented_by",
+   "explanation": "Dr. Juan Price documents that Kayla Ward is currently using sunscreen (SPF 30).",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0022",
+   "target": "test1_12_n0001",
+   "source_name": "sweating",
+   "target_name": "Dr. Juan Price",
+   "relation": "documented_by",
+   "explanation": "Dr. Juan Price documents the presence of open and closed comedones on Kayla Ward's face.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0023",
+   "target": "test1_12_n0001",
+   "source_name": "facial care regimen",
+   "target_name": "Dr. Juan Price",
+   "relation": "documented_by",
+   "explanation": "Dr. Juan Price documents the presence of erythematous papules on Kayla Ward's face.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0040",
+   "target": "test1_12_n0001",
+   "source_name": "questions and concerns",
+   "target_name": "Dr. Juan Price",
+   "relation": "documented_by",
+   "explanation": "Dr. Juan Price documents that Kayla Ward and her mother have questions and concerns before their next visit.",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_12_n0016",
+   "target": "test1_12_n0002",
+   "source_name": "sunscreen (current)",
+   "target_name": "acne (face)",
+   "relation": "treats",
+   "explanation": "Sunscreen is used to treat acne as part of the care regimen.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0029",
+   "target": "test1_12_n0002",
+   "source_name": "mild cleanser (current)",
+   "target_name": "acne (face)",
+   "relation": "treats",
+   "explanation": "The mild cleanser is being used to treat Kayla Ward's acne.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0030",
+   "target": "test1_12_n0002",
+   "source_name": "moisturizer (current)",
+   "target_name": "acne (face)",
+   "relation": "treats",
+   "explanation": "The moisturizer is being used to treat Kayla Ward's acne.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0031",
+   "target": "test1_12_n0002",
+   "source_name": "sunscreen (current)",
+   "target_name": "acne (face)",
+   "relation": "treats",
+   "explanation": "Sunscreen is being used to treat Kayla Ward's acne.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0032",
+   "target": "test1_12_n0002",
+   "source_name": "Clean & Clear Persa-Gel (current)",
+   "target_name": "acne (face)",
+   "relation": "causes_adverse_effect",
+   "explanation": "Clean & Clear Persa-Gel is a potential alternative treatment for Kayla Ward's acne.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0027",
+   "target": "test1_12_n0007",
+   "source_name": "Kayla Ward",
+   "target_name": "Adapalene (new)",
+   "relation": "has_medication",
+   "explanation": "The clinician prescribes Adapalene to Kayla Ward.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0007",
+   "target": "test1_12_n0033",
+   "source_name": "Adapalene (new)",
+   "target_name": "sensitivity",
+   "relation": "causes_adverse_effect",
+   "explanation": "Adapalene may cause sensitivity as a side effect.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0007",
+   "target": "test1_12_n0034",
+   "source_name": "Adapalene (new)",
+   "target_name": "dryness",
+   "relation": "causes_adverse_effect",
+   "explanation": "Adapalene may cause dryness as a side effect.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0007",
+   "target": "test1_12_n0035",
+   "source_name": "Adapalene (new)",
+   "target_name": "irritation",
+   "relation": "causes_adverse_effect",
+   "explanation": "Adapalene may cause irritation as a side effect.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0008",
+   "target": "test1_12_n0009",
+   "source_name": "Kayla Ward",
+   "target_name": "follow-up visit",
+   "relation": "has_procedure",
+   "explanation": "Kayla Ward is scheduled for a follow-up visit.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0008",
+   "target": "test1_12_n0010",
+   "source_name": "Kayla Ward",
+   "target_name": "itching",
+   "relation": "denies_condition",
+   "explanation": "Kayla Ward denies having itching.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0008",
+   "target": "test1_12_n0011",
+   "source_name": "Kayla Ward",
+   "target_name": "bleeding",
+   "relation": "denies_condition",
+   "explanation": "Kayla Ward denies having bleeding.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0008",
+   "target": "test1_12_n0012",
+   "source_name": "Kayla Ward",
+   "target_name": "pain",
+   "relation": "denies_condition",
+   "explanation": "Kayla Ward denies having pain.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0013",
+   "target": "test1_12_n0014",
+   "source_name": "Kayla Ward (patient)",
+   "target_name": "pet activities",
+   "relation": "has_activity",
+   "explanation": "Kayla Ward has pets as part of her activities.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0013",
+   "target": "test1_12_n0015",
+   "source_name": "Kayla Ward (patient)",
+   "target_name": "grades",
+   "relation": "has_observation",
+   "explanation": "Kayla Ward is in 7th grade.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0013",
+   "target": "test1_12_n0016",
+   "source_name": "Kayla Ward (patient)",
+   "target_name": "sunscreen (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward uses sunscreen.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0020",
+   "target": "test1_12_n0022",
+   "source_name": "Kayla Ward",
+   "target_name": "sweating",
+   "relation": "has_activity",
+   "explanation": "Kayla Ward experiences sweating during school sports.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0020",
+   "target": "test1_12_n0023",
+   "source_name": "Kayla Ward",
+   "target_name": "facial care regimen",
+   "relation": "has_procedure",
+   "explanation": "Kayla Ward has been following a facial care regimen.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0020",
+   "target": "test1_12_n0024",
+   "source_name": "Kayla Ward",
+   "target_name": "skin-colored papules",
+   "relation": "has_condition",
+   "explanation": "Kayla Ward has open and closed comedones on the face.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0020",
+   "target": "test1_12_n0025",
+   "source_name": "Kayla Ward",
+   "target_name": "open and closed comedones",
+   "relation": "has_condition",
+   "explanation": "Kayla Ward has erythematous papules on the face.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0021",
+   "target": "test1_12_n0023",
+   "source_name": "Kayla Ward",
+   "target_name": "facial care regimen",
+   "relation": "has_procedure",
+   "explanation": "Kayla Ward has been doing a good job with the facial care regimen.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0021",
+   "target": "test1_12_n0024",
+   "source_name": "Kayla Ward",
+   "target_name": "skin-colored papules",
+   "relation": "has_condition",
+   "explanation": "Kayla Ward has skin-colored papules on the trunk and extremities.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0021",
+   "target": "test1_12_n0025",
+   "source_name": "Kayla Ward",
+   "target_name": "open and closed comedones",
+   "relation": "has_condition",
+   "explanation": "Kayla Ward has open and closed comedones on the face.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0021",
+   "target": "test1_12_n0026",
+   "source_name": "Kayla Ward",
+   "target_name": "erythematous papules",
+   "relation": "has_condition",
+   "explanation": "Kayla Ward has erythematous papules on the face.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0027",
+   "target": "test1_12_n0028",
+   "source_name": "Kayla Ward",
+   "target_name": "topical therapy",
+   "relation": "has_procedure",
+   "explanation": "Kayla Ward is about to start a topical therapy procedure.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0027",
+   "target": "test1_12_n0029",
+   "source_name": "Kayla Ward",
+   "target_name": "mild cleanser (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using a mild cleanser as part of her topical therapy.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0027",
+   "target": "test1_12_n0030",
+   "source_name": "Kayla Ward",
+   "target_name": "moisturizer (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using a moisturizer as part of her topical therapy.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0027",
+   "target": "test1_12_n0031",
+   "source_name": "Kayla Ward",
+   "target_name": "sunscreen (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using sunscreen as part of her topical therapy.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0027",
+   "target": "test1_12_n0032",
+   "source_name": "Kayla Ward",
+   "target_name": "Clean & Clear Persa-Gel (current)",
+   "relation": "has_medication",
+   "explanation": "The clinician recommends that Kayla Ward use Clean & Clear Persa-Gel as part of the topical therapy regimen.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0027",
+   "target": "test1_12_n0033",
+   "source_name": "Kayla Ward",
+   "target_name": "sensitivity",
+   "relation": "has_condition",
+   "explanation": "The clinician mentions that the atopic retinoid will cause sensitivity, which is a potential condition for Kayla Ward.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0027",
+   "target": "test1_12_n0034",
+   "source_name": "Kayla Ward",
+   "target_name": "dryness",
+   "relation": "has_condition",
+   "explanation": "The clinician mentions that Adapalene may cause dryness, which is a potential condition for Kayla Ward.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0027",
+   "target": "test1_12_n0035",
+   "source_name": "Kayla Ward",
+   "target_name": "irritation",
+   "relation": "has_condition",
+   "explanation": "The clinician mentions that Adapalene may cause irritation, which is a potential condition for Kayla Ward.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0029",
+   "target": "test1_12_n0030",
+   "source_name": "mild cleanser (current)",
+   "target_name": "moisturizer (current)",
+   "relation": "duplicate_therapy_with",
+   "explanation": "Both the mild cleanser and moisturizer are part of the same topical therapy regimen for Kayla Ward.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0036",
+   "target": "test1_12_n0037",
+   "source_name": "Kayla Ward",
+   "target_name": "follow-up in six months",
+   "relation": "has_activity",
+   "explanation": "Kayla Ward is expected to follow up in six months.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_12_n0038",
+   "target": "test1_12_n0040",
+   "source_name": "Kayla Ward",
+   "target_name": "questions and concerns",
+   "relation": "has_observation",
+   "explanation": "Kayla Ward and her mother are asked if they have any questions or concerns.",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_12_n0038",
+   "target": "test1_12_n0041",
+   "source_name": "Kayla Ward",
+   "target_name": "next visit",
+   "relation": "has_procedure",
+   "explanation": "Kayla Ward and her mother have a planned next visit.",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_12_n0001",
+   "target": "test1_12_n0004",
+   "source_name": "Dr. Juan Price",
+   "target_name": "ELF facial cleanser (current)",
+   "relation": "prescribed",
+   "explanation": "Dr. Juan Price prescribed Adapalene for Kayla Ward's acne.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0001",
+   "target": "test1_12_n0028",
+   "source_name": "Dr. Juan Price",
+   "target_name": "topical therapy",
+   "relation": "recommended",
+   "explanation": "Dr. Juan Price recommended a topical therapy for Kayla Ward.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0001",
+   "target": "test1_12_n0029",
+   "source_name": "Dr. Juan Price",
+   "target_name": "mild cleanser (current)",
+   "relation": "prescribed",
+   "explanation": "Dr. Juan Price prescribed a mild cleanser for Kayla Ward.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0001",
+   "target": "test1_12_n0030",
+   "source_name": "Dr. Juan Price",
+   "target_name": "moisturizer (current)",
+   "relation": "prescribed",
+   "explanation": "Dr. Juan Price prescribed a noncomedogenic moisturizer for Kayla Ward.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0001",
+   "target": "test1_12_n0031",
+   "source_name": "Dr. Juan Price",
+   "target_name": "sunscreen (current)",
+   "relation": "prescribed",
+   "explanation": "Dr. Juan Price prescribed sunscreen SPF 30 or higher for Kayla Ward.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0001",
+   "target": "test1_12_n0032",
+   "source_name": "Dr. Juan Price",
+   "target_name": "Clean & Clear Persa-Gel (current)",
+   "relation": "prescribed",
+   "explanation": "Dr. Juan Price prescribed Clean & Clear Persa-Gel for Kayla Ward.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0033",
+   "target": "test1_12_n0001",
+   "source_name": "sensitivity",
+   "target_name": "Dr. Juan Price",
+   "relation": "documented_by",
+   "explanation": "The clinician documents the potential side effect of sensitivity caused by atopic retinoid.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0034",
+   "target": "test1_12_n0001",
+   "source_name": "dryness",
+   "target_name": "Dr. Juan Price",
+   "relation": "documented_by",
+   "explanation": "The clinician documents the potential side effect of dryness caused by Adapalene.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0035",
+   "target": "test1_12_n0001",
+   "source_name": "irritation",
+   "target_name": "Dr. Juan Price",
+   "relation": "documented_by",
+   "explanation": "The clinician documents the potential side effect of irritation caused by Adapalene.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0008",
+   "target": "test1_12_n0005",
+   "source_name": "Kayla Ward",
+   "target_name": "mild to moderate acne, mostly comodonal with a small inflammatory component",
+   "relation": "has_condition",
+   "explanation": "Kayla Ward has benign moles on her arms, legs, back, and abdomen.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_12_n0008",
+   "target": "test1_12_n0028",
+   "source_name": "Kayla Ward",
+   "target_name": "topical therapy",
+   "relation": "has_procedure",
+   "explanation": "Kayla Ward is about to start a topical therapy procedure.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0008",
+   "target": "test1_12_n0029",
+   "source_name": "Kayla Ward",
+   "target_name": "mild cleanser (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using a mild cleanser topically.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0008",
+   "target": "test1_12_n0030",
+   "source_name": "Kayla Ward",
+   "target_name": "moisturizer (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using a moisturizer topically.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0008",
+   "target": "test1_12_n0031",
+   "source_name": "Kayla Ward",
+   "target_name": "sunscreen (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using sunscreen topically.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0008",
+   "target": "test1_12_n0032",
+   "source_name": "Kayla Ward",
+   "target_name": "Clean & Clear Persa-Gel (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is currently using Clean & Clear Persa-Gel for her acne.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0013",
+   "target": "test1_12_n0004",
+   "source_name": "Kayla Ward (patient)",
+   "target_name": "ELF facial cleanser (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is currently using ELF facial cleanser for her acne.",
+   "evidence_turn_ids": [
+    "t0010",
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_12_n0013",
+   "target": "test1_12_n0005",
+   "source_name": "Kayla Ward (patient)",
+   "target_name": "mild to moderate acne, mostly comodonal with a small inflammatory component",
+   "relation": "has_condition",
+   "explanation": "Kayla Ward has mild to moderate acne, mostly comodonal with a small inflammatory component.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0013",
+   "target": "test1_12_n0006",
+   "source_name": "Kayla Ward (patient)",
+   "target_name": "benign moles",
+   "relation": "has_condition",
+   "explanation": "Kayla Ward has multiple benign moles on her arms, legs, back, and abdomen.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_12_n0013",
+   "target": "test1_12_n0007",
+   "source_name": "Kayla Ward (patient)",
+   "target_name": "Adapalene (new)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using Adapalene cream for her acne.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0013",
+   "target": "test1_12_n0022",
+   "source_name": "Kayla Ward (patient)",
+   "target_name": "sweating",
+   "relation": "has_activity",
+   "explanation": "Kayla Ward experiences sweating during school sports.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0013",
+   "target": "test1_12_n0023",
+   "source_name": "Kayla Ward (patient)",
+   "target_name": "facial care regimen",
+   "relation": "has_procedure",
+   "explanation": "Kayla Ward is currently following a facial care regimen.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0013",
+   "target": "test1_12_n0024",
+   "source_name": "Kayla Ward (patient)",
+   "target_name": "skin-colored papules",
+   "relation": "has_condition",
+   "explanation": "Kayla Ward has open and closed comedones on her face.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0013",
+   "target": "test1_12_n0025",
+   "source_name": "Kayla Ward (patient)",
+   "target_name": "open and closed comedones",
+   "relation": "has_condition",
+   "explanation": "Kayla Ward has erythematous papules on her face.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0013",
+   "target": "test1_12_n0028",
+   "source_name": "Kayla Ward (patient)",
+   "target_name": "topical therapy",
+   "relation": "has_procedure",
+   "explanation": "Kayla Ward is planned to undergo a topical therapy.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0013",
+   "target": "test1_12_n0029",
+   "source_name": "Kayla Ward (patient)",
+   "target_name": "mild cleanser (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using a mild cleanser as part of her skincare regimen.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0013",
+   "target": "test1_12_n0030",
+   "source_name": "Kayla Ward (patient)",
+   "target_name": "moisturizer (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using a moisturizer as part of her skincare regimen.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0013",
+   "target": "test1_12_n0031",
+   "source_name": "Kayla Ward (patient)",
+   "target_name": "sunscreen (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using sunscreen when outside due to atopic retinoid causing sensitivity.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0017",
+   "target": "test1_12_n0002",
+   "source_name": "Kayla Ward",
+   "target_name": "acne (face)",
+   "relation": "has_condition",
+   "explanation": "Kayla Ward is documented as having mild to moderate acne, mostly comodonal with a small inflammatory component.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0017",
+   "target": "test1_12_n0005",
+   "source_name": "Kayla Ward",
+   "target_name": "mild to moderate acne, mostly comodonal with a small inflammatory component",
+   "relation": "has_condition",
+   "explanation": "Kayla Ward is documented as having benign moles on her arms, legs, back, and abdomen.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_12_n0017",
+   "target": "test1_12_n0009",
+   "source_name": "Kayla Ward",
+   "target_name": "follow-up visit",
+   "relation": "has_procedure",
+   "explanation": "Kayla Ward has a planned follow-up visit in six months.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0017",
+   "target": "test1_12_n0010",
+   "source_name": "Kayla Ward",
+   "target_name": "itching",
+   "relation": "denies_condition",
+   "explanation": "Kayla Ward denies having itching associated with her acne.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0017",
+   "target": "test1_12_n0011",
+   "source_name": "Kayla Ward",
+   "target_name": "bleeding",
+   "relation": "denies_condition",
+   "explanation": "Kayla Ward denies having bleeding associated with her acne.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0017",
+   "target": "test1_12_n0012",
+   "source_name": "Kayla Ward",
+   "target_name": "pain",
+   "relation": "denies_condition",
+   "explanation": "Kayla Ward denies having pain associated with her acne.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0017",
+   "target": "test1_12_n0014",
+   "source_name": "Kayla Ward",
+   "target_name": "pet activities",
+   "relation": "has_activity",
+   "explanation": "Kayla Ward has pets, including a dog, bird, and bunnies.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0017",
+   "target": "test1_12_n0015",
+   "source_name": "Kayla Ward",
+   "target_name": "grades",
+   "relation": "has_observation",
+   "explanation": "Kayla Ward's grade is noted as part of her background information.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0017",
+   "target": "test1_12_n0016",
+   "source_name": "Kayla Ward",
+   "target_name": "sunscreen (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward uses sunscreen with SPF 30.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0017",
+   "target": "test1_12_n0024",
+   "source_name": "Kayla Ward",
+   "target_name": "skin-colored papules",
+   "relation": "has_condition",
+   "explanation": "Kayla Ward has erythematous papules on the face.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0017",
+   "target": "test1_12_n0028",
+   "source_name": "Kayla Ward",
+   "target_name": "topical therapy",
+   "relation": "has_procedure",
+   "explanation": "Kayla Ward is planned to undergo a topical therapy.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0017",
+   "target": "test1_12_n0029",
+   "source_name": "Kayla Ward",
+   "target_name": "mild cleanser (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using a mild cleanser as part of her skincare routine.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0017",
+   "target": "test1_12_n0030",
+   "source_name": "Kayla Ward",
+   "target_name": "moisturizer (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using a noncomedogenic moisturizer as part of her skincare routine.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0017",
+   "target": "test1_12_n0031",
+   "source_name": "Kayla Ward",
+   "target_name": "sunscreen (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using sunscreen SPF 30 or higher as part of her skincare routine.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0019",
+   "target": "test1_12_n0003",
+   "source_name": "Kayla Ward",
+   "target_name": "Persa-Gel (current)",
+   "relation": "has_activity",
+   "explanation": "Kayla Ward plays basketball and volleyball and tap, which are activities.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0019",
+   "target": "test1_12_n0005",
+   "source_name": "Kayla Ward",
+   "target_name": "mild to moderate acne, mostly comodonal with a small inflammatory component",
+   "relation": "has_condition",
+   "explanation": "Kayla Ward is documented as having mild to moderate acne, mostly comodonal with a small inflammatory component.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0019",
+   "target": "test1_12_n0011",
+   "source_name": "Kayla Ward",
+   "target_name": "bleeding",
+   "relation": "denies_condition",
+   "explanation": "Kayla Ward denies having associated symptoms including bleeding.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0019",
+   "target": "test1_12_n0018",
+   "source_name": "Kayla Ward",
+   "target_name": "toner (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward uses a toner as part of her skincare routine.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_12_n0019",
+   "target": "test1_12_n0025",
+   "source_name": "Kayla Ward",
+   "target_name": "open and closed comedones",
+   "relation": "has_condition",
+   "explanation": "Kayla Ward has erythematous papules on her face.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0019",
+   "target": "test1_12_n0029",
+   "source_name": "Kayla Ward",
+   "target_name": "mild cleanser (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using a noncomedogenic moisturizer as part of her topical therapy.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0019",
+   "target": "test1_12_n0031",
+   "source_name": "Kayla Ward",
+   "target_name": "sunscreen (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using sunscreen (SPF 30 or higher) as part of her skincare regimen.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0019",
+   "target": "test1_12_n0032",
+   "source_name": "Kayla Ward",
+   "target_name": "Clean & Clear Persa-Gel (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using Clean & Clear Persa-Gel as part of her skincare regimen.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0020",
+   "target": "test1_12_n0004",
+   "source_name": "Kayla Ward",
+   "target_name": "ELF facial cleanser (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is currently using the ELF facial cleanser for her acne.",
+   "evidence_turn_ids": [
+    "t0010",
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_12_n0020",
+   "target": "test1_12_n0007",
+   "source_name": "Kayla Ward",
+   "target_name": "Adapalene (new)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using Adapalene 0.1% cream for her acne.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0020",
+   "target": "test1_12_n0014",
+   "source_name": "Kayla Ward",
+   "target_name": "pet activities",
+   "relation": "has_activity",
+   "explanation": "Kayla Ward has pets, including a dog, bird, and bunnies.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0020",
+   "target": "test1_12_n0015",
+   "source_name": "Kayla Ward",
+   "target_name": "grades",
+   "relation": "has_observation",
+   "explanation": "Kayla Ward is in 7th grade.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0020",
+   "target": "test1_12_n0016",
+   "source_name": "Kayla Ward",
+   "target_name": "sunscreen (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward uses sunscreen with SPF 30.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0020",
+   "target": "test1_12_n0018",
+   "source_name": "Kayla Ward",
+   "target_name": "toner (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward uses a toner as part of her skincare routine.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_12_n0020",
+   "target": "test1_12_n0028",
+   "source_name": "Kayla Ward",
+   "target_name": "topical therapy",
+   "relation": "has_procedure",
+   "explanation": "Kayla Ward is planned to undergo topical therapy for her acne.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0020",
+   "target": "test1_12_n0029",
+   "source_name": "Kayla Ward",
+   "target_name": "mild cleanser (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using a mild cleanser as part of her skincare regimen.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0020",
+   "target": "test1_12_n0030",
+   "source_name": "Kayla Ward",
+   "target_name": "moisturizer (current)",
+   "relation": "has_medication",
+   "explanation": "The clinician recommends that Kayla Ward use a moisturizer labeled 'noncomedogenic' with sunscreen SPF 30 or higher.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0020",
+   "target": "test1_12_n0031",
+   "source_name": "Kayla Ward",
+   "target_name": "sunscreen (current)",
+   "relation": "has_medication",
+   "explanation": "The clinician recommends that Kayla Ward use sunscreen with SPF 30 or higher when she is outside due to atopic retinoid causing sensitivity.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0020",
+   "target": "test1_12_n0032",
+   "source_name": "Kayla Ward",
+   "target_name": "Clean & Clear Persa-Gel (current)",
+   "relation": "has_medication",
+   "explanation": "The clinician suggests that Kayla Ward can try Clean & Clear Persa-Gel if Adapalene is too expensive or not covered by insurance.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0021",
+   "target": "test1_12_n0004",
+   "source_name": "Kayla Ward",
+   "target_name": "ELF facial cleanser (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is currently using the ELF facial cleanser as part of her facial care regimen.",
+   "evidence_turn_ids": [
+    "t0010",
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_12_n0021",
+   "target": "test1_12_n0007",
+   "source_name": "Kayla Ward",
+   "target_name": "Adapalene (new)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using Adapalene 0.1% cream as part of her treatment plan.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0021",
+   "target": "test1_12_n0010",
+   "source_name": "Kayla Ward",
+   "target_name": "itching",
+   "relation": "denies_condition",
+   "explanation": "Kayla Ward denies having associated symptoms including pain.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0021",
+   "target": "test1_12_n0014",
+   "source_name": "Kayla Ward",
+   "target_name": "pet activities",
+   "relation": "has_activity",
+   "explanation": "Kayla Ward has pets, which is an ongoing activity.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0021",
+   "target": "test1_12_n0016",
+   "source_name": "Kayla Ward",
+   "target_name": "sunscreen (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward uses a toner as part of her skincare routine.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_12_n0021",
+   "target": "test1_12_n0028",
+   "source_name": "Kayla Ward",
+   "target_name": "topical therapy",
+   "relation": "has_procedure",
+   "explanation": "Kayla Ward is planned to undergo a topical therapy for her acne.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0021",
+   "target": "test1_12_n0029",
+   "source_name": "Kayla Ward",
+   "target_name": "mild cleanser (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using a mild cleanser as part of her facial care regimen.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0021",
+   "target": "test1_12_n0030",
+   "source_name": "Kayla Ward",
+   "target_name": "moisturizer (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using a noncomedogenic moisturizer as part of her facial care regimen.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0021",
+   "target": "test1_12_n0031",
+   "source_name": "Kayla Ward",
+   "target_name": "sunscreen (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using sunscreen SPF 30 or higher as part of her facial care regimen.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0021",
+   "target": "test1_12_n0032",
+   "source_name": "Kayla Ward",
+   "target_name": "Clean & Clear Persa-Gel (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using Clean & Clear Persa-Gel as an alternative option if Adapalene is too expensive or not covered by insurance.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0021",
+   "target": "test1_12_n0037",
+   "source_name": "Kayla Ward",
+   "target_name": "follow-up in six months",
+   "relation": "has_activity",
+   "explanation": "Kayla Ward agrees to follow up in six months.",
+   "evidence_turn_ids": [
+    "t0025",
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_12_n0027",
+   "target": "test1_12_n0003",
+   "source_name": "Kayla Ward",
+   "target_name": "Persa-Gel (current)",
+   "relation": "has_activity",
+   "explanation": "Kayla Ward uses the ELF facial cleanser as part of her skincare routine.",
+   "evidence_turn_ids": [
+    "t0010",
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_12_n0027",
+   "target": "test1_12_n0004",
+   "source_name": "Kayla Ward",
+   "target_name": "ELF facial cleanser (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is currently using the ELF facial cleanser as part of her skincare regimen.",
+   "evidence_turn_ids": [
+    "t0010",
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_12_n0027",
+   "target": "test1_12_n0009",
+   "source_name": "Kayla Ward",
+   "target_name": "follow-up visit",
+   "relation": "has_procedure",
+   "explanation": "Kayla Ward has a follow-up visit planned in six months.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_12_n0027",
+   "target": "test1_12_n0010",
+   "source_name": "Kayla Ward",
+   "target_name": "itching",
+   "relation": "denies_condition",
+   "explanation": "Kayla Ward denies having associated symptoms including bleeding.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0027",
+   "target": "test1_12_n0011",
+   "source_name": "Kayla Ward",
+   "target_name": "bleeding",
+   "relation": "denies_condition",
+   "explanation": "Kayla Ward denies having associated symptoms including pain.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0027",
+   "target": "test1_12_n0016",
+   "source_name": "Kayla Ward",
+   "target_name": "sunscreen (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward uses a toner as part of her skincare routine.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_12_n0036",
+   "target": "test1_12_n0002",
+   "source_name": "Kayla Ward",
+   "target_name": "acne (face)",
+   "relation": "has_symptom",
+   "explanation": "Kayla Ward has acne on her face, which is a symptom.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0022",
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0036",
+   "target": "test1_12_n0011",
+   "source_name": "Kayla Ward",
+   "target_name": "bleeding",
+   "relation": "denies_condition",
+   "explanation": "The patient denies having bleeding as part of the screening question.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0036",
+   "target": "test1_12_n0012",
+   "source_name": "Kayla Ward",
+   "target_name": "pain",
+   "relation": "denies_condition",
+   "explanation": "The patient denies having pain as part of the screening question.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0036",
+   "target": "test1_12_n0014",
+   "source_name": "Kayla Ward",
+   "target_name": "pet activities",
+   "relation": "has_activity",
+   "explanation": "The patient has pets, specifically a dog, bird, and bunnies.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0036",
+   "target": "test1_12_n0015",
+   "source_name": "Kayla Ward",
+   "target_name": "grades",
+   "relation": "has_observation",
+   "explanation": "The patient is in 7th grade.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0036",
+   "target": "test1_12_n0016",
+   "source_name": "Kayla Ward",
+   "target_name": "sunscreen (current)",
+   "relation": "has_medication",
+   "explanation": "The patient uses a toner as part of her skincare routine.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_12_n0036",
+   "target": "test1_12_n0022",
+   "source_name": "Kayla Ward",
+   "target_name": "sweating",
+   "relation": "has_activity",
+   "explanation": "The patient experiences sweating during school sports.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0036",
+   "target": "test1_12_n0023",
+   "source_name": "Kayla Ward",
+   "target_name": "facial care regimen",
+   "relation": "has_procedure",
+   "explanation": "The patient has a facial care regimen that is ongoing but not effective.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0036",
+   "target": "test1_12_n0024",
+   "source_name": "Kayla Ward",
+   "target_name": "skin-colored papules",
+   "relation": "has_condition",
+   "explanation": "The patient has skin-colored papules on the trunk and extremities.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0036",
+   "target": "test1_12_n0025",
+   "source_name": "Kayla Ward",
+   "target_name": "open and closed comedones",
+   "relation": "has_condition",
+   "explanation": "The patient has open and closed comedones on the face.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0036",
+   "target": "test1_12_n0026",
+   "source_name": "Kayla Ward",
+   "target_name": "erythematous papules",
+   "relation": "has_condition",
+   "explanation": "The patient has erythematous papules on the face, which started about two years ago and are persistent with mild to moderate severity.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0036",
+   "target": "test1_12_n0028",
+   "source_name": "Kayla Ward",
+   "target_name": "topical therapy",
+   "relation": "has_procedure",
+   "explanation": "The patient is planned to start a topical therapy for acne.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0036",
+   "target": "test1_12_n0029",
+   "source_name": "Kayla Ward",
+   "target_name": "mild cleanser (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using a mild cleanser as part of her facial care regimen.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0036",
+   "target": "test1_12_n0030",
+   "source_name": "Kayla Ward",
+   "target_name": "moisturizer (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using a noncomedogenic moisturizer with SPF 30 or higher.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0036",
+   "target": "test1_12_n0031",
+   "source_name": "Kayla Ward",
+   "target_name": "sunscreen (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using Clean & Clear Persa-Gel as an alternative option if Adapalene is too expensive or not covered by insurance.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0036",
+   "target": "test1_12_n0033",
+   "source_name": "Kayla Ward",
+   "target_name": "sensitivity",
+   "relation": "has_condition",
+   "explanation": "Kayla Ward has potential dryness as a side effect of Adapalene.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0036",
+   "target": "test1_12_n0034",
+   "source_name": "Kayla Ward",
+   "target_name": "dryness",
+   "relation": "has_condition",
+   "explanation": "Kayla Ward has potential irritation as a side effect of Adapalene.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0038",
+   "target": "test1_12_n0002",
+   "source_name": "Kayla Ward",
+   "target_name": "acne (face)",
+   "relation": "has_condition",
+   "explanation": "Kayla Ward has acne on her face.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0015",
+    "t0022",
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0038",
+   "target": "test1_12_n0003",
+   "source_name": "Kayla Ward",
+   "target_name": "Persa-Gel (current)",
+   "relation": "has_activity",
+   "explanation": "Kayla Ward uses Persa-Gel as part of her skincare routine.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_12_n0038",
+   "target": "test1_12_n0004",
+   "source_name": "Kayla Ward",
+   "target_name": "ELF facial cleanser (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward uses the ELF facial cleanser as part of her skincare routine.",
+   "evidence_turn_ids": [
+    "t0010",
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_12_n0038",
+   "target": "test1_12_n0005",
+   "source_name": "Kayla Ward",
+   "target_name": "mild to moderate acne, mostly comodonal with a small inflammatory component",
+   "relation": "has_condition",
+   "explanation": "Kayla Ward has mild to moderate acne, mostly comodonal with a small inflammatory component.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0038",
+   "target": "test1_12_n0010",
+   "source_name": "Kayla Ward",
+   "target_name": "itching",
+   "relation": "denies_condition",
+   "explanation": "Kayla Ward denies having bleeding associated with her acne.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0038",
+   "target": "test1_12_n0011",
+   "source_name": "Kayla Ward",
+   "target_name": "bleeding",
+   "relation": "denies_condition",
+   "explanation": "Kayla Ward denies having pain associated with her acne.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0038",
+   "target": "test1_12_n0014",
+   "source_name": "Kayla Ward",
+   "target_name": "pet activities",
+   "relation": "has_activity",
+   "explanation": "Kayla Ward has pets, including a dog, bird, and bunnies.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0038",
+   "target": "test1_12_n0015",
+   "source_name": "Kayla Ward",
+   "target_name": "grades",
+   "relation": "has_observation",
+   "explanation": "Kayla Ward is in 7th grade.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0038",
+   "target": "test1_12_n0016",
+   "source_name": "Kayla Ward",
+   "target_name": "sunscreen (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward uses sunscreen in the summer, SPF 30.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0038",
+   "target": "test1_12_n0018",
+   "source_name": "Kayla Ward",
+   "target_name": "toner (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward uses a toner as part of her skincare routine.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_12_n0038",
+   "target": "test1_12_n0023",
+   "source_name": "Kayla Ward",
+   "target_name": "facial care regimen",
+   "relation": "has_procedure",
+   "explanation": "Kayla Ward has been following a facial care regimen.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0038",
+   "target": "test1_12_n0025",
+   "source_name": "Kayla Ward",
+   "target_name": "open and closed comedones",
+   "relation": "has_condition",
+   "explanation": "Kayla Ward has open and closed comedones on her face.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_12_n0038",
+   "target": "test1_12_n0029",
+   "source_name": "Kayla Ward",
+   "target_name": "mild cleanser (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using a noncomedogenic moisturizer.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0038",
+   "target": "test1_12_n0030",
+   "source_name": "Kayla Ward",
+   "target_name": "moisturizer (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using sunscreen SPF 30 or higher.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0038",
+   "target": "test1_12_n0031",
+   "source_name": "Kayla Ward",
+   "target_name": "sunscreen (current)",
+   "relation": "has_medication",
+   "explanation": "Kayla Ward is about to start using Clean & Clear Persa-Gel as an alternative option.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_12_n0038",
+   "target": "test1_12_n0034",
+   "source_name": "Kayla Ward",
+   "target_name": "dryness",
+   "relation": "denies_condition",
+   "explanation": "The patient mentions that the acne is not bad on the chest or back, implying denial of these conditions.",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0003"
+   ]
+  },
+  {
+   "source": "test1_12_n0038",
+   "target": "test1_12_n0037",
+   "source_name": "Kayla Ward",
+   "target_name": "follow-up in six months",
+   "relation": "has_activity",
+   "explanation": "Kayla Ward is scheduled for a follow-up visit in six months.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_12_n0039",
+   "target": "test1_12_n0010",
+   "source_name": "mother",
+   "target_name": "itching",
+   "relation": "denies_condition",
+   "explanation": "The patient denies having bleeding as a symptom.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0039",
+   "target": "test1_12_n0014",
+   "source_name": "mother",
+   "target_name": "pet activities",
+   "relation": "has_activity",
+   "explanation": "The mother lives with her parents and sister and has pets, which implies she has pet activities.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_12_n0039",
+   "target": "test1_12_n0016",
+   "source_name": "mother",
+   "target_name": "sunscreen (current)",
+   "relation": "has_medication",
+   "explanation": "The mother mentions that Kayla Ward uses a toner as part of her skincare routine.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  }
+ ]
+}

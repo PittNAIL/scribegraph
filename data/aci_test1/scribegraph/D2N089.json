@@ -1,0 +1,2622 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "andrea",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "note": "patient being assessed"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0009",
+    "t0010",
+    "t0013",
+    "t0014",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0023",
+    "t0025",
+    "t0027",
+    "t0029",
+    "t0031",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0037",
+    "t0040",
+    "t0041"
+   ],
+   "mentions": [
+    "Andrea",
+    "andrea"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "dr. gomez",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "clinician assessing andrea"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0003",
+    "t0005",
+    "t0009",
+    "t0011",
+    "t0013",
+    "t0015",
+    "t0017",
+    "t0019",
+    "t0023",
+    "t0025",
+    "t0027",
+    "t0029",
+    "t0031",
+    "t0033",
+    "t0035",
+    "t0037",
+    "t0042"
+   ],
+   "mentions": [
+    "dr. gomez"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "nurse",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0003"
+   ],
+   "mentions": [
+    "nurse"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "dax",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0003"
+   ],
+   "mentions": [
+    "dax"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "52-year-old",
+   "type": "OTHER",
+   "attributes": {
+    "note": "age of andrea"
+   },
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "52-year-old"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "female",
+   "type": "OTHER",
+   "attributes": {
+    "note": "gender of andrea"
+   },
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "female"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "rheumatoid arthritis",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "past medical history"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0006",
+    "t0031",
+    "t0033",
+    "t0035"
+   ],
+   "mentions": [
+    "rheumatoid arthritis"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "atrial fibrillation",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "past medical history"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0013",
+    "t0014",
+    "t0029",
+    "t0035"
+   ],
+   "mentions": [
+    "atrial fibrillation"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "reflux",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "past medical history"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0017",
+    "t0018",
+    "t0037"
+   ],
+   "mentions": [
+    "reflux"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "annual exam",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "exam",
+    "status": "planned",
+    "note": "presenting reason"
+   },
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "annual exam"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "methotrexate",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "dose": "once",
+    "unit": "week",
+    "note": "for arthritis",
+    "frequency": "once weekly"
+   },
+   "turn_ids": [
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0031",
+    "t0033",
+    "t0034",
+    "t0035"
+   ],
+   "mentions": [
+    "methotrexate"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "palpitations",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "related to atrial fibrillation",
+    "onset": "about a week ago"
+   },
+   "turn_ids": [
+    "t0013",
+    "t0014",
+    "t0017"
+   ],
+   "mentions": [
+    "palpitations"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "stiffness",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "related to arthritis"
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "stiffness"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "joint pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "recently resolved"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "joint pain"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "walking",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "walking",
+    "status": "current",
+    "note": "recommended by dr. gomez"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "walking"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "exercising",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "exercising",
+    "status": "current",
+    "note": "helps with arthritis"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "exercising"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "yoga",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "yoga",
+    "status": "current",
+    "note": "helps with arthritis"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "yoga"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "meditation",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "meditation",
+    "status": "current",
+    "note": "to relieve stress"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "meditation"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "running",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "running",
+    "status": "current",
+    "note": "with dog to relieve stress"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "running"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "dog",
+   "type": "OTHER",
+   "attributes": {
+    "note": "companion animal"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "dog"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "stress",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "triggers palpitations"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "stress"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "one week",
+   "type": "TIME",
+   "attributes": {
+    "note": "since last palpitation"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "one week"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "stressed",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "triggers palpitations"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "stressed"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "running with dog",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "running",
+    "status": "planned",
+    "device": "dog",
+    "note": "to relieve stress"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "running with dog"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "event monitor",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "event monitor",
+    "status": "past",
+    "note": "placed last month"
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "event monitor"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "protonix",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "helping with reflux",
+    "dose": "40 mg",
+    "unit": "day"
+   },
+   "turn_ids": [
+    "t0017",
+    "t0018",
+    "t0037"
+   ],
+   "mentions": [
+    "protonix"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "dietary modifications",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "dietary modifications",
+    "status": "planned",
+    "note": "to control reflux"
+   },
+   "turn_ids": [
+    "t0017",
+    "t0037"
+   ],
+   "mentions": [
+    "dietary modifications"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "soda",
+   "type": "SOCIAL_OR_EXPOSURE",
+   "attributes": {
+    "note": "cut out to help with reflux"
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "soda"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "nasal congestion",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "due to allergies"
+   },
+   "turn_ids": [
+    "t0019",
+    "t0020"
+   ],
+   "mentions": [
+    "nasal congestion"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "allergies",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "causes nasal congestion"
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "allergies"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "chest pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "relevant negative",
+    "note": "no occurrence"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "chest pain"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "shortness of breath",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "relevant negative",
+    "note": "no occurrence"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "shortness of breath"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "nausea",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "relevant negative",
+    "note": "no occurrence"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "nausea"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "vomiting",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "relevant negative",
+    "note": "no occurrence"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "vomiting"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "last month",
+   "type": "TIME",
+   "attributes": {
+    "note": "when event monitor was placed"
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "last month"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "five months",
+   "type": "TIME",
+   "attributes": {
+    "note": "since last reflux flare up"
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "five months"
+   ]
+  },
+  {
+   "id": "n0037",
+   "name": "heart rate",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "heart rate",
+    "value": "really good",
+    "unit": "controlled"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "heart rate"
+   ]
+  },
+  {
+   "id": "n0038",
+   "name": "systolic ejection murmur",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "systolic ejection murmur",
+    "value": "2/6",
+    "note": "slight, heard in the past"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "systolic ejection murmur"
+   ]
+  },
+  {
+   "id": "n0039",
+   "name": "regular rate and rhythm",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "rate and rhythm",
+    "value": "regular",
+    "note": "nice and regular"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "regular rate and rhythm"
+   ]
+  },
+  {
+   "id": "n0040",
+   "name": "lungs",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "lungs",
+    "value": "clear",
+    "note": "nice and clear"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "lungs"
+   ]
+  },
+  {
+   "id": "n0041",
+   "name": "edema",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "edema",
+    "value": "present",
+    "body_site": "right elbow",
+    "note": "noticed on right elbow, no lower extremity edema"
+   },
+   "turn_ids": [
+    "t0025",
+    "t0027"
+   ],
+   "mentions": [
+    "edema"
+   ]
+  },
+  {
+   "id": "n0042",
+   "name": "erythema",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "erythema",
+    "value": "present",
+    "body_site": "right elbow"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "erythema"
+   ]
+  },
+  {
+   "id": "n0043",
+   "name": "pain to palpation",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "location": "right elbow",
+    "note": "hurts a bit when pressed"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "pain to palpation"
+   ]
+  },
+  {
+   "id": "n0044",
+   "name": "event monitor results",
+   "type": "LAB_TEST",
+   "attributes": {
+    "result": "in and out of atrial fibrillation",
+    "note": "shows conversion pause"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "event monitor results"
+   ]
+  },
+  {
+   "id": "n0045",
+   "name": "conversion pause",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "pause between atrial fibrillation and regular rhythm"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "conversion pause"
+   ]
+  },
+  {
+   "id": "n0046",
+   "name": "right elbow",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "right",
+    "note": "edema and erythema present, pain to palpation"
+   },
+   "turn_ids": [
+    "t0025",
+    "t0027"
+   ],
+   "mentions": [
+    "right elbow"
+   ]
+  },
+  {
+   "id": "n0047",
+   "name": "dragon",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "refers to the AI system"
+   },
+   "turn_ids": [
+    "t0031",
+    "t0033",
+    "t0035",
+    "t0037",
+    "t0043"
+   ],
+   "mentions": [
+    "dragon"
+   ]
+  },
+  {
+   "id": "n0048",
+   "name": "autoimmune panel",
+   "type": "LAB_TEST",
+   "attributes": {
+    "result": "good",
+    "note": "test for autoimmune conditions"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "autoimmune panel"
+   ]
+  },
+  {
+   "id": "n0049",
+   "name": "referral",
+   "type": "PROCEDURE",
+   "attributes": {
+    "destination": "rheumatologist",
+    "note": "if needed"
+   },
+   "turn_ids": [
+    "t0033",
+    "t0035"
+   ],
+   "mentions": [
+    "referral"
+   ]
+  },
+  {
+   "id": "n0050",
+   "name": "cardiology",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "referral",
+    "destination": "cardiology",
+    "note": "for atrial fibrillation",
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0035",
+    "t0037"
+   ],
+   "mentions": [
+    "cardiology"
+   ]
+  },
+  {
+   "id": "n0051",
+   "name": "normal sinus rhythm",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "planned",
+    "note": "goal for andrea"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "normal sinus rhythm"
+   ]
+  },
+  {
+   "id": "n0052",
+   "name": "young",
+   "type": "OTHER",
+   "attributes": {
+    "note": "describes andrea's age"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "young"
+   ]
+  },
+  {
+   "id": "n0053",
+   "name": "cardiac ablation",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "cardiac ablation",
+    "intent": "to map and burn abnormal rhythm",
+    "note": "scheduled for andrea"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "cardiac ablation"
+   ]
+  },
+  {
+   "id": "n0054",
+   "name": "Patient is a 52-year-old female.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "Patient is a 52-year-old female."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "age",
+     "gender"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "Patient has a past medical history of rheumatoid arthritis, atrial fibrillation, and reflux.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "Patient has a past medical history of rheumatoid arthritis, atrial fibrillation, and reflux."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "rheumatoid arthritis",
+     "atrial fibrillation",
+     "reflux"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "Patient has not experienced joint pain recently.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Patient has not experienced joint pain recently."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "joint pain"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "Patient has not had any stiffness or pain related to rheumatoid arthritis over the last year.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "Patient has not had any stiffness or pain related to rheumatoid arthritis over the last year."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "stiffness",
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "Patient is still taking methotrexate once a week.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient is still taking methotrexate once a week."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "methotrexate"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "Patient has not experienced any issues with methotrexate.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Patient has not experienced any issues with methotrexate."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "methotrexate"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "Patient has been experiencing palpitations due to atrial fibrillation.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient has been experiencing palpitations due to atrial fibrillation."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "palpitations",
+     "atrial fibrillation"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "Patient's last palpitation episode occurred about a week ago.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient's last palpitation episode occurred about a week ago."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "palpitations"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "Stress triggers palpitations in Patient.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Stress triggers palpitations in Patient."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "stress",
+     "palpitations"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "Patient has tried meditation and running with their dog to manage stress.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient has tried meditation and running with their dog to manage stress."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "meditation",
+     "running",
+     "dog",
+     "stress"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Andrea has been experiencing palpitations for the past week.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Andrea has been experiencing palpitations for the past week."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "palpitations"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "Palpitations are triggered by stress.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Palpitations are triggered by stress."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "palpitations",
+     "stress"
+    ]
+   }
+  },
+  {
+   "id": "n0066",
+   "name": "Andrea has tried meditation and running with a dog to manage stress.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Andrea has tried meditation and running with a dog to manage stress."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "meditation",
+     "running with dog",
+     "stress"
+    ]
+   }
+  },
+  {
+   "id": "n0067",
+   "name": "Dr. Gomez performed an event monitor on Andrea last month.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "Dr. Gomez performed an event monitor on Andrea last month."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "event monitor",
+     "last month"
+    ]
+   }
+  },
+  {
+   "id": "n0068",
+   "name": "Andrea's reflux has improved after cutting out soda and taking protonix.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Andrea's reflux has improved after cutting out soda and taking protonix."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "reflux",
+     "soda",
+     "protonix"
+    ]
+   }
+  },
+  {
+   "id": "n0069",
+   "name": "Andrea has not experienced reflux flare-ups in the past five months.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Andrea has not experienced reflux flare-ups in the past five months."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "reflux",
+     "five months"
+    ]
+   }
+  },
+  {
+   "id": "n0070",
+   "name": "Andrea has nasal congestion due to allergies.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "Andrea has nasal congestion due to allergies."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "nasal congestion",
+     "allergies"
+    ]
+   }
+  },
+  {
+   "id": "n0071",
+   "name": "Andrea does not have chest pain, shortness of breath, nausea, or vomiting.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "Andrea does not have chest pain, shortness of breath, nausea, or vomiting."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chest pain",
+     "shortness of breath",
+     "nausea",
+     "vomiting"
+    ]
+   }
+  },
+  {
+   "id": "n0072",
+   "name": "Patient's heart rate is well-controlled.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Patient's heart rate is well-controlled."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart rate"
+    ]
+   }
+  },
+  {
+   "id": "n0073",
+   "name": "Patient has a slight 2/6 systolic ejection murmur.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Patient has a slight 2/6 systolic ejection murmur."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "systolic ejection murmur"
+    ]
+   }
+  },
+  {
+   "id": "n0074",
+   "name": "Patient's heart is in a regular rate and rhythm.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Patient's heart is in a regular rate and rhythm."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "regular rate and rhythm"
+    ]
+   }
+  },
+  {
+   "id": "n0075",
+   "name": "Patient's lungs are clear.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Patient's lungs are clear."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lungs"
+    ]
+   }
+  },
+  {
+   "id": "n0076",
+   "name": "Patient has edema and erythema on the right elbow.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Patient has edema and erythema on the right elbow."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "edema",
+     "erythema",
+     "right elbow"
+    ]
+   }
+  },
+  {
+   "id": "n0077",
+   "name": "Patient has pain to palpation of the right elbow.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026",
+    "t0027"
+   ],
+   "mentions": [
+    "Patient has pain to palpation of the right elbow."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain to palpation",
+     "right elbow"
+    ]
+   }
+  },
+  {
+   "id": "n0078",
+   "name": "Patient has no lower extremity edema.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Patient has no lower extremity edema."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "edema"
+    ]
+   }
+  },
+  {
+   "id": "n0079",
+   "name": "Patient's event monitor results show episodes of atrial fibrillation with conversion pauses.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "Patient's event monitor results show episodes of atrial fibrillation with conversion pauses."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "event monitor results",
+     "atrial fibrillation",
+     "conversion pause"
+    ]
+   }
+  },
+  {
+   "id": "n0080",
+   "name": "Patient's rheumatoid arthritis is well-controlled on methotrexate.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Patient's rheumatoid arthritis is well-controlled on methotrexate."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "rheumatoid arthritis",
+     "methotrexate"
+    ]
+   }
+  },
+  {
+   "id": "n0081",
+   "name": "Methotrexate dose is 2.5 mg, once weekly.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Methotrexate dose is 2.5 mg, once weekly."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "methotrexate"
+    ]
+   }
+  },
+  {
+   "id": "n0082",
+   "name": "Patient requires a refill of methotrexate.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "Patient requires a refill of methotrexate."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "methotrexate"
+    ]
+   }
+  },
+  {
+   "id": "n0083",
+   "name": "Patient has atrial fibrillation that is intermittent.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "Patient has atrial fibrillation that is intermittent."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "atrial fibrillation"
+    ]
+   }
+  },
+  {
+   "id": "n0084",
+   "name": "Clinician plans to refer Patient to cardiology for a cardiac ablation procedure.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "Clinician plans to refer Patient to cardiology for a cardiac ablation procedure."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "cardiology",
+     "atrial fibrillation",
+     "cardiac ablation"
+    ]
+   }
+  },
+  {
+   "id": "n0085",
+   "name": "Patient is being referred to cardiology.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Patient is being referred to cardiology."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "cardiology"
+    ]
+   }
+  },
+  {
+   "id": "n0086",
+   "name": "Patient continues on protonix, 40 mg daily for reflux.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Patient continues on protonix, 40 mg daily for reflux."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "protonix",
+     "reflux"
+    ]
+   }
+  },
+  {
+   "id": "n0087",
+   "name": "Patient is advised to continue dietary modifications, including avoidance of coffee and spicy foods.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Patient is advised to continue dietary modifications, including avoidance of coffee and spicy foods."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "dietary modifications",
+     "coffee",
+     "spicy foods"
+    ]
+   }
+  },
+  {
+   "id": "n0088",
+   "name": "Dr. Gomez should be informed if there are any further issues with reflux.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Dr. Gomez should be informed if there are any further issues with reflux."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "dr. gomez",
+     "reflux"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0007",
+   "source_name": "andrea",
+   "target_name": "rheumatoid arthritis",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0008",
+   "source_name": "andrea",
+   "target_name": "atrial fibrillation",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0029",
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0009",
+   "source_name": "andrea",
+   "target_name": "reflux",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0010",
+   "source_name": "andrea",
+   "target_name": "annual exam",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0011",
+   "source_name": "andrea",
+   "target_name": "methotrexate",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0009",
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0015",
+   "source_name": "andrea",
+   "target_name": "walking",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0016",
+   "source_name": "andrea",
+   "target_name": "exercising",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0017",
+   "source_name": "andrea",
+   "target_name": "yoga",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0012",
+   "source_name": "andrea",
+   "target_name": "palpitations",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0018",
+   "source_name": "andrea",
+   "target_name": "meditation",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0019",
+   "source_name": "andrea",
+   "target_name": "running",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0021",
+   "source_name": "andrea",
+   "target_name": "stress",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0001",
+   "source_name": "dr. gomez",
+   "target_name": "andrea",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0015",
+    "t0017",
+    "t0019",
+    "t0021",
+    "t0023",
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0011",
+   "target": "n0007",
+   "source_name": "methotrexate",
+   "target_name": "rheumatoid arthritis",
+   "relation": "indicated_for",
+   "evidence_turn_ids": [
+    "t0009",
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "andrea",
+   "target_name": "dr. gomez",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0023",
+   "source_name": "andrea",
+   "target_name": "stressed",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0024",
+   "source_name": "andrea",
+   "target_name": "running with dog",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0025",
+   "source_name": "andrea",
+   "target_name": "event monitor",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0009",
+   "source_name": "andrea",
+   "target_name": "reflux",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0017",
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0026",
+   "source_name": "dr. gomez",
+   "target_name": "protonix",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0017",
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0027",
+   "source_name": "andrea",
+   "target_name": "dietary modifications",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0017",
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0026",
+   "target": "n0009",
+   "source_name": "protonix",
+   "target_name": "reflux",
+   "relation": "improves",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0029",
+   "source_name": "andrea",
+   "target_name": "nasal congestion",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0037",
+   "source_name": "andrea",
+   "target_name": "heart rate",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0038",
+   "source_name": "dr. gomez",
+   "target_name": "systolic ejection murmur",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0039",
+   "source_name": "andrea",
+   "target_name": "regular rate and rhythm",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0040",
+   "source_name": "andrea",
+   "target_name": "lungs",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0041",
+   "source_name": "andrea",
+   "target_name": "edema",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0042",
+   "source_name": "andrea",
+   "target_name": "erythema",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0043",
+   "source_name": "andrea",
+   "target_name": "pain to palpation",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0026",
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0044",
+   "source_name": "andrea",
+   "target_name": "event monitor results",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0045",
+   "source_name": "andrea",
+   "target_name": "conversion pause",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0002",
+   "source_name": "event monitor results",
+   "target_name": "dr. gomez",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0008",
+   "source_name": "event monitor results",
+   "target_name": "atrial fibrillation",
+   "relation": "supports_diagnosis_of",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0007",
+   "source_name": "dr. gomez",
+   "target_name": "rheumatoid arthritis",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0011",
+   "source_name": "dr. gomez",
+   "target_name": "methotrexate",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0048",
+   "source_name": "andrea",
+   "target_name": "autoimmune panel",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0048",
+   "source_name": "dr. gomez",
+   "target_name": "autoimmune panel",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0048",
+   "target": "n0007",
+   "source_name": "autoimmune panel",
+   "target_name": "rheumatoid arthritis",
+   "relation": "supports_diagnosis_of",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0049",
+   "source_name": "andrea",
+   "target_name": "referral",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0049",
+   "source_name": "dr. gomez",
+   "target_name": "referral",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0050",
+   "source_name": "andrea",
+   "target_name": "cardiology",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0035",
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0050",
+   "source_name": "dr. gomez",
+   "target_name": "cardiology",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0035",
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0008",
+   "source_name": "dr. gomez",
+   "target_name": "atrial fibrillation",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0053",
+   "source_name": "andrea",
+   "target_name": "cardiac ablation",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0053",
+   "source_name": "dr. gomez",
+   "target_name": "cardiac ablation",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0052",
+   "source_name": "andrea",
+   "target_name": "young",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0052",
+   "source_name": "dr. gomez",
+   "target_name": "young",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0051",
+   "source_name": "andrea",
+   "target_name": "normal sinus rhythm",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0051",
+   "source_name": "dr. gomez",
+   "target_name": "normal sinus rhythm",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0008",
+   "target": "n0051",
+   "source_name": "atrial fibrillation",
+   "target_name": "normal sinus rhythm",
+   "relation": "complicates",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0027",
+   "source_name": "dr. gomez",
+   "target_name": "dietary modifications",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0026",
+   "target": "n0009",
+   "source_name": "protonix",
+   "target_name": "reflux",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0027",
+   "target": "n0009",
+   "source_name": "dietary modifications",
+   "target_name": "reflux",
+   "relation": "prevents",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 5,
+  "n_entities_pre_merge": 53,
+  "n_nodes": 88,
+  "n_relations": 54,
+  "seconds": 222.5,
+  "n_findings": 35,
+  "n_findings_raw": 35,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0055",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0013",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0058",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0060",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0067",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0067",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0070",
+   "target": "n0029",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0070",
+   "target": "n0030",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0071",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0071",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0071",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0071",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0072",
+   "target": "n0037",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0038",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0039",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0075",
+   "target": "n0040",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0076",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0076",
+   "target": "n0042",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0076",
+   "target": "n0046",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0077",
+   "target": "n0043",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0077",
+   "target": "n0046",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0078",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0079",
+   "target": "n0044",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0079",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0079",
+   "target": "n0045",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0080",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0080",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0081",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0082",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "n0083",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0084",
+   "target": "n0050",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0084",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0084",
+   "target": "n0053",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0085",
+   "target": "n0050",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0086",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0086",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0087",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0088",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0088",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  }
+ ]
+}

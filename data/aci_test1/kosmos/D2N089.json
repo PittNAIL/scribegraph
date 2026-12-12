@@ -1,0 +1,1121 @@
+{
+ "nodes": [
+  {
+   "id": "test1_1_n0001",
+   "name": "Andrea",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Andrea",
+    "age": "52 years",
+    "gender": "female",
+    "hobbies": "walking, exercising, doing yoga",
+    "notes": "has a dog"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0038",
+    "t0039",
+    "t0040",
+    "t0041",
+    "t0042"
+   ],
+   "mentions": [
+    "52-year-old",
+    "andrea",
+    "female",
+    "patient"
+   ]
+  },
+  {
+   "id": "test1_1_n0002",
+   "name": "Dr. Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Gomez",
+    "role": "primary care doctor"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0005",
+    "t0009",
+    "t0015",
+    "t0017",
+    "t0020",
+    "t0021",
+    "t0023",
+    "t0025",
+    "t0029",
+    "t0031",
+    "t0035",
+    "t0042"
+   ],
+   "mentions": [
+    "cardiology",
+    "clinician",
+    "dr. gomez",
+    "nasal congestion"
+   ]
+  },
+  {
+   "id": "test1_1_n0003",
+   "name": "rheumatoid arthritis",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "intermittent",
+    "course": "stable",
+    "impact": "stops me from exercising",
+    "duration": "over a year"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0006",
+    "t0017",
+    "t0031",
+    "t0033"
+   ],
+   "mentions": [
+    "arthritis",
+    "dietary modifications",
+    "rheumatoid arthritis"
+   ]
+  },
+  {
+   "id": "test1_1_n0004",
+   "name": "atrial fibrillation",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "intermittent",
+    "course": "stable",
+    "impact": "causes palpitations when stressed",
+    "duration": "over a year"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0013",
+    "t0014",
+    "t0029",
+    "t0031",
+    "t0035"
+   ],
+   "mentions": [
+    "atrial fibrillation",
+    "dr. gomez"
+   ]
+  },
+  {
+   "id": "test1_1_n0005",
+   "name": "reflux",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "intermittent",
+    "course": "improving",
+    "impact": "limits diet",
+    "duration": "over a year"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0017"
+   ],
+   "mentions": [
+    "reflux"
+   ]
+  },
+  {
+   "id": "test1_1_n0006",
+   "name": "methotrexate",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "2.5",
+    "dose_unit": "mg",
+    "dose_raw": "2.5 mg",
+    "frequency_text": "once weekly",
+    "indication": "rheumatoid arthritis",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0018",
+    "t0031",
+    "t0033",
+    "t0034",
+    "t0035"
+   ],
+   "mentions": [
+    "2.5 mg",
+    "methotrexate",
+    "once a week",
+    "once weekly",
+    "soda"
+   ]
+  },
+  {
+   "id": "test1_1_n0007",
+   "name": "protonix",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "40",
+    "dose_unit": "mg",
+    "dose_raw": "40 mg a day",
+    "frequency_text": "daily",
+    "indication": "reflux",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0017",
+    "t0018",
+    "t0037"
+   ],
+   "mentions": [
+    "40 mg",
+    "day",
+    "protonix"
+   ]
+  },
+  {
+   "id": "test1_1_n0008",
+   "name": "physical exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "physical exam",
+    "procedure_status": "planned",
+    "procedure_subject": "the patient",
+    "procedure_intent": "diagnostic",
+    "procedure_location": "outpatient clinic"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0019",
+    "t0021"
+   ],
+   "mentions": [
+    "annual exam",
+    "physical exam",
+    "review of systems sheet"
+   ]
+  },
+  {
+   "id": "test1_1_n0009",
+   "name": "event monitor",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "event monitor",
+    "procedure_status": "completed",
+    "procedure_subject": "the patient",
+    "procedure_intent": "diagnostic",
+    "procedure_date": "last month"
+   },
+   "turn_ids": [
+    "t0015",
+    "t0029"
+   ],
+   "mentions": [
+    "event monitor"
+   ]
+  },
+  {
+   "id": "test1_1_n0010",
+   "name": "respiratory exam",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "lungs",
+    "value_text": "nice and clear",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0023",
+    "t0025"
+   ],
+   "mentions": [
+    "heart rate",
+    "lungs"
+   ]
+  },
+  {
+   "id": "test1_1_n0011",
+   "name": "right elbow exam",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "right elbow exam",
+    "value_text": "edema, erythema, pain to palpation",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0025",
+    "t0026",
+    "t0027"
+   ],
+   "mentions": [
+    "andrea",
+    "edema",
+    "erythema",
+    "heart",
+    "pain to palpation",
+    "right elbow",
+    "systolic ejection murmur"
+   ]
+  },
+  {
+   "id": "test1_1_n0012",
+   "name": "nurse",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "nurse",
+    "name": "nurse"
+   },
+   "turn_ids": [
+    "t0003"
+   ],
+   "mentions": [
+    "nurse"
+   ]
+  },
+  {
+   "id": "test1_1_n0013",
+   "name": "dax",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "dax"
+   },
+   "turn_ids": [
+    "t0003"
+   ],
+   "mentions": [
+    "dax"
+   ]
+  },
+  {
+   "id": "test1_1_n0014",
+   "name": "joint pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true",
+    "body_site": "joints",
+    "duration": "recently"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "joint pain"
+   ]
+  },
+  {
+   "id": "test1_1_n0015",
+   "name": "palpitations",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "intermittent",
+    "body_site": "chest",
+    "onset": "about a week ago",
+    "impact": "starts to get stressed, palpitations flare up"
+   },
+   "turn_ids": [
+    "t0013",
+    "t0014"
+   ],
+   "mentions": [
+    "palpitations"
+   ]
+  },
+  {
+   "id": "test1_1_n0016",
+   "name": "stressed",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "being stressed",
+    "activity_context": "when experiencing palpitations",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "stressed"
+   ]
+  },
+  {
+   "id": "test1_1_n0017",
+   "name": "andrea",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Andrea",
+    "hobbies": "running with dog",
+    "patient_agreement": "will continue dietary modifications and using protonix"
+   },
+   "turn_ids": [
+    "t0015",
+    "t0017"
+   ],
+   "mentions": [
+    "andrea"
+   ]
+  },
+  {
+   "id": "test1_1_n0018",
+   "name": "nasal congestion",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "intermittent",
+    "body_site": "head",
+    "reaction": "nasal congestion",
+    "duration": "not specified",
+    "impact": "does not impact other activities"
+   },
+   "turn_ids": [
+    "t0019",
+    "t0020"
+   ],
+   "mentions": [
+    "nasal congestion"
+   ]
+  },
+  {
+   "id": "test1_1_n0019",
+   "name": "allergies",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "intermittent",
+    "reaction": "nasal congestion",
+    "impact": "does not impact other activities"
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "allergies"
+   ]
+  },
+  {
+   "id": "test1_1_n0020",
+   "name": "lower extremity edema",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "lower extremity edema",
+    "value_text": "no lower extremity edema",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "lower extremity edema"
+   ]
+  },
+  {
+   "id": "test1_1_n0021",
+   "name": "atrial fibrillation",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "temporality": "intermittent",
+    "notes": "Andrea is in and out of atrial fibrillation with conversion pauses."
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "atrial fibrillation"
+   ]
+  },
+  {
+   "id": "test1_1_n0022",
+   "name": "autoimmune panel",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "interpretation": "normal",
+    "notes": "The autoimmune panel shows that Andrea's rheumatoid arthritis is well controlled with methotrexate."
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "autoimmune panel"
+   ]
+  },
+  {
+   "id": "test1_1_n0023",
+   "name": "normal sinus rhythm",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "notes": "Dr. Gomez wants to keep Andrea in a normal sinus rhythm due to her intermittent atrial fibrillation."
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "normal sinus rhythm"
+   ]
+  },
+  {
+   "id": "test1_1_n0024",
+   "name": "rheumatologist",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "specialist",
+    "notes": "If Andrea needs a referral back to see the rheumatologist, Dr. Gomez should be informed.",
+    "name": "rheumatologist"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "rheumatologist"
+   ]
+  },
+  {
+   "id": "test1_1_n0025",
+   "name": "cardiac ablation",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "cardiac ablation",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "heart",
+    "procedure_approach": "maps out where the rhythm is coming from and burns it",
+    "procedure_performer": "cardiologist",
+    "notes": "Planned to map out where the abnormal rhythm is coming from and burn it to prevent recurrence."
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "cardiac ablation"
+   ]
+  },
+  {
+   "id": "test1_1_n0026",
+   "name": "normal sinus rhythm",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "persistent",
+    "notes": "Dr. Gomez wants to keep Andrea in a normal rhythm due to her going in and out of atrial fibrillation."
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "normal rhythm"
+   ]
+  },
+  {
+   "id": "test1_1_n0027",
+   "name": "referral to cardiology",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "referral",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "heart",
+    "notes": "The referral is related to Andrea's atrial fibrillation."
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "cardiology",
+    "referral"
+   ]
+  },
+  {
+   "id": "test1_1_n0028",
+   "name": "dietary modifications",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "dietary modifications",
+    "activity_context": "to manage reflux",
+    "activity_status": "current",
+    "notes": "Includes avoiding coffee and spicy foods."
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "coffee",
+    "dietary modifications",
+    "spicy foods"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_1_n0001",
+   "target": "test1_1_n0002",
+   "source_name": "Andrea",
+   "target_name": "Dr. Gomez",
+   "relation": "has_provider",
+   "explanation": "Dr. Gomez is the clinician providing care to Andrea.",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "test1_1_n0001",
+   "target": "test1_1_n0003",
+   "source_name": "Andrea",
+   "target_name": "rheumatoid arthritis",
+   "relation": "has_condition",
+   "explanation": "Andrea is documented as having rheumatoid arthritis.",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "test1_1_n0001",
+   "target": "test1_1_n0004",
+   "source_name": "Andrea",
+   "target_name": "atrial fibrillation",
+   "relation": "has_condition",
+   "explanation": "Andrea is documented as having atrial fibrillation.",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "test1_1_n0001",
+   "target": "test1_1_n0005",
+   "source_name": "Andrea",
+   "target_name": "reflux",
+   "relation": "has_condition",
+   "explanation": "Andrea is documented as having reflux.",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "test1_1_n0001",
+   "target": "test1_1_n0006",
+   "source_name": "Andrea",
+   "target_name": "methotrexate",
+   "relation": "has_medication",
+   "explanation": "Andrea is currently taking methotrexate.",
+   "evidence_turn_ids": [
+    "t0009",
+    "t0010",
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_1_n0001",
+   "target": "test1_1_n0007",
+   "source_name": "Andrea",
+   "target_name": "protonix",
+   "relation": "has_medication",
+   "explanation": "Andrea is currently taking protonix.",
+   "evidence_turn_ids": [
+    "t0017",
+    "t0018",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_1_n0001",
+   "target": "test1_1_n0008",
+   "source_name": "Andrea",
+   "target_name": "physical exam",
+   "relation": "has_procedure",
+   "explanation": "Andrea had an event monitor procedure completed last month.",
+   "evidence_turn_ids": [
+    "t0015",
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_1_n0001",
+   "target": "test1_1_n0010",
+   "source_name": "Andrea",
+   "target_name": "respiratory exam",
+   "relation": "has_observation",
+   "explanation": "Andrea's right elbow exam showed edema, erythema, and pain to palpation.",
+   "evidence_turn_ids": [
+    "t0025",
+    "t0026",
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_1_n0001",
+   "target": "test1_1_n0014",
+   "source_name": "Andrea",
+   "target_name": "joint pain",
+   "relation": "denies_condition",
+   "explanation": "Andrea denies having joint pain recently.",
+   "evidence_turn_ids": [
+    "t0006",
+    "t0007"
+   ]
+  },
+  {
+   "source": "test1_1_n0001",
+   "target": "test1_1_n0015",
+   "source_name": "Andrea",
+   "target_name": "palpitations",
+   "relation": "has_symptom",
+   "explanation": "Andrea reports experiencing palpitations.",
+   "evidence_turn_ids": [
+    "t0013",
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_1_n0001",
+   "target": "test1_1_n0016",
+   "source_name": "Andrea",
+   "target_name": "stressed",
+   "relation": "has_activity",
+   "explanation": "Andrea is currently stressed when experiencing palpitations.",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_1_n0001",
+   "target": "test1_1_n0018",
+   "source_name": "Andrea",
+   "target_name": "nasal congestion",
+   "relation": "has_symptom",
+   "explanation": "Andrea reports nasal congestion due to allergies.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_1_n0001",
+   "target": "test1_1_n0019",
+   "source_name": "Andrea",
+   "target_name": "allergies",
+   "relation": "has_condition",
+   "explanation": "Andrea has allergies.",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_1_n0001",
+   "target": "test1_1_n0021",
+   "source_name": "Andrea",
+   "target_name": "atrial fibrillation",
+   "relation": "has_condition",
+   "explanation": "Andrea has atrial fibrillation.",
+   "evidence_turn_ids": [
+    "t0013",
+    "t0014",
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_1_n0001",
+   "target": "test1_1_n0023",
+   "source_name": "Andrea",
+   "target_name": "normal sinus rhythm",
+   "relation": "has_condition",
+   "explanation": "Andrea is in normal sinus rhythm.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_1_n0001",
+   "target": "test1_1_n0024",
+   "source_name": "Andrea",
+   "target_name": "rheumatologist",
+   "relation": "has_provider",
+   "explanation": "Andrea has a rheumatologist as a provider.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_1_n0001",
+   "target": "test1_1_n0025",
+   "source_name": "Andrea",
+   "target_name": "cardiac ablation",
+   "relation": "has_procedure",
+   "explanation": "Andrea is scheduled for a cardiac ablation procedure.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_1_n0001",
+   "target": "test1_1_n0026",
+   "source_name": "Andrea",
+   "target_name": "normal sinus rhythm",
+   "relation": "has_condition",
+   "explanation": "Andrea is in normal sinus rhythm.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_1_n0002",
+   "target": "test1_1_n0006",
+   "source_name": "Dr. Gomez",
+   "target_name": "methotrexate",
+   "relation": "prescribed",
+   "explanation": "Dr. Gomez mentions prescribing methotrexate to Andrea, indicating that the clinician prescribed the medication.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_1_n0002",
+   "target": "test1_1_n0007",
+   "source_name": "Dr. Gomez",
+   "target_name": "protonix",
+   "relation": "prescribed",
+   "explanation": "Dr. Gomez mentions prescribing protonix to Andrea, indicating that the clinician prescribed the medication.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_1_n0002",
+   "target": "test1_1_n0010",
+   "source_name": "Dr. Gomez",
+   "target_name": "respiratory exam",
+   "relation": "has_observation",
+   "explanation": "Dr. Gomez mentions observing edema, erythema, and pain to palpation in Andrea's right elbow, indicating that the clinician noted these observations.",
+   "evidence_turn_ids": [
+    "t0025",
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_1_n0018",
+   "target": "test1_1_n0002",
+   "source_name": "nasal congestion",
+   "target_name": "Dr. Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gomez documented Andrea's condition (nasal congestion) during the encounter.",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_1_n0021",
+   "target": "test1_1_n0002",
+   "source_name": "atrial fibrillation",
+   "target_name": "Dr. Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gomez documented the autoimmune panel results during the encounter.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_1_n0004",
+   "target": "test1_1_n0015",
+   "source_name": "atrial fibrillation",
+   "target_name": "palpitations",
+   "relation": "causes",
+   "explanation": "Atrial fibrillation causes palpitations when stressed.",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_1_n0007",
+   "target": "test1_1_n0005",
+   "source_name": "protonix",
+   "target_name": "reflux",
+   "relation": "treats",
+   "explanation": "Protonix is used to treat reflux.",
+   "evidence_turn_ids": [
+    "t0018",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_1_n0018",
+   "target": "test1_1_n0019",
+   "source_name": "nasal congestion",
+   "target_name": "allergies",
+   "relation": "causes",
+   "explanation": "The patient mentions that the nasal congestion is due to allergies.",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_1_n0001",
+   "target": "test1_1_n0020",
+   "source_name": "Andrea",
+   "target_name": "lower extremity edema",
+   "relation": "denies_observation",
+   "explanation": "The patient explicitly states that there is no lower extremity edema.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_1_n0001",
+   "target": "test1_1_n0027",
+   "source_name": "Andrea",
+   "target_name": "referral to cardiology",
+   "relation": "has_procedure",
+   "explanation": "The patient is referred to cardiology.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_1_n0001",
+   "target": "test1_1_n0028",
+   "source_name": "Andrea",
+   "target_name": "dietary modifications",
+   "relation": "has_activity",
+   "explanation": "The patient is currently making dietary modifications to manage reflux.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_1_n0020",
+   "target": "test1_1_n0002",
+   "source_name": "lower extremity edema",
+   "target_name": "Dr. Gomez",
+   "relation": "documented_by",
+   "explanation": "The clinician documents that the patient does not have lower extremity edema.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_1_n0002",
+   "target": "test1_1_n0028",
+   "source_name": "Dr. Gomez",
+   "target_name": "dietary modifications",
+   "relation": "recommended",
+   "explanation": "The clinician recommends continuing dietary modifications.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_1_n0012",
+   "target": "test1_1_n0020",
+   "source_name": "nurse",
+   "target_name": "lower extremity edema",
+   "relation": "denies_observation",
+   "explanation": "The nurse's mention of no lower extremity edema implies that Andrea denies this observation.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_1_n0017",
+   "target": "test1_1_n0004",
+   "source_name": "andrea",
+   "target_name": "atrial fibrillation",
+   "relation": "has_condition",
+   "explanation": "Andrea is documented as having atrial fibrillation.",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0034",
+    "t0035",
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_1_n0017",
+   "target": "test1_1_n0008",
+   "source_name": "andrea",
+   "target_name": "physical exam",
+   "relation": "has_procedure",
+   "explanation": "Andrea underwent a physical exam during the visit.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_1_n0017",
+   "target": "test1_1_n0010",
+   "source_name": "andrea",
+   "target_name": "respiratory exam",
+   "relation": "has_observation",
+   "explanation": "Andrea's right elbow exam showed edema, erythema, and pain to palpation.",
+   "evidence_turn_ids": [
+    "t0025",
+    "t0026",
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_1_n0017",
+   "target": "test1_1_n0014",
+   "source_name": "andrea",
+   "target_name": "joint pain",
+   "relation": "has_symptom",
+   "explanation": "Andrea has nasal congestion due to allergies.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_1_n0017",
+   "target": "test1_1_n0018",
+   "source_name": "andrea",
+   "target_name": "nasal congestion",
+   "relation": "has_condition",
+   "explanation": "Andrea has allergies that cause nasal congestion.",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_1_n0017",
+   "target": "test1_1_n0021",
+   "source_name": "andrea",
+   "target_name": "atrial fibrillation",
+   "relation": "has_condition",
+   "explanation": "Andrea is in and out of atrial fibrillation with conversion pauses.",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_1_n0017",
+   "target": "test1_1_n0023",
+   "source_name": "andrea",
+   "target_name": "normal sinus rhythm",
+   "relation": "has_condition",
+   "explanation": "Andrea is documented as having normal sinus rhythm.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_1_n0017",
+   "target": "test1_1_n0024",
+   "source_name": "andrea",
+   "target_name": "rheumatologist",
+   "relation": "has_provider",
+   "explanation": "Dr. Gomez mentions that if Andrea needs a referral back to the rheumatologist, Dr. Gomez should be informed, indicating that the rheumatologist is Andrea's provider.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_1_n0017",
+   "target": "test1_1_n0025",
+   "source_name": "andrea",
+   "target_name": "cardiac ablation",
+   "relation": "has_procedure",
+   "explanation": "Dr. Gomez plans to refer Andrea to cardiology for a cardiac ablation procedure.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_1_n0017",
+   "target": "test1_1_n0026",
+   "source_name": "andrea",
+   "target_name": "normal sinus rhythm",
+   "relation": "has_condition",
+   "explanation": "Andrea is documented as having normal sinus rhythm.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1684 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "elizabeth",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0005",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0023",
+    "t0025",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0031",
+    "t0033",
+    "t0034",
+    "t0035"
+   ],
+   "mentions": [
+    "elizabeth"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "dr. rafael gomez",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0002",
+    "t0003",
+    "t0005",
+    "t0009",
+    "t0013",
+    "t0015",
+    "t0017",
+    "t0019",
+    "t0023",
+    "t0025",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0031",
+    "t0033",
+    "t0034"
+   ],
+   "mentions": [
+    "dr. rafael gomez"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "nurse",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0003"
+   ],
+   "mentions": [
+    "nurse"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "dax",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0003"
+   ],
+   "mentions": [
+    "dax"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "66-year-old",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "66-year-old"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "female",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "female"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "depression",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "not on medication, uses therapy"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0009",
+    "t0027"
+   ],
+   "mentions": [
+    "depression"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "hypertension",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "significant for"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0029"
+   ],
+   "mentions": [
+    "high blood pressure",
+    "hypertension"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "annual exam",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "exam",
+    "status": "planned",
+    "note": "presenting for"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0031"
+   ],
+   "mentions": [
+    "annual exam",
+    "annual exam maintenance"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "one year",
+   "type": "TIME",
+   "attributes": {
+    "note": "since last seen"
+   },
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "one year"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "telehealth",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "communication",
+    "note": "used in the past"
+   },
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "telehealth"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "therapy",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "therapy",
+    "status": "current",
+    "note": "once a week, mostly virtual",
+    "intent": "treatment",
+    "performer": "therapist",
+    "context": "mostly virtually, starting to get in-person"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "therapy"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "virtual",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "therapy",
+    "status": "past",
+    "note": "struggle"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "virtual"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "in-person",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "therapy",
+    "status": "current",
+    "note": "preferred method"
+   },
+   "turn_ids": [
+    "t0009",
+    "t0010"
+   ],
+   "mentions": [
+    "in-person"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "grandkids",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "grandkids"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "birthday parties",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "social event",
+    "status": "current",
+    "note": "able to attend"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "birthday parties"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "vaccinated",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "vaccination status",
+    "value": "yes",
+    "note": "able to see family"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "vaccinated"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "husband",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "relationship": "spouse"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "husband"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "kids",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "relationship": "children"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "kids"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "blood pressure",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "blood pressure",
+    "value": "normal",
+    "unit": "mmHg",
+    "note": "watch and contact if rising"
+   },
+   "turn_ids": [
+    "t0013",
+    "t0015",
+    "t0016",
+    "t0023",
+    "t0029"
+   ],
+   "mentions": [
+    "blood pressure",
+    "blood pressures"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "blood pressure cuff",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "monitoring blood pressure",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0013",
+    "t0016"
+   ],
+   "mentions": [
+    "blood pressure cuff"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "lisinopril",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "dose": "20 milligrams",
+    "unit": "milligrams",
+    "frequency": "a day",
+    "note": "continue on"
+   },
+   "turn_ids": [
+    "t0017",
+    "t0018",
+    "t0029"
+   ],
+   "mentions": [
+    "lisinopril"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "nasal congestion",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "nasal congestion"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "chest pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "relevant negative"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "chest pain"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "shortness of breath",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "relevant negative"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "shortness of breath"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "abdominal pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "relevant negative"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "abdominal pain"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "nausea",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "relevant negative"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "nausea"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "vomiting",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "relevant negative"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "vomiting"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "review of systems sheet",
+   "type": "PROCEDURE",
+   "attributes": {
+    "status": "past",
+    "performer": "nurse"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "review of systems sheet"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "heart rate",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "heart rate",
+    "value": "really good"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "heart rate"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "carotid bruits",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "carotid bruits",
+    "status": "negative",
+    "body_site": "neck"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "carotid bruits"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "systolic ejection murmur",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "systolic ejection murmur",
+    "status": "current",
+    "severity": "slight 2/6",
+    "note": "stable"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "systolic ejection murmur"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "lungs",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "lung exam",
+    "status": "current",
+    "result": "nice and clear"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "lungs"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "lower extremity edema",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "lower extremity edema",
+    "status": "current",
+    "severity": "trace",
+    "side": "bilaterally"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "lower extremity edema"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "ekg",
+   "type": "LAB_TEST",
+   "attributes": {
+    "value": "perfectly fine",
+    "note": "done by nurses before visit"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "ekg"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "mammogram",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "mammogram",
+    "status": "planned",
+    "note": "schedule"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "mammogram"
+   ]
+  },
+  {
+   "id": "n0037",
+   "name": "medicine",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "can take all together"
+   },
+   "turn_ids": [
+    "t0034",
+    "t0035"
+   ],
+   "mentions": [
+    "medicine"
+   ]
+  },
+  {
+   "id": "n0038",
+   "name": "alarm",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "remind to take medication"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "alarm"
+   ]
+  },
+  {
+   "id": "n0039",
+   "name": "Patient is a 66-year-old female.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "Patient is a 66-year-old female."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "age",
+     "gender"
+    ]
+   }
+  },
+  {
+   "id": "n0040",
+   "name": "Patient has a past medical history of depression and hypertension.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "Patient has a past medical history of depression and hypertension."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "depression",
+     "hypertension"
+    ]
+   }
+  },
+  {
+   "id": "n0041",
+   "name": "Patient is presenting for an annual exam.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "Patient is presenting for an annual exam."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "annual exam"
+    ]
+   }
+  },
+  {
+   "id": "n0042",
+   "name": "It has been one year since the last visit.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "It has been one year since the last visit."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "visit interval"
+    ]
+   }
+  },
+  {
+   "id": "n0043",
+   "name": "Patient has been able to get vaccinated.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "Patient has been able to get vaccinated."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "vaccinated"
+    ]
+   }
+  },
+  {
+   "id": "n0044",
+   "name": "Patient has been attending therapy once a week for the past year.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient has been attending therapy once a week for the past year."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "therapy"
+    ]
+   }
+  },
+  {
+   "id": "n0045",
+   "name": "Patient has been attending therapy virtually for most of the past year.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient has been attending therapy virtually for most of the past year."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "virtual therapy"
+    ]
+   }
+  },
+  {
+   "id": "n0046",
+   "name": "Patient is starting to attend therapy in-person.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient is starting to attend therapy in-person."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "in-person therapy"
+    ]
+   }
+  },
+  {
+   "id": "n0047",
+   "name": "Elizabeth's therapy sessions were primarily virtual but are now transitioning to in-person.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Elizabeth's therapy sessions were primarily virtual but are now transitioning to in-person."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "therapy"
+    ]
+   }
+  },
+  {
+   "id": "n0048",
+   "name": "Elizabeth has a supportive family system including her husband and children.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Elizabeth has a supportive family system including her husband and children."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "husband",
+     "kids"
+    ]
+   }
+  },
+  {
+   "id": "n0049",
+   "name": "Elizabeth purchased the blood pressure cuff prescribed by Dr. Rafael Gomez.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Elizabeth purchased the blood pressure cuff prescribed by Dr. Rafael Gomez."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressure cuff"
+    ]
+   }
+  },
+  {
+   "id": "n0050",
+   "name": "Elizabeth's blood pressure readings have been normal when measured daily with the blood pressure cuff.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "Elizabeth's blood pressure readings have been normal when measured daily with the blood pressure cuff."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0051",
+   "name": "Elizabeth is adherent to the lisinopril prescribed by Dr. Rafael Gomez.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Elizabeth is adherent to the lisinopril prescribed by Dr. Rafael Gomez."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lisinopril"
+    ]
+   }
+  },
+  {
+   "id": "n0052",
+   "name": "Elizabeth does not have any symptoms of chest pain, shortness of breath, abdominal pain, nausea, or vomiting.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "Elizabeth does not have any symptoms of chest pain, shortness of breath, abdominal pain, nausea, or vomiting."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chest pain",
+     "shortness of breath",
+     "abdominal pain",
+     "nausea",
+     "vomiting"
+    ]
+   }
+  },
+  {
+   "id": "n0053",
+   "name": "Patient's blood pressure is well-controlled in the office.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Patient's blood pressure is well-controlled in the office."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0054",
+   "name": "Patient's heart rate is within normal limits in the office.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Patient's heart rate is within normal limits in the office."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart rate"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "No carotid bruits were detected during the physical examination.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "No carotid bruits were detected during the physical examination."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "carotid bruits"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "A slight 2/6 systolic ejection murmur was noted on the heart exam, considered stable.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "A slight 2/6 systolic ejection murmur was noted on the heart exam, considered stable."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "systolic ejection murmur"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "Lungs were clear on auscultation.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Lungs were clear on auscultation."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lungs"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "Patient has trace lower extremity edema bilaterally.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Patient has trace lower extremity edema bilaterally."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lower extremity edema"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "EKG performed before the visit shows normal results.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "EKG performed before the visit shows normal results."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ekg"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "Patient's depression is well-managed with current strategies.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027",
+    "t0028"
+   ],
+   "mentions": [
+    "Patient's depression is well-managed with current strategies."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "depression"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "Elizabeth's high blood pressure is currently under control.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "Elizabeth's high blood pressure is currently under control."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "high blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "Elizabeth is prescribed lisinopril, 20 milligrams daily.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "Elizabeth is prescribed lisinopril, 20 milligrams daily."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lisinopril"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "Dr. Rafael Gomez advises Elizabeth to monitor blood pressure and contact him if it starts rising.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez advises Elizabeth to monitor blood pressure and contact him if it starts rising."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressures",
+     "dr. rafael gomez"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Elizabeth is due for a mammogram and Dr. Rafael Gomez will schedule it.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Elizabeth is due for a mammogram and Dr. Rafael Gomez will schedule it."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "mammogram",
+     "dr. rafael gomez"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "Elizabeth can take all medications at the same time.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "Elizabeth can take all medications at the same time."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "medicine"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0007",
+   "source_name": "elizabeth",
+   "target_name": "depression",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0008",
+   "source_name": "elizabeth",
+   "target_name": "hypertension",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0009",
+   "source_name": "elizabeth",
+   "target_name": "annual exam",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0013",
+   "source_name": "elizabeth",
+   "target_name": "virtual",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0014",
+   "source_name": "elizabeth",
+   "target_name": "in-person",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0016",
+   "source_name": "elizabeth",
+   "target_name": "birthday parties",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0017",
+   "source_name": "elizabeth",
+   "target_name": "vaccinated",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0012",
+   "source_name": "elizabeth",
+   "target_name": "therapy",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "elizabeth",
+   "target_name": "dr. rafael gomez",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0007",
+   "source_name": "dr. rafael gomez",
+   "target_name": "depression",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0008",
+   "source_name": "dr. rafael gomez",
+   "target_name": "hypertension",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0009",
+   "source_name": "dr. rafael gomez",
+   "target_name": "annual exam",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0012",
+   "source_name": "dr. rafael gomez",
+   "target_name": "therapy",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "elizabeth",
+   "target_name": "dr. rafael gomez",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0013",
+    "t0015",
+    "t0017",
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0020",
+   "source_name": "elizabeth",
+   "target_name": "blood pressure",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0013",
+    "t0016",
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0022",
+   "source_name": "elizabeth",
+   "target_name": "lisinopril",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0017",
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0029",
+   "source_name": "elizabeth",
+   "target_name": "review of systems sheet",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0021",
+   "source_name": "dr. rafael gomez",
+   "target_name": "blood pressure cuff",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0022",
+   "source_name": "dr. rafael gomez",
+   "target_name": "lisinopril",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0017",
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0023",
+   "source_name": "elizabeth",
+   "target_name": "nasal congestion",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0030",
+   "source_name": "elizabeth",
+   "target_name": "heart rate",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0031",
+   "source_name": "dr. rafael gomez",
+   "target_name": "carotid bruits",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0032",
+   "source_name": "dr. rafael gomez",
+   "target_name": "systolic ejection murmur",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0033",
+   "source_name": "dr. rafael gomez",
+   "target_name": "lungs",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0034",
+   "source_name": "elizabeth",
+   "target_name": "lower extremity edema",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0035",
+   "source_name": "elizabeth",
+   "target_name": "ekg",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0007",
+   "source_name": "elizabeth",
+   "target_name": "depression",
+   "relation": "denies_condition",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0001",
+   "source_name": "dr. rafael gomez",
+   "target_name": "elizabeth",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0023",
+    "t0025",
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0008",
+   "source_name": "lisinopril",
+   "target_name": "hypertension",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0036",
+   "source_name": "elizabeth",
+   "target_name": "mammogram",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0038",
+   "source_name": "dr. rafael gomez",
+   "target_name": "alarm",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 4,
+  "n_entities_pre_merge": 41,
+  "n_nodes": 65,
+  "n_relations": 31,
+  "seconds": 161.7,
+  "n_findings": 27,
+  "n_findings_raw": 28,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0040",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0043",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0048",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0048",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0050",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0052",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0052",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0052",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0052",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0053",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0030",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0008",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0020",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0037",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  }
+ ]
+}

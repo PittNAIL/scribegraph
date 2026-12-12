@@ -1,0 +1,2032 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "Gregory",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0031",
+    "t0032",
+    "t0033"
+   ],
+   "mentions": [
+    "Gregory"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "foot ulcer",
+   "type": "PROBLEM",
+   "attributes": {
+    "duration": "two months",
+    "status": "current",
+    "note": "recently become red and draining",
+    "onset": "started to drain",
+    "severity": "throbbing",
+    "location": "foot",
+    "measured_item": "foot ulcer",
+    "value": "one by two inch",
+    "unit": "inch"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0015",
+    "t0016",
+    "t0018",
+    "t0019",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0029"
+   ],
+   "mentions": [
+    "bony exposure",
+    "foot ulcer",
+    "infection",
+    "necrosis",
+    "nonhealing foot ulcer",
+    "odor",
+    "osteomyelitis",
+    "wound"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "redness",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "describes recent change in foot ulcer",
+    "measured_item": "redness",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0025",
+    "t0027"
+   ],
+   "mentions": [
+    "red",
+    "redness"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "drainage",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "describes recent change in foot ulcer",
+    "measured_item": "drainage",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0025",
+    "t0027"
+   ],
+   "mentions": [
+    "drainage",
+    "draining"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "walking barefoot",
+   "type": "ACTIVITY",
+   "attributes": {
+    "context": "beach",
+    "note": "potential cause of foot ulcer"
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "walking barefoot"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "pcp",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "primary care provider"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0006",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0034"
+   ],
+   "mentions": [
+    "Dr.",
+    "pcp"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "antibiotics",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "planned",
+    "note": "prescribed by pcp"
+   },
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "antibiotics"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "medication",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "planned",
+    "note": "prescribed by pcp, not picked up yet"
+   },
+   "turn_ids": [
+    "t0006",
+    "t0008",
+    "t0020"
+   ],
+   "mentions": [
+    "medication"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "dewey beach",
+   "type": "OTHER",
+   "attributes": {
+    "note": "location where foot ulcer occurred"
+   },
+   "turn_ids": [
+    "t0014",
+    "t0015"
+   ],
+   "mentions": [
+    "dewey beach"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "ambulance",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "transport",
+    "note": "where Gregory was at the beach"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "ambulance"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "foot",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "right",
+    "note": "site of ulcer"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0003",
+    "t0011",
+    "t0013",
+    "t0025"
+   ],
+   "mentions": [
+    "foot"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "month",
+   "type": "TIME",
+   "attributes": {
+    "note": "duration of foot ulcer"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0029"
+   ],
+   "mentions": [
+    "month",
+    "two months"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "EMT",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "EMT"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "diabetes",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "probably a major cause of the foot ulcer"
+   },
+   "turn_ids": [
+    "t0019",
+    "t0025"
+   ],
+   "mentions": [
+    "diabetes"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "sugar",
+   "type": "LAB_TEST",
+   "attributes": {
+    "note": "doesn't check all the time"
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "sugar"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "a1c",
+   "type": "LAB_TEST",
+   "attributes": {
+    "value": "around ten",
+    "note": "pcp talked about it"
+   },
+   "turn_ids": [
+    "t0023",
+    "t0024"
+   ],
+   "mentions": [
+    "a1c"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "ten",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "a1c",
+    "value": "ten"
+   },
+   "turn_ids": [
+    "t0024",
+    "t0025"
+   ],
+   "mentions": [
+    "ten"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "fluid",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "edema",
+    "note": "around the wound"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "edema",
+    "fluid"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "increased pressure",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "pressure sensation",
+    "note": "felt by Gregory",
+    "location": "foot ulcer"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "increased pressure"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "x-ray",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "imaging",
+    "body_site": "right foot",
+    "note": "no evidence of osteomyelitis"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "x-ray"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "skin",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "infection is just in skin"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "skin"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "ABI ankle brachial index",
+   "type": "LAB_TEST",
+   "attributes": {
+    "note": "to determine blood supply"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "ABI ankle brachial index"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "debridement",
+   "type": "PROCEDURE",
+   "attributes": {
+    "status": "planned",
+    "intent": "remove dead tissue",
+    "performer": "clinician",
+    "body_site": "foot ulcer",
+    "note": "will perform debridement"
+   },
+   "turn_ids": [
+    "t0027",
+    "t0029"
+   ],
+   "mentions": [
+    "debridement"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "clindamycin",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "prescribed",
+    "dose": "four hundred milligrams",
+    "frequency": "twice a day",
+    "duration": "seven days",
+    "note": "to treat infection"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "clindamycin"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "surgical shoe",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "wear while foot ulcer heals",
+    "note": "may be given to Gregory"
+   },
+   "turn_ids": [
+    "t0027",
+    "t0028",
+    "t0029"
+   ],
+   "mentions": [
+    "surgical shoe"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "two weeks",
+   "type": "TIME",
+   "attributes": {
+    "note": "follow-up appointment"
+   },
+   "turn_ids": [
+    "t0029",
+    "t0033"
+   ],
+   "mentions": [
+    "two weeks"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "fever",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "planned",
+    "note": "if feeling unwell"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "fever"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "black",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "if experiencing, go to urgent care"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "black"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "ER",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "visit",
+    "status": "planned",
+    "note": "if emergency"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "ER",
+    "urgent care"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "Patient has had a nonhealing foot ulcer for two months.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "Patient has had a nonhealing foot ulcer for two months."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "nonhealing foot ulcer"
+    ]
+   }
+  },
+  {
+   "id": "n0031",
+   "name": "The foot ulcer has recently become red and is draining.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "The foot ulcer has recently become red and is draining."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "nonhealing foot ulcer"
+    ]
+   }
+  },
+  {
+   "id": "n0032",
+   "name": "Patient thinks the foot ulcer may have been caused by walking barefoot on the beach.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "Patient thinks the foot ulcer may have been caused by walking barefoot on the beach."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "nonhealing foot ulcer",
+     "walking barefoot"
+    ]
+   }
+  },
+  {
+   "id": "n0033",
+   "name": "Patient's primary care physician (pcp) prescribed some medication, likely antibiotics.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006",
+    "t0010"
+   ],
+   "mentions": [
+    "Patient's primary care physician (pcp) prescribed some medication, likely antibiotics."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "medication",
+     "antibiotics",
+     "pcp"
+    ]
+   }
+  },
+  {
+   "id": "n0034",
+   "name": "Patient has not picked up the prescribed medication from the pharmacy yet.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Patient has not picked up the prescribed medication from the pharmacy yet."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "medication"
+    ]
+   }
+  },
+  {
+   "id": "n0035",
+   "name": "Patient was at Dewey Beach in an ambulance when the foot ulcer occurred.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient was at Dewey Beach in an ambulance when the foot ulcer occurred."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "dewey beach",
+     "ambulance"
+    ]
+   }
+  },
+  {
+   "id": "n0036",
+   "name": "Patient reports that Gregory's foot ulcer sometimes throbs.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "Patient reports that Gregory's foot ulcer sometimes throbs."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "foot ulcer"
+    ]
+   }
+  },
+  {
+   "id": "n0037",
+   "name": "Gregory's foot ulcer has started to drain and appears red.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "Gregory's foot ulcer has started to drain and appears red."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "foot ulcer"
+    ]
+   }
+  },
+  {
+   "id": "n0038",
+   "name": "This drainage and redness are new symptoms for Gregory's foot ulcer.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "This drainage and redness are new symptoms for Gregory's foot ulcer."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "foot ulcer"
+    ]
+   }
+  },
+  {
+   "id": "n0039",
+   "name": "Gregory takes medication for diabetes but does not consistently check blood sugar levels.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "Gregory takes medication for diabetes but does not consistently check blood sugar levels."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "medication",
+     "sugar"
+    ]
+   }
+  },
+  {
+   "id": "n0040",
+   "name": "Gregory is unsure about how to check blood sugar levels.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "Gregory is unsure about how to check blood sugar levels."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "sugar"
+    ]
+   }
+  },
+  {
+   "id": "n0041",
+   "name": "Gregory's last A1C level was approximately 10.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Gregory's last A1C level was approximately 10."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "a1c"
+    ]
+   }
+  },
+  {
+   "id": "n0042",
+   "name": "Gregory's A1C level is around ten.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024",
+    "t0025"
+   ],
+   "mentions": [
+    "Gregory's A1C level is around ten."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "A1C"
+    ]
+   }
+  },
+  {
+   "id": "n0043",
+   "name": "Gregory's A1C level is high.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Gregory's A1C level is high."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "A1C"
+    ]
+   }
+  },
+  {
+   "id": "n0044",
+   "name": "Gregory needs a treatment plan for diabetes.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Gregory needs a treatment plan for diabetes."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "diabetes"
+    ]
+   }
+  },
+  {
+   "id": "n0045",
+   "name": "Gregory's vital signs are normal.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Gregory's vital signs are normal."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "vital signs"
+    ]
+   }
+  },
+  {
+   "id": "n0046",
+   "name": "Gregory does not have a fever.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Gregory does not have a fever."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fever"
+    ]
+   }
+  },
+  {
+   "id": "n0047",
+   "name": "There is a 1 by 2 inch circular wound on the dorsal aspect of the lateral right foot.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "There is a 1 by 2 inch circular wound on the dorsal aspect of the lateral right foot."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "wound"
+    ]
+   }
+  },
+  {
+   "id": "n0048",
+   "name": "The wound is proximal to the fifth mtp joint.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "The wound is proximal to the fifth mtp joint."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "wound"
+    ]
+   }
+  },
+  {
+   "id": "n0049",
+   "name": "There is some redness present on the wound.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "There is some redness present on the wound."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "redness"
+    ]
+   }
+  },
+  {
+   "id": "n0050",
+   "name": "There is some drainage present on the wound.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "There is some drainage present on the wound."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "drainage"
+    ]
+   }
+  },
+  {
+   "id": "n0051",
+   "name": "Gregory has edema around the wound.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Gregory has edema around the wound."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "edema"
+    ]
+   }
+  },
+  {
+   "id": "n0052",
+   "name": "Fluid is coming out of the wound.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Fluid is coming out of the wound."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fluid"
+    ]
+   }
+  },
+  {
+   "id": "n0053",
+   "name": "There is no necrosis present on the wound.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "There is no necrosis present on the wound."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "necrosis"
+    ]
+   }
+  },
+  {
+   "id": "n0054",
+   "name": "There is no odor present on the wound.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "There is no odor present on the wound."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "odor"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "There is no bony exposure present on the wound.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "There is no bony exposure present on the wound."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "bony exposure"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "Gregory has an infection in the wound.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Gregory has an infection in the wound."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "infection"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "The foot ulcer is not painful when touched.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "The foot ulcer is not painful when touched."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "foot ulcer"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "Gregory feels increased pressure on the foot ulcer.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Gregory feels increased pressure on the foot ulcer."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "increased pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "Patient reports increased pressure in the foot but no distinct changes in the foot ulcer.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Patient reports increased pressure in the foot but no distinct changes in the foot ulcer."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "increased pressure",
+     "foot ulcer"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "X-ray of Gregory's right foot shows no evidence of osteomyelitis.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "X-ray of Gregory's right foot shows no evidence of osteomyelitis."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "x-ray",
+     "osteomyelitis"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "Gregory has a diabetic foot ulcer.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Gregory has a diabetic foot ulcer."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "foot ulcer"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "Clinician plans to order an ABI ankle brachial index to assess blood supply to the foot.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Clinician plans to order an ABI ankle brachial index to assess blood supply to the foot."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ABI ankle brachial index"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "Clinician will perform a debridement to remove dead tissue from the foot ulcer.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Clinician will perform a debridement to remove dead tissue from the foot ulcer."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "debridement"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Clinician prescribes clindamycin 400 mg, twice daily for seven days.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Clinician prescribes clindamycin 400 mg, twice daily for seven days."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "clindamycin"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "Redness and drainage are present in the foot ulcer.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Redness and drainage are present in the foot ulcer."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "redness",
+     "drainage"
+    ]
+   }
+  },
+  {
+   "id": "n0066",
+   "name": "Clinician will provide a surgical shoe for Gregory to wear for the next month.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027",
+    "t0029"
+   ],
+   "mentions": [
+    "Clinician will provide a surgical shoe for Gregory to wear for the next month."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "surgical shoe"
+    ]
+   }
+  },
+  {
+   "id": "n0067",
+   "name": "Clinician plans to see Gregory back in two weeks for reassessment and possible debridement.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "Clinician plans to see Gregory back in two weeks for reassessment and possible debridement."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "two weeks"
+    ]
+   }
+  },
+  {
+   "id": "n0068",
+   "name": "Patient is instructed to call the office if anything happens in between appointments.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Patient is instructed to call the office if anything happens in between appointments."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "appointment"
+    ]
+   }
+  },
+  {
+   "id": "n0069",
+   "name": "Patient is advised to go to urgent care or ER if they experience a fever or feel black (possibly meaning lightheaded or faint).",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Patient is advised to go to urgent care or ER if they experience a fever or feel black (possibly meaning lightheaded or faint)."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fever",
+     "black",
+     "urgent care",
+     "ER"
+    ]
+   }
+  },
+  {
+   "id": "n0070",
+   "name": "Next appointment is scheduled for two weeks from now.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Next appointment is scheduled for two weeks from now."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "appointment"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "Gregory",
+   "target_name": "foot ulcer",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0002",
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0003",
+   "source_name": "Gregory",
+   "target_name": "redness",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "Gregory",
+   "target_name": "drainage",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0005",
+   "source_name": "Gregory",
+   "target_name": "walking barefoot",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0006",
+   "target": "n0008",
+   "source_name": "pcp",
+   "target_name": "medication",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0008",
+   "target": "n0002",
+   "source_name": "medication",
+   "target_name": "foot ulcer",
+   "relation": "indicated_for",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0014",
+   "source_name": "Gregory",
+   "target_name": "diabetes",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0014",
+   "target": "n0002",
+   "source_name": "diabetes",
+   "target_name": "foot ulcer",
+   "relation": "causes",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0015",
+   "source_name": "Gregory",
+   "target_name": "sugar",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0016",
+   "source_name": "Gregory",
+   "target_name": "a1c",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0006",
+   "target": "n0016",
+   "source_name": "pcp",
+   "target_name": "a1c",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0023",
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0001",
+   "source_name": "a1c",
+   "target_name": "Gregory",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "Gregory",
+   "target_name": "foot ulcer",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0003",
+   "source_name": "Gregory",
+   "target_name": "redness",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "Gregory",
+   "target_name": "drainage",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0018",
+   "source_name": "Gregory",
+   "target_name": "fluid",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "Gregory",
+   "target_name": "foot ulcer",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "Gregory",
+   "target_name": "foot ulcer",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0025",
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0019",
+   "source_name": "Gregory",
+   "target_name": "increased pressure",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0006",
+   "target": "n0017",
+   "source_name": "pcp",
+   "target_name": "ten",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0006",
+   "source_name": "ten",
+   "target_name": "pcp",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0019",
+   "source_name": "Gregory",
+   "target_name": "increased pressure",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "Gregory",
+   "target_name": "foot ulcer",
+   "relation": "denies_condition",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0020",
+   "source_name": "Gregory",
+   "target_name": "x-ray",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0023",
+   "source_name": "Gregory",
+   "target_name": "debridement",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0022",
+   "source_name": "Gregory",
+   "target_name": "ABI ankle brachial index",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0024",
+   "source_name": "Gregory",
+   "target_name": "clindamycin",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0024",
+   "target": "n0002",
+   "source_name": "clindamycin",
+   "target_name": "foot ulcer",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0024",
+   "target": "n0003",
+   "source_name": "clindamycin",
+   "target_name": "redness",
+   "relation": "improves",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0024",
+   "target": "n0004",
+   "source_name": "clindamycin",
+   "target_name": "drainage",
+   "relation": "improves",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0002",
+   "source_name": "ABI ankle brachial index",
+   "target_name": "foot ulcer",
+   "relation": "monitors",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0003",
+   "source_name": "foot ulcer",
+   "target_name": "redness",
+   "relation": "causes",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0004",
+   "source_name": "foot ulcer",
+   "target_name": "drainage",
+   "relation": "causes",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0006",
+   "target": "n0029",
+   "source_name": "pcp",
+   "target_name": "ER",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0028",
+   "source_name": "Gregory",
+   "target_name": "black",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0006",
+   "target": "n0001",
+   "source_name": "pcp",
+   "target_name": "Gregory",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 5,
+  "n_entities_pre_merge": 42,
+  "n_nodes": 70,
+  "n_relations": 36,
+  "seconds": 206.6,
+  "n_findings": 41,
+  "n_findings_raw": 41,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0030",
+   "target": "n0002",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0031",
+   "target": "n0002",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0002",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0032",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0033",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0033",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0033",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0034",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0035",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0035",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0036",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0041",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0042",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0043",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0044",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0046",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0047",
+   "target": "n0002",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0048",
+   "target": "n0002",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0018",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0002",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0002",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0002",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0002",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0002",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0067",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0029",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  }
+ ]
+}

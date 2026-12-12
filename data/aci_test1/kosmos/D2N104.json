@@ -1,0 +1,860 @@
+{
+ "nodes": [
+  {
+   "id": "test1_16_n0001",
+   "name": "Judy Gomez",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Judy Gomez",
+    "age": "60 years",
+    "role": "patient",
+    "occupation": "desk job",
+    "patient_agreement": "agrees with the recommended medical treatment plan",
+    "notes": "has ongoing management of psoriatic arthritis"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033"
+   ],
+   "mentions": [
+    "Judy Gomez",
+    "patient"
+   ]
+  },
+  {
+   "id": "test1_16_n0002",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "primary care doctor"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0007",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez",
+    "clinician"
+   ]
+  },
+  {
+   "id": "test1_16_n0003",
+   "name": "psoriatic arthritis",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "persistent",
+    "body_site": "joints",
+    "course": "stable",
+    "duration": "long term",
+    "impact": "stops her from exercising",
+    "notes": "also affects nails"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0029"
+   ],
+   "mentions": [
+    "psoriasis",
+    "psoriatic arthritis"
+   ]
+  },
+  {
+   "id": "test1_16_n0004",
+   "name": "methotrexate (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "indication": "for psoriatic arthritis",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032"
+   ],
+   "mentions": [
+    "methotrexate"
+   ]
+  },
+  {
+   "id": "test1_16_n0005",
+   "name": "foot pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "feet joints",
+    "temporality": "intermittent",
+    "impact": "stops her from exercising when moving around a lot"
+   },
+   "turn_ids": [
+    "t0006",
+    "t0026"
+   ],
+   "mentions": [
+    "extra pain",
+    "feet",
+    "feet joints"
+   ]
+  },
+  {
+   "id": "test1_16_n0006",
+   "name": "follow-up visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "follow-up visit",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_date": "next visit",
+    "notes": "Ongoing management of psoriatic arthritis"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0009"
+   ],
+   "mentions": [
+    "follow-up visit",
+    "next visit"
+   ]
+  },
+  {
+   "id": "test1_16_n0007",
+   "name": "blood work",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "blood work",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "monitoring",
+    "procedure_date": "next time",
+    "notes": "Monitoring methotrexate effects"
+   },
+   "turn_ids": [
+    "t0015",
+    "t0031"
+   ],
+   "mentions": [
+    "blood drawn",
+    "blood work"
+   ]
+  },
+  {
+   "id": "test1_16_n0008",
+   "name": "prednisone (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "1",
+    "dose_unit": "pill",
+    "medication_status": "currently taking",
+    "notes": "Decreasing dose"
+   },
+   "turn_ids": [
+    "t0003",
+    "t0004",
+    "t0006",
+    "t0019",
+    "t0021"
+   ],
+   "mentions": [
+    "prednisone"
+   ]
+  },
+  {
+   "id": "test1_16_n0009",
+   "name": "prednisone (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "1",
+    "dose_unit": "pill",
+    "medication_status": "currently taking",
+    "notes": "Decreasing dose"
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "prednisone"
+   ]
+  },
+  {
+   "id": "test1_16_n0010",
+   "name": "desk job",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "desk job",
+    "activity_context": "at work",
+    "activity_status": "current",
+    "notes": "Associated with foot pain when moving around more"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "desk job"
+   ]
+  },
+  {
+   "id": "test1_16_n0011",
+   "name": "prednisone (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking",
+    "notes": "On track for discontinuing today."
+   },
+   "turn_ids": [
+    "t0003",
+    "t0004",
+    "t0009",
+    "t0019",
+    "t0021"
+   ],
+   "mentions": [
+    "prednisone"
+   ]
+  },
+  {
+   "id": "test1_16_n0012",
+   "name": "prednisone (discontinued)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "about to start",
+    "notes": "Discontinuing today."
+   },
+   "turn_ids": [
+    "t0009",
+    "t0019",
+    "t0021"
+   ],
+   "mentions": [
+    "prednisone"
+   ]
+  },
+  {
+   "id": "test1_16_n0013",
+   "name": "joint pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "persistent",
+    "body_site": "joints",
+    "notes": "Methotrexate helped with joint pain."
+   },
+   "turn_ids": [
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032"
+   ],
+   "mentions": [
+    "joint pain"
+   ]
+  },
+  {
+   "id": "test1_16_n0014",
+   "name": "COVID shots",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "vaccination",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "therapeutic",
+    "procedure_date": "recently",
+    "notes": "First shot taken recently."
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "COVID shots"
+   ]
+  },
+  {
+   "id": "test1_16_n0015",
+   "name": "once a week",
+   "type": "FREQUENCY",
+   "class": "Observation",
+   "attributes": {
+    "value_text": "once a week",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "once a week"
+   ]
+  },
+  {
+   "id": "test1_16_n0016",
+   "name": "week",
+   "type": "TIME",
+   "class": "Time",
+   "attributes": {
+    "time_text": "week",
+    "time_kind": "relative",
+    "time_value": "1",
+    "time_unit": "weeks",
+    "time_reference": "got the first shot"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "week"
+   ],
+   "cui": "C0439230"
+  },
+  {
+   "id": "test1_16_n0017",
+   "name": "appointment",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "blood draw",
+    "procedure_status": "planned",
+    "procedure_date": "next time"
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "appointment"
+   ]
+  },
+  {
+   "id": "test1_16_n0018",
+   "name": "prednisone (discontinued)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "used to take"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "prednisone"
+   ]
+  },
+  {
+   "id": "test1_16_n0019",
+   "name": "bruising",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "not specified",
+    "temporality": "persistent",
+    "impact": "stops Judy Gomez from knowing where they're coming from"
+   },
+   "turn_ids": [
+    "t0018",
+    "t0019"
+   ],
+   "mentions": [
+    "bruises",
+    "bruising"
+   ]
+  },
+  {
+   "id": "test1_16_n0020",
+   "name": "prednisone (discontinued)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "about to start"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "prednisone"
+   ]
+  },
+  {
+   "id": "test1_16_n0021",
+   "name": "bruises",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "when it happens, they just show up",
+    "temporality": "intermittent",
+    "impact": "wakes me up at night",
+    "notes": "Patient does not feel the bruises when they appear."
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "bruises"
+   ]
+  },
+  {
+   "id": "test1_16_n0022",
+   "name": "prednisone (discontinued)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "used to take"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "prednisone"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_16_n0001",
+   "target": "test1_16_n0002",
+   "source_name": "Judy Gomez",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "has_provider",
+   "explanation": "Dr. Rafael Gomez is Judy Gomez's provider of care.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0009",
+    "t0017",
+    "t0031",
+    "t0032"
+   ]
+  },
+  {
+   "source": "test1_16_n0001",
+   "target": "test1_16_n0003",
+   "source_name": "Judy Gomez",
+   "target_name": "psoriatic arthritis",
+   "relation": "has_condition",
+   "explanation": "Judy Gomez has ongoing management of psoriatic arthritis.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_16_n0001",
+   "target": "test1_16_n0004",
+   "source_name": "Judy Gomez",
+   "target_name": "methotrexate (current)",
+   "relation": "has_medication",
+   "explanation": "Judy Gomez is currently taking methotrexate.",
+   "evidence_turn_ids": [
+    "t0009",
+    "t0010",
+    "t0012",
+    "t0014",
+    "t0015",
+    "t0028",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_16_n0001",
+   "target": "test1_16_n0005",
+   "source_name": "Judy Gomez",
+   "target_name": "foot pain",
+   "relation": "has_symptom",
+   "explanation": "Judy Gomez experiences foot pain.",
+   "evidence_turn_ids": [
+    "t0006",
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_16_n0001",
+   "target": "test1_16_n0006",
+   "source_name": "Judy Gomez",
+   "target_name": "follow-up visit",
+   "relation": "has_procedure",
+   "explanation": "Judy Gomez has a follow-up visit planned.",
+   "evidence_turn_ids": [
+    "t0009",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_16_n0001",
+   "target": "test1_16_n0007",
+   "source_name": "Judy Gomez",
+   "target_name": "blood work",
+   "relation": "has_procedure",
+   "explanation": "Judy Gomez has blood work planned.",
+   "evidence_turn_ids": [
+    "t0015",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_16_n0001",
+   "target": "test1_16_n0008",
+   "source_name": "Judy Gomez",
+   "target_name": "prednisone (current)",
+   "relation": "has_medication",
+   "explanation": "Judy Gomez is currently taking prednisone.",
+   "evidence_turn_ids": [
+    "t0003",
+    "t0009"
+   ]
+  },
+  {
+   "source": "test1_16_n0001",
+   "target": "test1_16_n0009",
+   "source_name": "Judy Gomez",
+   "target_name": "prednisone (current)",
+   "relation": "has_medication",
+   "explanation": "Judy Gomez is currently taking prednisone.",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "test1_16_n0001",
+   "target": "test1_16_n0010",
+   "source_name": "Judy Gomez",
+   "target_name": "desk job",
+   "relation": "has_activity",
+   "explanation": "Judy Gomez has a desk job.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_16_n0001",
+   "target": "test1_16_n0011",
+   "source_name": "Judy Gomez",
+   "target_name": "prednisone (current)",
+   "relation": "has_medication",
+   "explanation": "Judy Gomez is currently taking prednisone and is on track for discontinuing today.",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "test1_16_n0001",
+   "target": "test1_16_n0012",
+   "source_name": "Judy Gomez",
+   "target_name": "prednisone (discontinued)",
+   "relation": "has_medication",
+   "explanation": "Judy Gomez is currently taking prednisone and is on track for discontinuing today.",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "test1_16_n0001",
+   "target": "test1_16_n0013",
+   "source_name": "Judy Gomez",
+   "target_name": "joint pain",
+   "relation": "has_symptom",
+   "explanation": "Judy Gomez experiences joint pain.",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "test1_16_n0001",
+   "target": "test1_16_n0017",
+   "source_name": "Judy Gomez",
+   "target_name": "appointment",
+   "relation": "has_procedure",
+   "explanation": "Judy Gomez needs to make an appointment for a blood draw (procedure) in the future.",
+   "evidence_turn_ids": [
+    "t0015",
+    "t0016"
+   ]
+  },
+  {
+   "source": "test1_16_n0001",
+   "target": "test1_16_n0018",
+   "source_name": "Judy Gomez",
+   "target_name": "prednisone (discontinued)",
+   "relation": "has_medication",
+   "explanation": "Judy Gomez is currently taking prednisone, which is being discontinued.",
+   "evidence_turn_ids": [
+    "t0021",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_16_n0001",
+   "target": "test1_16_n0019",
+   "source_name": "Judy Gomez",
+   "target_name": "bruising",
+   "relation": "has_condition",
+   "explanation": "Judy Gomez has bruising as a condition.",
+   "evidence_turn_ids": [
+    "t0018",
+    "t0019"
+   ]
+  },
+  {
+   "source": "test1_16_n0001",
+   "target": "test1_16_n0020",
+   "source_name": "Judy Gomez",
+   "target_name": "prednisone (discontinued)",
+   "relation": "has_medication",
+   "explanation": "Judy Gomez is currently taking prednisone, which is being discontinued.",
+   "evidence_turn_ids": [
+    "t0021",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_16_n0001",
+   "target": "test1_16_n0021",
+   "source_name": "Judy Gomez",
+   "target_name": "bruises",
+   "relation": "has_condition",
+   "explanation": "Judy Gomez has bruising as a condition.",
+   "evidence_turn_ids": [
+    "t0021",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_16_n0003",
+   "target": "test1_16_n0002",
+   "source_name": "psoriatic arthritis",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents that Judy Gomez has psoriatic arthritis.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_16_n0002",
+   "target": "test1_16_n0004",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "methotrexate (current)",
+   "relation": "prescribed",
+   "explanation": "Dr. Rafael Gomez prescribed methotrexate for Judy Gomez.",
+   "evidence_turn_ids": [
+    "t0009",
+    "t0010",
+    "t0012",
+    "t0014",
+    "t0015",
+    "t0028",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_16_n0006",
+   "target": "test1_16_n0002",
+   "source_name": "follow-up visit",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents the need for a follow-up visit for Judy Gomez.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0009"
+   ]
+  },
+  {
+   "source": "test1_16_n0002",
+   "target": "test1_16_n0007",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "blood work",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends that Judy Gomez gets her blood drawn for monitoring methotrexate effects.",
+   "evidence_turn_ids": [
+    "t0015",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_16_n0002",
+   "target": "test1_16_n0022",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "prednisone (discontinued)",
+   "relation": "prescribed",
+   "explanation": "Dr. Rafael Gomez is discontinuing the patient's prednisone.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_16_n0011",
+   "target": "test1_16_n0012",
+   "source_name": "prednisone (current)",
+   "target_name": "prednisone (discontinued)",
+   "relation": "replaces",
+   "explanation": "Prednisone (current) is being replaced by prednisone (discontinued). The conversation indicates that Judy Gomez is on track to discontinue prednisone today.",
+   "evidence_turn_ids": [
+    "t0009",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_16_n0018",
+   "target": "test1_16_n0019",
+   "source_name": "prednisone (discontinued)",
+   "target_name": "bruising",
+   "relation": "causes_adverse_effect",
+   "explanation": "Clinician states that prednisone can increase bruising.",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "test1_16_n0020",
+   "target": "test1_16_n0021",
+   "source_name": "prednisone (discontinued)",
+   "target_name": "bruises",
+   "relation": "causes_adverse_effect",
+   "explanation": "Clinician states that prednisone can increase bruising.",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_16_n0002",
+   "target": "test1_16_n0017",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "appointment",
+   "relation": "recommended",
+   "explanation": "The clinician recommends making an appointment for the blood draw.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_16_n0002",
+   "target": "test1_16_n0018",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "prednisone (discontinued)",
+   "relation": "prescribed",
+   "explanation": "The clinician is discontinuing the prednisone prescription.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_16_n0002",
+   "target": "test1_16_n0020",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "prednisone (discontinued)",
+   "relation": "prescribed",
+   "explanation": "The clinician is discontinuing the prednisone prescription.",
+   "evidence_turn_ids": [
+    "t0021",
+    "t0031"
+   ]
+  }
+ ]
+}

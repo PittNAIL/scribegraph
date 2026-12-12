@@ -1,0 +1,2686 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "lawrence",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0005",
+    "t0007",
+    "t0008",
+    "t0063"
+   ],
+   "mentions": [
+    "lawrence"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "nurse",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0003"
+   ],
+   "mentions": [
+    "nurse"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "dax",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0003",
+    "t0005"
+   ],
+   "mentions": [
+    "dax"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "62-year-old",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "62-year-old"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "male",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "male"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "type i diabetes",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "monitoring during working week"
+   },
+   "turn_ids": [
+    "t0007",
+    "t0019",
+    "t0021",
+    "t0022",
+    "t0061"
+   ],
+   "mentions": [
+    "diabetes",
+    "type i diabetes"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "congestive heart failure",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past"
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "congestive heart failure"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "depression",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "trying natural solutions, not ready for medications"
+   },
+   "turn_ids": [
+    "t0007",
+    "t0025",
+    "t0026",
+    "t0038",
+    "t0061"
+   ],
+   "mentions": [
+    "depression"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "reflux",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "lifestyle modifications ongoing"
+   },
+   "turn_ids": [
+    "t0007",
+    "t0031",
+    "t0063"
+   ],
+   "mentions": [
+    "reflux"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "shortness of breath",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "onset": "about 10 days",
+    "note": "related to salty foods, lethargy"
+   },
+   "turn_ids": [
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0039",
+    "t0055"
+   ],
+   "mentions": [
+    "shortness of breath"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "swelling",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "legs",
+    "note": "due to salty foods",
+    "value": "1+",
+    "body_site": "lower extremity",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0008",
+    "t0013",
+    "t0014",
+    "t0049"
+   ],
+   "mentions": [
+    "fluid retention",
+    "pitting edema",
+    "swelling"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "lethargic",
+   "type": "PROBLEM",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "lethargic"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "walking up a flight of stairs",
+   "type": "ACTIVITY",
+   "attributes": {
+    "context": "feels short of breath"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "walking up a flight of stairs"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "10 days",
+   "type": "TIME",
+   "attributes": {
+    "note": "duration of shortness of breath"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "10 days"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "stiff",
+   "type": "PROBLEM",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "stiff"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "a week",
+   "type": "TIME",
+   "attributes": {
+    "note": "time of acute shortness of breath"
+   },
+   "turn_ids": [
+    "t0018",
+    "t0022"
+   ],
+   "mentions": [
+    "a week",
+    "week"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "P",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "measured_item": "oxygenation level",
+    "value": "good",
+    "note": "checked while sitting"
+   },
+   "turn_ids": [
+    "t0018",
+    "t0022",
+    "t0024",
+    "t0026",
+    "t0028",
+    "t0030",
+    "t0036",
+    "t0047",
+    "t0064",
+    "t0066"
+   ],
+   "mentions": [
+    "P",
+    "pulse ox"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "D",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0019",
+    "t0021",
+    "t0023",
+    "t0025",
+    "t0027",
+    "t0029",
+    "t0031",
+    "t0033",
+    "t0035",
+    "t0037",
+    "t0065",
+    "t0067"
+   ],
+   "mentions": [
+    "D"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "insulin pump",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "managing diabetes",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "insulin pump"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "blood sugars",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "blood sugar levels",
+    "note": "no spikes noticed"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "blood sugars"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "chocolate bars",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "consuming chocolate bars",
+    "note": "patient enjoys them"
+   },
+   "turn_ids": [
+    "t0023",
+    "t0024"
+   ],
+   "mentions": [
+    "chocolate bars"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "stretches outdoors",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "stretching",
+    "context": "outdoors",
+    "duration": "every morning in summer",
+    "note": "weather change affected routine"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "stretches outdoors"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "omeprazole",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "past",
+    "note": "used for reflux",
+    "dose": "20 milligrams",
+    "frequency": "a day"
+   },
+   "turn_ids": [
+    "t0031",
+    "t0063"
+   ],
+   "mentions": [
+    "omeprazole"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "red bull",
+   "type": "SOCIAL_OR_EXPOSURE",
+   "attributes": {
+    "note": "cutting back on consumption"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "red bull"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "caffeine",
+   "type": "SOCIAL_OR_EXPOSURE",
+   "attributes": {
+    "note": "cutting back on consumption"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "caffeine"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "alcohol",
+   "type": "SOCIAL_OR_EXPOSURE",
+   "attributes": {
+    "note": "consumption tougher during holidays, improving"
+   },
+   "turn_ids": [
+    "t0035",
+    "t0036"
+   ],
+   "mentions": [
+    "alcohol"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "holiday season",
+   "type": "TIME",
+   "attributes": {
+    "note": "period of increased alcohol consumption"
+   },
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "holiday season"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "summer",
+   "type": "TIME",
+   "attributes": {
+    "note": "time of outdoor stretching"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "summer"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "working week",
+   "type": "TIME",
+   "attributes": {
+    "note": "time of consistent monitoring"
+   },
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "working week"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "sundays",
+   "type": "TIME",
+   "attributes": {
+    "note": "time of inconsistent monitoring"
+   },
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "sundays"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "crazy year and a half",
+   "type": "TIME",
+   "attributes": {
+    "note": "duration of challenging period"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "crazy year and a half"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "chest pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "asked about but denied"
+   },
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "chest pain"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "fever",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "asked about but denied"
+   },
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "fever"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "chills",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "asked about but denied"
+   },
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "chills"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "cough",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "asked about but denied"
+   },
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "cough"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "belly pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "asked about but denied"
+   },
+   "turn_ids": [
+    "t0043"
+   ],
+   "mentions": [
+    "belly pain"
+   ]
+  },
+  {
+   "id": "n0037",
+   "name": "neck",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "status": "past",
+    "note": "not appreciated"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "carotid bruits",
+    "jugular venous distension",
+    "neck"
+   ]
+  },
+  {
+   "id": "n0038",
+   "name": "heart",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "value": "3 out of 6",
+    "note": "slight"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "heart",
+    "systolic ejection murmur"
+   ]
+  },
+  {
+   "id": "n0039",
+   "name": "lung",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "value": "bilaterally at the bases",
+    "note": "appreciated on lung exam"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "crackles",
+    "lung"
+   ]
+  },
+  {
+   "id": "n0040",
+   "name": "dietary indiscretion",
+   "type": "OTHER",
+   "attributes": {
+    "note": "likely cause of fluid retention"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "dietary indiscretion"
+   ]
+  },
+  {
+   "id": "n0041",
+   "name": "chest x-ray",
+   "type": "LAB_TEST",
+   "attributes": {
+    "result": "good",
+    "note": "no evidence of airspace disease",
+    "status": "past"
+   },
+   "turn_ids": [
+    "t0051",
+    "t0053"
+   ],
+   "mentions": [
+    "airspace disease",
+    "chest x-ray"
+   ]
+  },
+  {
+   "id": "n0042",
+   "name": "labs",
+   "type": "LAB_TEST",
+   "attributes": {
+    "result": "not elevated",
+    "status": "planned",
+    "note": "in a month or so"
+   },
+   "turn_ids": [
+    "t0053",
+    "t0061"
+   ],
+   "mentions": [
+    "hemoglobin a1c",
+    "labs",
+    "white blood cell count"
+   ]
+  },
+  {
+   "id": "n0043",
+   "name": "lasix",
+   "type": "MEDICATION",
+   "attributes": {
+    "dose": "40 milligrams",
+    "frequency": "a day",
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "lasix"
+   ]
+  },
+  {
+   "id": "n0044",
+   "name": "weight",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "weight",
+    "note": "daily monitoring"
+   },
+   "turn_ids": [
+    "t0055",
+    "t0057"
+   ],
+   "mentions": [
+    "weight"
+   ]
+  },
+  {
+   "id": "n0045",
+   "name": "intravenous diuretics",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "intravenous diuretics",
+    "status": "planned",
+    "intent": "if needed"
+   },
+   "turn_ids": [
+    "t0059"
+   ],
+   "mentions": [
+    "intravenous diuretics"
+   ]
+  },
+  {
+   "id": "n0046",
+   "name": "endocrinologist",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "follow up"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "endocrinologist"
+   ]
+  },
+  {
+   "id": "n0047",
+   "name": "eye exam",
+   "type": "PROCEDURE",
+   "attributes": {
+    "status": "planned",
+    "note": "recent"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "eye exam"
+   ]
+  },
+  {
+   "id": "n0048",
+   "name": "psychiatry",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "referral",
+    "status": "planned",
+    "note": "talk therapy"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "psychiatry"
+   ]
+  },
+  {
+   "id": "n0049",
+   "name": "breathing",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "problems with breathing"
+   },
+   "turn_ids": [
+    "t0065"
+   ],
+   "mentions": [
+    "breathing"
+   ]
+  },
+  {
+   "id": "n0050",
+   "name": "patient",
+   "type": "PERSON_PATIENT"
+  },
+  {
+   "id": "n0051",
+   "name": "Patient is a 62-year-old male.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "Patient is a 62-year-old male."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "age",
+     "gender"
+    ]
+   }
+  },
+  {
+   "id": "n0052",
+   "name": "Patient has a past medical history of type i diabetes.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "Patient has a past medical history of type i diabetes."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "type i diabetes"
+    ]
+   }
+  },
+  {
+   "id": "n0053",
+   "name": "Patient has a past medical history of congestive heart failure.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "Patient has a past medical history of congestive heart failure."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "congestive heart failure"
+    ]
+   }
+  },
+  {
+   "id": "n0054",
+   "name": "Patient has a past medical history of depression.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "Patient has a past medical history of depression."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "depression"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "Patient has a past medical history of reflux.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "Patient has a past medical history of reflux."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "reflux"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "Patient complains of shortness of breath.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "Patient complains of shortness of breath."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "shortness of breath"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "Patient experiences swelling in legs.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008",
+    "t0014"
+   ],
+   "mentions": [
+    "Patient experiences swelling in legs."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "swelling"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "Patient feels lethargic.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "Patient feels lethargic."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lethargic"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "Shortness of breath occurs when walking up a flight of stairs.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Shortness of breath occurs when walking up a flight of stairs."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "shortness of breath"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "Symptoms have been present for approximately 10 days.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Symptoms have been present for approximately 10 days."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "shortness of breath",
+     "swelling"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "Patient feels stiff upon waking.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "Patient feels stiff upon waking."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "stiff"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "Patient experienced acute shortness of breath at night once about a week ago.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Patient experienced acute shortness of breath at night once about a week ago."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "shortness of breath"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "Patient experienced an unspecified event once about a week ago.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Patient experienced an unspecified event once about a week ago."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "unspecified event"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Patient is on an insulin pump for diabetes management.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "Patient is on an insulin pump for diabetes management."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "insulin pump",
+     "diabetes"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "Patient monitors blood sugars regularly during the working week.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "Patient monitors blood sugars regularly during the working week."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood sugars"
+    ]
+   }
+  },
+  {
+   "id": "n0066",
+   "name": "Patient occasionally forgets to monitor blood sugars on weekends.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "Patient occasionally forgets to monitor blood sugars on weekends."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood sugars"
+    ]
+   }
+  },
+  {
+   "id": "n0067",
+   "name": "Patient enjoys consuming chocolate bars.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Patient enjoys consuming chocolate bars."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chocolate bars"
+    ]
+   }
+  },
+  {
+   "id": "n0068",
+   "name": "Patient has been dealing with depression for about a year and a half.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Patient has been dealing with depression for about a year and a half."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "depression"
+    ]
+   }
+  },
+  {
+   "id": "n0069",
+   "name": "Patient has tried natural solutions for depression, including outdoor stretching in the summer.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Patient has tried natural solutions for depression, including outdoor stretching in the summer."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "depression",
+     "stretches outdoors"
+    ]
+   }
+  },
+  {
+   "id": "n0070",
+   "name": "Patient is not currently ready to take medication for depression.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Patient is not currently ready to take medication for depression."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "depression"
+    ]
+   }
+  },
+  {
+   "id": "n0071",
+   "name": "Patient is open to suggestions for managing depression.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "Patient is open to suggestions for managing depression."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "depression"
+    ]
+   }
+  },
+  {
+   "id": "n0072",
+   "name": "Patient was previously on omeprazole for reflux.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Patient was previously on omeprazole for reflux."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "omeprazole",
+     "reflux"
+    ]
+   }
+  },
+  {
+   "id": "n0073",
+   "name": "Patient has made lifestyle modifications for reflux, including reducing red bull and caffeine intake.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Patient has made lifestyle modifications for reflux, including reducing red bull and caffeine intake."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "reflux",
+     "red bull",
+     "caffeine"
+    ]
+   }
+  },
+  {
+   "id": "n0074",
+   "name": "Patient found it challenging to control alcohol intake during the holiday season.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "Patient found it challenging to control alcohol intake during the holiday season."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "alcohol",
+     "holiday season"
+    ]
+   }
+  },
+  {
+   "id": "n0075",
+   "name": "Patient is not having suicidal thoughts or intent to harm themselves or others.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "Patient is not having suicidal thoughts or intent to harm themselves or others."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "suicidal thoughts",
+     "harm"
+    ]
+   }
+  },
+  {
+   "id": "n0076",
+   "name": "Patient denies chest pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0042"
+   ],
+   "mentions": [
+    "Patient denies chest pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chest pain"
+    ]
+   }
+  },
+  {
+   "id": "n0077",
+   "name": "Patient denies fever.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0042"
+   ],
+   "mentions": [
+    "Patient denies fever."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fever"
+    ]
+   }
+  },
+  {
+   "id": "n0078",
+   "name": "Patient denies chills.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0042"
+   ],
+   "mentions": [
+    "Patient denies chills."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chills"
+    ]
+   }
+  },
+  {
+   "id": "n0079",
+   "name": "Patient denies cough.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0042"
+   ],
+   "mentions": [
+    "Patient denies cough."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "cough"
+    ]
+   }
+  },
+  {
+   "id": "n0080",
+   "name": "Patient denies belly pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0044"
+   ],
+   "mentions": [
+    "Patient denies belly pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "belly pain"
+    ]
+   }
+  },
+  {
+   "id": "n0081",
+   "name": "Patient has shortness of breath.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "Patient has shortness of breath."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "shortness of breath"
+    ]
+   }
+  },
+  {
+   "id": "n0082",
+   "name": "Vital signs are within normal limits.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0047"
+   ],
+   "mentions": [
+    "Vital signs are within normal limits."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "vital signs"
+    ]
+   }
+  },
+  {
+   "id": "n0083",
+   "name": "Pulse oximetry is within normal limits.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0047"
+   ],
+   "mentions": [
+    "Pulse oximetry is within normal limits."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pulse ox"
+    ]
+   }
+  },
+  {
+   "id": "n0084",
+   "name": "No jugular venous distension noted.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "No jugular venous distension noted."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "jugular venous distension"
+    ]
+   }
+  },
+  {
+   "id": "n0085",
+   "name": "No carotid bruits noted.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "No carotid bruits noted."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "carotid bruits"
+    ]
+   }
+  },
+  {
+   "id": "n0086",
+   "name": "Systolic ejection murmur present, graded as 3 out of 6.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "Systolic ejection murmur present, graded as 3 out of 6."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "systolic ejection murmur"
+    ]
+   }
+  },
+  {
+   "id": "n0087",
+   "name": "Crackles heard bilaterally at the lung bases.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "Crackles heard bilaterally at the lung bases."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "crackles"
+    ]
+   }
+  },
+  {
+   "id": "n0088",
+   "name": "1+ pitting edema noted in the lower extremities.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "1+ pitting edema noted in the lower extremities."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pitting edema"
+    ]
+   }
+  },
+  {
+   "id": "n0089",
+   "name": "Fluid retention suspected.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "Fluid retention suspected."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "fluid retention"
+    ]
+   }
+  },
+  {
+   "id": "n0090",
+   "name": "Chest x-ray shows no evidence of airspace disease.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Chest x-ray shows no evidence of airspace disease."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chest x-ray",
+     "airspace disease"
+    ]
+   }
+  },
+  {
+   "id": "n0091",
+   "name": "Patient's labs are normal, including white blood cell count",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "Patient's labs are normal, including white blood cell count"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "labs",
+     "white blood cell count"
+    ]
+   }
+  },
+  {
+   "id": "n0092",
+   "name": "Chest x-ray did not show pneumonia",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "Chest x-ray did not show pneumonia"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chest x-ray",
+     "pneumonia"
+    ]
+   }
+  },
+  {
+   "id": "n0093",
+   "name": "Patient has shortness of breath due to acute heart failure exacerbation",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "Patient has shortness of breath due to acute heart failure exacerbation"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "shortness of breath"
+    ]
+   }
+  },
+  {
+   "id": "n0094",
+   "name": "Patient is prescribed lasix 40 mg daily",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "Patient is prescribed lasix 40 mg daily"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lasix"
+    ]
+   }
+  },
+  {
+   "id": "n0095",
+   "name": "Patient is instructed to weigh themselves daily",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "Patient is instructed to weigh themselves daily"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "weight"
+    ]
+   }
+  },
+  {
+   "id": "n0096",
+   "name": "If weight increases or shortness of breath worsens, patient should contact the doctor or go to the ER",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0057",
+    "t0059"
+   ],
+   "mentions": [
+    "If weight increases or shortness of breath worsens, patient should contact the doctor or go to the ER"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "weight",
+     "shortness of breath",
+     "intravenous diuretics"
+    ]
+   }
+  },
+  {
+   "id": "n0097",
+   "name": "Patient has type I diabetes",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Patient has type I diabetes"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "type i diabetes"
+    ]
+   }
+  },
+  {
+   "id": "n0098",
+   "name": "Hemoglobin A1c test is ordered in about a month",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Hemoglobin A1c test is ordered in about a month"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hemoglobin a1c"
+    ]
+   }
+  },
+  {
+   "id": "n0099",
+   "name": "Patient is advised to follow up with their endocrinologist",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Patient is advised to follow up with their endocrinologist"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "endocrinologist"
+    ]
+   }
+  },
+  {
+   "id": "n0100",
+   "name": "Recent eye exam is recommended for patient",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Recent eye exam is recommended for patient"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "eye exam"
+    ]
+   }
+  },
+  {
+   "id": "n0101",
+   "name": "Patient has depression and is referred to psychiatry for talk therapy",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Patient has depression and is referred to psychiatry for talk therapy"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "depression",
+     "psychiatry"
+    ]
+   }
+  },
+  {
+   "id": "n0102",
+   "name": "No new medications are prescribed for depression",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0063"
+   ],
+   "mentions": [
+    "No new medications are prescribed for depression"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "depression"
+    ]
+   }
+  },
+  {
+   "id": "n0103",
+   "name": "Patient continues on omeprazole 20 mg daily for reflux",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0063"
+   ],
+   "mentions": [
+    "Patient continues on omeprazole 20 mg daily for reflux"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "reflux",
+     "omeprazole"
+    ]
+   }
+  },
+  {
+   "id": "n0104",
+   "name": "Patient does not currently have any breathing problems.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0064"
+   ],
+   "mentions": [
+    "Patient does not currently have any breathing problems."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "breathing"
+    ]
+   }
+  },
+  {
+   "id": "n0105",
+   "name": "Clinician advises Patient to call if they experience any breathing issues.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0065"
+   ],
+   "mentions": [
+    "Clinician advises Patient to call if they experience any breathing issues."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "breathing"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "lawrence",
+   "target_name": "type i diabetes",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0007",
+   "source_name": "lawrence",
+   "target_name": "congestive heart failure",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0008",
+   "source_name": "lawrence",
+   "target_name": "depression",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0009",
+   "source_name": "lawrence",
+   "target_name": "reflux",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0010",
+   "source_name": "lawrence",
+   "target_name": "shortness of breath",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0011",
+   "source_name": "lawrence",
+   "target_name": "swelling",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0008",
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0012",
+   "source_name": "lawrence",
+   "target_name": "lethargic",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0013",
+   "source_name": "lawrence",
+   "target_name": "walking up a flight of stairs",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0015",
+   "source_name": "lawrence",
+   "target_name": "stiff",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0001",
+   "source_name": "nurse",
+   "target_name": "lawrence",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0003"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0001",
+   "source_name": "dax",
+   "target_name": "lawrence",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0003",
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0006",
+   "source_name": "P",
+   "target_name": "type i diabetes",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0008",
+   "source_name": "P",
+   "target_name": "depression",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0022",
+   "source_name": "P",
+   "target_name": "stretches outdoors",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0018",
+   "target": "n0023",
+   "source_name": "D",
+   "target_name": "omeprazole",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0031",
+    "t0063"
+   ]
+  },
+  {
+   "source": "n0023",
+   "target": "n0009",
+   "source_name": "omeprazole",
+   "target_name": "reflux",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0031",
+    "t0063"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0010",
+   "source_name": "patient",
+   "target_name": "shortness of breath",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0018",
+   "target": "n0017",
+   "source_name": "D",
+   "target_name": "P",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "n0018",
+   "target": "n0037",
+   "source_name": "D",
+   "target_name": "neck",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0018",
+   "target": "n0038",
+   "source_name": "D",
+   "target_name": "heart",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0018",
+   "target": "n0039",
+   "source_name": "D",
+   "target_name": "lung",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0018",
+   "target": "n0011",
+   "source_name": "D",
+   "target_name": "swelling",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0018",
+   "target": "n0041",
+   "source_name": "D",
+   "target_name": "chest x-ray",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0011",
+   "source_name": "dietary indiscretion",
+   "target_name": "swelling",
+   "relation": "causes",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0042",
+   "target": "n0001",
+   "source_name": "labs",
+   "target_name": "lawrence",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0001",
+   "source_name": "chest x-ray",
+   "target_name": "lawrence",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "n0010",
+   "target": "n0001",
+   "source_name": "shortness of breath",
+   "target_name": "lawrence",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0018",
+   "target": "n0043",
+   "source_name": "D",
+   "target_name": "lasix",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0043",
+   "target": "n0010",
+   "source_name": "lasix",
+   "target_name": "shortness of breath",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0001",
+   "source_name": "weight",
+   "target_name": "lawrence",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  },
+  {
+   "source": "n0018",
+   "target": "n0045",
+   "source_name": "D",
+   "target_name": "intravenous diuretics",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0059"
+   ]
+  },
+  {
+   "source": "n0006",
+   "target": "n0001",
+   "source_name": "type i diabetes",
+   "target_name": "lawrence",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0018",
+   "target": "n0042",
+   "source_name": "D",
+   "target_name": "labs",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0042",
+   "target": "n0006",
+   "source_name": "labs",
+   "target_name": "type i diabetes",
+   "relation": "monitors",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0018",
+   "target": "n0046",
+   "source_name": "D",
+   "target_name": "endocrinologist",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0001",
+   "source_name": "eye exam",
+   "target_name": "lawrence",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0008",
+   "target": "n0001",
+   "source_name": "depression",
+   "target_name": "lawrence",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0018",
+   "target": "n0048",
+   "source_name": "D",
+   "target_name": "psychiatry",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0009",
+   "target": "n0001",
+   "source_name": "reflux",
+   "target_name": "lawrence",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0063"
+   ]
+  },
+  {
+   "source": "n0018",
+   "target": "n0017",
+   "source_name": "D",
+   "target_name": "P",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0065"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 5,
+  "n_entities_pre_merge": 61,
+  "n_nodes": 105,
+  "n_relations": 40,
+  "seconds": 222.9,
+  "n_findings": 55,
+  "n_findings_raw": 55,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0052",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008",
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0061",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0006",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0066",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0067",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0070",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0071",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0072",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0072",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0073",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0076",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0077",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0078",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0079",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0080",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0081",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0083",
+   "target": "n0017",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "n0084",
+   "target": "n0037",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0085",
+   "target": "n0037",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0086",
+   "target": "n0038",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0087",
+   "target": "n0039",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0088",
+   "target": "n0011",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0089",
+   "target": "n0011",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0090",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0091",
+   "target": "n0042",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "n0092",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "n0093",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0094",
+   "target": "n0043",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0095",
+   "target": "n0044",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0096",
+   "target": "n0044",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  },
+  {
+   "source": "n0096",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0096",
+   "target": "n0045",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0059"
+   ]
+  },
+  {
+   "source": "n0097",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0098",
+   "target": "n0042",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0099",
+   "target": "n0046",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0100",
+   "target": "n0047",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0101",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0101",
+   "target": "n0048",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0102",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0103",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0063"
+   ]
+  },
+  {
+   "source": "n0103",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0063"
+   ]
+  },
+  {
+   "source": "n0104",
+   "target": "n0049",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0105",
+   "target": "n0049",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0065"
+   ]
+  }
+ ]
+}

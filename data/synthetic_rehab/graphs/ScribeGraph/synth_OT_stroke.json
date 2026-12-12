@@ -1,0 +1,1014 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "patient",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024"
+   ],
+   "mentions": [
+    "patient"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "clinician",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0001",
+    "t0003",
+    "t0005",
+    "t0007",
+    "t0009",
+    "t0011",
+    "t0013",
+    "t0017",
+    "t0019",
+    "t0023"
+   ],
+   "mentions": [
+    "clinician"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "left hand",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "right",
+    "note": "clumsy, slow"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0011",
+    "t0021"
+   ],
+   "mentions": [
+    "left hand",
+    "right hand"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "arm",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "feeling, movement difficulty",
+    "side": "right"
+   },
+   "turn_ids": [
+    "t0003",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011"
+   ],
+   "mentions": [
+    "arm",
+    "left arm",
+    "right arm"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "elbow",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "stuck"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "elbow"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "shirt",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "note": "dressing activity"
+   },
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "shirt"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "cup",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "note": "holding, rinsing"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0011",
+    "t0019",
+    "t0020"
+   ],
+   "mentions": [
+    "cup"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "toothbrush",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "note": "morning routine"
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "toothbrush"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "paste",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "note": "morning routine"
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "paste"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "razor",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "note": "morning routine, electric razor suggested",
+    "purpose": "shaving"
+   },
+   "turn_ids": [
+    "t0018",
+    "t0024"
+   ],
+   "mentions": [
+    "electric razor",
+    "razor"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "buttons",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "note": "future use suggestion"
+   },
+   "turn_ids": [
+    "t0011",
+    "t0012",
+    "t0013"
+   ],
+   "mentions": [
+    "button hook",
+    "buttons"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "chair",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "note": "morning routine setup"
+   },
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "chair"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "morning routine",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "daily activity",
+    "context": "sink",
+    "note": "brushing teeth, shaving"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023"
+   ],
+   "mentions": [
+    "morning routine"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "brushing teeth",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "daily activity",
+    "context": "morning routine",
+    "note": "self-care goal"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "brushing teeth"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "shaving",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "daily activity",
+    "context": "morning routine",
+    "note": "self-care goal"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "shaving"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "wife",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "note": "family member"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "wife"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "Monday",
+   "type": "TIME",
+   "attributes": {
+    "note": "comparison point"
+   },
+   "turn_ids": [
+    "t0003"
+   ],
+   "mentions": [
+    "Monday"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "sink routine",
+   "type": "ACTIVITY",
+   "attributes": {
+    "assistance_level": "set-up and a couple of reminders",
+    "context": "sitting"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "sink routine"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "shoulder",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "not specified",
+    "note": "tired now"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "shoulder"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "four",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "shoulder fatigue level",
+    "value": "four",
+    "unit": "not specified"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "four"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "putty squeezes",
+   "type": "ACTIVITY",
+   "attributes": {
+    "repetitions": "ten times",
+    "frequency": "three times a day",
+    "note": "home exercise"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "putty squeezes"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "Pt reported right hand is still clumsy",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "Pt reported right hand is still clumsy"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "right hand"
+    ]
+   }
+  },
+  {
+   "id": "n0024",
+   "name": "Pt felt the right arm is stronger compared to Monday",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "Pt felt the right arm is stronger compared to Monday"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "right arm"
+    ]
+   }
+  },
+  {
+   "id": "n0025",
+   "name": "Pt correctly identified the right arm as the weaker one",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "Pt correctly identified the right arm as the weaker one"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "right arm"
+    ]
+   }
+  },
+  {
+   "id": "n0026",
+   "name": "Pt had difficulty moving the right arm at the elbow",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Pt had difficulty moving the right arm at the elbow"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "elbow",
+     "right arm"
+    ]
+   }
+  },
+  {
+   "id": "n0027",
+   "name": "Pt used the left hand to pull the sleeve past the elbow",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "Pt used the left hand to pull the sleeve past the elbow"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "left hand",
+     "elbow"
+    ]
+   }
+  },
+  {
+   "id": "n0028",
+   "name": "Pt managed to button four out of five shirt buttons independently",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "Pt managed to button four out of five shirt buttons independently"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "buttons"
+    ]
+   }
+  },
+  {
+   "id": "n0029",
+   "name": "Dr. Rafael Gomez assisted Pt with the top button",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez assisted Pt with the top button"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Dr. Rafael Gomez",
+     "button"
+    ]
+   }
+  },
+  {
+   "id": "n0030",
+   "name": "Pt set up the morning routine items (toothbrush, paste, razor) on the left side of the chair",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016",
+    "t0018"
+   ],
+   "mentions": [
+    "Pt set up the morning routine items (toothbrush, paste, razor) on the left side of the chair"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "morning routine",
+     "chair",
+     "toothbrush",
+     "paste",
+     "razor"
+    ]
+   }
+  },
+  {
+   "id": "n0031",
+   "name": "Pt forgot to place the cup during setting up the morning routine",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "Pt forgot to place the cup during setting up the morning routine"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "cup",
+     "morning routine"
+    ]
+   }
+  },
+  {
+   "id": "n0032",
+   "name": "Pt brushed teeth using the right hand, albeit slowly",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "Pt brushed teeth using the right hand, albeit slowly"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "right hand",
+     "brushing teeth"
+    ]
+   }
+  },
+  {
+   "id": "n0033",
+   "name": "Pt plans to put the cup out the night before to avoid forgetting",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Pt plans to put the cup out the night before to avoid forgetting"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "cup",
+     "morning routine"
+    ]
+   }
+  },
+  {
+   "id": "n0034",
+   "name": "Pt intends to use an electric razor instead of a blade for shaving",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Pt intends to use an electric razor instead of a blade for shaving"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "electric razor",
+     "razor",
+     "shaving"
+    ]
+   }
+  },
+  {
+   "id": "n0035",
+   "name": "Pt put the cup out the night before",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Pt put the cup out the night before"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "cup"
+    ]
+   }
+  },
+  {
+   "id": "n0036",
+   "name": "Pt used the electric razor instead of the blade",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Pt used the electric razor instead of the blade"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "electric razor",
+     "blade"
+    ]
+   }
+  },
+  {
+   "id": "n0037",
+   "name": "Pt completed the sink routine sitting with set-up and a couple of reminders",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Pt completed the sink routine sitting with set-up and a couple of reminders"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "sink routine"
+    ]
+   }
+  },
+  {
+   "id": "n0038",
+   "name": "Pt's shoulder is tired, rated at a four",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Pt's shoulder is tired, rated at a four"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "shoulder"
+    ]
+   }
+  },
+  {
+   "id": "n0039",
+   "name": "Pt's home exercise is putty squeezes, ten times, three times a day",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Pt's home exercise is putty squeezes, ten times, three times a day"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "putty squeezes"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0014",
+   "source_name": "patient",
+   "target_name": "morning routine",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0015",
+   "source_name": "patient",
+   "target_name": "brushing teeth",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0016",
+   "source_name": "patient",
+   "target_name": "shaving",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0001",
+   "source_name": "clinician",
+   "target_name": "patient",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0003",
+    "t0007",
+    "t0011",
+    "t0019",
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0001",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "patient",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0019",
+   "source_name": "patient",
+   "target_name": "sink routine",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0022",
+   "source_name": "patient",
+   "target_name": "putty squeezes",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 2,
+  "n_entities_pre_merge": 27,
+  "n_nodes": 39,
+  "n_relations": 7,
+  "seconds": 74.3,
+  "n_findings": 17,
+  "n_findings_raw": 17,
+  "usage": {
+   "calls": 7,
+   "prompt_tokens": 7891,
+   "completion_tokens": 3303
+  }
+ },
+ "statement_edges": [
+  {
+   "source": "n0023",
+   "target": "n0004",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0024",
+   "target": "n0005",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0025",
+   "target": "n0005",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0026",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0026",
+   "target": "n0005",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0027",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0011"
+   ]
+  },
+  {
+   "source": "n0027",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0028",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "n0029",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "n0029",
+   "target": "n0012",
+   "relation": "about",
+   "match": "fuzzy",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "n0030",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0016",
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0030",
+   "target": "n0013",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0030",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0030",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0030",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0031",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0031",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0004",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0032",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0033",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0033",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0034",
+   "target": "n0011",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0034",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0035",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0036",
+   "target": "n0011",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  }
+ ]
+}

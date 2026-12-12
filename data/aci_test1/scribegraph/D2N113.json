@@ -1,0 +1,1786 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "jacqueline",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0026",
+    "t0028",
+    "t0029",
+    "t0031",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0041"
+   ],
+   "mentions": [
+    "jacqueline"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "hepatitis c",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "status": "current",
+    "note": "recently diagnosed, feeling fine",
+    "result": "positive",
+    "value": "thirty nine",
+    "procedure_type": "special ultrasound"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0003",
+    "t0005",
+    "t0031"
+   ],
+   "mentions": [
+    "albumin",
+    "alt",
+    "ast",
+    "fibrosis of the liver",
+    "hcv antibody test",
+    "hcv genotype",
+    "hep c rna",
+    "hepatitis c",
+    "total bilirubin"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "pcp",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "performed recent blood work"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "pcp"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "anxious",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "about recent blood work"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "anxious"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "iv drug use",
+   "type": "ACTIVITY",
+   "attributes": {
+    "status": "past",
+    "note": "used to party a lot, clean for over fifteen years"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0006"
+   ],
+   "mentions": [
+    "iv drug use"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "alcohol",
+   "type": "SOCIAL_OR_EXPOSURE",
+   "attributes": {
+    "status": "current",
+    "note": "drinks about a beer a day, slightly more on weekends"
+   },
+   "turn_ids": [
+    "t0007",
+    "t0008",
+    "t0010"
+   ],
+   "mentions": [
+    "alcohol"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "smoking",
+   "type": "ACTIVITY",
+   "attributes": {
+    "status": "current",
+    "note": "down to one to two cigarettes a day, used to be a pack and a half a day"
+   },
+   "turn_ids": [
+    "t0011",
+    "t0012",
+    "t0013"
+   ],
+   "mentions": [
+    "smoking"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "one to two cigarettes a day",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "cigarettes smoked per day",
+    "value": "1-2",
+    "unit": "cigarettes/day"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "one to two cigarettes a day"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "pack and a half a day",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "cigarettes smoked per day",
+    "value": "1.5",
+    "unit": "packs/day"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "pack and a half a day"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "fifteen years",
+   "type": "TIME",
+   "attributes": {
+    "note": "clean for over fifteen years"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "fifteen years"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "beer a day",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "alcohol consumption",
+    "value": "1",
+    "unit": "beer/day"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "beer a day"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "one point",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "cigarettes smoked per day",
+    "value": "1",
+    "unit": "point"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "one point"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "tired",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "onset": "lately",
+    "duration": "end of the day",
+    "context": "after working"
+   },
+   "turn_ids": [
+    "t0016",
+    "t0020",
+    "t0028"
+   ],
+   "mentions": [
+    "tired"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "hypertension",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "runs in family"
+   },
+   "turn_ids": [
+    "t0025",
+    "t0028"
+   ],
+   "mentions": [
+    "hypertension"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "diabetes",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "runs in family"
+   },
+   "turn_ids": [
+    "t0025",
+    "t0028"
+   ],
+   "mentions": [
+    "diabetes"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "depression",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "runs in family"
+   },
+   "turn_ids": [
+    "t0028",
+    "t0029"
+   ],
+   "mentions": [
+    "depression"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "work",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "working",
+    "status": "current",
+    "note": "busy, workaholic"
+   },
+   "turn_ids": [
+    "t0017",
+    "t0018",
+    "t0020",
+    "t0021",
+    "t0022"
+   ],
+   "mentions": [
+    "work"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "family",
+   "type": "OTHER",
+   "attributes": {
+    "note": "mentioned"
+   },
+   "turn_ids": [
+    "t0021",
+    "t0023"
+   ],
+   "mentions": [
+    "family"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "kids",
+   "type": "OTHER",
+   "attributes": {
+    "note": "mentioned"
+   },
+   "turn_ids": [
+    "t0023",
+    "t0024",
+    "t0034"
+   ],
+   "mentions": [
+    "kids"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "vitals",
+   "type": "LAB_TEST",
+   "attributes": {
+    "result": "good"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "vitals"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "distress",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "general appearance",
+    "value": "no"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "distress"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "jaundice",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "skin exam",
+    "value": "no"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "jaundice"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "heart exam",
+   "type": "LAB_TEST",
+   "attributes": {
+    "result": "regular rate and rhythm with a two out of six six systolic murmur"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "heart exam"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "systolic murmur",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "heart exam",
+    "value": "two out of six six"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "systolic murmur"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "last year",
+   "type": "TIME",
+   "attributes": {
+    "note": "comparison point for systolic murmur"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "last year"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "lungs",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "clear with no wheezes rales or rhonchi"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "lungs"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "bowel sounds",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "present"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "bowel sounds"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "abdomen",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "soft with no hepatosplenomegaly"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "abdomen"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "musculoskeletal exam",
+   "type": "PROCEDURE",
+   "attributes": {
+    "note": "no gait disturbance and no edema"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "musculoskeletal exam"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "wife",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "wife"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "family doctor",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "family doctor"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "nurse",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "nurse"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "screening",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "same screening"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "screening"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "appointment",
+   "type": "TIME",
+   "attributes": {
+    "note": "with family doctor"
+   },
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "appointment"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "three weeks",
+   "type": "TIME",
+   "attributes": {
+    "note": "until next visit"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "three weeks"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "Patient is anxious about recent blood work showing hepatitis C.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "Patient is anxious about recent blood work showing hepatitis C."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hepatitis c",
+     "anxious"
+    ]
+   }
+  },
+  {
+   "id": "n0037",
+   "name": "Patient was previously unaware of having hepatitis C.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "Patient was previously unaware of having hepatitis C."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hepatitis c"
+    ]
+   }
+  },
+  {
+   "id": "n0038",
+   "name": "Patient has a history of IV drug use, but has been abstinent for over fifteen years.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Patient has a history of IV drug use, but has been abstinent for over fifteen years."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "iv drug use",
+     "fifteen years"
+    ]
+   }
+  },
+  {
+   "id": "n0039",
+   "name": "Patient currently drinks about one beer a day, with slightly more on weekends.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008",
+    "t0010"
+   ],
+   "mentions": [
+    "Patient currently drinks about one beer a day, with slightly more on weekends."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "alcohol",
+     "beer a day"
+    ]
+   }
+  },
+  {
+   "id": "n0040",
+   "name": "Patient currently smokes one to two cigarettes a day.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Patient currently smokes one to two cigarettes a day."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "smoking",
+     "one to two cigarettes a day"
+    ]
+   }
+  },
+  {
+   "id": "n0041",
+   "name": "Patient previously smoked up to a pack and a half a day.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Patient previously smoked up to a pack and a half a day."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "smoking",
+     "pack and a half a day"
+    ]
+   }
+  },
+  {
+   "id": "n0042",
+   "name": "Patient feels generally good except for being tired at the end of the day.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016",
+    "t0020"
+   ],
+   "mentions": [
+    "Patient feels generally good except for being tired at the end of the day."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "tired"
+    ]
+   }
+  },
+  {
+   "id": "n0043",
+   "name": "Patient has been busy with work but not more than usual.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Patient has been busy with work but not more than usual."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "work"
+    ]
+   }
+  },
+  {
+   "id": "n0044",
+   "name": "Patient's family history includes hypertension, diabetes, and depression.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026",
+    "t0028"
+   ],
+   "mentions": [
+    "Patient's family history includes hypertension, diabetes, and depression."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hypertension",
+     "diabetes",
+     "depression"
+    ]
+   }
+  },
+  {
+   "id": "n0045",
+   "name": "Patient has a history of hypertension.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "Patient has a history of hypertension."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hypertension"
+    ]
+   }
+  },
+  {
+   "id": "n0046",
+   "name": "Patient has a history of diabetes.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "Patient has a history of diabetes."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "diabetes"
+    ]
+   }
+  },
+  {
+   "id": "n0047",
+   "name": "Patient has a history of depression.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "Patient has a history of depression."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "depression"
+    ]
+   }
+  },
+  {
+   "id": "n0048",
+   "name": "Patient's vitals are within normal limits.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "Patient's vitals are within normal limits."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "vitals"
+    ]
+   }
+  },
+  {
+   "id": "n0049",
+   "name": "Patient appears in no distress.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "Patient appears in no distress."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "distress"
+    ]
+   }
+  },
+  {
+   "id": "n0050",
+   "name": "Patient has no jaundice on skin exam.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "Patient has no jaundice on skin exam."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "jaundice"
+    ]
+   }
+  },
+  {
+   "id": "n0051",
+   "name": "Patient's heart exam shows a regular rate and rhythm with a 2/6 systolic murmur.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "Patient's heart exam shows a regular rate and rhythm with a 2/6 systolic murmur."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart exam",
+     "systolic murmur"
+    ]
+   }
+  },
+  {
+   "id": "n0052",
+   "name": "The systolic murmur has not changed since last year.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "The systolic murmur has not changed since last year."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "systolic murmur",
+     "last year"
+    ]
+   }
+  },
+  {
+   "id": "n0053",
+   "name": "Patient's lungs are clear with no wheezes, rales, or rhonchi.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Patient's lungs are clear with no wheezes, rales, or rhonchi."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lungs"
+    ]
+   }
+  },
+  {
+   "id": "n0054",
+   "name": "Patient's bowel sounds are present.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Patient's bowel sounds are present."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "bowel sounds"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "Patient's abdomen is soft with no hepatosplenomegaly.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Patient's abdomen is soft with no hepatosplenomegaly."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "abdomen"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "Patient has no gait disturbance and no edema.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Patient has no gait disturbance and no edema."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "musculoskeletal exam"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "HCV antibody test was positive.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "HCV antibody test was positive."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hcv antibody test"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "AST level is elevated at 39.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "AST level is elevated at 39."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ast"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "ALT, albumin, and total bilirubin levels are within normal limits.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "ALT, albumin, and total bilirubin levels are within normal limits."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "alt",
+     "albumin",
+     "total bilirubin"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "Initial labs are consistent with hepatitis C.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Initial labs are consistent with hepatitis C."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hepatitis c"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "Clinician plans to confirm hepatitis C diagnosis with additional blood work including HCV RNA and HCV genotype.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Clinician plans to confirm hepatitis C diagnosis with additional blood work including HCV RNA and HCV genotype."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hep c rna",
+     "hcv genotype"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "Clinician plans to determine the severity of liver disease by ordering a special ultrasound to check for fibrosis of the liver.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Clinician plans to determine the severity of liver disease by ordering a special ultrasound to check for fibrosis of the liver."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fibrosis of the liver"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "Patient's family members, including wife and kids, will undergo the same screening as Patient.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "Patient's family members, including wife and kids, will undergo the same screening as Patient."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "screening",
+     "wife",
+     "kids"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Patient will schedule appointments for wife and kids with their family doctor.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "Patient will schedule appointments for wife and kids with their family doctor."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "appointment",
+     "family doctor",
+     "wife",
+     "kids"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "Clinician plans to see Patient again in three weeks.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Clinician plans to see Patient again in three weeks."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "three weeks"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "jacqueline",
+   "target_name": "hepatitis c",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "jacqueline",
+   "target_name": "anxious",
+   "relation": "denies_condition",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0005",
+   "source_name": "jacqueline",
+   "target_name": "iv drug use",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "jacqueline",
+   "target_name": "alcohol",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0008",
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0007",
+   "source_name": "jacqueline",
+   "target_name": "smoking",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0001",
+   "source_name": "pcp",
+   "target_name": "jacqueline",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0003",
+   "source_name": "hepatitis c",
+   "target_name": "pcp",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0013",
+   "source_name": "jacqueline",
+   "target_name": "tired",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0016",
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0017",
+   "source_name": "jacqueline",
+   "target_name": "work",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0017",
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0014",
+   "source_name": "jacqueline",
+   "target_name": "hypertension",
+   "relation": "has_family_history_of",
+   "evidence_turn_ids": [
+    "t0026",
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0015",
+   "source_name": "jacqueline",
+   "target_name": "diabetes",
+   "relation": "has_family_history_of",
+   "evidence_turn_ids": [
+    "t0026",
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0016",
+   "source_name": "jacqueline",
+   "target_name": "depression",
+   "relation": "has_family_history_of",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0014",
+   "source_name": "jacqueline",
+   "target_name": "hypertension",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0015",
+   "source_name": "jacqueline",
+   "target_name": "diabetes",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0016",
+   "source_name": "jacqueline",
+   "target_name": "depression",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0020",
+   "source_name": "jacqueline",
+   "target_name": "vitals",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0021",
+   "source_name": "jacqueline",
+   "target_name": "distress",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0022",
+   "source_name": "jacqueline",
+   "target_name": "jaundice",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0023",
+   "source_name": "jacqueline",
+   "target_name": "heart exam",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0024",
+   "source_name": "jacqueline",
+   "target_name": "systolic murmur",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "jacqueline",
+   "target_name": "hepatitis c",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0029",
+   "source_name": "jacqueline",
+   "target_name": "musculoskeletal exam",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0033",
+   "source_name": "jacqueline",
+   "target_name": "screening",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0030",
+   "target": "n0033",
+   "source_name": "wife",
+   "target_name": "screening",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0019",
+   "target": "n0033",
+   "source_name": "kids",
+   "target_name": "screening",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0034",
+   "source_name": "jacqueline",
+   "target_name": "appointment",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0031",
+   "source_name": "jacqueline",
+   "target_name": "family doctor",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0032",
+   "source_name": "jacqueline",
+   "target_name": "nurse",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 5,
+  "n_entities_pre_merge": 43,
+  "n_nodes": 65,
+  "n_relations": 28,
+  "seconds": 162.8,
+  "n_findings": 30,
+  "n_findings_raw": 30,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0036",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0036",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0038",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008",
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0042",
+   "target": "n0013",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0016",
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0043",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0045",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0046",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0048",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0029",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0002",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0002",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0002",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0002",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0002",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0030",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0063",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0064",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0030",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0064",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0065",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  }
+ ]
+}

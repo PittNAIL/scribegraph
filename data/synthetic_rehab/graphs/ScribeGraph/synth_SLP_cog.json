@@ -1,0 +1,746 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0001",
+    "t0005",
+    "t0011"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "memory notebook",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "to help with memory",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0005",
+    "t0023"
+   ],
+   "mentions": [
+    "memory notebook"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "blood pressure pill",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "blood pressure pill"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "thinner",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "thinner"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "Eliquis",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "dose": "not specified",
+    "frequency": "morning and night"
+   },
+   "turn_ids": [
+    "t0008",
+    "t0009"
+   ],
+   "mentions": [
+    "Eliquis"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "seven hours",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "sleep duration",
+    "value": "seven",
+    "unit": "hours"
+   },
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "seven hours"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "nine animals",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "number of animals named",
+    "value": "nine",
+    "unit": "animals"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "nine animals"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "twelve",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "number of animals named",
+    "value": "twelve",
+    "unit": "animals"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "twelve"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "last week",
+   "type": "TIME",
+   "attributes": {
+    "note": "time reference for previous assessment"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "last week"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "morning and night",
+   "type": "TIME",
+   "attributes": {
+    "note": "schedule for taking Eliquis"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "morning and night"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "words come slower",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "context": "when tired"
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "words come slower"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "tired",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "affects word recall"
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "tired"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "sleep",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "better than before"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "sleep"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "category naming",
+   "type": "ACTIVITY",
+   "attributes": {
+    "duration": "five minutes a day"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "category naming"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "son",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "note": "will quiz the patient"
+   },
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "son"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "Tuesday",
+   "type": "TIME",
+   "attributes": {
+    "note": "next session"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Tuesday"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "patient",
+   "type": "PERSON_PATIENT"
+  },
+  {
+   "id": "n0018",
+   "name": "Pt used the memory notebook some days but forgot it in the car twice.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "Pt used the memory notebook some days but forgot it in the car twice."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "memory notebook"
+    ]
+   }
+  },
+  {
+   "id": "n0019",
+   "name": "Pt suggested keeping the memory notebook with the keys to remember it.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "Pt suggested keeping the memory notebook with the keys to remember it."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "memory notebook"
+    ]
+   }
+  },
+  {
+   "id": "n0020",
+   "name": "Pt remembers taking a blood pressure pill and Eliquis in the morning.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006",
+    "t0008"
+   ],
+   "mentions": [
+    "Pt remembers taking a blood pressure pill and Eliquis in the morning."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressure pill",
+     "Eliquis"
+    ]
+   }
+  },
+  {
+   "id": "n0021",
+   "name": "Pt takes Eliquis in the morning and night.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Pt takes Eliquis in the morning and night."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Eliquis"
+    ]
+   }
+  },
+  {
+   "id": "n0022",
+   "name": "Pt recalled the story with a hint about the second item (bread).",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012",
+    "t0014",
+    "t0016"
+   ],
+   "mentions": [
+    "Pt recalled the story with a hint about the second item (bread)."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "story recall"
+    ]
+   }
+  },
+  {
+   "id": "n0023",
+   "name": "Pt named 12 animals in one minute, an improvement from 9 last week.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018",
+    "t0019"
+   ],
+   "mentions": [
+    "Pt named 12 animals in one minute, an improvement from 9 last week."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "animal naming"
+    ]
+   }
+  },
+  {
+   "id": "n0024",
+   "name": "Pt feels words come slower when tired.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "Pt feels words come slower when tired."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "words come slower",
+     "tired"
+    ]
+   }
+  },
+  {
+   "id": "n0025",
+   "name": "Pt's sleep improved to about seven hours.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "Pt's sleep improved to about seven hours."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "sleep"
+    ]
+   }
+  },
+  {
+   "id": "n0026",
+   "name": "Pt reports feeling better after seven hours",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "Pt reports feeling better after seven hours"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "seven hours"
+    ]
+   }
+  },
+  {
+   "id": "n0027",
+   "name": "Pt agreed to use the memory notebook every morning",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Pt agreed to use the memory notebook every morning"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "memory notebook"
+    ]
+   }
+  },
+  {
+   "id": "n0028",
+   "name": "Pt plans to practice category naming for five minutes daily",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Pt plans to practice category naming for five minutes daily"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "category naming"
+    ]
+   }
+  },
+  {
+   "id": "n0029",
+   "name": "Pt will involve the patient's son in the daily practice",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Pt will involve the patient's son in the daily practice"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "son"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0017",
+   "target": "n0002",
+   "source_name": "patient",
+   "target_name": "memory notebook",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0002",
+   "source_name": "patient",
+   "target_name": "memory notebook",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0003",
+   "source_name": "patient",
+   "target_name": "blood pressure pill",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0004",
+   "source_name": "patient",
+   "target_name": "thinner",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0005",
+   "source_name": "patient",
+   "target_name": "Eliquis",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0008",
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0006",
+   "source_name": "patient",
+   "target_name": "seven hours",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0007",
+   "source_name": "patient",
+   "target_name": "nine animals",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0008",
+   "source_name": "patient",
+   "target_name": "twelve",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0009",
+   "source_name": "patient",
+   "target_name": "last week",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0010",
+   "source_name": "patient",
+   "target_name": "morning and night",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0011",
+   "source_name": "patient",
+   "target_name": "words come slower",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0012",
+   "source_name": "patient",
+   "target_name": "tired",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0013",
+   "source_name": "patient",
+   "target_name": "sleep",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0017",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "patient",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0005",
+    "t0011"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0014",
+   "source_name": "patient",
+   "target_name": "category naming",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0017",
+   "target": "n0014",
+   "source_name": "patient",
+   "target_name": "category naming",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 2,
+  "n_entities_pre_merge": 17,
+  "n_nodes": 29,
+  "n_relations": 16,
+  "seconds": 60.9,
+  "n_findings": 12,
+  "n_findings_raw": 12,
+  "usage": {
+   "calls": 7,
+   "prompt_tokens": 7642,
+   "completion_tokens": 2661
+  }
+ },
+ "statement_edges": [
+  {
+   "source": "n0018",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0019",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0020",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0020",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0021",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0024",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0024",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0025",
+   "target": "n0013",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0026",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0027",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0028",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0029",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,778 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "randy gutierrez",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "randy gutierrez"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "8/10/2020",
+   "type": "TIME",
+   "attributes": {
+    "note": "date of birth"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "8/10/2020"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "supper time last night",
+   "type": "TIME",
+   "mentions": [
+    "supper time last night"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "stuffy",
+   "type": "PROBLEM",
+   "attributes": {
+    "onset": "last night",
+    "status": "current"
+   },
+   "mentions": [
+    "runny nose",
+    "stuffy"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "clear",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "mucous",
+    "value": "clear"
+   },
+   "mentions": [
+    "clear"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "cough",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "not barky"
+   },
+   "mentions": [
+    "cough"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "sore throat",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past"
+   },
+   "mentions": [
+    "sore throat"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "pulling on his ears",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current"
+   },
+   "mentions": [
+    "pulling on his ears"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "irritable",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current"
+   },
+   "mentions": [
+    "irritable"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "rectal temperature",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "temperature",
+    "value": "100.3",
+    "unit": "°F"
+   },
+   "mentions": [
+    "rectal temperature"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "seven ounces",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "bottle intake",
+    "value": "seven",
+    "unit": "ounces"
+   },
+   "mentions": [
+    "seven ounces"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "baby vick's",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "past",
+    "note": "applied to feet"
+   },
+   "mentions": [
+    "baby vick's"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "humidifier",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "help breathing",
+    "status": "past"
+   },
+   "mentions": [
+    "humidifier"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "cradle cap",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "status": "current",
+    "note": "worse",
+    "purpose": "remove scales"
+   },
+   "mentions": [
+    "aveno shampoo",
+    "cradle cap",
+    "cradle cap brush",
+    "head & shoulders",
+    "nizoral ad",
+    "selsun blue"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "sinus infection",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "nephew"
+   },
+   "mentions": [
+    "sinus infection"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "saline mist",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "nasal irrigation",
+    "status": "past"
+   },
+   "mentions": [
+    "saline mist"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "tylenol",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "past",
+    "note": "given due to fever"
+   },
+   "mentions": [
+    "tylenol"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "half a teaspoon",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "dose",
+    "value": "half",
+    "unit": "teaspoon"
+   },
+   "mentions": [
+    "half a teaspoon"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "zarbee's",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "planned",
+    "note": "for regular cough"
+   },
+   "mentions": [
+    "zarbee's"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "honey",
+   "type": "SOCIAL_OR_EXPOSURE",
+   "attributes": {
+    "note": "not given to babies under a year"
+   },
+   "mentions": [
+    "honey"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "agave",
+   "type": "SOCIAL_OR_EXPOSURE",
+   "attributes": {
+    "note": "alternative to honey"
+   },
+   "mentions": [
+    "agave"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "six weeks",
+   "type": "TIME",
+   "attributes": {
+    "note": "duration for cradle cap improvement"
+   },
+   "mentions": [
+    "six weeks"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "eyes",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "avoid during rinsing"
+   },
+   "mentions": [
+    "eyes"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "one week",
+   "type": "TIME",
+   "attributes": {
+    "note": "follow-up appointment"
+   },
+   "mentions": [
+    "one week"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "Patient reports Randy Gutierrez started feeling sick around supper time last night.",
+   "type": "FINDING",
+   "mentions": [
+    "Patient reports Randy Gutierrez started feeling sick around supper time last night."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Randy Gutierrez"
+    ]
+   }
+  },
+  {
+   "id": "n0026",
+   "name": "Randy Gutierrez has a runny nose.",
+   "type": "FINDING",
+   "mentions": [
+    "Randy Gutierrez has a runny nose."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "runny nose"
+    ]
+   }
+  },
+  {
+   "id": "n0027",
+   "name": "Randy Gutierrez is stuffy.",
+   "type": "FINDING",
+   "mentions": [
+    "Randy Gutierrez is stuffy."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "stuffy"
+    ]
+   }
+  },
+  {
+   "id": "n0028",
+   "name": "Randy Gutierrez's mucous is clear.",
+   "type": "FINDING",
+   "mentions": [
+    "Randy Gutierrez's mucous is clear."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "clear"
+    ]
+   }
+  },
+  {
+   "id": "n0029",
+   "name": "Randy Gutierrez has a cough, but it's not barky.",
+   "type": "FINDING",
+   "mentions": [
+    "Randy Gutierrez has a cough, but it's not barky."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "cough"
+    ]
+   }
+  },
+  {
+   "id": "n0030",
+   "name": "Randy Gutierrez has been pulling on his ears.",
+   "type": "FINDING",
+   "mentions": [
+    "Randy Gutierrez has been pulling on his ears."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pulling on his ears"
+    ]
+   }
+  },
+  {
+   "id": "n0031",
+   "name": "Randy Gutierrez has a low-grade fever with a rectal temperature of 100.3.",
+   "type": "FINDING",
+   "mentions": [
+    "Randy Gutierrez has a low-grade fever with a rectal temperature of 100.3."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "rectal temperature"
+    ]
+   }
+  },
+  {
+   "id": "n0032",
+   "name": "Randy Gutierrez ate about seven ounces from the bottle this morning.",
+   "type": "FINDING",
+   "mentions": [
+    "Randy Gutierrez ate about seven ounces from the bottle this morning."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "seven ounces"
+    ]
+   }
+  },
+  {
+   "id": "n0033",
+   "name": "Randy Gutierrez is irritable and having difficulty sleeping.",
+   "type": "FINDING",
+   "mentions": [
+    "Randy Gutierrez is irritable and having difficulty sleeping."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "irritable"
+    ]
+   }
+  },
+  {
+   "id": "n0034",
+   "name": "Randy Gutierrez's older sister has been sick.",
+   "type": "FINDING",
+   "mentions": [
+    "Randy Gutierrez's older sister has been sick."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "older sister"
+    ]
+   }
+  },
+  {
+   "id": "n0035",
+   "name": "Randy Gutierrez had a play date with a nephew who had a sinus infection.",
+   "type": "FINDING",
+   "mentions": [
+    "Randy Gutierrez had a play date with a nephew who had a sinus infection."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "sinus infection"
+    ]
+   }
+  },
+  {
+   "id": "n0036",
+   "name": "Patient used saline mist in Randy Gutierrez's nose.",
+   "type": "FINDING",
+   "mentions": [
+    "Patient used saline mist in Randy Gutierrez's nose."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "saline mist"
+    ]
+   }
+  },
+  {
+   "id": "n0037",
+   "name": "Patient gave Randy Gutierrez Tylenol due to elevated body temperature.",
+   "type": "FINDING",
+   "mentions": [
+    "Patient gave Randy Gutierrez Tylenol due to elevated body temperature."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Tylenol"
+    ]
+   }
+  },
+  {
+   "id": "n0038",
+   "name": "Patient applied Baby Vick's to Randy Gutierrez's feet and used a humidifier.",
+   "type": "FINDING",
+   "mentions": [
+    "Patient applied Baby Vick's to Randy Gutierrez's feet and used a humidifier."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Baby Vick's",
+     "humidifier"
+    ]
+   }
+  },
+  {
+   "id": "n0039",
+   "name": "Randy Gutierrez has cradle cap that has worsened.",
+   "type": "FINDING",
+   "mentions": [
+    "Randy Gutierrez has cradle cap that has worsened."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "cradle cap"
+    ]
+   }
+  },
+  {
+   "id": "n0040",
+   "name": "Randy Gutierrez's ears look okay during the exam.",
+   "type": "FINDING",
+   "mentions": [
+    "Randy Gutierrez's ears look okay during the exam."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ears"
+    ]
+   }
+  },
+  {
+   "id": "n0041",
+   "name": "Clinician suspects a viral illness in Randy Gutierrez.",
+   "type": "FINDING",
+   "mentions": [
+    "Clinician suspects a viral illness in Randy Gutierrez."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "viral illness"
+    ]
+   }
+  },
+  {
+   "id": "n0042",
+   "name": "Clinician advises to watch for a barky cough and use half a teaspoon of his sister's medicine if it develops.",
+   "type": "FINDING",
+   "mentions": [
+    "Clinician advises to watch for a barky cough and use half a teaspoon of his sister's medicine if it develops."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "barky cough",
+     "half a teaspoon"
+    ]
+   }
+  },
+  {
+   "id": "n0043",
+   "name": "Clinician recommends Zarbee's for regular cough, using the dose for kids under a year of age.",
+   "type": "FINDING",
+   "mentions": [
+    "Clinician recommends Zarbee's for regular cough, using the dose for kids under a year of age."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Zarbee's"
+    ]
+   }
+  },
+  {
+   "id": "n0044",
+   "name": "Clinician advises against giving honey to Randy Gutierrez due to risk of botulism.",
+   "type": "FINDING",
+   "mentions": [
+    "Clinician advises against giving honey to Randy Gutierrez due to risk of botulism."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "honey"
+    ]
+   }
+  },
+  {
+   "id": "n0045",
+   "name": "Clinician recommends using Head & Shoulders, Selsun Blue, or Nizoral AD for cradle cap, twice a week.",
+   "type": "FINDING",
+   "mentions": [
+    "Clinician recommends using Head & Shoulders, Selsun Blue, or Nizoral AD for cradle cap, twice a week."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Head & Shoulders",
+     "Selsun Blue",
+     "Nizoral AD"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "randy gutierrez",
+   "target_name": "stuffy",
+   "relation": "has_symptom"
+  },
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "randy gutierrez",
+   "target_name": "cough",
+   "relation": "has_symptom"
+  },
+  {
+   "source": "n0001",
+   "target": "n0008",
+   "source_name": "randy gutierrez",
+   "target_name": "pulling on his ears",
+   "relation": "has_symptom"
+  },
+  {
+   "source": "n0001",
+   "target": "n0009",
+   "source_name": "randy gutierrez",
+   "target_name": "irritable",
+   "relation": "has_symptom"
+  },
+  {
+   "source": "n0001",
+   "target": "n0010",
+   "source_name": "randy gutierrez",
+   "target_name": "rectal temperature",
+   "relation": "has_observation"
+  },
+  {
+   "source": "n0001",
+   "target": "n0014",
+   "source_name": "randy gutierrez",
+   "target_name": "cradle cap",
+   "relation": "has_symptom"
+  }
+ ],
+ "meta": {
+  "n_segments": 1,
+  "n_entities_pre_merge": 30,
+  "n_nodes": 45,
+  "n_relations": 6,
+  "seconds": 92.4,
+  "n_findings": 21,
+  "n_findings_raw": 21,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0025",
+   "target": "n0001",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0026",
+   "target": "n0004",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0027",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0028",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0029",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0030",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0031",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0032",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0033",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0035",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0036",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0037",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0038",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0038",
+   "target": "n0013",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0039",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0042",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0043",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0044",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0045",
+   "target": "n0014",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  }
+ ]
+}

@@ -1,0 +1,1769 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "Mrs. Wood",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "note": "patient"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0011",
+    "t0027"
+   ],
+   "mentions": [
+    "Kelly Wood",
+    "Mrs. Wood",
+    "mrs. wood"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "February 15th, 1979",
+   "type": "TIME",
+   "attributes": {
+    "note": "date of birth"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "February 15th, 1979"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "no stones",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "procedure_type": "ultrasound",
+    "body_site": "kidney",
+    "note": "completed",
+    "measured_item": "stones",
+    "value": "no",
+    "status": "current",
+    "onset": "last week"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0003",
+    "t0004",
+    "t0027"
+   ],
+   "mentions": [
+    "chronic urolithiasis",
+    "left renal stone",
+    "no hydronephrosis",
+    "no masses",
+    "no stones",
+    "renal ultrasound",
+    "two small stones"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "hematuria",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "reason for renal ultrasound",
+    "measured_item": "blood",
+    "value": "trace",
+    "status": "past",
+    "duration": "six weeks"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0004",
+    "t0011",
+    "t0025",
+    "t0027"
+   ],
+   "mentions": [
+    "bleeding",
+    "blood in urine",
+    "bright red blood",
+    "bright red urine",
+    "hematuria",
+    "trace amount of blood"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "0.2",
+   "type": "LAB_TEST",
+   "attributes": {
+    "note": "negative for leukocytes, nitrates, protein, ketone, bilirubin and glucose",
+    "result": "negative",
+    "measured_item": "color"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "0.2",
+    "1.020",
+    "5.5",
+    "bilirubin",
+    "glucose",
+    "ketone",
+    "leukocytes",
+    "nitrates",
+    "protein",
+    "urine dipstick",
+    "yellow and clear"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "intact",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "integrity",
+    "value": "intact"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "intact"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "10 cm",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "length",
+    "value": "10",
+    "unit": "cm"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "10 cm"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "five centimeter wide",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "width",
+    "value": "five",
+    "unit": "centimeter"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "five centimeter wide"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "10.8 centimeters",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "length",
+    "value": "10.8",
+    "unit": "centimeters"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "10.8 centimeters"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "six millimeter",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "size",
+    "value": "six",
+    "unit": "millimeter"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "six millimeter"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "533 milliliters",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "pre-void volume",
+    "value": "533",
+    "unit": "milliliters"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "533 milliliters"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "0 milliliters",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "post-void volume",
+    "value": "0",
+    "unit": "milliliters"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "0 milliliters"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "constantly having to pee",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "onset": "last week",
+    "note": "frequent urination"
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "constantly having to pee"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "severity": "8",
+    "onset": "last week",
+    "note": "during urination",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0025"
+   ],
+   "mentions": [
+    "flank pain",
+    "pain",
+    "severe pain"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "Alavert",
+   "type": "MEDICATION",
+   "attributes": {
+    "dose": "10 milligrams",
+    "frequency": "daily",
+    "note": "current"
+   },
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "Alavert"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "eight",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "pain level",
+    "value": "8"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "eight"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "tenderness",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "lower back",
+    "status": "current",
+    "note": "asked about"
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "tenderness"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "stones",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "onset": "last week",
+    "note": "passed two stones, one remaining"
+   },
+   "turn_ids": [
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0022",
+    "t0025"
+   ],
+   "mentions": [
+    "kidney stones",
+    "stones"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "left kidney",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "left",
+    "note": "has one stone"
+   },
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "left kidney"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "emergency room",
+   "type": "PROCEDURE",
+   "attributes": {
+    "status": "planned",
+    "intent": "prevent",
+    "note": "not recommended at this time",
+    "procedure_type": "ER visit"
+   },
+   "turn_ids": [
+    "t0011",
+    "t0025"
+   ],
+   "mentions": [
+    "emergency room",
+    "surgical intervention"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "dehydration",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "increases risk of kidney stones"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "dehydration"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "family history",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "increases risk of kidney stones"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "family history"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "certain foods",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "increase risk of kidney stones"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "certain foods"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "digestive tract disease",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "increases risk of kidney stones"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "digestive tract disease"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "beets",
+   "type": "ACTIVITY",
+   "attributes": {
+    "note": "should drink more",
+    "measured_item": "daily water intake",
+    "value": "125",
+    "unit": "ounces",
+    "activity_type": "eating"
+   },
+   "turn_ids": [
+    "t0014",
+    "t0017",
+    "t0019",
+    "t0020",
+    "t0021"
+   ],
+   "mentions": [
+    "1,000 milligrams",
+    "125 ounces",
+    "Mountain Dew",
+    "beef",
+    "beets",
+    "chocolate",
+    "fish",
+    "organic acid",
+    "oxalate",
+    "pork",
+    "poultry",
+    "rhubarb",
+    "salty, processed food",
+    "soy products",
+    "spinach",
+    "water"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "250 pounds",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "weight",
+    "value": "250",
+    "unit": "pounds"
+   },
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "250 pounds"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "handout",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "dietary recommendations"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "handout"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "writing",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "help remember"
+   },
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "writing"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "next year",
+   "type": "TIME",
+   "attributes": {
+    "note": "follow-up"
+   },
+   "turn_ids": [
+    "t0025",
+    "t0026"
+   ],
+   "mentions": [
+    "next year"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "pe abdomen",
+   "type": "LAB_TEST",
+   "attributes": {
+    "result": "no flank pain"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "pe abdomen"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "anti gu",
+   "type": "LAB_TEST",
+   "attributes": {
+    "note": "normal"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "anti gu"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "vaginal exam",
+   "type": "LAB_TEST",
+   "attributes": {
+    "result": "normal"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "vaginal exam"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "Patient has a six-millimeter left renal stone that is non-obstructing.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "Patient has a six-millimeter left renal stone that is non-obstructing."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "left renal stone"
+    ]
+   }
+  },
+  {
+   "id": "n0034",
+   "name": "Patient passed two small stones last week.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "Patient passed two small stones last week."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "stones"
+    ]
+   }
+  },
+  {
+   "id": "n0035",
+   "name": "Patient experienced episodes of bright red urine for the past six weeks.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "Patient experienced episodes of bright red urine for the past six weeks."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hematuria"
+    ]
+   }
+  },
+  {
+   "id": "n0036",
+   "name": "Patient had constant urge to urinate and painful urination last week.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "Patient had constant urge to urinate and painful urination last week."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "urination",
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0037",
+   "name": "Patient rated their pain as an eight out of ten.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Patient rated their pain as an eight out of ten."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0038",
+   "name": "Patient currently takes Alavert 10 mg daily.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0009",
+    "t0010"
+   ],
+   "mentions": [
+    "Patient currently takes Alavert 10 mg daily."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Alavert"
+    ]
+   }
+  },
+  {
+   "id": "n0039",
+   "name": "Patient denies current flank pain or tenderness in the lower back.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "Patient denies current flank pain or tenderness in the lower back."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "flank pain",
+     "tenderness"
+    ]
+   }
+  },
+  {
+   "id": "n0040",
+   "name": "Patient had blood in urine due to kidney stones.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "Patient had blood in urine due to kidney stones."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood in urine",
+     "kidney stones"
+    ]
+   }
+  },
+  {
+   "id": "n0041",
+   "name": "Patient passed two kidney stones last week.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "Patient passed two kidney stones last week."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "kidney stones"
+    ]
+   }
+  },
+  {
+   "id": "n0042",
+   "name": "Blood in urine has nearly subsided after passing stones.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "Blood in urine has nearly subsided after passing stones."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood in urine"
+    ]
+   }
+  },
+  {
+   "id": "n0043",
+   "name": "Patient has one remaining kidney stone in the left kidney.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "Patient has one remaining kidney stone in the left kidney."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "kidney stones",
+     "left kidney"
+    ]
+   }
+  },
+  {
+   "id": "n0044",
+   "name": "Left kidney stone is not obstructing or causing pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "Left kidney stone is not obstructing or causing pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "left kidney",
+     "kidney stones"
+    ]
+   }
+  },
+  {
+   "id": "n0045",
+   "name": "Clinician does not recommend surgical intervention for the left kidney stone at this time.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "Clinician does not recommend surgical intervention for the left kidney stone at this time."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "surgical intervention",
+     "left kidney"
+    ]
+   }
+  },
+  {
+   "id": "n0046",
+   "name": "Patient acknowledges not drinking enough water.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient acknowledges not drinking enough water."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "water",
+     "dehydration"
+    ]
+   }
+  },
+  {
+   "id": "n0047",
+   "name": "Patient primarily drinks Mountain Dew instead of water.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient primarily drinks Mountain Dew instead of water."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Mountain Dew",
+     "water"
+    ]
+   }
+  },
+  {
+   "id": "n0048",
+   "name": "Patient weighs 250 pounds.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "Patient weighs 250 pounds."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "250 pounds"
+    ]
+   }
+  },
+  {
+   "id": "n0049",
+   "name": "Patient should drink 125 ounces of water per day.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0015",
+    "t0017"
+   ],
+   "mentions": [
+    "Patient should drink 125 ounces of water per day."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "water",
+     "125 ounces"
+    ]
+   }
+  },
+  {
+   "id": "n0050",
+   "name": "Patient should avoid sugary drinks like Mountain Dew.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "Patient should avoid sugary drinks like Mountain Dew."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Mountain Dew"
+    ]
+   }
+  },
+  {
+   "id": "n0051",
+   "name": "Patient should avoid food rich in sodium oxalate and animal protein.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "Patient should avoid food rich in sodium oxalate and animal protein."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "sodium oxalate",
+     "animal protein"
+    ]
+   }
+  },
+  {
+   "id": "n0052",
+   "name": "Patient should consume less than 1,000 milligrams of sodium per day.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "Patient should consume less than 1,000 milligrams of sodium per day."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "1,000 milligrams",
+     "sodium"
+    ]
+   }
+  },
+  {
+   "id": "n0053",
+   "name": "Patient should reduce intake of beef, poultry, fish, and pork.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "Patient should reduce intake of beef, poultry, fish, and pork."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "beef",
+     "poultry",
+     "fish",
+     "pork"
+    ]
+   }
+  },
+  {
+   "id": "n0054",
+   "name": "Oxalate is an organic acid found in plants that can contribute to kidney stone formation.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "Oxalate is an organic acid found in plants that can contribute to kidney stone formation."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "oxalate"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "Foods like spinach, chocolate, beets, rhubarb, and soy products contain oxalate.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "Foods like spinach, chocolate, beets, rhubarb, and soy products contain oxalate."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "spinach",
+     "chocolate",
+     "beets",
+     "rhubarb",
+     "soy products",
+     "oxalate"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "Patient is willing to follow dietary recommendations to avoid stone formation.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "Patient is willing to follow dietary recommendations to avoid stone formation."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "stones"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "Patient prefers having written materials to aid memory.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Patient prefers having written materials to aid memory."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "writing"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "Clinician provided a handout with dietary recommendations.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Clinician provided a handout with dietary recommendations."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "handout"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "Clinician instructed patient to return if there is bleeding or pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Clinician instructed patient to return if there is bleeding or pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "bleeding",
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "Clinician advised patient to go to the emergency room if they experience severe pain or bright red blood in urine.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Clinician advised patient to go to the emergency room if they experience severe pain or bright red blood in urine."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "severe pain",
+     "bright red blood",
+     "emergency room"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "Physical examination of abdomen shows no flank pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Physical examination of abdomen shows no flank pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pe abdomen",
+     "flank pain"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "Anti-gu (likely anti-GU) examination is normal.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Anti-gu (likely anti-GU) examination is normal."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "anti gu"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "Vaginal examination is normal.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Vaginal examination is normal."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "vaginal exam"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Primary diagnosis is hematuria.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Primary diagnosis is hematuria."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hematuria"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "Secondary diagnosis is chronic urolithiasis.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Secondary diagnosis is chronic urolithiasis."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chronic urolithiasis"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0003",
+   "source_name": "Mrs. Wood",
+   "target_name": "no stones",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "Mrs. Wood",
+   "target_name": "hematuria",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0004",
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0013",
+   "source_name": "Mrs. Wood",
+   "target_name": "constantly having to pee",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0014",
+   "source_name": "Mrs. Wood",
+   "target_name": "pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0006",
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0015",
+   "source_name": "Mrs. Wood",
+   "target_name": "Alavert",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "Mrs. Wood",
+   "target_name": "hematuria",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0011",
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0018",
+   "source_name": "Mrs. Wood",
+   "target_name": "stones",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0011"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0019",
+   "source_name": "Mrs. Wood",
+   "target_name": "left kidney",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0011"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0020",
+   "source_name": "Mrs. Wood",
+   "target_name": "emergency room",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0011"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0021",
+   "source_name": "Mrs. Wood",
+   "target_name": "dehydration",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0022",
+   "source_name": "Mrs. Wood",
+   "target_name": "family history",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0023",
+   "source_name": "Mrs. Wood",
+   "target_name": "certain foods",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0024",
+   "source_name": "Mrs. Wood",
+   "target_name": "digestive tract disease",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0025",
+   "source_name": "Mrs. Wood",
+   "target_name": "beets",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0014",
+    "t0019",
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0021",
+   "target": "n0018",
+   "source_name": "dehydration",
+   "target_name": "stones",
+   "relation": "risk_factor_for",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0018",
+   "source_name": "family history",
+   "target_name": "stones",
+   "relation": "risk_factor_for",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "n0023",
+   "target": "n0018",
+   "source_name": "certain foods",
+   "target_name": "stones",
+   "relation": "risk_factor_for",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "n0024",
+   "target": "n0018",
+   "source_name": "digestive tract disease",
+   "target_name": "stones",
+   "relation": "risk_factor_for",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0020",
+   "source_name": "Mrs. Wood",
+   "target_name": "emergency room",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0030",
+   "source_name": "Mrs. Wood",
+   "target_name": "pe abdomen",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0031",
+   "source_name": "Mrs. Wood",
+   "target_name": "anti gu",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0032",
+   "source_name": "Mrs. Wood",
+   "target_name": "vaginal exam",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0003",
+   "source_name": "Mrs. Wood",
+   "target_name": "no stones",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 3,
+  "n_entities_pre_merge": 73,
+  "n_nodes": 65,
+  "n_relations": 23,
+  "seconds": 198.6,
+  "n_findings": 33,
+  "n_findings_raw": 33,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0033",
+   "target": "n0003",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0034",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0035",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0036",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0014",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0039",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0040",
+   "target": "n0004",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0011"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0018",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0011"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0018",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0011"
+   ]
+  },
+  {
+   "source": "n0042",
+   "target": "n0004",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0011"
+   ]
+  },
+  {
+   "source": "n0043",
+   "target": "n0018",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0011"
+   ]
+  },
+  {
+   "source": "n0043",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0011"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0011"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0018",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0011"
+   ]
+  },
+  {
+   "source": "n0045",
+   "target": "n0020",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0011"
+   ]
+  },
+  {
+   "source": "n0045",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0011"
+   ]
+  },
+  {
+   "source": "n0046",
+   "target": "n0025",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0046",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0047",
+   "target": "n0025",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0048",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0025",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0025",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0025",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0025",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0025",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0025",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0004",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0014",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0004",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0030",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0014",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0062",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0003",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  }
+ ]
+}

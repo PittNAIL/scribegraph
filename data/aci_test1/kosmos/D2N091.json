@@ -1,0 +1,904 @@
+{
+ "nodes": [
+  {
+   "id": "test1_3_n0001",
+   "name": "Jerry",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Jerry",
+    "age": "54 years",
+    "gender": "male",
+    "hobbies": "traveling",
+    "patient_agreement": "will follow up in 2 weeks or sooner if symptoms worsen"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0038",
+    "t0039",
+    "t0040",
+    "t0041",
+    "t0042",
+    "t0043"
+   ],
+   "mentions": [
+    "54 year old",
+    "Jerry",
+    "male",
+    "patient"
+   ]
+  },
+  {
+   "id": "test1_3_n0002",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "primary care doctor"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0005"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez",
+    "clinician"
+   ]
+  },
+  {
+   "id": "test1_3_n0003",
+   "name": "osteoporosis",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "body_site": "bones",
+    "impact": "wakes me up at night"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0009",
+    "t0037"
+   ],
+   "mentions": [
+    "osteoporosis"
+   ]
+  },
+  {
+   "id": "test1_3_n0004",
+   "name": "multiple sclerosis",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "duration": "about six months ago"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0039"
+   ],
+   "mentions": [
+    "multiple sclerosis"
+   ]
+  },
+  {
+   "id": "test1_3_n0005",
+   "name": "insomnia",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "impact": "wakes me up at night"
+   },
+   "turn_ids": [
+    "t0007",
+    "t0027"
+   ],
+   "mentions": [
+    "insomnia"
+   ]
+  },
+  {
+   "id": "test1_3_n0006",
+   "name": "neurologist",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "neurologist",
+    "name": "neurologist"
+   },
+   "turn_ids": [
+    "t0015",
+    "t0016",
+    "t0039"
+   ],
+   "mentions": [
+    "neurologist"
+   ]
+  },
+  {
+   "id": "test1_3_n0007",
+   "name": "Fosamax (current)",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "medication refill ordered",
+    "value_text": "fosamax 1 tab per week",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0009",
+    "t0031",
+    "t0033",
+    "t0037",
+    "t0038",
+    "t0039"
+   ],
+   "mentions": [
+    "1 tab per week",
+    "11 refills",
+    "fosamax",
+    "heart"
+   ]
+  },
+  {
+   "id": "test1_3_n0008",
+   "name": "annual exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "annual exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "screening",
+    "procedure_date": "today"
+   },
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "annual exam"
+   ]
+  },
+  {
+   "id": "test1_3_n0009",
+   "name": "traveling",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "traveling",
+    "activity_context": "all over the country",
+    "activity_duration": "summer",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "traveling"
+   ]
+  },
+  {
+   "id": "test1_3_n0010",
+   "name": "lack of sleep",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "persistent",
+    "impact": "wakes me up at night"
+   },
+   "turn_ids": [
+    "t0006",
+    "t0007"
+   ],
+   "mentions": [
+    "lack of sleep"
+   ]
+  },
+  {
+   "id": "test1_3_n0011",
+   "name": "fosamax (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "indication": "for osteoporosis",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0009",
+    "t0037",
+    "t0038",
+    "t0039"
+   ],
+   "mentions": [
+    "fosamax"
+   ]
+  },
+  {
+   "id": "test1_3_n0012",
+   "name": "melatonin (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "used to take"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "melatonin"
+   ]
+  },
+  {
+   "id": "test1_3_n0013",
+   "name": "meditation",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "meditation",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "meditation"
+   ]
+  },
+  {
+   "id": "test1_3_n0014",
+   "name": "stretching",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "stretching",
+    "activity_frequency": "daily",
+    "activity_context": "when Jerry gets up",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "stretching"
+   ]
+  },
+  {
+   "id": "test1_3_n0015",
+   "name": "joints",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "issues with Jerry's joints",
+    "context": "during discussion of osteoporosis treatment"
+   },
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "joints"
+   ]
+  },
+  {
+   "id": "test1_3_n0016",
+   "name": "medication (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020"
+   ],
+   "mentions": [
+    "medication"
+   ]
+  },
+  {
+   "id": "test1_3_n0017",
+   "name": "broken bones",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "broken bones"
+   ]
+  },
+  {
+   "id": "test1_3_n0018",
+   "name": "chest pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "chest pain"
+   ]
+  },
+  {
+   "id": "test1_3_n0019",
+   "name": "shortness of breath",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "shortness of breath"
+   ]
+  },
+  {
+   "id": "test1_3_n0020",
+   "name": "knee surgery",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "surgery",
+    "procedure_body_site": "knee",
+    "procedure_status": "completed"
+   },
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "knee surgery"
+   ]
+  },
+  {
+   "id": "test1_3_n0021",
+   "name": "vital signs",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "vital signs",
+    "value_text": "look really good",
+    "context": "during visit",
+    "notes": "examined in the office"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "vital signs"
+   ]
+  },
+  {
+   "id": "test1_3_n0022",
+   "name": "respiratory exam",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "respiratory exam",
+    "value_text": "nice and clear",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "lungs"
+   ]
+  },
+  {
+   "id": "test1_3_n0023",
+   "name": "weakness of lower extremities",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "lower extremities",
+    "severity": "some",
+    "status": "active",
+    "temporality": "persistent",
+    "notes": "right is about 4 out of 5, left is about 3 out of 5"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "4 out of 5",
+    "left",
+    "lower extremities",
+    "right",
+    "weakness"
+   ]
+  },
+  {
+   "id": "test1_3_n0024",
+   "name": "neurological exam",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "neurological exam",
+    "value_text": "really good",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "3 out of 5",
+    "reflexes"
+   ]
+  },
+  {
+   "id": "test1_3_n0025",
+   "name": "arthritic changes of right knee",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "right knee",
+    "status": "active",
+    "temporality": "persistent"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "arthritic changes",
+    "right knee"
+   ]
+  },
+  {
+   "id": "test1_3_n0026",
+   "name": "right knee x-ray",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "interpretation": "normal",
+    "notes": "shows some changes from arthritis"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "right knee x-ray"
+   ]
+  },
+  {
+   "id": "test1_3_n0027",
+   "name": "arthritis",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "right knee",
+    "status": "active",
+    "notes": "shows some changes from arthritis"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "arthritis"
+   ]
+  },
+  {
+   "id": "test1_3_n0028",
+   "name": "fosamax (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "indication": "osteoporosis",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "fosamax"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_3_n0001",
+   "target": "test1_3_n0002",
+   "source_name": "Jerry",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "has_provider",
+   "explanation": "Jerry is seen by Dr. Rafael Gomez, indicating a provider-patient relationship.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0002",
+    "t0005"
+   ]
+  },
+  {
+   "source": "test1_3_n0001",
+   "target": "test1_3_n0003",
+   "source_name": "Jerry",
+   "target_name": "osteoporosis",
+   "relation": "has_condition",
+   "explanation": "Jerry has osteoporosis as part of his past medical history.",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0009",
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_3_n0001",
+   "target": "test1_3_n0004",
+   "source_name": "Jerry",
+   "target_name": "multiple sclerosis",
+   "relation": "has_condition",
+   "explanation": "Jerry has multiple sclerosis as part of his past medical history.",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0015",
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_3_n0001",
+   "target": "test1_3_n0005",
+   "source_name": "Jerry",
+   "target_name": "insomnia",
+   "relation": "has_symptom",
+   "explanation": "Jerry endorses insomnia as a symptom.",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_3_n0001",
+   "target": "test1_3_n0006",
+   "source_name": "Jerry",
+   "target_name": "neurologist",
+   "relation": "has_provider",
+   "explanation": "Jerry sees a neurologist for his multiple sclerosis.",
+   "evidence_turn_ids": [
+    "t0015",
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_3_n0001",
+   "target": "test1_3_n0008",
+   "source_name": "Jerry",
+   "target_name": "annual exam",
+   "relation": "has_procedure",
+   "explanation": "Jerry is undergoing an annual exam.",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "test1_3_n0001",
+   "target": "test1_3_n0009",
+   "source_name": "Jerry",
+   "target_name": "traveling",
+   "relation": "has_activity",
+   "explanation": "Jerry has been traveling all over the country.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_3_n0001",
+   "target": "test1_3_n0011",
+   "source_name": "Jerry",
+   "target_name": "fosamax (current)",
+   "relation": "has_medication",
+   "explanation": "Jerry has tried melatonin for his insomnia.",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "test1_3_n0001",
+   "target": "test1_3_n0014",
+   "source_name": "Jerry",
+   "target_name": "stretching",
+   "relation": "has_activity",
+   "explanation": "Jerry performs stretching out every morning when Jerry gets up.",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "test1_3_n0001",
+   "target": "test1_3_n0016",
+   "source_name": "Jerry",
+   "target_name": "medication (current)",
+   "relation": "has_medication",
+   "explanation": "Jerry is currently taking medication for his multiple sclerosis.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_3_n0001",
+   "target": "test1_3_n0018",
+   "source_name": "Jerry",
+   "target_name": "chest pain",
+   "relation": "denies_condition",
+   "explanation": "Jerry denies experiencing chest pain.",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0028"
+   ]
+  },
+  {
+   "source": "test1_3_n0001",
+   "target": "test1_3_n0019",
+   "source_name": "Jerry",
+   "target_name": "shortness of breath",
+   "relation": "denies_condition",
+   "explanation": "Jerry denies experiencing shortness of breath.",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0028"
+   ]
+  },
+  {
+   "source": "test1_3_n0001",
+   "target": "test1_3_n0020",
+   "source_name": "Jerry",
+   "target_name": "knee surgery",
+   "relation": "has_procedure",
+   "explanation": "Jerry had knee surgery in the past.",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "test1_3_n0001",
+   "target": "test1_3_n0021",
+   "source_name": "Jerry",
+   "target_name": "vital signs",
+   "relation": "has_observation",
+   "explanation": "Jerry's respiratory exam showed that his lungs are nice and clear.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_3_n0001",
+   "target": "test1_3_n0027",
+   "source_name": "Jerry",
+   "target_name": "arthritis",
+   "relation": "has_condition",
+   "explanation": "Jerry is documented as having arthritis in his right knee.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_3_n0001",
+   "target": "test1_3_n0028",
+   "source_name": "Jerry",
+   "target_name": "fosamax (current)",
+   "relation": "has_medication",
+   "explanation": "Jerry is currently taking fosamax for osteoporosis.",
+   "evidence_turn_ids": [
+    "t0037",
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_3_n0003",
+   "target": "test1_3_n0002",
+   "source_name": "osteoporosis",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that Jerry has osteoporosis.",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0009",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_3_n0004",
+   "target": "test1_3_n0002",
+   "source_name": "multiple sclerosis",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that Jerry has multiple sclerosis.",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0015",
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_3_n0008",
+   "target": "test1_3_n0002",
+   "source_name": "annual exam",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that Jerry had an annual exam.",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "test1_3_n0009",
+   "target": "test1_3_n0002",
+   "source_name": "traveling",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that Jerry has been traveling and experiencing lack of sleep.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_3_n0010",
+   "target": "test1_3_n0002",
+   "source_name": "lack of sleep",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that Jerry has lack of sleep.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_3_n0011",
+   "target": "test1_3_n0003",
+   "source_name": "fosamax (current)",
+   "target_name": "osteoporosis",
+   "relation": "indicated_for",
+   "explanation": "Fosamax is indicated for treating osteoporosis.",
+   "evidence_turn_ids": [
+    "t0009",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_3_n0007",
+   "target": "test1_3_n0006",
+   "source_name": "Fosamax (current)",
+   "target_name": "neurologist",
+   "relation": "documented_by",
+   "explanation": "The clinician documents the Fosamax refill order.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_3_n0026",
+   "target": "test1_3_n0027",
+   "source_name": "right knee x-ray",
+   "target_name": "arthritis",
+   "relation": "supports_diagnosis_of",
+   "explanation": "The x-ray of the right knee shows changes from arthritis, supporting the diagnosis of arthritis.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_3_n0001",
+   "target": "test1_3_n0017",
+   "source_name": "Jerry",
+   "target_name": "broken bones",
+   "relation": "denies_condition",
+   "explanation": "Jerry denies having broken bones recently.",
+   "evidence_turn_ids": [
+    "t0011",
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_3_n0005",
+   "target": "test1_3_n0002",
+   "source_name": "insomnia",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents Jerry's insomnia.",
+   "evidence_turn_ids": [
+    "t0007",
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_3_n0007",
+   "target": "test1_3_n0002",
+   "source_name": "Fosamax (current)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents Jerry's current use of Fosamax.",
+   "evidence_turn_ids": [
+    "t0009",
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_3_n0016",
+   "target": "test1_3_n0002",
+   "source_name": "medication (current)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents Jerry's current use of medication for multiple sclerosis.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_3_n0002",
+   "target": "test1_3_n0021",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "vital signs",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez noted that Jerry's respiratory exam showed clear lungs during the visit.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_3_n0002",
+   "target": "test1_3_n0022",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "respiratory exam",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez noted that Jerry's neurological exam showed good reflexes during the visit.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  }
+ ]
+}

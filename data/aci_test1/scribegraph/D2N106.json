@@ -1,0 +1,1862 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "Charles",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0003",
+    "t0004",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0021",
+    "t0023",
+    "t0025",
+    "t0029",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0038",
+    "t0039",
+    "t0040",
+    "t0041",
+    "t0042",
+    "t0043",
+    "t0044",
+    "t0045",
+    "t0046",
+    "t0047",
+    "t0048",
+    "t0049",
+    "t0050",
+    "t0051",
+    "t0052",
+    "t0053",
+    "t0055",
+    "t0057",
+    "t0059",
+    "t0061",
+    "t0062"
+   ],
+   "mentions": [
+    "Charles"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0001",
+    "t0055"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "recording device",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "documentation"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "recording device"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "two years ago",
+   "type": "TIME",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "two years ago"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "big plot of land",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "big plot of land"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "hunter",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "hunting"
+   },
+   "turn_ids": [
+    "t0008",
+    "t0009"
+   ],
+   "mentions": [
+    "hunter"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "venison",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0010",
+    "t0011"
+   ],
+   "mentions": [
+    "venison"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "shortness of breath",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "catches breath more often",
+    "onset": "last time"
+   },
+   "turn_ids": [
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0031"
+   ],
+   "mentions": [
+    "shortness of breath"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "allergies",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "eyes watering",
+    "status": "past"
+   },
+   "turn_ids": [
+    "t0025",
+    "t0043"
+   ],
+   "mentions": [
+    "allergies"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "urgent care",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "urgent care"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "nebulizer",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "note": "helped with shortness of breath",
+    "purpose": "helped with shortness of breath",
+    "status": "past"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "nebulizer"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "inhaler",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "status": "current",
+    "note": "used when symptoms come on"
+   },
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "inhaler"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "rash",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "with any of these symptoms"
+   },
+   "turn_ids": [
+    "t0033",
+    "t0055"
+   ],
+   "mentions": [
+    "rash"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "nausea",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "nausea"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "vomiting",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "vomiting"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "heavy drinking",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "drinking",
+    "status": "current",
+    "note": "triggers diarrhea"
+   },
+   "turn_ids": [
+    "t0037",
+    "t0038",
+    "t0040"
+   ],
+   "mentions": [
+    "heavy drinking"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "diarrhea",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "after heavy drinking"
+   },
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "diarrhea"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "lip",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "both",
+    "note": "swelling"
+   },
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "lip"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "throat",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "both",
+    "note": "swelling"
+   },
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "throat"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "cat",
+   "type": "ACTIVITY",
+   "attributes": {
+    "context": "near cat",
+    "note": "triggers symptoms"
+   },
+   "turn_ids": [
+    "t0045",
+    "t0046",
+    "t0047",
+    "t0048"
+   ],
+   "mentions": [
+    "cat"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "outside the house",
+   "type": "ACTIVITY",
+   "attributes": {
+    "context": "outside",
+    "note": "triggers symptoms"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "outside the house"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "symptoms",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "come on in various situations"
+   },
+   "turn_ids": [
+    "t0045",
+    "t0046",
+    "t0051",
+    "t0053"
+   ],
+   "mentions": [
+    "symptoms"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "travel",
+   "type": "ACTIVITY",
+   "attributes": {
+    "status": "past",
+    "note": "no travel"
+   },
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "travel"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "doctor",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "doctor"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "physical exam",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "physical exam"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "physical exam"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "pulse ox",
+   "type": "LAB_TEST",
+   "attributes": {
+    "result": "good",
+    "value": "normal"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "pulse ox",
+    "vital signs"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "pulse",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "value": "okay"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "pulse"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "angioedema",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "no swelling of lips"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "angioedema"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "stridor",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "no audible stridor"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "stridor"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "wheezing",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "location": "lungs",
+    "note": "faint expiratory wheezing bilaterally"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "wheezing"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "chest x-ray",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "chest x-ray",
+    "status": "past",
+    "note": "taken when Charles came in"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "chest x-ray"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "pulmonary function test",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "pulmonary function test",
+    "status": "past",
+    "note": "both normal"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "pulmonary function test"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "allergic asthma",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "new",
+    "note": "diagnosed"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "allergic asthma"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "albuterol inhaler",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "continue use"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "albuterol inhaler"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "Singulair",
+   "type": "MEDICATION",
+   "attributes": {
+    "dose": "ten milligrams",
+    "frequency": "once daily",
+    "note": "prescribed to help decrease occurrences of asthma"
+   },
+   "turn_ids": [
+    "t0055",
+    "t0057"
+   ],
+   "mentions": [
+    "Singulair"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "skin testing",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "allergy testing",
+    "status": "planned",
+    "note": "proceed with",
+    "intent": "target what the triggers"
+   },
+   "turn_ids": [
+    "t0059",
+    "t0061"
+   ],
+   "mentions": [
+    "allergy testing",
+    "skin testing"
+   ]
+  },
+  {
+   "id": "n0037",
+   "name": "Charles' doctor",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0061",
+    "t0062"
+   ],
+   "mentions": [
+    "Charles' doctor"
+   ]
+  },
+  {
+   "id": "n0038",
+   "name": "next week",
+   "type": "TIME",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "next week"
+   ]
+  },
+  {
+   "id": "n0039",
+   "name": "blood",
+   "type": "LAB_TEST",
+   "attributes": {
+    "note": "more testing in Charles' blood"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "blood"
+   ]
+  },
+  {
+   "id": "n0040",
+   "name": "immunotherapy",
+   "type": "PROCEDURE",
+   "attributes": {
+    "note": "if skin testing is unsuccessful"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "immunotherapy"
+   ]
+  },
+  {
+   "id": "n0041",
+   "name": "cats",
+   "type": "OTHER",
+   "attributes": {
+    "note": "should Charles bring cats"
+   },
+   "turn_ids": [
+    "t0062"
+   ],
+   "mentions": [
+    "cats"
+   ]
+  },
+  {
+   "id": "n0042",
+   "name": "Patient reports shortness of breath",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "Patient reports shortness of breath"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "shortness of breath"
+    ]
+   }
+  },
+  {
+   "id": "n0043",
+   "name": "Patient has a dog with watery eyes",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "Patient has a dog with watery eyes"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "dog",
+     "watery eyes"
+    ]
+   }
+  },
+  {
+   "id": "n0044",
+   "name": "Patient visited urgent care previously for shortness of breath",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Patient visited urgent care previously for shortness of breath"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "urgent care",
+     "shortness of breath"
+    ]
+   }
+  },
+  {
+   "id": "n0045",
+   "name": "Nebulizer treatment provided relief during previous shortness of breath episode",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Nebulizer treatment provided relief during previous shortness of breath episode"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "nebulizer",
+     "shortness of breath"
+    ]
+   }
+  },
+  {
+   "id": "n0046",
+   "name": "Charles experienced shortness of breath previously, which improved with a nebulizer treatment at urgent care.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Charles experienced shortness of breath previously, which improved with a nebulizer treatment at urgent care."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "shortness of breath",
+     "nebulizer"
+    ]
+   }
+  },
+  {
+   "id": "n0047",
+   "name": "Charles uses an inhaler prescribed by urgent care when symptoms of shortness of breath occur.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "Charles uses an inhaler prescribed by urgent care when symptoms of shortness of breath occur."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "inhaler",
+     "shortness of breath"
+    ]
+   }
+  },
+  {
+   "id": "n0048",
+   "name": "Charles does not experience a rash with the symptoms.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "Charles does not experience a rash with the symptoms."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "rash"
+    ]
+   }
+  },
+  {
+   "id": "n0049",
+   "name": "Charles does not have nausea or vomiting associated with the symptoms.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "Charles does not have nausea or vomiting associated with the symptoms."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "nausea",
+     "vomiting"
+    ]
+   }
+  },
+  {
+   "id": "n0050",
+   "name": "Charles experiences diarrhea after heavy drinking.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0038",
+    "t0040"
+   ],
+   "mentions": [
+    "Charles experiences diarrhea after heavy drinking."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "diarrhea",
+     "heavy drinking"
+    ]
+   }
+  },
+  {
+   "id": "n0051",
+   "name": "Charles does not experience lip or throat swelling with the symptoms.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0042"
+   ],
+   "mentions": [
+    "Charles does not experience lip or throat swelling with the symptoms."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lip",
+     "throat swelling"
+    ]
+   }
+  },
+  {
+   "id": "n0052",
+   "name": "Charles does not have a history of allergies.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0044"
+   ],
+   "mentions": [
+    "Charles does not have a history of allergies."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "allergies"
+    ]
+   }
+  },
+  {
+   "id": "n0053",
+   "name": "Charles notices symptoms in the presence of a cat, outside the house, and inside the house without the cat.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0046",
+    "t0048"
+   ],
+   "mentions": [
+    "Charles notices symptoms in the presence of a cat, outside the house, and inside the house without the cat."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "symptoms",
+     "cat",
+     "outside the house"
+    ]
+   }
+  },
+  {
+   "id": "n0054",
+   "name": "Charles does not have any symptoms currently.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0052",
+    "t0054"
+   ],
+   "mentions": [
+    "Charles does not have any symptoms currently."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "symptoms"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "Charles' vital signs are good.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "Charles' vital signs are good."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "vital signs"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "Charles' pulse is normal.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "Charles' pulse is normal."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pulse",
+     "pulse ox"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "Charles does not have a rash.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "Charles does not have a rash."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "rash"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "Charles does not have angioedema.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "Charles does not have angioedema."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "angioedema"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "Charles does not have stridor.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "Charles does not have stridor."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "stridor"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "Charles has faint expiratory wheezing bilaterally in all lung fields.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "Charles has faint expiratory wheezing bilaterally in all lung fields."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "wheezing"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "Charles' chest x-ray was normal.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "Charles' chest x-ray was normal."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chest x-ray"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "Charles' pulmonary function test was normal.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "Charles' pulmonary function test was normal."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pulmonary function test"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "Charles has newly diagnosed allergic asthma.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "Charles has newly diagnosed allergic asthma."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "allergic asthma"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Charles should continue using the albuterol inhaler.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "Charles should continue using the albuterol inhaler."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "albuterol inhaler"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "Charles' doctor prescribed Singulair 10 mg.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "Charles' doctor prescribed Singulair 10 mg."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Singulair"
+    ]
+   }
+  },
+  {
+   "id": "n0066",
+   "name": "Charles should take Singulair once daily.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0057"
+   ],
+   "mentions": [
+    "Charles should take Singulair once daily."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Singulair"
+    ]
+   }
+  },
+  {
+   "id": "n0067",
+   "name": "Charles has never had an allergy test before.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0060"
+   ],
+   "mentions": [
+    "Charles has never had an allergy test before."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "allergy testing"
+    ]
+   }
+  },
+  {
+   "id": "n0068",
+   "name": "Skin testing will be performed to identify triggers.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Skin testing will be performed to identify triggers."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "skin testing"
+    ]
+   }
+  },
+  {
+   "id": "n0069",
+   "name": "Charles' doctor wants to schedule skin testing for next week.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Charles' doctor wants to schedule skin testing for next week."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Charles' doctor",
+     "next week",
+     "skin testing"
+    ]
+   }
+  },
+  {
+   "id": "n0070",
+   "name": "If skin testing is unsuccessful, further blood tests and immunotherapy may be considered.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "If skin testing is unsuccessful, further blood tests and immunotherapy may be considered."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood",
+     "immunotherapy"
+    ]
+   }
+  },
+  {
+   "id": "n0071",
+   "name": "Charles should bring his cats to the appointment.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0062",
+    "t0063"
+   ],
+   "mentions": [
+    "Charles should bring his cats to the appointment."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "cats"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "Charles",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "Charles",
+   "target_name": "hunter",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0008",
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0008",
+   "source_name": "Charles",
+   "target_name": "shortness of breath",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0020",
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0009",
+   "source_name": "Charles",
+   "target_name": "allergies",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0008",
+   "target": "n0001",
+   "source_name": "shortness of breath",
+   "target_name": "Charles",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0014",
+    "t0015",
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0011",
+   "target": "n0001",
+   "source_name": "nebulizer",
+   "target_name": "Charles",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0016",
+   "source_name": "Charles",
+   "target_name": "heavy drinking",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0017",
+   "source_name": "Charles",
+   "target_name": "diarrhea",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0022",
+   "source_name": "Charles",
+   "target_name": "symptoms",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0046",
+    "t0048"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0023",
+   "source_name": "Charles",
+   "target_name": "travel",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0024",
+   "source_name": "Charles",
+   "target_name": "doctor",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0024",
+   "source_name": "Charles",
+   "target_name": "doctor",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0025",
+   "source_name": "Charles",
+   "target_name": "physical exam",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0026",
+   "source_name": "Charles",
+   "target_name": "pulse ox",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0027",
+   "source_name": "Charles",
+   "target_name": "pulse",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0026",
+   "source_name": "Charles",
+   "target_name": "pulse ox",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0013",
+   "source_name": "Charles",
+   "target_name": "rash",
+   "relation": "denies_condition",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0028",
+   "source_name": "Charles",
+   "target_name": "angioedema",
+   "relation": "denies_condition",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0029",
+   "source_name": "Charles",
+   "target_name": "stridor",
+   "relation": "denies_condition",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0030",
+   "source_name": "Charles",
+   "target_name": "wheezing",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0031",
+   "source_name": "Charles",
+   "target_name": "chest x-ray",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0032",
+   "source_name": "Charles",
+   "target_name": "pulmonary function test",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0033",
+   "source_name": "Charles",
+   "target_name": "allergic asthma",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0024",
+   "target": "n0034",
+   "source_name": "doctor",
+   "target_name": "albuterol inhaler",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0024",
+   "target": "n0035",
+   "source_name": "doctor",
+   "target_name": "Singulair",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0055",
+    "t0057"
+   ]
+  },
+  {
+   "source": "n0035",
+   "target": "n0033",
+   "source_name": "Singulair",
+   "target_name": "allergic asthma",
+   "relation": "prevents",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0036",
+   "source_name": "Charles",
+   "target_name": "skin testing",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0059",
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0036",
+   "source_name": "Charles",
+   "target_name": "skin testing",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0060"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0040",
+   "source_name": "Charles",
+   "target_name": "immunotherapy",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0039",
+   "source_name": "Charles",
+   "target_name": "blood",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0037",
+   "source_name": "Charles",
+   "target_name": "Charles' doctor",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 4,
+  "n_entities_pre_merge": 43,
+  "n_nodes": 71,
+  "n_relations": 31,
+  "seconds": 147.0,
+  "n_findings": 30,
+  "n_findings_raw": 31,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0042",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0045",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0045",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0046",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0046",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0048",
+   "target": "n0013",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0049",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0049",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0050",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0038",
+    "t0040"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0052",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0053",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0046"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0046",
+    "t0048"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0054",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0055",
+   "target": "n0026",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0013",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0029",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0030",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  },
+  {
+   "source": "n0067",
+   "target": "n0036",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0068",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0037",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0038",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0070",
+   "target": "n0039",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0070",
+   "target": "n0040",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0071",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0062"
+   ]
+  }
+ ]
+}

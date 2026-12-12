@@ -1,0 +1,628 @@
+{
+ "nodes": [
+  {
+   "id": "synth_rehab_1_n0001",
+   "name": "patient",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "role": "patient",
+    "relationship": "wife of the patient",
+    "patient_agreement": "will follow up in 2 weeks or sooner if symptoms worsen",
+    "notes": "The patient's right hand is still clumsy and shoulder is tired after the morning routine.",
+    "name": "patient"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0013",
+    "t0014",
+    "t0016",
+    "t0018",
+    "t0021",
+    "t0022",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027"
+   ],
+   "mentions": [
+    "patient",
+    "wife"
+   ]
+  },
+  {
+   "id": "synth_rehab_1_n0002",
+   "name": "right hand clumsiness",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "right hand",
+    "temporality": "persistent",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0008",
+    "t0010",
+    "t0021",
+    "t0022"
+   ],
+   "mentions": [
+    "right arm",
+    "right hand"
+   ]
+  },
+  {
+   "id": "synth_rehab_1_n0003",
+   "name": "clinician",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "clinician"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0013"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez",
+    "clinician"
+   ]
+  },
+  {
+   "id": "synth_rehab_1_n0004",
+   "name": "Follow-up visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "follow-up visit",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_location": "outpatient clinic",
+    "procedure_date": "today"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "follow-up visit"
+   ],
+   "cui": "C0589121"
+  },
+  {
+   "id": "synth_rehab_1_n0005",
+   "name": "Elbow stiff",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "elbow",
+    "temporality": "persistent",
+    "impact": "needs help with bathing and dressing"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "elbow"
+   ],
+   "cui": "C0239272"
+  },
+  {
+   "id": "synth_rehab_1_n0006",
+   "name": "arm strength improvement",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "course": "improving",
+    "impact": "can hold the cup at breakfast"
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "arm"
+   ]
+  },
+  {
+   "id": "synth_rehab_1_n0007",
+   "name": "Chair",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "sit on the chair",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "chair"
+   ],
+   "cui": "C0179847"
+  },
+  {
+   "id": "synth_rehab_1_n0008",
+   "name": "Left side",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "put everything on the left side",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "left side"
+   ],
+   "cui": "C0205091"
+  },
+  {
+   "id": "synth_rehab_1_n0009",
+   "name": "Toothbrush",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "toothbrush mentioned",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "toothbrush"
+   ],
+   "cui": "C0183975"
+  },
+  {
+   "id": "synth_rehab_1_n0010",
+   "name": "Paste",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "paste mentioned",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "paste"
+   ],
+   "cui": "C1321899"
+  },
+  {
+   "id": "synth_rehab_1_n0011",
+   "name": "Razor",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "context": "during visit",
+    "notes": "Used for shaving."
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "razor"
+   ],
+   "cui": "C0336670"
+  },
+  {
+   "id": "synth_rehab_1_n0012",
+   "name": "Assistive button hook",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "Next time we can try the button hook",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "button hook"
+   ],
+   "cui": "C3881596"
+  },
+  {
+   "id": "synth_rehab_1_n0013",
+   "name": "Breakfast",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "holding the cup",
+    "activity_context": "at breakfast"
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "breakfast"
+   ],
+   "cui": "C4553621"
+  },
+  {
+   "id": "synth_rehab_1_n0014",
+   "name": "shoulder tiredness",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "shoulder",
+    "severity": "mild",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "four",
+    "shoulder"
+   ]
+  },
+  {
+   "id": "synth_rehab_1_n0015",
+   "name": "sink routine",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "sink routine",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_body_site": "shoulder",
+    "procedure_outcome": "tolerated well"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "sink routine"
+   ]
+  },
+  {
+   "id": "synth_rehab_1_n0016",
+   "name": "putty squeezes",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_raw": "ten times",
+    "frequency_text": "three times a day",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "home exercise",
+    "putty squeezes",
+    "ten times",
+    "three times a day"
+   ]
+  },
+  {
+   "id": "synth_rehab_1_n0017",
+   "name": "Electric razor",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "use of electric razor",
+    "value_text": "the blade is too hard",
+    "context": "at home"
+   },
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "electric razor"
+   ],
+   "cui": "C0336613"
+  },
+  {
+   "id": "synth_rehab_1_n0018",
+   "name": "Surgical blade",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "use of surgical blade",
+    "value_text": "too hard",
+    "context": "at home"
+   },
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "blade"
+   ],
+   "cui": "C1304643"
+  },
+  {
+   "id": "synth_rehab_1_n0019",
+   "name": "Cup",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "need for cup",
+    "value_text": "needed for rinsing",
+    "context": "at home"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "cup"
+   ],
+   "cui": "C4319644"
+  }
+ ],
+ "relations": [
+  {
+   "source": "synth_rehab_1_n0001",
+   "target": "synth_rehab_1_n0002",
+   "source_name": "patient",
+   "target_name": "right hand clumsiness",
+   "relation": "has_symptom",
+   "explanation": "The patient reports that the right hand is clumsy.",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "synth_rehab_1_n0001",
+   "target": "synth_rehab_1_n0003",
+   "source_name": "patient",
+   "target_name": "clinician",
+   "relation": "evaluated_by",
+   "explanation": "The clinician is evaluating the patient during the encounter.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0012"
+   ]
+  },
+  {
+   "source": "synth_rehab_1_n0001",
+   "target": "synth_rehab_1_n0007",
+   "source_name": "patient",
+   "target_name": "Chair",
+   "relation": "has_observation",
+   "explanation": "The patient plans to sit on the chair during the morning routine.",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "synth_rehab_1_n0001",
+   "target": "synth_rehab_1_n0008",
+   "source_name": "patient",
+   "target_name": "Left side",
+   "relation": "has_observation",
+   "explanation": "The patient plans to put everything on the left side during the morning routine.",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "synth_rehab_1_n0001",
+   "target": "synth_rehab_1_n0017",
+   "source_name": "patient",
+   "target_name": "Electric razor",
+   "relation": "has_observation",
+   "explanation": "The patient uses an electric razor because the blade is too hard.",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "synth_rehab_1_n0001",
+   "target": "synth_rehab_1_n0018",
+   "source_name": "patient",
+   "target_name": "Surgical blade",
+   "relation": "has_observation",
+   "explanation": "The patient finds the blade too hard to use.",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "synth_rehab_1_n0002",
+   "target": "synth_rehab_1_n0005",
+   "source_name": "right hand clumsiness",
+   "target_name": "Elbow stiff",
+   "relation": "associated_with",
+   "explanation": "Right hand clumsiness and elbow stiffness are both mentioned in the context of the patient's difficulties.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "synth_rehab_1_n0012",
+   "target": "synth_rehab_1_n0003",
+   "source_name": "Assistive button hook",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the suggestion to use an assistive button hook.",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "synth_rehab_1_n0001",
+   "target": "synth_rehab_1_n0005",
+   "source_name": "patient",
+   "target_name": "Elbow stiff",
+   "relation": "has_condition",
+   "explanation": "The patient has a condition of 'elbow stiff'.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "synth_rehab_1_n0001",
+   "target": "synth_rehab_1_n0006",
+   "source_name": "patient",
+   "target_name": "arm strength improvement",
+   "relation": "has_condition",
+   "explanation": "The patient has a condition of 'arm strength improvement'.",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "synth_rehab_1_n0001",
+   "target": "synth_rehab_1_n0009",
+   "source_name": "patient",
+   "target_name": "Toothbrush",
+   "relation": "has_observation",
+   "explanation": "The patient has an observation of 'toothbrush mentioned'.",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "synth_rehab_1_n0001",
+   "target": "synth_rehab_1_n0010",
+   "source_name": "patient",
+   "target_name": "Paste",
+   "relation": "has_observation",
+   "explanation": "The patient mentions 'paste' during the morning routine at the sink.",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "synth_rehab_1_n0001",
+   "target": "synth_rehab_1_n0011",
+   "source_name": "patient",
+   "target_name": "Razor",
+   "relation": "has_observation",
+   "explanation": "The patient mentions 'razor' during the morning routine at the sink.",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "synth_rehab_1_n0001",
+   "target": "synth_rehab_1_n0013",
+   "source_name": "patient",
+   "target_name": "Breakfast",
+   "relation": "has_activity",
+   "explanation": "The patient mentions holding the cup at breakfast.",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "synth_rehab_1_n0001",
+   "target": "synth_rehab_1_n0019",
+   "source_name": "patient",
+   "target_name": "Cup",
+   "relation": "has_observation",
+   "explanation": "The patient mentions needing a cup for rinsing.",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "synth_rehab_1_n0007",
+   "target": "synth_rehab_1_n0003",
+   "source_name": "Chair",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documents the patient sitting on the chair during the visit.",
+   "evidence_turn_ids": [
+    "t0016",
+    "t0017"
+   ]
+  },
+  {
+   "source": "synth_rehab_1_n0008",
+   "target": "synth_rehab_1_n0003",
+   "source_name": "Left side",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documents the patient putting everything on the left side during the visit.",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "synth_rehab_1_n0009",
+   "target": "synth_rehab_1_n0003",
+   "source_name": "Toothbrush",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the presence of a toothbrush during the visit.",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "synth_rehab_1_n0010",
+   "target": "synth_rehab_1_n0003",
+   "source_name": "Paste",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the presence of paste during the visit.",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "synth_rehab_1_n0011",
+   "target": "synth_rehab_1_n0003",
+   "source_name": "Razor",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the presence of a razor during the visit.",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "synth_rehab_1_n0013",
+   "target": "synth_rehab_1_n0003",
+   "source_name": "Breakfast",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's shoulder tiredness during the visit.",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "synth_rehab_1_n0014",
+   "target": "synth_rehab_1_n0003",
+   "source_name": "shoulder tiredness",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the completion of the sink routine during the visit.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "synth_rehab_1_n0016",
+   "target": "synth_rehab_1_n0003",
+   "source_name": "putty squeezes",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the use of an electric razor at home.",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "synth_rehab_1_n0003",
+   "target": "synth_rehab_1_n0019",
+   "source_name": "clinician",
+   "target_name": "Cup",
+   "relation": "has_observation",
+   "explanation": "The clinician noted the need for a cup for rinsing during the morning routine.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0020"
+   ]
+  }
+ ]
+}

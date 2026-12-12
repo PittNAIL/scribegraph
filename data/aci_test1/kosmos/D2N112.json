@@ -1,0 +1,1451 @@
+{
+ "nodes": [
+  {
+   "id": "test1_24_n0001",
+   "name": "Matthew",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Matthew",
+    "role": "patient",
+    "notes": "Matthew has been dealing with back pain for a long time and recently it has become more severe."
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0011",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0022",
+    "t0024",
+    "t0025",
+    "t0029",
+    "t0031",
+    "t0033"
+   ],
+   "mentions": [
+    "MRI",
+    "Matthew",
+    "lower back pain",
+    "patient"
+   ]
+  },
+  {
+   "id": "test1_24_n0002",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "primary care doctor",
+    "patient_agreement": "agrees with the recommended medical treatment plan"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0003",
+    "t0004",
+    "t0007",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0018",
+    "t0020",
+    "t0029",
+    "t0031",
+    "t0033"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez",
+    "clinician",
+    "electrical tooth ache"
+   ]
+  },
+  {
+   "id": "test1_24_n0003",
+   "name": "back pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "about a month ago",
+    "severity": "severe",
+    "temporality": "persistent",
+    "body_site": "back",
+    "impact": "stops Matthew from exercising, makes Matthew use a cane, and worsens with coughing and sneezing"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0007",
+    "t0008",
+    "t0011",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0018",
+    "t0020",
+    "t0024",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0031"
+   ],
+   "mentions": [
+    "L4 vertebrae",
+    "MRI",
+    "Matthew",
+    "back",
+    "back pain",
+    "big toe",
+    "calf",
+    "chief complaint",
+    "chilly",
+    "coughing",
+    "fracture",
+    "hip",
+    "laying down",
+    "leg",
+    "lower back",
+    "lower back pain",
+    "medications",
+    "pain",
+    "pain with flexion",
+    "sneezing",
+    "weak"
+   ]
+  },
+  {
+   "id": "test1_24_n0004",
+   "name": "pain in left leg",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "left leg",
+    "impact": "radiates down from the lower back, affects Matthew's ability to walk"
+   },
+   "turn_ids": [
+    "t0008",
+    "t0009",
+    "t0011",
+    "t0012",
+    "t0014",
+    "t0020"
+   ],
+   "mentions": [
+    "football",
+    "left leg",
+    "leg",
+    "leg pain",
+    "six out of ten",
+    "thirteen out of ten"
+   ]
+  },
+  {
+   "id": "test1_24_n0005",
+   "name": "numbness and tingling in lower extremities",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "lower extremities",
+    "impact": "weakness in legs, affects Matthew's ability to walk"
+   },
+   "turn_ids": [
+    "t0019",
+    "t0020"
+   ],
+   "mentions": [
+    "chief complaint",
+    "numbness",
+    "tingling",
+    "weakness"
+   ]
+  },
+  {
+   "id": "test1_24_n0006",
+   "name": "physical exam of lower extremities",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "physical exam of lower extremities",
+    "value_text": "four out of five strength in the left leg and five out of five on the right leg, reflexes are brisk, motor and sensory is intact",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0020",
+    "t0031"
+   ],
+   "mentions": [
+    "big toe",
+    "both lower extremities",
+    "brisk",
+    "calf",
+    "five out of five",
+    "four out of five strength",
+    "hip",
+    "intact",
+    "leg",
+    "motor",
+    "reflexes",
+    "sensory"
+   ]
+  },
+  {
+   "id": "test1_24_n0007",
+   "name": "disk herniation at L4 L5 vertebrae",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "result_value": "disk herniation at the level of L4 L5 vertebrae",
+    "interpretation": "significant",
+    "notes": "associated with nerve root impingement"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "L4 L5",
+    "L4 L5 vertebrae",
+    "MRI",
+    "acute disk herniation",
+    "compression",
+    "disk herniation",
+    "nerve",
+    "nerve root impingement"
+   ]
+  },
+  {
+   "id": "test1_24_n0008",
+   "name": "PCP",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "primary care doctor",
+    "name": "PCP"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0011"
+   ],
+   "mentions": [
+    "PCP",
+    "hip"
+   ]
+  },
+  {
+   "id": "test1_24_n0009",
+   "name": "vitals",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "vitals",
+    "value_text": "look good",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "back exam",
+    "bony abnormalities",
+    "bruising",
+    "redness",
+    "vitals"
+   ]
+  },
+  {
+   "id": "test1_24_n0010",
+   "name": "epidural steroid injection",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "epidural steroid injection",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "pain relief",
+    "procedure_body_site": "lumbar spine",
+    "procedure_performer": "primary care doctor",
+    "procedure_location": "outpatient clinic",
+    "procedure_date": "today",
+    "procedure_outcome": "tolerated well"
+   },
+   "turn_ids": [
+    "t0031",
+    "t0033"
+   ],
+   "mentions": [
+    "PT",
+    "injection"
+   ]
+  },
+  {
+   "id": "test1_24_n0011",
+   "name": "follow-up visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "lower back",
+    "procedure_location": "outpatient clinic",
+    "notes": "Patient has been experiencing back pain for a while."
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "follow-up visit"
+   ]
+  },
+  {
+   "id": "test1_24_n0012",
+   "name": "weather",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "weather",
+    "activity_context": "affects back pain",
+    "activity_status": "current",
+    "activity_duration": "past week",
+    "notes": "Weather has been hot and cold, recently chilly."
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "weather"
+   ]
+  },
+  {
+   "id": "test1_24_n0013",
+   "name": "weather",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "weather",
+    "activity_context": "affects back pain",
+    "activity_status": "current",
+    "activity_duration": "past week",
+    "notes": "Weather has been hot and cold, recently chilly."
+   },
+   "turn_ids": [
+    "t0003"
+   ],
+   "mentions": [
+    "weather"
+   ]
+  },
+  {
+   "id": "test1_24_n0014",
+   "name": "long time",
+   "type": "TIME",
+   "class": "Time",
+   "attributes": {
+    "time_text": "long time",
+    "time_kind": "duration",
+    "time_value": "unspecified",
+    "time_unit": "unspecified",
+    "time_granularity": "unspecified",
+    "time_anchor": "onset",
+    "notes": "Refers to the duration of Matthew's back pain."
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "long time"
+   ]
+  },
+  {
+   "id": "test1_24_n0015",
+   "name": "standing",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "standing",
+    "activity_context": "makes back pain worse",
+    "activity_status": "current",
+    "notes": "Standing exacerbates Matthew's back pain."
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "standing"
+   ]
+  },
+  {
+   "id": "test1_24_n0016",
+   "name": "bedridden",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "impact": "needs help with bathing and dressing",
+    "duration": "past month"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "bedridden"
+   ]
+  },
+  {
+   "id": "test1_24_n0017",
+   "name": "back pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "about a month ago",
+    "body_site": "lower back",
+    "impact": "stops me from exercising",
+    "notes": "pain radiates down left leg"
+   },
+   "turn_ids": [
+    "t0008",
+    "t0009"
+   ],
+   "mentions": [
+    "back",
+    "back pain",
+    "pain"
+   ]
+  },
+  {
+   "id": "test1_24_n0018",
+   "name": "sitting",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "sitting",
+    "activity_context": "to relieve back pain"
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "sitting"
+   ]
+  },
+  {
+   "id": "test1_24_n0019",
+   "name": "Coughing and sneezing",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "Coughing and sneezing",
+    "activity_context": "makes back pain worse"
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Coughing",
+    "sneezing"
+   ]
+  },
+  {
+   "id": "test1_24_n0020",
+   "name": "legs",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "weakness",
+    "context": "related to back pain"
+   },
+   "turn_ids": [
+    "t0019",
+    "t0020"
+   ],
+   "mentions": [
+    "legs"
+   ]
+  },
+  {
+   "id": "test1_24_n0021",
+   "name": "patient",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "therapy discussion noted",
+    "value_text": "Matthew's back and legs are weak",
+    "context": "during visit",
+    "notes": "Matthew is pretending to be a difficult patient"
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "patient"
+   ]
+  },
+  {
+   "id": "test1_24_n0022",
+   "name": "difficult patient",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "behavior observation",
+    "value_text": "purposely not answering questions",
+    "context": "during visit",
+    "notes": "Matthew is pretending to be a difficult patient"
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "difficult patient"
+   ]
+  },
+  {
+   "id": "test1_24_n0023",
+   "name": "pain distribution",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "pain distribution observation",
+    "value_text": "back pain radiates to hip, leg, calf, and big toe",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "big toe",
+    "calf",
+    "foot",
+    "hip",
+    "leg"
+   ]
+  },
+  {
+   "id": "test1_24_n0024",
+   "name": "cane",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "use of assistive device",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "support walking",
+    "procedure_body_site": "lower extremities",
+    "procedure_location": "home",
+    "notes": "Matthew uses a cane due to back and leg pain"
+   },
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "cane"
+   ]
+  },
+  {
+   "id": "test1_24_n0025",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "physician",
+    "notes": "Dr. Rafael Gomez is trying to redirect the patient to focus on current symptoms"
+   },
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez"
+   ]
+  },
+  {
+   "id": "test1_24_n0026",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "physician"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez"
+   ]
+  },
+  {
+   "id": "test1_24_n0027",
+   "name": "back pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "severity": "severe",
+    "temporality": "persistent",
+    "body_site": "back",
+    "impact": "Especially sitting in these run office desks"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "back"
+   ]
+  },
+  {
+   "id": "test1_24_n0028",
+   "name": "sitting",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "sitting",
+    "activity_context": "at work"
+   },
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "sitting"
+   ]
+  },
+  {
+   "id": "test1_24_n0029",
+   "name": "office desks",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "context": "at work"
+   },
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "office desks"
+   ]
+  },
+  {
+   "id": "test1_24_n0030",
+   "name": "extension",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "extension",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_body_site": "back",
+    "procedure_performer": "Dr. Rafael Gomez"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "extension"
+   ]
+  },
+  {
+   "id": "test1_24_n0031",
+   "name": "NSAIDs (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "used to take",
+    "indication": "for pain down Matthew's leg and Matthew's lower back pain"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "NSAIDs"
+   ]
+  },
+  {
+   "id": "test1_24_n0032",
+   "name": "epidural steroid injection",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "epidural steroid injection",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "pain relief",
+    "procedure_body_site": "lumbar spine",
+    "procedure_date": "today"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "epidural steroid injection"
+   ]
+  },
+  {
+   "id": "test1_24_n0033",
+   "name": "anti-inflammatory medication (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "about to start",
+    "indication": "for inflammation"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "anti-inflammatory medication"
+   ]
+  },
+  {
+   "id": "test1_24_n0034",
+   "name": "inflammation",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "lumbar spine",
+    "temporality": "persistent",
+    "impact": "causing pain down Matthew's leg and Matthew's lower back pain"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "inflammation"
+   ]
+  },
+  {
+   "id": "test1_24_n0035",
+   "name": "strengthen",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "strengthen",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "area affected by disk herniation",
+    "procedure_location": "physical therapy clinic"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "strengthen"
+   ]
+  },
+  {
+   "id": "test1_24_n0036",
+   "name": "Matthew",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "role": "patient",
+    "notes": "young and otherwise healthy",
+    "name": "Matthew"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "healthy",
+    "young"
+   ]
+  },
+  {
+   "id": "test1_24_n0037",
+   "name": "nurse",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "nurse",
+    "name": "nurse"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "nurse"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_24_n0001",
+   "target": "test1_24_n0003",
+   "source_name": "Matthew",
+   "target_name": "back pain",
+   "relation": "has_symptom",
+   "explanation": "Matthew reports pain in his left leg.",
+   "evidence_turn_ids": [
+    "t0009",
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_24_n0001",
+   "target": "test1_24_n0004",
+   "source_name": "Matthew",
+   "target_name": "pain in left leg",
+   "relation": "has_symptom",
+   "explanation": "Matthew reports numbness and tingling in his lower extremities.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_24_n0001",
+   "target": "test1_24_n0015",
+   "source_name": "Matthew",
+   "target_name": "standing",
+   "relation": "has_activity",
+   "explanation": "Matthew mentions that standing makes his back pain worse.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_24_n0001",
+   "target": "test1_24_n0017",
+   "source_name": "Matthew",
+   "target_name": "back pain",
+   "relation": "has_condition",
+   "explanation": "Matthew has been dealing with back pain for a long time and it has recently become more severe.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0006",
+    "t0008",
+    "t0018",
+    "t0024",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_24_n0001",
+   "target": "test1_24_n0018",
+   "source_name": "Matthew",
+   "target_name": "sitting",
+   "relation": "has_activity",
+   "explanation": "Matthew mentions that sitting helps relieve his back pain.",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "test1_24_n0001",
+   "target": "test1_24_n0019",
+   "source_name": "Matthew",
+   "target_name": "Coughing and sneezing",
+   "relation": "has_activity",
+   "explanation": "Matthew mentions that coughing and sneezing make his back pain worse.",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "test1_24_n0001",
+   "target": "test1_24_n0020",
+   "source_name": "Matthew",
+   "target_name": "legs",
+   "relation": "has_observation",
+   "explanation": "Matthew mentions that his legs are weak, which is an observation related to his back pain.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_24_n0001",
+   "target": "test1_24_n0023",
+   "source_name": "Matthew",
+   "target_name": "pain distribution",
+   "relation": "has_observation",
+   "explanation": "Matthew describes the distribution of his pain, which is an observation.",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "test1_24_n0001",
+   "target": "test1_24_n0024",
+   "source_name": "Matthew",
+   "target_name": "cane",
+   "relation": "has_procedure",
+   "explanation": "Matthew uses a cane to support walking, which is a procedure.",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "test1_24_n0001",
+   "target": "test1_24_n0025",
+   "source_name": "Matthew",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "evaluated_by",
+   "explanation": "Dr. Rafael Gomez evaluates Matthew during the encounter.",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "test1_24_n0001",
+   "target": "test1_24_n0026",
+   "source_name": "Matthew",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "evaluated_by",
+   "explanation": "Dr. Rafael Gomez is evaluating Matthew's condition during the encounter.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_24_n0001",
+   "target": "test1_24_n0028",
+   "source_name": "Matthew",
+   "target_name": "sitting",
+   "relation": "has_activity",
+   "explanation": "Matthew mentions that sitting makes his back pain worse.",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "test1_24_n0001",
+   "target": "test1_24_n0030",
+   "source_name": "Matthew",
+   "target_name": "extension",
+   "relation": "has_procedure",
+   "explanation": "Matthew is undergoing an extension procedure as part of the examination.",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_24_n0001",
+   "target": "test1_24_n0031",
+   "source_name": "Matthew",
+   "target_name": "NSAIDs (current)",
+   "relation": "has_medication",
+   "explanation": "Matthew used to take NSAIDs for pain management.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_24_n0001",
+   "target": "test1_24_n0032",
+   "source_name": "Matthew",
+   "target_name": "epidural steroid injection",
+   "relation": "has_procedure",
+   "explanation": "Matthew is scheduled to receive an epidural steroid injection.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_24_n0001",
+   "target": "test1_24_n0033",
+   "source_name": "Matthew",
+   "target_name": "anti-inflammatory medication (new)",
+   "relation": "has_medication",
+   "explanation": "Matthew is about to start taking anti-inflammatory medication.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_24_n0001",
+   "target": "test1_24_n0034",
+   "source_name": "Matthew",
+   "target_name": "inflammation",
+   "relation": "has_condition",
+   "explanation": "Matthew has inflammation, which is causing pain.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_24_n0001",
+   "target": "test1_24_n0035",
+   "source_name": "Matthew",
+   "target_name": "strengthen",
+   "relation": "has_procedure",
+   "explanation": "Matthew is planned to undergo strengthening exercises as part of the treatment plan.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_24_n0002",
+   "target": "test1_24_n0006",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "physical exam of lower extremities",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez documents the physical exam findings of lower extremities.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_24_n0007",
+   "target": "test1_24_n0002",
+   "source_name": "disk herniation at L4 L5 vertebrae",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "The MRI result indicating disk herniation at L4-L5 vertebrae is documented by Dr. Rafael Gomez.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_24_n0002",
+   "target": "test1_24_n0010",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "epidural steroid injection",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends an epidural steroid injection to Matthew.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_24_n0002",
+   "target": "test1_24_n0031",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "NSAIDs (current)",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends an epidural steroid injection to the patient.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_24_n0002",
+   "target": "test1_24_n0035",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "strengthen",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends strengthening exercises as part of the treatment plan.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_24_n0003",
+   "target": "test1_24_n0004",
+   "source_name": "back pain",
+   "target_name": "pain in left leg",
+   "relation": "causes",
+   "explanation": "Back pain causes pain in the left leg.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_24_n0007",
+   "target": "test1_24_n0003",
+   "source_name": "disk herniation at L4 L5 vertebrae",
+   "target_name": "back pain",
+   "relation": "supports_diagnosis_of",
+   "explanation": "The MRI result supports the diagnosis of back pain.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_24_n0003",
+   "target": "test1_24_n0023",
+   "source_name": "back pain",
+   "target_name": "pain distribution",
+   "relation": "causes",
+   "explanation": "Back pain radiates to hip, leg, calf, and big toe.",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "test1_24_n0031",
+   "target": "test1_24_n0003",
+   "source_name": "NSAIDs (current)",
+   "target_name": "back pain",
+   "relation": "treats",
+   "explanation": "Anti-inflammatory medication is intended to treat inflammation, which is causing pain.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_24_n0033",
+   "target": "test1_24_n0034",
+   "source_name": "anti-inflammatory medication (new)",
+   "target_name": "inflammation",
+   "relation": "treats",
+   "explanation": "The anti-inflammatory medication is intended to treat the inflammation.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_24_n0036",
+   "target": "test1_24_n0034",
+   "source_name": "Matthew",
+   "target_name": "inflammation",
+   "relation": "has_condition",
+   "explanation": "Matthew has inflammation.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_24_n0018",
+   "target": "test1_24_n0002",
+   "source_name": "sitting",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Sitting is documented by Dr. Rafael Gomez as an activity that relieves back pain.",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "test1_24_n0023",
+   "target": "test1_24_n0002",
+   "source_name": "pain distribution",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents that Matthew uses a cane.",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "test1_24_n0025",
+   "target": "test1_24_n0006",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "physical exam of lower extremities",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez noted the physical exam findings of lower extremities during the encounter.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_24_n0025",
+   "target": "test1_24_n0010",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "epidural steroid injection",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends an epidural steroid injection to Matthew.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_24_n0025",
+   "target": "test1_24_n0011",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "follow-up visit",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends a follow-up visit to Matthew.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_24_n0025",
+   "target": "test1_24_n0022",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "difficult patient",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez observes that Matthew is acting like a difficult patient.",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_24_n0025",
+   "target": "test1_24_n0031",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "NSAIDs (current)",
+   "relation": "prescribed",
+   "explanation": "Dr. Rafael Gomez prescribed anti-inflammatory medication to Matthew.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_24_n0025",
+   "target": "test1_24_n0033",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "anti-inflammatory medication (new)",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends strengthening exercises to Matthew.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_24_n0026",
+   "target": "test1_24_n0006",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "physical exam of lower extremities",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez documents the physical exam findings of lower extremities.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_24_n0026",
+   "target": "test1_24_n0020",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "legs",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez noted that the patient's legs were weak during the examination.",
+   "evidence_turn_ids": [
+    "t0020",
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_24_n0026",
+   "target": "test1_24_n0031",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "NSAIDs (current)",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommended an epidural steroid injection to the patient.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_24_n0026",
+   "target": "test1_24_n0035",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "strengthen",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends that Matthew undergo a procedure to strengthen the affected area.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_24_n0036",
+   "target": "test1_24_n0004",
+   "source_name": "Matthew",
+   "target_name": "pain in left leg",
+   "relation": "has_symptom",
+   "explanation": "Matthew reports pain in his left leg.",
+   "evidence_turn_ids": [
+    "t0009",
+    "t0011",
+    "t0012",
+    "t0014",
+    "t0020",
+    "t0024"
+   ]
+  },
+  {
+   "source": "test1_24_n0036",
+   "target": "test1_24_n0012",
+   "source_name": "Matthew",
+   "target_name": "weather",
+   "relation": "denies_activity",
+   "explanation": "Matthew does not mention engaging in weather-related activities, and the context implies that weather affects his back pain rather than being an activity he performs.",
+   "evidence_turn_ids": [
+    "t0003"
+   ]
+  },
+  {
+   "source": "test1_24_n0036",
+   "target": "test1_24_n0015",
+   "source_name": "Matthew",
+   "target_name": "standing",
+   "relation": "denies_activity",
+   "explanation": "Matthew does not deny standing, but standing makes his back pain worse, implying a negative impact rather than denial.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_24_n0036",
+   "target": "test1_24_n0017",
+   "source_name": "Matthew",
+   "target_name": "back pain",
+   "relation": "has_symptom",
+   "explanation": "Matthew reports having back pain.",
+   "evidence_turn_ids": [
+    "t0008",
+    "t0024",
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_24_n0036",
+   "target": "test1_24_n0018",
+   "source_name": "Matthew",
+   "target_name": "sitting",
+   "relation": "denies_activity",
+   "explanation": "Matthew mentions that coughing and sneezing make his back pain worse, implying he does not engage in these activities to alleviate pain.",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "test1_24_n0036",
+   "target": "test1_24_n0021",
+   "source_name": "Matthew",
+   "target_name": "patient",
+   "relation": "has_observation",
+   "explanation": "Matthew reports that his pain radiates from his back to his hip, leg, calf, and big toe.",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "test1_24_n0036",
+   "target": "test1_24_n0028",
+   "source_name": "Matthew",
+   "target_name": "sitting",
+   "relation": "has_activity",
+   "explanation": "Matthew mentions sitting at work.",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "test1_24_n0036",
+   "target": "test1_24_n0029",
+   "source_name": "Matthew",
+   "target_name": "office desks",
+   "relation": "has_observation",
+   "explanation": "Matthew mentions that sitting in office desks makes his back pain worse.",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "test1_24_n0036",
+   "target": "test1_24_n0037",
+   "source_name": "Matthew",
+   "target_name": "nurse",
+   "relation": "has_provider",
+   "explanation": "Dr. Rafael Gomez is the clinician providing care to Matthew.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_24_n0003",
+   "target": "test1_24_n0037",
+   "source_name": "back pain",
+   "target_name": "nurse",
+   "relation": "documented_by",
+   "explanation": "The nurse is involved in documenting the back pain.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_24_n0004",
+   "target": "test1_24_n0037",
+   "source_name": "pain in left leg",
+   "target_name": "nurse",
+   "relation": "documented_by",
+   "explanation": "The nurse is involved in documenting the pain in the left leg.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_24_n0005",
+   "target": "test1_24_n0037",
+   "source_name": "numbness and tingling in lower extremities",
+   "target_name": "nurse",
+   "relation": "documented_by",
+   "explanation": "The nurse is involved in documenting the numbness and tingling in the lower extremities.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_24_n0006",
+   "target": "test1_24_n0037",
+   "source_name": "physical exam of lower extremities",
+   "target_name": "nurse",
+   "relation": "documented_by",
+   "explanation": "The nurse is involved in documenting the disk herniation at L4 L5 vertebrae.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_24_n0009",
+   "target": "test1_24_n0037",
+   "source_name": "vitals",
+   "target_name": "nurse",
+   "relation": "documented_by",
+   "explanation": "The nurse is involved in documenting the vitals.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_24_n0011",
+   "target": "test1_24_n0037",
+   "source_name": "follow-up visit",
+   "target_name": "nurse",
+   "relation": "documented_by",
+   "explanation": "The nurse is involved in documenting the weather context.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_24_n0012",
+   "target": "test1_24_n0037",
+   "source_name": "weather",
+   "target_name": "nurse",
+   "relation": "documented_by",
+   "explanation": "The nurse is involved in documenting the weather context.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_24_n0032",
+   "target": "test1_24_n0037",
+   "source_name": "epidural steroid injection",
+   "target_name": "nurse",
+   "relation": "documented_by",
+   "explanation": "The nurse is going to document the procedure of the epidural steroid injection.",
+   "evidence_turn_ids": [
+    "t0031",
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_24_n0034",
+   "target": "test1_24_n0037",
+   "source_name": "inflammation",
+   "target_name": "nurse",
+   "relation": "documented_by",
+   "explanation": "The nurse is going to document the procedure of strengthening the affected area.",
+   "evidence_turn_ids": [
+    "t0031",
+    "t0033"
+   ]
+  }
+ ]
+}

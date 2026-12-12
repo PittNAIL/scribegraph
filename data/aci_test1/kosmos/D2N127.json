@@ -1,0 +1,1257 @@
+{
+ "nodes": [
+  {
+   "id": "test1_39_n0001",
+   "name": "Brandon",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Brandon",
+    "role": "patient",
+    "patient_agreement": "will follow up in 2 weeks or sooner if symptoms worsen",
+    "notes": "Experienced neck pain following a car crash."
+   },
+   "turn_ids": [
+    "t0001",
+    "t0006",
+    "t0010",
+    "t0023",
+    "t0046",
+    "t0048",
+    "t0072",
+    "t0075"
+   ],
+   "mentions": [
+    "brandon",
+    "fentanyl",
+    "lawyer",
+    "mother",
+    "pain clinic",
+    "pamela",
+    "patient",
+    "surgery"
+   ]
+  },
+  {
+   "id": "test1_39_n0002",
+   "name": "car crash",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "car crash",
+    "activity_context": "multiple incidents",
+    "activity_status": "past",
+    "activity_start_date": "february of this year",
+    "notes": "Associated with neck pain."
+   },
+   "turn_ids": [
+    "t0002",
+    "t0006",
+    "t0019",
+    "t0059"
+   ],
+   "mentions": [
+    "accident",
+    "car crash"
+   ]
+  },
+  {
+   "id": "test1_39_n0003",
+   "name": "neck pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "february of this year",
+    "severity": "severe",
+    "temporality": "persistent",
+    "body_site": "neck",
+    "course": "stable",
+    "duration": "since february of this year",
+    "impact": "stops me from exercising, wakes me up at night, hard to concentrate at work, can't go to work like this",
+    "notes": "Associated with multiple car crashes."
+   },
+   "turn_ids": [
+    "t0001",
+    "t0006",
+    "t0010",
+    "t0012",
+    "t0019",
+    "t0024",
+    "t0028",
+    "t0030",
+    "t0044",
+    "t0050",
+    "t0051",
+    "t0053",
+    "t0054",
+    "t0060",
+    "t0061",
+    "t0064",
+    "t0065",
+    "t0073",
+    "t0074",
+    "t0076"
+   ],
+   "mentions": [
+    "hurts",
+    "neck",
+    "neck hurt",
+    "neck pain",
+    "neck's hurting",
+    "pain",
+    "really hurts"
+   ]
+  },
+  {
+   "id": "test1_39_n0004",
+   "name": "physical exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "physical exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "neck",
+    "procedure_performer": "doctor",
+    "procedure_location": "outpatient clinic",
+    "procedure_date": "today",
+    "procedure_outcome": "tolerated well",
+    "notes": "Performed to assess neck pain."
+   },
+   "turn_ids": [
+    "t0047",
+    "t0049",
+    "t0053",
+    "t0055",
+    "t0056"
+   ],
+   "mentions": [
+    "bony process",
+    "bruises",
+    "bruising",
+    "laceration",
+    "moderate range of movement",
+    "muscle",
+    "pain on palpation",
+    "physical exam",
+    "range of movement",
+    "referral",
+    "swelling"
+   ]
+  },
+  {
+   "id": "test1_39_n0005",
+   "name": "MRI scan",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "planned",
+    "collection_time": "today",
+    "notes": "Ordered to evaluate neck pain and potential fractures."
+   },
+   "turn_ids": [
+    "t0071",
+    "t0072",
+    "t0075",
+    "t0077"
+   ],
+   "mentions": [
+    "mri"
+   ],
+   "cui": "C0024485"
+  },
+  {
+   "id": "test1_39_n0006",
+   "name": "fentanyl (discontinued)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "used to take"
+   },
+   "turn_ids": [
+    "t0024",
+    "t0027",
+    "t0059",
+    "t0075"
+   ],
+   "mentions": [
+    "fentanyl",
+    "x-ray"
+   ]
+  },
+  {
+   "id": "test1_39_n0007",
+   "name": "robaxin (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "1500",
+    "dose_unit": "milligrams",
+    "dose_raw": "fifteen hundred milligrams",
+    "frequency_text": "every six to eight hours",
+    "medication_status": "about to start"
+   },
+   "turn_ids": [
+    "t0073",
+    "t0075"
+   ],
+   "mentions": [
+    "fifteen hundred milligrams",
+    "robaxin",
+    "six to eight hours"
+   ]
+  },
+  {
+   "id": "test1_39_n0008",
+   "name": "follow-up visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "follow-up visit",
+    "procedure_status": "completed"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "follow-up visit"
+   ]
+  },
+  {
+   "id": "test1_39_n0009",
+   "name": "therapist",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "therapist",
+    "name": "therapist"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "therapist"
+   ]
+  },
+  {
+   "id": "test1_39_n0010",
+   "name": "lawyer",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "advice provider",
+    "context": "after car crash"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "lawyer"
+   ]
+  },
+  {
+   "id": "test1_39_n0011",
+   "name": "therapy",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "therapy",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_duration": "a few months"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "therapy"
+   ]
+  },
+  {
+   "id": "test1_39_n0012",
+   "name": "pain clinic visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "visit to pain clinic",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_date": "in february"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "pain clinic"
+   ]
+  },
+  {
+   "id": "test1_39_n0013",
+   "name": "back pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "back",
+    "temporality": "intermittent",
+    "duration": "past few weeks"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "back hurt"
+   ]
+  },
+  {
+   "id": "test1_39_n0014",
+   "name": "car crashes (previous)",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "car crashes",
+    "activity_status": "former"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "previous car crashes"
+   ]
+  },
+  {
+   "id": "test1_39_n0015",
+   "name": "therapy",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "therapy",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "therapy"
+   ]
+  },
+  {
+   "id": "test1_39_n0016",
+   "name": "neck stiffness",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "neck"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "stiffness"
+   ]
+  },
+  {
+   "id": "test1_39_n0017",
+   "name": "incapacitating pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "severity": "severe",
+    "impact": "i can't work"
+   },
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "incapacitating pain",
+    "sharp"
+   ]
+  },
+  {
+   "id": "test1_39_n0018",
+   "name": "headaches",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "headaches"
+   ]
+  },
+  {
+   "id": "test1_39_n0019",
+   "name": "dizziness",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "temporality": "intermittent"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "dizziness"
+   ]
+  },
+  {
+   "id": "test1_39_n0020",
+   "name": "visual disturbances",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "visual disturbances"
+   ]
+  },
+  {
+   "id": "test1_39_n0021",
+   "name": "numbness",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "left arm, right leg"
+   },
+   "turn_ids": [
+    "t0037",
+    "t0040"
+   ],
+   "mentions": [
+    "left arm",
+    "numbness",
+    "right leg"
+   ]
+  },
+  {
+   "id": "test1_39_n0022",
+   "name": "spasms",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no"
+   },
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "spasms"
+   ]
+  },
+  {
+   "id": "test1_39_n0023",
+   "name": "neck pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "neck"
+   },
+   "turn_ids": [
+    "t0044"
+   ],
+   "mentions": [
+    "neck hurts"
+   ]
+  },
+  {
+   "id": "test1_39_n0024",
+   "name": "doctor collins's office",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "location": "doctor collins's office",
+    "name": "doctor collins's office"
+   },
+   "turn_ids": [
+    "t0046"
+   ],
+   "mentions": [
+    "doctor collins's office"
+   ]
+  },
+  {
+   "id": "test1_39_n0025",
+   "name": "fatigue",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "since the accident",
+    "status": "active"
+   },
+   "turn_ids": [
+    "t0057",
+    "t0058"
+   ],
+   "mentions": [
+    "fatigue",
+    "tired"
+   ]
+  },
+  {
+   "id": "test1_39_n0026",
+   "name": "fracture",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "not present",
+    "temporality": "intermittent",
+    "notes": "Patient had an x-ray before the visit, which did not show any fractures."
+   },
+   "turn_ids": [
+    "t0059"
+   ],
+   "mentions": [
+    "fracture"
+   ]
+  },
+  {
+   "id": "test1_39_n0027",
+   "name": "neck sprain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "neck",
+    "status": "active",
+    "impact": "stops me from exercising",
+    "notes": "Diagnosis made after imaging results were reviewed."
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "neck sprain"
+   ]
+  },
+  {
+   "id": "test1_39_n0028",
+   "name": "broken neck",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "not present",
+    "notes": "The patient initially thought their neck might be broken due to pain following a car accident, but imaging ruled out a fracture."
+   },
+   "turn_ids": [
+    "t0065",
+    "t0068"
+   ],
+   "mentions": [
+    "broken",
+    "broken neck"
+   ]
+  },
+  {
+   "id": "test1_39_n0029",
+   "name": "Pamela",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Pamela",
+    "role": "clinician"
+   },
+   "turn_ids": [
+    "t0070",
+    "t0071"
+   ],
+   "mentions": [
+    "Pamela",
+    "pamela"
+   ]
+  },
+  {
+   "id": "test1_39_n0030",
+   "name": "CT scan",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "planned",
+    "notes": "Initially considered, but upgraded to MRI for more thorough imaging."
+   },
+   "turn_ids": [
+    "t0071"
+   ],
+   "mentions": [
+    "ct"
+   ],
+   "cui": "C0040405"
+  },
+  {
+   "id": "test1_39_n0031",
+   "name": "fentanyl (discontinued)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "used to take"
+   },
+   "turn_ids": [
+    "t0024",
+    "t0026",
+    "t0074",
+    "t0076"
+   ],
+   "mentions": [
+    "fentanyl"
+   ]
+  },
+  {
+   "id": "test1_39_n0032",
+   "name": "neck examination",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "neck examination",
+    "value_text": "bruising and swelling",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0053",
+    "t0054",
+    "t0055",
+    "t0056",
+    "t0073"
+   ],
+   "mentions": [
+    "bruising",
+    "swelling"
+   ]
+  },
+  {
+   "id": "test1_39_n0033",
+   "name": "ice application",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "ice application",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "pain relief",
+    "procedure_body_site": "neck",
+    "procedure_location": "home"
+   },
+   "turn_ids": [
+    "t0073"
+   ],
+   "mentions": [
+    "ice"
+   ]
+  },
+  {
+   "id": "test1_39_n0034",
+   "name": "neck exercises",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "neck exercises",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "neck",
+    "procedure_location": "home"
+   },
+   "turn_ids": [
+    "t0073"
+   ],
+   "mentions": [
+    "exercises"
+   ]
+  },
+  {
+   "id": "test1_39_n0035",
+   "name": "referral to pain medicine",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "referral to pain medicine",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "pain relief"
+   },
+   "turn_ids": [
+    "t0075"
+   ],
+   "mentions": [
+    "pain medicine",
+    "refer"
+   ]
+  },
+  {
+   "id": "test1_39_n0036",
+   "name": "heat pad application",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "heat pad application",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "pain relief"
+   },
+   "turn_ids": [
+    "t0075"
+   ],
+   "mentions": [
+    "heat pad"
+   ]
+  },
+  {
+   "id": "test1_39_n0037",
+   "name": "application of icyhot",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "application of icyhot",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "pain relief"
+   },
+   "turn_ids": [
+    "t0075"
+   ],
+   "mentions": [
+    "icyhot"
+   ]
+  },
+  {
+   "id": "test1_39_n0038",
+   "name": "application of biofreeze",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "application of biofreeze",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "pain relief"
+   },
+   "turn_ids": [
+    "t0075"
+   ],
+   "mentions": [
+    "biofreeze"
+   ]
+  },
+  {
+   "id": "test1_39_n0039",
+   "name": "physical therapy",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "physical therapy",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic"
+   },
+   "turn_ids": [
+    "t0075"
+   ],
+   "mentions": [
+    "physical therapy"
+   ]
+  },
+  {
+   "id": "test1_39_n0040",
+   "name": "local injections",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "local injections",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "pain relief"
+   },
+   "turn_ids": [
+    "t0075"
+   ],
+   "mentions": [
+    "local injections"
+   ]
+  },
+  {
+   "id": "test1_39_n0041",
+   "name": "robaxin",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "notes": "alternative to fentanyl for pain management"
+   },
+   "turn_ids": [
+    "t0075"
+   ],
+   "mentions": [
+    "pain medication"
+   ]
+  },
+  {
+   "id": "test1_39_n0042",
+   "name": "work",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "going to work",
+    "activity_status": "current",
+    "activity_context": "due to pain, unable to attend",
+    "notes": "patient is given time off until further evaluation"
+   },
+   "turn_ids": [
+    "t0076",
+    "t0077"
+   ],
+   "mentions": [
+    "work"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_39_n0001",
+   "target": "test1_39_n0002",
+   "source_name": "Brandon",
+   "target_name": "car crash",
+   "relation": "has_activity",
+   "explanation": "Brandon experienced multiple car crashes in the past.",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_39_n0001",
+   "target": "test1_39_n0003",
+   "source_name": "Brandon",
+   "target_name": "neck pain",
+   "relation": "has_condition",
+   "explanation": "Brandon is experiencing neck pain.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0006",
+    "t0010",
+    "t0012",
+    "t0054",
+    "t0056",
+    "t0060",
+    "t0064"
+   ]
+  },
+  {
+   "source": "test1_39_n0001",
+   "target": "test1_39_n0004",
+   "source_name": "Brandon",
+   "target_name": "physical exam",
+   "relation": "has_procedure",
+   "explanation": "Brandon underwent a physical exam.",
+   "evidence_turn_ids": [
+    "t0049",
+    "t0053"
+   ]
+  },
+  {
+   "source": "test1_39_n0001",
+   "target": "test1_39_n0006",
+   "source_name": "Brandon",
+   "target_name": "fentanyl (discontinued)",
+   "relation": "has_medication",
+   "explanation": "Brandon used to take fentanyl.",
+   "evidence_turn_ids": [
+    "t0024",
+    "t0075"
+   ]
+  },
+  {
+   "source": "test1_39_n0001",
+   "target": "test1_39_n0007",
+   "source_name": "Brandon",
+   "target_name": "robaxin (new)",
+   "relation": "has_medication",
+   "explanation": "Brandon is about to start taking robaxin.",
+   "evidence_turn_ids": [
+    "t0073",
+    "t0075"
+   ]
+  },
+  {
+   "source": "test1_39_n0001",
+   "target": "test1_39_n0014",
+   "source_name": "Brandon",
+   "target_name": "car crashes (previous)",
+   "relation": "has_activity",
+   "explanation": "Brandon experienced previous car crashes.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_39_n0001",
+   "target": "test1_39_n0015",
+   "source_name": "Brandon",
+   "target_name": "therapy",
+   "relation": "has_procedure",
+   "explanation": "Brandon underwent therapy.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_39_n0001",
+   "target": "test1_39_n0031",
+   "source_name": "Brandon",
+   "target_name": "fentanyl (discontinued)",
+   "relation": "has_medication",
+   "explanation": "The patient (Brandon) used to take fentanyl.",
+   "evidence_turn_ids": [
+    "t0074"
+   ]
+  },
+  {
+   "source": "test1_39_n0001",
+   "target": "test1_39_n0032",
+   "source_name": "Brandon",
+   "target_name": "neck examination",
+   "relation": "has_observation",
+   "explanation": "The patient (Brandon) is noted to have bruising and swelling in his neck.",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "test1_39_n0001",
+   "target": "test1_39_n0033",
+   "source_name": "Brandon",
+   "target_name": "ice application",
+   "relation": "has_procedure",
+   "explanation": "The patient (Brandon) is planned to perform neck exercises.",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "test1_39_n0001",
+   "target": "test1_39_n0034",
+   "source_name": "Brandon",
+   "target_name": "neck exercises",
+   "relation": "has_procedure",
+   "explanation": "The patient (Brandon) is planned to be referred to pain medicine.",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "test1_39_n0001",
+   "target": "test1_39_n0035",
+   "source_name": "Brandon",
+   "target_name": "referral to pain medicine",
+   "relation": "has_procedure",
+   "explanation": "The patient (Brandon) is planned to apply a heat pad.",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "test1_39_n0001",
+   "target": "test1_39_n0036",
+   "source_name": "Brandon",
+   "target_name": "heat pad application",
+   "relation": "has_procedure",
+   "explanation": "The patient (Brandon) is planned to apply icyhot.",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "test1_39_n0001",
+   "target": "test1_39_n0037",
+   "source_name": "Brandon",
+   "target_name": "application of icyhot",
+   "relation": "has_procedure",
+   "explanation": "The patient (Brandon) is planned to apply biofreeze.",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "test1_39_n0001",
+   "target": "test1_39_n0038",
+   "source_name": "Brandon",
+   "target_name": "application of biofreeze",
+   "relation": "has_procedure",
+   "explanation": "The patient (Brandon) is planned to undergo physical therapy.",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "test1_39_n0001",
+   "target": "test1_39_n0042",
+   "source_name": "Brandon",
+   "target_name": "work",
+   "relation": "denies_activity",
+   "explanation": "The patient states they cannot go to work due to their condition.",
+   "evidence_turn_ids": [
+    "t0076"
+   ]
+  },
+  {
+   "source": "test1_39_n0007",
+   "target": "test1_39_n0003",
+   "source_name": "robaxin (new)",
+   "target_name": "neck pain",
+   "relation": "treats",
+   "explanation": "Robaxin is prescribed to treat the neck pain.",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "test1_39_n0005",
+   "target": "test1_39_n0029",
+   "source_name": "MRI scan",
+   "target_name": "Pamela",
+   "relation": "documented_by",
+   "explanation": "The MRI scan was documented by the clinician.",
+   "evidence_turn_ids": [
+    "t0071",
+    "t0075"
+   ]
+  },
+  {
+   "source": "test1_39_n0030",
+   "target": "test1_39_n0029",
+   "source_name": "CT scan",
+   "target_name": "Pamela",
+   "relation": "documented_by",
+   "explanation": "Pamela (clinician) suggested ordering a CT scan, which was later upgraded to an MRI.",
+   "evidence_turn_ids": [
+    "t0070",
+    "t0071"
+   ]
+  },
+  {
+   "source": "test1_39_n0001",
+   "target": "test1_39_n0013",
+   "source_name": "Brandon",
+   "target_name": "back pain",
+   "relation": "has_symptom",
+   "explanation": "The patient Brandon reports neck stiffness as a symptom.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_39_n0001",
+   "target": "test1_39_n0017",
+   "source_name": "Brandon",
+   "target_name": "incapacitating pain",
+   "relation": "has_symptom",
+   "explanation": "The patient Brandon reports incapacitating pain as a symptom.",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "test1_39_n0001",
+   "target": "test1_39_n0018",
+   "source_name": "Brandon",
+   "target_name": "headaches",
+   "relation": "has_symptom",
+   "explanation": "The patient Brandon reports headaches as a symptom.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_39_n0001",
+   "target": "test1_39_n0019",
+   "source_name": "Brandon",
+   "target_name": "dizziness",
+   "relation": "has_symptom",
+   "explanation": "The patient Brandon reports dizziness as a symptom.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_39_n0001",
+   "target": "test1_39_n0021",
+   "source_name": "Brandon",
+   "target_name": "numbness",
+   "relation": "has_symptom",
+   "explanation": "The patient reports numbness in his left arm and right leg.",
+   "evidence_turn_ids": [
+    "t0038",
+    "t0040"
+   ]
+  },
+  {
+   "source": "test1_39_n0001",
+   "target": "test1_39_n0022",
+   "source_name": "Brandon",
+   "target_name": "spasms",
+   "relation": "has_symptom",
+   "explanation": "The patient reports spasms in his body.",
+   "evidence_turn_ids": [
+    "t0041",
+    "t0044"
+   ]
+  },
+  {
+   "source": "test1_39_n0001",
+   "target": "test1_39_n0023",
+   "source_name": "Brandon",
+   "target_name": "neck pain",
+   "relation": "has_symptom",
+   "explanation": "The patient reports neck pain following a car crash.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0044"
+   ]
+  },
+  {
+   "source": "test1_39_n0001",
+   "target": "test1_39_n0025",
+   "source_name": "Brandon",
+   "target_name": "fatigue",
+   "relation": "denies_condition",
+   "explanation": "The patient's x-ray did not show any fractures.",
+   "evidence_turn_ids": [
+    "t0059"
+   ]
+  },
+  {
+   "source": "test1_39_n0001",
+   "target": "test1_39_n0027",
+   "source_name": "Brandon",
+   "target_name": "neck sprain",
+   "relation": "denies_condition",
+   "explanation": "The patient's imaging ruled out a broken neck.",
+   "evidence_turn_ids": [
+    "t0065"
+   ]
+  },
+  {
+   "source": "test1_39_n0024",
+   "target": "test1_39_n0007",
+   "source_name": "doctor collins's office",
+   "target_name": "robaxin (new)",
+   "relation": "recommended",
+   "explanation": "Doctor Collins's office recommended Robaxin to the patient.",
+   "evidence_turn_ids": [
+    "t0073",
+    "t0075"
+   ]
+  },
+  {
+   "source": "test1_39_n0024",
+   "target": "test1_39_n0030",
+   "source_name": "doctor collins's office",
+   "target_name": "CT scan",
+   "relation": "ordered_test",
+   "explanation": "The clinician initially considered ordering a CT scan.",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  },
+  {
+   "source": "test1_39_n0029",
+   "target": "test1_39_n0031",
+   "source_name": "Pamela",
+   "target_name": "fentanyl (discontinued)",
+   "relation": "prescribed",
+   "explanation": "Pamela prescribes Robaxin instead of fentanyl.",
+   "evidence_turn_ids": [
+    "t0073",
+    "t0074"
+   ]
+  },
+  {
+   "source": "test1_39_n0029",
+   "target": "test1_39_n0033",
+   "source_name": "Pamela",
+   "target_name": "ice application",
+   "relation": "recommended",
+   "explanation": "Pamela recommends the patient to apply ice to their neck.",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "test1_39_n0029",
+   "target": "test1_39_n0034",
+   "source_name": "Pamela",
+   "target_name": "neck exercises",
+   "relation": "recommended",
+   "explanation": "Pamela recommends the patient to perform neck exercises.",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "test1_39_n0029",
+   "target": "test1_39_n0035",
+   "source_name": "Pamela",
+   "target_name": "referral to pain medicine",
+   "relation": "recommended",
+   "explanation": "Pamela suggests referring the patient to pain medicine if the pain becomes too severe.",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "test1_39_n0029",
+   "target": "test1_39_n0036",
+   "source_name": "Pamela",
+   "target_name": "heat pad application",
+   "relation": "recommended",
+   "explanation": "Pamela recommends the patient to use a heat pad if the Robaxin does not help.",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "test1_39_n0029",
+   "target": "test1_39_n0037",
+   "source_name": "Pamela",
+   "target_name": "application of icyhot",
+   "relation": "recommended",
+   "explanation": "Pamela recommends the patient to use icyhot if the Robaxin does not help.",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "test1_39_n0029",
+   "target": "test1_39_n0038",
+   "source_name": "Pamela",
+   "target_name": "application of biofreeze",
+   "relation": "recommended",
+   "explanation": "Pamela recommends the patient to use biofreeze if the Robaxin does not help.",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "test1_39_n0029",
+   "target": "test1_39_n0039",
+   "source_name": "Pamela",
+   "target_name": "physical therapy",
+   "relation": "recommended",
+   "explanation": "Pamela recommends the patient to undergo physical therapy.",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "test1_39_n0029",
+   "target": "test1_39_n0040",
+   "source_name": "Pamela",
+   "target_name": "local injections",
+   "relation": "recommended",
+   "explanation": "Pamela recommends the patient to consider local injections if the pain is severe.",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  }
+ ]
+}

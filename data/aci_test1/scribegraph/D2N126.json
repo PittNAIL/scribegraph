@@ -1,0 +1,1850 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "Michelle",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "Michelle"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "medical assistant",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "medical assistant"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "knee injury",
+   "type": "PROBLEM",
+   "attributes": {
+    "onset": "last weekend",
+    "location": "knee",
+    "note": "fell while skiing"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002"
+   ],
+   "mentions": [
+    "knee injury"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "Vermont",
+   "type": "OTHER",
+   "attributes": {
+    "note": "skiing location"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "Vermont"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "skiing",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "skiing",
+    "note": "injured during skiing"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0017"
+   ],
+   "mentions": [
+    "skiing"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "sand",
+   "type": "SOCIAL_OR_EXPOSURE",
+   "attributes": {
+    "note": "mentioned in story"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "sand"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "cold dancing",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "cold dancing",
+    "note": "mentioned in story"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "cold dancing"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "twins",
+   "type": "OTHER",
+   "attributes": {
+    "note": "has twins"
+   },
+   "turn_ids": [
+    "t0019",
+    "t0020"
+   ],
+   "mentions": [
+    "twins"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "four-year-old",
+   "type": "OTHER",
+   "attributes": {
+    "note": "age of children"
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "four-year-old"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "knee pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "onset": "last weekend",
+    "location": "outside of knee",
+    "note": "popped and unable to bear weight"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0006"
+   ],
+   "mentions": [
+    "knee pain"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "buckle",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "feels like it won't hold weight"
+   },
+   "turn_ids": [
+    "t0007",
+    "t0008"
+   ],
+   "mentions": [
+    "buckle"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "bending",
+   "type": "ACTIVITY",
+   "attributes": {
+    "status": "current",
+    "note": "able to bend immediately after injury but not now",
+    "location": "knee"
+   },
+   "turn_ids": [
+    "t0009",
+    "t0010",
+    "t0033"
+   ],
+   "mentions": [
+    "bending",
+    "decreased flexion"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "straightening",
+   "type": "ACTIVITY",
+   "attributes": {
+    "status": "current",
+    "note": "can straighten somewhat but hurts",
+    "location": "knee"
+   },
+   "turn_ids": [
+    "t0011",
+    "t0012",
+    "t0033"
+   ],
+   "mentions": [
+    "decreased extension",
+    "straightening"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "numbing",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "no numbing"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "numbing"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "tingling",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "no tingling"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "tingling"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "toes",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "able to feel toes"
+   },
+   "turn_ids": [
+    "t0013",
+    "t0015"
+   ],
+   "mentions": [
+    "toes"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "chase",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "chasing",
+    "note": "chases twins"
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "chase"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "last weekend",
+   "type": "TIME",
+   "attributes": {
+    "note": "time of injury"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "last weekend"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "husband",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "husband"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "kids",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "kids"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "crutches",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "mobility assistance"
+   },
+   "turn_ids": [
+    "t0023",
+    "t0025"
+   ],
+   "mentions": [
+    "crutches"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "high blood pressure",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "high blood pressure"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "diabetes",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "diabetes"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "heart exam",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "physical exam",
+    "body_site": "heart"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "heart exam"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "heart sounds",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "heart sounds",
+    "value": "regular rate and rhythm"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "heart sounds"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "murmur",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "murmur",
+    "value": "not present"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "murmur"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "lung exam",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "physical exam",
+    "body_site": "lungs"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "lung exam"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "lungs",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "clear to auscultation"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "lungs"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "right knee",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "right"
+   },
+   "turn_ids": [
+    "t0029",
+    "t0030",
+    "t0031"
+   ],
+   "mentions": [
+    "right knee"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "edema",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "edema",
+    "value": "present",
+    "body_site": "right knee"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "edema"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "effusion",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "effusion",
+    "value": "present",
+    "body_site": "right knee"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "effusion"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "right lateral knee",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "pain"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "ruptured acl",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "knee",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "positive lachman sign",
+    "ruptured acl"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "palpable dorsalis pedis pulse",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "pulse",
+    "location": "dorsalis pedis"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "palpable dorsalis pedis pulse",
+    "palpable posterior tibial pulse"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "no leg edema",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "edema",
+    "location": "leg",
+    "value": "no"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "no leg edema"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "x-ray",
+   "type": "PROCEDURE",
+   "attributes": {
+    "body_site": "right knee",
+    "result": "did not show any bony abnormality"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "x-ray"
+   ]
+  },
+  {
+   "id": "n0037",
+   "name": "acl",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "major ligament that helps connect and helps your knee move back and forth",
+    "status": "injured"
+   },
+   "turn_ids": [
+    "t0033",
+    "t0039"
+   ],
+   "mentions": [
+    "acl",
+    "anterior cruciate ligament"
+   ]
+  },
+  {
+   "id": "n0038",
+   "name": "mri",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "mri",
+    "body_site": "knee",
+    "status": "planned",
+    "intent": "evaluate injury",
+    "note": "next couple days"
+   },
+   "turn_ids": [
+    "t0033",
+    "t0039"
+   ],
+   "mentions": [
+    "knee mri",
+    "mri"
+   ]
+  },
+  {
+   "id": "n0039",
+   "name": "ibuprofen",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "somewhat helping",
+    "dose": "six hundred to eight hundred milligrams",
+    "frequency": "every eight hours"
+   },
+   "turn_ids": [
+    "t0034",
+    "t0039"
+   ],
+   "mentions": [
+    "ibuprofen"
+   ]
+  },
+  {
+   "id": "n0040",
+   "name": "brace",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "support knee",
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "brace"
+   ]
+  },
+  {
+   "id": "n0041",
+   "name": "running",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "running",
+    "status": "planned",
+    "note": "currently not active"
+   },
+   "turn_ids": [
+    "t0040"
+   ],
+   "mentions": [
+    "running"
+   ]
+  },
+  {
+   "id": "n0042",
+   "name": "mom",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "note": "active"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "mom"
+   ]
+  },
+  {
+   "id": "n0043",
+   "name": "next couple days",
+   "type": "TIME",
+   "attributes": {
+    "note": "mri planned"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "next couple days"
+   ]
+  },
+  {
+   "id": "n0044",
+   "name": "patient",
+   "type": "PERSON_PATIENT"
+  },
+  {
+   "id": "n0045",
+   "name": "Patient injured her knee while skiing in Vermont last weekend.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "Patient injured her knee while skiing in Vermont last weekend."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "knee injury",
+     "skiing",
+     "Vermont"
+    ]
+   }
+  },
+  {
+   "id": "n0046",
+   "name": "Patient's knee popped upon falling during skiing.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "Patient's knee popped upon falling during skiing."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "knee injury"
+    ]
+   }
+  },
+  {
+   "id": "n0047",
+   "name": "Patient was unable to bear weight on the injured knee and had to be taken down by ski patrol.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "Patient was unable to bear weight on the injured knee and had to be taken down by ski patrol."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "knee injury",
+     "weight bearing"
+    ]
+   }
+  },
+  {
+   "id": "n0048",
+   "name": "Patient experiences pain on the outside of the right knee.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Patient experiences pain on the outside of the right knee."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "knee pain"
+    ]
+   }
+  },
+  {
+   "id": "n0049",
+   "name": "Patient feels that the knee may buckle under weight.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "Patient feels that the knee may buckle under weight."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "buckle"
+    ]
+   }
+  },
+  {
+   "id": "n0050",
+   "name": "Patient can no longer fully bend the injured knee.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient can no longer fully bend the injured knee."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "bending"
+    ]
+   }
+  },
+  {
+   "id": "n0051",
+   "name": "Patient can partially straighten the knee but experiences significant pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Patient can partially straighten the knee but experiences significant pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "straightening"
+    ]
+   }
+  },
+  {
+   "id": "n0052",
+   "name": "Patient does not experience numbness or tingling in the toes.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient does not experience numbness or tingling in the toes."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "numbing",
+     "tingling",
+     "toes"
+    ]
+   }
+  },
+  {
+   "id": "n0053",
+   "name": "Patient has two four-year-old twins.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018",
+    "t0020"
+   ],
+   "mentions": [
+    "Patient has two four-year-old twins."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "twins",
+     "four-year-old"
+    ]
+   }
+  },
+  {
+   "id": "n0054",
+   "name": "Patient has support at home from her husband.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Patient has support at home from her husband."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "husband"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "Patient uses crutches for mobility.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Patient uses crutches for mobility."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "crutches"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "Patient is generally healthy.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Patient is generally healthy."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "general health"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "Patient does not have high blood pressure.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027",
+    "t0028"
+   ],
+   "mentions": [
+    "Patient does not have high blood pressure."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "high blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "Patient does not have diabetes.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027",
+    "t0028"
+   ],
+   "mentions": [
+    "Patient does not have diabetes."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "diabetes"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "Heart exam shows regular rate and rhythm without a murmur.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "Heart exam shows regular rate and rhythm without a murmur."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart exam",
+     "heart sounds",
+     "murmur"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "Lung exam shows clear lungs to auscultation.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "Lung exam shows clear lungs to auscultation."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lung exam",
+     "lungs"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "Right knee examination reveals edema and effusion.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Right knee examination reveals edema and effusion."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "right knee",
+     "edema",
+     "effusion"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "Pressing on the right knee causes pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031",
+    "t0032"
+   ],
+   "mentions": [
+    "Pressing on the right knee causes pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "right knee"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "Patient has pain to palpation of the right lateral knee.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Patient has pain to palpation of the right lateral knee."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Decreased flexion of the right knee is noted.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Decreased flexion of the right knee is noted."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "decreased flexion",
+     "decreased extension"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "Positive Lachman sign is present in the right knee.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Positive Lachman sign is present in the right knee."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "positive lachman sign"
+    ]
+   }
+  },
+  {
+   "id": "n0066",
+   "name": "Palpable dorsalis pedis pulse is present in the right leg.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Palpable dorsalis pedis pulse is present in the right leg."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "palpable dorsalis pedis pulse"
+    ]
+   }
+  },
+  {
+   "id": "n0067",
+   "name": "Palpable posterior tibial pulse is present in the right leg.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Palpable posterior tibial pulse is present in the right leg."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "palpable posterior tibial pulse"
+    ]
+   }
+  },
+  {
+   "id": "n0068",
+   "name": "No leg edema is present in the right ankle.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "No leg edema is present in the right ankle."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "no leg edema"
+    ]
+   }
+  },
+  {
+   "id": "n0069",
+   "name": "X-ray of the right knee did not show any bony abnormalities.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "X-ray of the right knee did not show any bony abnormalities."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "x-ray"
+    ]
+   }
+  },
+  {
+   "id": "n0070",
+   "name": "Clinician is concerned about a possible rupture of the ACL in the right knee.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Clinician is concerned about a possible rupture of the ACL in the right knee."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ruptured acl",
+     "anterior cruciate ligament"
+    ]
+   }
+  },
+  {
+   "id": "n0071",
+   "name": "Knee MRI is ordered to confirm the physical exam findings.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Knee MRI is ordered to confirm the physical exam findings."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "knee mri"
+    ]
+   }
+  },
+  {
+   "id": "n0072",
+   "name": "Patient is currently taking ibuprofen for pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "Patient is currently taking ibuprofen for pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ibuprofen"
+    ]
+   }
+  },
+  {
+   "id": "n0073",
+   "name": "Ibuprofen is somewhat effective for the patient's pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "Ibuprofen is somewhat effective for the patient's pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ibuprofen",
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0074",
+   "name": "Patient is currently not very active.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0040"
+   ],
+   "mentions": [
+    "Patient is currently not very active."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "activity level"
+    ]
+   }
+  },
+  {
+   "id": "n0075",
+   "name": "Patient desires to return to running.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0040"
+   ],
+   "mentions": [
+    "Patient desires to return to running."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "running"
+    ]
+   }
+  },
+  {
+   "id": "n0076",
+   "name": "Doctor recommends continuing with ibuprofen 600 to 800 mg every 8 hours as needed.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "Doctor recommends continuing with ibuprofen 600 to 800 mg every 8 hours as needed."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ibuprofen"
+    ]
+   }
+  },
+  {
+   "id": "n0077",
+   "name": "Doctor prescribes a knee brace to provide support.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "Doctor prescribes a knee brace to provide support."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "brace"
+    ]
+   }
+  },
+  {
+   "id": "n0078",
+   "name": "MRI is scheduled to be completed within the next couple of days.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "MRI is scheduled to be completed within the next couple of days."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "mri"
+    ]
+   }
+  },
+  {
+   "id": "n0079",
+   "name": "Patient has an ACL injury.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "Patient has an ACL injury."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "acl"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0010",
+   "source_name": "Michelle",
+   "target_name": "knee pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0011",
+   "source_name": "Michelle",
+   "target_name": "buckle",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0005",
+   "source_name": "Michelle",
+   "target_name": "skiing",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0017",
+   "source_name": "Michelle",
+   "target_name": "chase",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0012",
+   "source_name": "Michelle",
+   "target_name": "bending",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0013",
+   "source_name": "Michelle",
+   "target_name": "straightening",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0001",
+   "source_name": "medical assistant",
+   "target_name": "Michelle",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0022",
+   "source_name": "patient",
+   "target_name": "high blood pressure",
+   "relation": "denies_condition",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0023",
+   "source_name": "patient",
+   "target_name": "diabetes",
+   "relation": "denies_condition",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0026",
+   "source_name": "patient",
+   "target_name": "murmur",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0030",
+   "source_name": "patient",
+   "target_name": "edema",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0031",
+   "source_name": "patient",
+   "target_name": "effusion",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0042",
+   "target": "n0039",
+   "source_name": "mom",
+   "target_name": "ibuprofen",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0042",
+   "target": "n0038",
+   "source_name": "mom",
+   "target_name": "mri",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0042",
+   "target": "n0037",
+   "source_name": "mom",
+   "target_name": "acl",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0042",
+   "target": "n0041",
+   "source_name": "mom",
+   "target_name": "running",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 4,
+  "n_entities_pre_merge": 50,
+  "n_nodes": 79,
+  "n_relations": 16,
+  "seconds": 152.4,
+  "n_findings": 35,
+  "n_findings_raw": 36,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0045",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0045",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0045",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0046",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0048",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0013",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0052",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0052",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0053",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0029",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0030",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0029",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0012",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0013",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0033",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0067",
+   "target": "n0034",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0070",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0070",
+   "target": "n0037",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0071",
+   "target": "n0038",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0072",
+   "target": "n0039",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0039",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0073",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0075",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "n0076",
+   "target": "n0039",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0077",
+   "target": "n0040",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0078",
+   "target": "n0038",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0079",
+   "target": "n0037",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  }
+ ]
+}

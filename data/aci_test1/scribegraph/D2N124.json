@@ -1,0 +1,1905 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "Jerry",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0004",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0017",
+    "t0018",
+    "t0020",
+    "t0023",
+    "t0025",
+    "t0026",
+    "t0027"
+   ],
+   "mentions": [
+    "Jerry"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "45-year-old",
+   "type": "OTHER",
+   "attributes": {
+    "note": "age of Jerry"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "45-year-old"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "male",
+   "type": "OTHER",
+   "attributes": {
+    "note": "gender of Jerry"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "male"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "Dr. Michael",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "evaluating Jerry's x-ray"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0008",
+    "t0009",
+    "t0011",
+    "t0017",
+    "t0025",
+    "t0027",
+    "t0028"
+   ],
+   "mentions": [
+    "Dr. Michael",
+    "father"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "Sean",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "note": "relationship descriptor"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0007",
+    "t0008"
+   ],
+   "mentions": [
+    "Sean",
+    "son"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "ankle injury",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "onset": "last week",
+    "location": "ankle",
+    "note": "hurting, bruised, swollen"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002"
+   ],
+   "mentions": [
+    "ankle injury"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "basketball",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "sport",
+    "context": "multiple seasons, next season starts in April"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "basketball"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "April",
+   "type": "TIME",
+   "attributes": {
+    "note": "start of next basketball season"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0020"
+   ],
+   "mentions": [
+    "April"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "ankle",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "outside",
+    "note": "pain, bruised, swollen"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0004",
+    "t0009",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0017",
+    "t0025",
+    "t0026"
+   ],
+   "mentions": [
+    "ankle",
+    "right ankle"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "walk",
+   "type": "ACTIVITY",
+   "attributes": {
+    "status": "troubled",
+    "note": "due to ankle injury",
+    "activity_type": "walking",
+    "context": "ankle"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0013",
+    "t0014"
+   ],
+   "mentions": [
+    "walk",
+    "walking"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "work out",
+   "type": "ACTIVITY",
+   "attributes": {
+    "status": "recently resumed",
+    "note": "going to the gym",
+    "activity_type": "exercise"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0006",
+    "t0017"
+   ],
+   "mentions": [
+    "work out",
+    "working out"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "gym",
+   "type": "ACTIVITY",
+   "attributes": {
+    "note": "place Jerry goes for workouts"
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "gym"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "swollen",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "ankle",
+    "value": "swollen"
+   },
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "swollen"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "tenderness",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "ankle",
+    "value": "tender"
+   },
+   "turn_ids": [
+    "t0011",
+    "t0013"
+   ],
+   "mentions": [
+    "tenderness"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "lateral side",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "swelling"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "lateral side"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "medial deltoid region",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "tenderness"
+   },
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "medial deltoid region"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "skin",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "intact"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "skin"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "capillary refill",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "ankle",
+    "value": "brisk"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "capillary refill"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "malalignment",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "ankle",
+    "value": "no"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "malalignment"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "stand",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "standing",
+    "status": "current",
+    "context": "ankle"
+   },
+   "turn_ids": [
+    "t0013",
+    "t0014"
+   ],
+   "mentions": [
+    "stand"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "ten",
+   "type": "OTHER",
+   "attributes": {
+    "note": "age of Sean"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "ten"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "x-ray",
+   "type": "LAB_TEST",
+   "attributes": {
+    "note": "AP lateral oblique view"
+   },
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "x-ray"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "displaced lateral malleolus",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "Weber C level",
+    "status": "current",
+    "note": "unstable"
+   },
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "displaced lateral malleolus"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "medial or posterior malleolar fractures",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "absent",
+    "note": "no evidence"
+   },
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "medial or posterior malleolar fractures"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "lateral malleolar fracture",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "unstable"
+   },
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "lateral malleolar fracture"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "surgery",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "surgical repair",
+    "status": "planned",
+    "note": "to stabilize ankle"
+   },
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "surgery"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "plate and screws",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "fixation",
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "plate and screws"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "crutches",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "mobility aid",
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0017",
+    "t0023"
+   ],
+   "mentions": [
+    "crutches"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "court",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "playing sports",
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "court"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "coach",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "volunteer work",
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "coach"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "three months",
+   "type": "TIME",
+   "attributes": {
+    "note": "duration of recovery"
+   },
+   "turn_ids": [
+    "t0023",
+    "t0025"
+   ],
+   "mentions": [
+    "three months"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "meloxicam",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "planned",
+    "note": "prescribed for swelling"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "meloxicam"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "ice",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "icing",
+    "context": "ankle"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "ice"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "elevate",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "elevation",
+    "context": "ankle"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "elevate"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "work from home",
+   "type": "OTHER",
+   "attributes": {
+    "note": "employment status"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "work from home"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "walk Jerry's dogs",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "dog walking",
+    "status": "current",
+    "note": "family refuses to help"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "walk Jerry's dogs"
+   ]
+  },
+  {
+   "id": "n0037",
+   "name": "dog walker",
+   "type": "DEMOGRAPHIC",
+   "attributes": {
+    "note": "Dr. Michael's hobby"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "dog walker"
+   ]
+  },
+  {
+   "id": "n0038",
+   "name": "Jerry is a 45-year-old male.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "Jerry is a 45-year-old male."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "age",
+     "gender"
+    ]
+   }
+  },
+  {
+   "id": "n0039",
+   "name": "Jerry has an ankle injury.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "Jerry has an ankle injury."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ankle injury"
+    ]
+   }
+  },
+  {
+   "id": "n0040",
+   "name": "The ankle injury occurred during a basketball game.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "The ankle injury occurred during a basketball game."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ankle injury",
+     "basketball"
+    ]
+   }
+  },
+  {
+   "id": "n0041",
+   "name": "Jerry's ankle pain started after landing awkwardly and twisting the ankle.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "Jerry's ankle pain started after landing awkwardly and twisting the ankle."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ankle pain"
+    ]
+   }
+  },
+  {
+   "id": "n0042",
+   "name": "Jerry's ankle is bruised and swollen.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "Jerry's ankle is bruised and swollen."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ankle"
+    ]
+   }
+  },
+  {
+   "id": "n0043",
+   "name": "Jerry has difficulty walking due to the ankle injury.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "Jerry has difficulty walking due to the ankle injury."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "walking"
+    ]
+   }
+  },
+  {
+   "id": "n0044",
+   "name": "Jerry feels instability in the injured ankle.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "Jerry feels instability in the injured ankle."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ankle"
+    ]
+   }
+  },
+  {
+   "id": "n0045",
+   "name": "Jerry recently resumed working out and going to the gym.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "Jerry recently resumed working out and going to the gym."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "working out",
+     "gym"
+    ]
+   }
+  },
+  {
+   "id": "n0046",
+   "name": "Jerry's ankle is swollen",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "Jerry's ankle is swollen"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ankle"
+    ]
+   }
+  },
+  {
+   "id": "n0047",
+   "name": "Exquisite tenderness on the lateral side of Jerry's ankle",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "Exquisite tenderness on the lateral side of Jerry's ankle"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ankle",
+     "tenderness"
+    ]
+   }
+  },
+  {
+   "id": "n0048",
+   "name": "Some tenderness over the medial deltoid region of Jerry's ankle",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Some tenderness over the medial deltoid region of Jerry's ankle"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ankle",
+     "tenderness"
+    ]
+   }
+  },
+  {
+   "id": "n0049",
+   "name": "No epidermolysis on Jerry's ankle",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "No epidermolysis on Jerry's ankle"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ankle",
+     "skin"
+    ]
+   }
+  },
+  {
+   "id": "n0050",
+   "name": "Brisk capillary refill on Jerry's ankle",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "Brisk capillary refill on Jerry's ankle"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ankle",
+     "capillary refill"
+    ]
+   }
+  },
+  {
+   "id": "n0051",
+   "name": "No malalignment of Jerry's ankle",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "No malalignment of Jerry's ankle"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ankle",
+     "malalignment"
+    ]
+   }
+  },
+  {
+   "id": "n0052",
+   "name": "Jerry can stand on Jerry's ankle but cannot walk on it",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Jerry can stand on Jerry's ankle but cannot walk on it"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ankle",
+     "stand",
+     "walk"
+    ]
+   }
+  },
+  {
+   "id": "n0053",
+   "name": "Jerry's ankle does not feel stable",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "Jerry's ankle does not feel stable"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ankle"
+    ]
+   }
+  },
+  {
+   "id": "n0054",
+   "name": "Jerry reports instability in his right ankle",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "Jerry reports instability in his right ankle"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ankle"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "X-ray shows a displaced lateral malleolus at the Weber C level in Jerry's right ankle",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "X-ray shows a displaced lateral malleolus at the Weber C level in Jerry's right ankle"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "x-ray",
+     "right ankle",
+     "displaced lateral malleolus"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "No evidence of medial or posterior malleolar fractures in Jerry's right ankle",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "No evidence of medial or posterior malleolar fractures in Jerry's right ankle"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "medial or posterior malleolar fractures",
+     "right ankle"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "Jerry has a lateral malleolar fracture",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "Jerry has a lateral malleolar fracture"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lateral malleolar fracture"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "Jerry's ankle fracture is unstable due to its location",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "Jerry's ankle fracture is unstable due to its location"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ankle",
+     "lateral malleolar fracture"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "Surgery is recommended for Jerry's lateral malleolar fracture",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "Surgery is recommended for Jerry's lateral malleolar fracture"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "surgery",
+     "lateral malleolar fracture"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "The surgery will involve placing a plate and screws in Jerry's right ankle",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "The surgery will involve placing a plate and screws in Jerry's right ankle"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "plate and screws",
+     "right ankle"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "Jerry will need crutches post-surgery",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "Jerry will need crutches post-surgery"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "crutches"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "Jerry may need to sit out for a period of time after surgery",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "Jerry may need to sit out for a period of time after surgery"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "surgery"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "Jerry plans to start coaching in April",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019",
+    "t0020"
+   ],
+   "mentions": [
+    "Jerry plans to start coaching in April"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "April",
+     "coach"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Jerry will be out for about three months due to the injury.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Jerry will be out for about three months due to the injury."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Jerry"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "Jerry has been prescribed meloxicam for the ankle.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Jerry has been prescribed meloxicam for the ankle."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "meloxicam",
+     "ankle"
+    ]
+   }
+  },
+  {
+   "id": "n0066",
+   "name": "Jerry is instructed to ice the ankle and keep it elevated.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Jerry is instructed to ice the ankle and keep it elevated."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ice",
+     "elevate",
+     "ankle"
+    ]
+   }
+  },
+  {
+   "id": "n0067",
+   "name": "Jerry works from home.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Jerry works from home."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "work from home"
+    ]
+   }
+  },
+  {
+   "id": "n0068",
+   "name": "Jerry needs assistance with walking the dogs due to the injury.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Jerry needs assistance with walking the dogs due to the injury."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "walk Jerry's dogs"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "Jerry",
+   "target_name": "ankle injury",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0013",
+   "source_name": "Jerry",
+   "target_name": "swollen",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0010",
+   "source_name": "Jerry",
+   "target_name": "walk",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0011",
+   "source_name": "Jerry",
+   "target_name": "work out",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0012",
+   "source_name": "Jerry",
+   "target_name": "gym",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "Jerry",
+   "target_name": "Dr. Michael",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "Jerry",
+   "target_name": "Dr. Michael",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0009",
+    "t0011",
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0020",
+   "source_name": "Jerry",
+   "target_name": "stand",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0014",
+   "source_name": "Jerry",
+   "target_name": "tenderness",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0009",
+    "t0011"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0018",
+   "source_name": "Jerry",
+   "target_name": "capillary refill",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0023",
+   "source_name": "Jerry",
+   "target_name": "displaced lateral malleolus",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0024",
+   "source_name": "Jerry",
+   "target_name": "medial or posterior malleolar fractures",
+   "relation": "denies_condition",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0025",
+   "source_name": "Jerry",
+   "target_name": "lateral malleolar fracture",
+   "relation": "has_diagnosis",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0025",
+   "source_name": "Dr. Michael",
+   "target_name": "lateral malleolar fracture",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0026",
+   "source_name": "Dr. Michael",
+   "target_name": "surgery",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0026",
+   "source_name": "Jerry",
+   "target_name": "surgery",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0029",
+   "source_name": "Jerry",
+   "target_name": "court",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0030",
+   "source_name": "Jerry",
+   "target_name": "coach",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0018",
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0022",
+   "source_name": "Jerry",
+   "target_name": "x-ray",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0025",
+   "source_name": "x-ray",
+   "target_name": "lateral malleolar fracture",
+   "relation": "supports_diagnosis_of",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0028",
+   "source_name": "Jerry",
+   "target_name": "crutches",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0035",
+   "source_name": "Jerry",
+   "target_name": "work from home",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0032",
+   "source_name": "Dr. Michael",
+   "target_name": "meloxicam",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0033",
+   "source_name": "Dr. Michael",
+   "target_name": "ice",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0034",
+   "source_name": "Dr. Michael",
+   "target_name": "elevate",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0036",
+   "source_name": "Jerry",
+   "target_name": "walk Jerry's dogs",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "Jerry",
+   "target_name": "Dr. Michael",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0025",
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0004",
+   "source_name": "meloxicam",
+   "target_name": "Dr. Michael",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0033",
+   "target": "n0004",
+   "source_name": "ice",
+   "target_name": "Dr. Michael",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0034",
+   "target": "n0004",
+   "source_name": "elevate",
+   "target_name": "Dr. Michael",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 4,
+  "n_entities_pre_merge": 42,
+  "n_nodes": 68,
+  "n_relations": 30,
+  "seconds": 152.2,
+  "n_findings": 31,
+  "n_findings_raw": 31,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0039",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0042",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0043",
+   "target": "n0010",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0045",
+   "target": "n0011",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0045",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0046",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0011"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0011"
+   ]
+  },
+  {
+   "source": "n0048",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0048",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0049",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0009",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0009",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0009",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0030",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0001",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0067",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  }
+ ]
+}

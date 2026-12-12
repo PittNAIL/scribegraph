@@ -1,0 +1,2756 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "Bobby",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0006",
+    "t0008",
+    "t0010",
+    "t0012",
+    "t0014",
+    "t0017",
+    "t0018",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0033",
+    "t0034",
+    "t0035"
+   ],
+   "mentions": [
+    "Bobby"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "Dr.",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0017",
+    "t0027"
+   ],
+   "mentions": [
+    "Dr.",
+    "Dr. may miss"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "shoulder pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "onset": "a few weeks now",
+    "location": "right shoulder",
+    "status": "current",
+    "note": "bothers Bobby, tender on the outside",
+    "severity": "sore to touch"
+   },
+   "turn_ids": [
+    "t0003",
+    "t0004",
+    "t0006",
+    "t0008",
+    "t0010",
+    "t0012",
+    "t0014",
+    "t0017",
+    "t0018",
+    "t0020",
+    "t0025",
+    "t0027",
+    "t0033"
+   ],
+   "mentions": [
+    "shoulder pain"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "left shoulder",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "mentioned but not affected"
+   },
+   "turn_ids": [
+    "t0003",
+    "t0027"
+   ],
+   "mentions": [
+    "left shoulder"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "right shoulder",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "right",
+    "note": "affected by pain",
+    "status": "current",
+    "location": "right shoulder"
+   },
+   "turn_ids": [
+    "t0003",
+    "t0004",
+    "t0006",
+    "t0008",
+    "t0010",
+    "t0012",
+    "t0014",
+    "t0027"
+   ],
+   "mentions": [
+    "right shoulder",
+    "right shoulder pain"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "rotator cuff tendinopathy",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "not involved in current pain",
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0008",
+    "t0027"
+   ],
+   "mentions": [
+    "rotator cuff",
+    "rotator cuff tendinopathy"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "arm",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "movement causes pain"
+   },
+   "turn_ids": [
+    "t0009",
+    "t0010",
+    "t0012"
+   ],
+   "mentions": [
+    "arm"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "night",
+   "type": "TIME",
+   "attributes": {
+    "note": "pain bothers Bobby slightly"
+   },
+   "turn_ids": [
+    "t0013",
+    "t0014"
+   ],
+   "mentions": [
+    "night"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "yard",
+   "type": "OTHER",
+   "attributes": {
+    "note": "location of work",
+    "activity_type": "working in yard",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0021"
+   ],
+   "mentions": [
+    "backyard",
+    "yard"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "baseball",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "sport",
+    "note": "past injury"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "baseball"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "right hand",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "right",
+    "note": "dominant hand"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "right hand"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "Advil",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "helps dull shoulder pain"
+   },
+   "turn_ids": [
+    "t0018",
+    "t0020"
+   ],
+   "mentions": [
+    "Advil"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "ice",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "icing",
+    "status": "current",
+    "note": "used for pain relief",
+    "purpose": "reduce soreness"
+   },
+   "turn_ids": [
+    "t0018",
+    "t0034"
+   ],
+   "mentions": [
+    "ice",
+    "icing"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "outdoor shower",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "installing outdoor shower",
+    "status": "current",
+    "note": "part of yard projects"
+   },
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "outdoor shower"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "extending patio",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "extending patio",
+    "status": "current",
+    "note": "part of yard projects"
+   },
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "extending patio"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "making flower boxes",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "making flower boxes",
+    "status": "current",
+    "note": "part of yard projects"
+   },
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "making flower boxes"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "putting down stone",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "putting down stone",
+    "status": "current",
+    "note": "part of yard projects"
+   },
+   "turn_ids": [
+    "t0022",
+    "t0023"
+   ],
+   "mentions": [
+    "putting down stone"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "laundry lift",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "installing laundry lift",
+    "status": "current",
+    "note": "part of yard projects"
+   },
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "laundry lift"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "lifting",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "lifting stones",
+    "status": "current",
+    "note": "related to shoulder pain"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "lifting"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "numbness",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "location": "arm, hands",
+    "note": "no numbness experienced"
+   },
+   "turn_ids": [
+    "t0025",
+    "t0026"
+   ],
+   "mentions": [
+    "numbness"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "fever",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "no fever present",
+    "measured_item": "fever",
+    "value": "no"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "fever"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "ninety seven . eight",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "temperature",
+    "value": "97.8",
+    "unit": "°F"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "ninety seven . eight"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "heart rate",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "value": "sixty two",
+    "unit": "bpm",
+    "note": "looks good",
+    "measured_item": "heart rate"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "heart rate"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "respirations",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "value": "sixteen",
+    "note": "looks good"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "respirations"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "blood pressure",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "value": "one sixteen over eighty four",
+    "note": "looks fine"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "blood pressure"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "oxygen saturation",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "value": "ninety nine percent",
+    "note": "real good",
+    "measured_item": "oxygen saturation",
+    "unit": "%"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "oxygen saturation"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "range of motion",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "range of motion",
+    "note": "limited active and passive",
+    "status": "current",
+    "location": "right shoulder"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "limited active and passive range of motion",
+    "range of motion"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "tenderness",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "great tuberosity of the humerus",
+    "note": "present",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "tenderness"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "sternoclavicular",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "no tenderness"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "sternoclavicular"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "acromioclavicular",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "no tenderness"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "acromioclavicular",
+    "acromioclavicular joints"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "hand grip",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "note": "good",
+    "status": "good"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "hand grip"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "capillary refill",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "value": "less than three seconds",
+    "note": "good",
+    "measured_item": "capillary refill"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "capillary refill"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "sensation to touch",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "note": "intact",
+    "measured_item": "sensation to touch",
+    "value": "intact"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "sensation to touch"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "shoulder x-ray",
+   "type": "PROCEDURE",
+   "attributes": {
+    "result": "no fracture",
+    "note": "reviewed",
+    "procedure_type": "x-ray",
+    "body_site": "shoulder"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "neurovascular exam",
+    "physical exam",
+    "shoulder x-ray"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "MRI",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "imaging",
+    "status": "planned",
+    "note": "to rule out other issues"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "MRI"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "physical therapy",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "therapy",
+    "duration": "six to eight weeks",
+    "status": "planned",
+    "note": "for shoulder pain",
+    "intent": "successful"
+   },
+   "turn_ids": [
+    "t0027",
+    "t0029"
+   ],
+   "mentions": [
+    "physical therapy"
+   ]
+  },
+  {
+   "id": "n0037",
+   "name": "Tylenol",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "continue"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Tylenol"
+   ]
+  },
+  {
+   "id": "n0038",
+   "name": "steroid injection",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "injection",
+    "status": "planned",
+    "body_site": "shoulder",
+    "note": "if symptoms don't improve"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "steroid injection"
+   ]
+  },
+  {
+   "id": "n0039",
+   "name": "vitals",
+   "type": "LAB_TEST",
+   "attributes": {
+    "note": "reviewed by Dr."
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "vitals"
+   ]
+  },
+  {
+   "id": "n0040",
+   "name": "sixteen",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "respirations",
+    "value": "sixteen",
+    "unit": "breaths per minute"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "sixteen"
+   ]
+  },
+  {
+   "id": "n0041",
+   "name": "one sixteen over eighty four",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "blood pressure",
+    "value": "116/84",
+    "unit": "mmHg"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "one sixteen over eighty four"
+   ]
+  },
+  {
+   "id": "n0042",
+   "name": "feet",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "both",
+    "note": "sore, stiff",
+    "activity_type": "put feet up",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0034",
+    "t0035"
+   ],
+   "mentions": [
+    "feet",
+    "put feet up"
+   ]
+  },
+  {
+   "id": "n0043",
+   "name": "yard work",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "yard work",
+    "note": "related to foot soreness"
+   },
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "yard work"
+   ]
+  },
+  {
+   "id": "n0044",
+   "name": "ankle joints",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "sore"
+   },
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "ankle joints"
+   ]
+  },
+  {
+   "id": "n0045",
+   "name": "water",
+   "type": "SOCIAL_OR_EXPOSURE",
+   "attributes": {
+    "note": "not drinking enough"
+   },
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "water"
+   ]
+  },
+  {
+   "id": "n0046",
+   "name": "Epsom salts",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "relax muscles, reduce soreness",
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "Epsom salts"
+   ]
+  },
+  {
+   "id": "n0047",
+   "name": "soaking feet in Epsom salts",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "soaking feet in Epsom salts",
+    "status": "planned",
+    "note": "help muscles relax"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "soaking feet in Epsom salts"
+   ]
+  },
+  {
+   "id": "n0048",
+   "name": "Patient reports right shoulder pain for a few weeks.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0003",
+    "t0004"
+   ],
+   "mentions": [
+    "Patient reports right shoulder pain for a few weeks."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "shoulder pain"
+    ]
+   }
+  },
+  {
+   "id": "n0049",
+   "name": "Right shoulder pain started after working in the backyard.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "Right shoulder pain started after working in the backyard."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "shoulder pain",
+     "backyard"
+    ]
+   }
+  },
+  {
+   "id": "n0050",
+   "name": "Patient has a history of right shoulder injury from playing baseball.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Patient has a history of right shoulder injury from playing baseball."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "shoulder pain",
+     "baseball"
+    ]
+   }
+  },
+  {
+   "id": "n0051",
+   "name": "Shoulder pain is more on the outside of the right shoulder.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "Shoulder pain is more on the outside of the right shoulder."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "shoulder pain"
+    ]
+   }
+  },
+  {
+   "id": "n0052",
+   "name": "Pain is present when moving the right arm, but not when sitting still.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Pain is present when moving the right arm, but not when sitting still."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "shoulder pain",
+     "arm"
+    ]
+   }
+  },
+  {
+   "id": "n0053",
+   "name": "Patient experiences some pain at night due to sleeping on the affected side.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient experiences some pain at night due to sleeping on the affected side."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "shoulder pain",
+     "night"
+    ]
+   }
+  },
+  {
+   "id": "n0054",
+   "name": "Patient reports Bobby has been taking Advil for shoulder pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Patient reports Bobby has been taking Advil for shoulder pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Advil",
+     "shoulder pain"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "Patient mentions Bobby has been icing the shoulder as much as possible.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Patient mentions Bobby has been icing the shoulder as much as possible."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "icing",
+     "shoulder pain"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "Advil helps dull the shoulder pain but it remains sore to touch.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "Advil helps dull the shoulder pain but it remains sore to touch."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Advil",
+     "shoulder pain"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "Bobby has been working on multiple yard projects including putting down stone.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "Bobby has been working on multiple yard projects including putting down stone."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "yard",
+     "putting down stone"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "Bobby is likely lifting heavy objects such as stones during these projects.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023",
+    "t0024"
+   ],
+   "mentions": [
+    "Bobby is likely lifting heavy objects such as stones during these projects."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "lifting",
+     "putting down stone"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "No numbness in Bobby's arm or hands is reported.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "No numbness in Bobby's arm or hands is reported."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "numbness"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "Patient reports no numbness in relation to Bobby",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Patient reports no numbness in relation to Bobby"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "numbness"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "Bobby has no fever with temperature of ninety seven . eight",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Bobby has no fever with temperature of ninety seven . eight"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fever"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "Bobby's heart rate is sixty two",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Bobby's heart rate is sixty two"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart rate"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "Bobby's respiratory rate is sixteen",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Bobby's respiratory rate is sixteen"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "respirations"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Bobby's blood pressure is one sixteen over eighty four",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Bobby's blood pressure is one sixteen over eighty four"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "Bobby's oxygen saturation is ninety nine percent",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Bobby's oxygen saturation is ninety nine percent"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "oxygen saturation"
+    ]
+   }
+  },
+  {
+   "id": "n0066",
+   "name": "Bobby has limited active and passive range of motion in the right shoulder",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Bobby has limited active and passive range of motion in the right shoulder"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "range of motion",
+     "right shoulder"
+    ]
+   }
+  },
+  {
+   "id": "n0067",
+   "name": "There is tenderness at the greater tuberosity of the humerus in the right shoulder",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "There is tenderness at the greater tuberosity of the humerus in the right shoulder"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "tenderness",
+     "right shoulder"
+    ]
+   }
+  },
+  {
+   "id": "n0068",
+   "name": "There is no tenderness at the sternoclavicular or acromioclavicular joints",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "There is no tenderness at the sternoclavicular or acromioclavicular joints"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "tenderness",
+     "sternoclavicular",
+     "acromioclavicular",
+     "acromioclavicular joints"
+    ]
+   }
+  },
+  {
+   "id": "n0069",
+   "name": "Bobby has a good hand grip",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Bobby has a good hand grip"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hand grip"
+    ]
+   }
+  },
+  {
+   "id": "n0070",
+   "name": "Bobby's capillary refill is less than three seconds",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Bobby's capillary refill is less than three seconds"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "capillary refill"
+    ]
+   }
+  },
+  {
+   "id": "n0071",
+   "name": "Bobby's sensation to touch is intact",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Bobby's sensation to touch is intact"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "sensation to touch"
+    ]
+   }
+  },
+  {
+   "id": "n0072",
+   "name": "Bobby's shoulder x-ray shows no fracture",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Bobby's shoulder x-ray shows no fracture"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "shoulder x-ray"
+    ]
+   }
+  },
+  {
+   "id": "n0073",
+   "name": "Bobby's right shoulder pain is most likely due to rotator cuff tendinopathy",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Bobby's right shoulder pain is most likely due to rotator cuff tendinopathy"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "right shoulder pain",
+     "rotator cuff tendinopathy"
+    ]
+   }
+  },
+  {
+   "id": "n0074",
+   "name": "Dr. plans to order an MRI for Bobby's shoulder",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Dr. plans to order an MRI for Bobby's shoulder"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "MRI"
+    ]
+   }
+  },
+  {
+   "id": "n0075",
+   "name": "Dr. plans to refer Bobby to physical therapy for approximately six to eight weeks",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Dr. plans to refer Bobby to physical therapy for approximately six to eight weeks"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "physical therapy"
+    ]
+   }
+  },
+  {
+   "id": "n0076",
+   "name": "Bobby should continue taking Tylenol",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Bobby should continue taking Tylenol"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Tylenol"
+    ]
+   }
+  },
+  {
+   "id": "n0077",
+   "name": "If Bobby's symptoms do not improve, Dr. may consider a steroid injection",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "If Bobby's symptoms do not improve, Dr. may consider a steroid injection"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "steroid injection"
+    ]
+   }
+  },
+  {
+   "id": "n0078",
+   "name": "Patient has no fever with temperature of 97.8°F",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Patient has no fever with temperature of 97.8°F"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fever"
+    ]
+   }
+  },
+  {
+   "id": "n0079",
+   "name": "Patient's heart rate is 62 bpm",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Patient's heart rate is 62 bpm"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart rate"
+    ]
+   }
+  },
+  {
+   "id": "n0080",
+   "name": "Patient's respiratory rate is 16 breaths per minute",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Patient's respiratory rate is 16 breaths per minute"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "respiratory rate"
+    ]
+   }
+  },
+  {
+   "id": "n0081",
+   "name": "Patient's blood pressure is 116/84 mmHg",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Patient's blood pressure is 116/84 mmHg"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0082",
+   "name": "Patient's oxygen saturation is 99%",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Patient's oxygen saturation is 99%"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "oxygen saturation"
+    ]
+   }
+  },
+  {
+   "id": "n0083",
+   "name": "Patient has tenderness at the greater tuberosity of the right humerus",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Patient has tenderness at the greater tuberosity of the right humerus"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "tenderness"
+    ]
+   }
+  },
+  {
+   "id": "n0084",
+   "name": "Patient has a good hand grip strength",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Patient has a good hand grip strength"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hand grip"
+    ]
+   }
+  },
+  {
+   "id": "n0085",
+   "name": "Patient's capillary refill time is less than 3 seconds",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Patient's capillary refill time is less than 3 seconds"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "capillary refill"
+    ]
+   }
+  },
+  {
+   "id": "n0086",
+   "name": "Patient's sensation to touch is intact in the right arm",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Patient's sensation to touch is intact in the right arm"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "sensation to touch"
+    ]
+   }
+  },
+  {
+   "id": "n0087",
+   "name": "X-ray of the right shoulder shows no fracture",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "X-ray of the right shoulder shows no fracture"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "shoulder x-ray"
+    ]
+   }
+  },
+  {
+   "id": "n0088",
+   "name": "Assessment indicates right shoulder pain is due to rotator cuff tendinopathy",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Assessment indicates right shoulder pain is due to rotator cuff tendinopathy"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "rotator cuff tendinopathy"
+    ]
+   }
+  },
+  {
+   "id": "n0089",
+   "name": "Plan includes ordering an MRI for the right shoulder",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Plan includes ordering an MRI for the right shoulder"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "MRI"
+    ]
+   }
+  },
+  {
+   "id": "n0090",
+   "name": "Plan includes referring Patient to physical therapy for 6 to 8 weeks",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Plan includes referring Patient to physical therapy for 6 to 8 weeks"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "physical therapy"
+    ]
+   }
+  },
+  {
+   "id": "n0091",
+   "name": "Patient should continue taking Tylenol for shoulder pain",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Patient should continue taking Tylenol for shoulder pain"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Tylenol"
+    ]
+   }
+  },
+  {
+   "id": "n0092",
+   "name": "If symptoms do not improve, consider a steroid injection for the right shoulder",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "If symptoms do not improve, consider a steroid injection for the right shoulder"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "steroid injection"
+    ]
+   }
+  },
+  {
+   "id": "n0093",
+   "name": "Bobby has sore feet and stiff ankle joints.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "Bobby has sore feet and stiff ankle joints."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "feet",
+     "ankle joints"
+    ]
+   }
+  },
+  {
+   "id": "n0094",
+   "name": "Bobby has been doing a lot of yard work.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "Bobby has been doing a lot of yard work."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "yard work"
+    ]
+   }
+  },
+  {
+   "id": "n0095",
+   "name": "Elevating and icing Bobby's feet seems to be helping.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "Elevating and icing Bobby's feet seems to be helping."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "put feet up",
+     "ice"
+    ]
+   }
+  },
+  {
+   "id": "n0096",
+   "name": "No specific injury to Bobby's feet is reported.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "No specific injury to Bobby's feet is reported."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "feet"
+    ]
+   }
+  },
+  {
+   "id": "n0097",
+   "name": "Clinician recommends soaking Bobby's feet in Epsom salts.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "Clinician recommends soaking Bobby's feet in Epsom salts."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Epsom salts"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0003",
+   "source_name": "Bobby",
+   "target_name": "shoulder pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0003",
+    "t0004",
+    "t0010",
+    "t0012",
+    "t0014",
+    "t0017",
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0010",
+   "source_name": "Bobby",
+   "target_name": "baseball",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0001",
+   "source_name": "Dr.",
+   "target_name": "Bobby",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0003",
+    "t0005",
+    "t0009",
+    "t0011",
+    "t0013",
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0012",
+   "source_name": "Bobby",
+   "target_name": "Advil",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0013",
+   "source_name": "Bobby",
+   "target_name": "ice",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0013",
+   "source_name": "Dr.",
+   "target_name": "ice",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0009",
+   "source_name": "Bobby",
+   "target_name": "yard",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0014",
+   "source_name": "Bobby",
+   "target_name": "outdoor shower",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0015",
+   "source_name": "Bobby",
+   "target_name": "extending patio",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0016",
+   "source_name": "Bobby",
+   "target_name": "making flower boxes",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0017",
+   "source_name": "Bobby",
+   "target_name": "putting down stone",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0018",
+   "source_name": "Bobby",
+   "target_name": "laundry lift",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0019",
+   "source_name": "Bobby",
+   "target_name": "lifting",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0012",
+   "target": "n0003",
+   "source_name": "Advil",
+   "target_name": "shoulder pain",
+   "relation": "improves",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0021",
+   "source_name": "Bobby",
+   "target_name": "fever",
+   "relation": "denies_condition",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0022",
+   "source_name": "Bobby",
+   "target_name": "ninety seven . eight",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0023",
+   "source_name": "Bobby",
+   "target_name": "heart rate",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0024",
+   "source_name": "Bobby",
+   "target_name": "respirations",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0025",
+   "source_name": "Bobby",
+   "target_name": "blood pressure",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0026",
+   "source_name": "Bobby",
+   "target_name": "oxygen saturation",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0027",
+   "source_name": "Bobby",
+   "target_name": "range of motion",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0028",
+   "source_name": "Bobby",
+   "target_name": "tenderness",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0031",
+   "source_name": "Bobby",
+   "target_name": "hand grip",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0032",
+   "source_name": "Bobby",
+   "target_name": "capillary refill",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0033",
+   "source_name": "Bobby",
+   "target_name": "sensation to touch",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0034",
+   "source_name": "Bobby",
+   "target_name": "shoulder x-ray",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0034",
+   "source_name": "Dr.",
+   "target_name": "shoulder x-ray",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0005",
+   "source_name": "Bobby",
+   "target_name": "right shoulder",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0006",
+   "source_name": "Dr.",
+   "target_name": "rotator cuff tendinopathy",
+   "relation": "diagnosed",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0006",
+   "target": "n0005",
+   "source_name": "rotator cuff tendinopathy",
+   "target_name": "right shoulder",
+   "relation": "causes",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0035",
+   "source_name": "Dr.",
+   "target_name": "MRI",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0036",
+   "source_name": "Dr.",
+   "target_name": "physical therapy",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0037",
+   "source_name": "Dr.",
+   "target_name": "Tylenol",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0005",
+   "source_name": "Tylenol",
+   "target_name": "right shoulder",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0038",
+   "source_name": "Dr.",
+   "target_name": "steroid injection",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0005",
+   "source_name": "steroid injection",
+   "target_name": "right shoulder",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0034",
+   "source_name": "Bobby",
+   "target_name": "shoulder x-ray",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0039",
+   "source_name": "Bobby",
+   "target_name": "vitals",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0021",
+   "source_name": "Bobby",
+   "target_name": "fever",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0040",
+   "source_name": "Bobby",
+   "target_name": "sixteen",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0041",
+   "source_name": "Bobby",
+   "target_name": "one sixteen over eighty four",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0031",
+   "source_name": "Bobby",
+   "target_name": "hand grip",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0027",
+   "source_name": "Bobby",
+   "target_name": "range of motion",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "Bobby",
+   "target_name": "rotator cuff tendinopathy",
+   "relation": "has_diagnosis",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0037",
+   "source_name": "Bobby",
+   "target_name": "Tylenol",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0036",
+   "source_name": "Bobby",
+   "target_name": "physical therapy",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0043",
+   "source_name": "Bobby",
+   "target_name": "yard work",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0042",
+   "source_name": "Bobby",
+   "target_name": "feet",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 5,
+  "n_entities_pre_merge": 57,
+  "n_nodes": 97,
+  "n_relations": 48,
+  "seconds": 255.9,
+  "n_findings": 50,
+  "n_findings_raw": 52,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0048",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0003",
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0009",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0013",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0057",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0067",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0067",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0029",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0030",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0070",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0071",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0072",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0005",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0075",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0076",
+   "target": "n0037",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0077",
+   "target": "n0038",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0078",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0079",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0081",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0082",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0083",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0084",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0085",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0086",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0087",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0088",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0089",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0090",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0091",
+   "target": "n0037",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0092",
+   "target": "n0038",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0093",
+   "target": "n0042",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "n0093",
+   "target": "n0044",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "n0094",
+   "target": "n0043",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "n0095",
+   "target": "n0042",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "n0095",
+   "target": "n0013",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "n0096",
+   "target": "n0042",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0097",
+   "target": "n0046",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3745 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "Julia Jones",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0011",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0019",
+    "t0020",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0029",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0038",
+    "t0041",
+    "t0042",
+    "t0045",
+    "t0047",
+    "t0049",
+    "t0051",
+    "t0053",
+    "t0055",
+    "t0056",
+    "t0057",
+    "t0061",
+    "t0063",
+    "t0064",
+    "t0067",
+    "t0069",
+    "t0071",
+    "t0072",
+    "t0073",
+    "t0074",
+    "t0075",
+    "t0076",
+    "t0077"
+   ],
+   "mentions": [
+    "Julia Jones"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "Dr. Gonzalez",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0009",
+    "t0011",
+    "t0013",
+    "t0015",
+    "t0017",
+    "t0019",
+    "t0023",
+    "t0025",
+    "t0035",
+    "t0043",
+    "t0045",
+    "t0047",
+    "t0049",
+    "t0051",
+    "t0053",
+    "t0055",
+    "t0057",
+    "t0059",
+    "t0061",
+    "t0065",
+    "t0071",
+    "t0073",
+    "t0075",
+    "t0077"
+   ],
+   "mentions": [
+    "Dr. Gonzalez"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "breast reduction",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "breast reduction",
+    "status": "planned",
+    "intent": "to reduce breast size",
+    "performer": "Dr. Gonzalez",
+    "body_site": "breasts",
+    "note": "ideal candidate"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0003",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0009",
+    "t0011",
+    "t0013",
+    "t0015",
+    "t0047",
+    "t0049",
+    "t0051",
+    "t0053",
+    "t0067",
+    "t0069",
+    "t0071",
+    "t0077"
+   ],
+   "mentions": [
+    "bilateral reduction mammoplasty",
+    "breast reduction"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "six or seven years",
+   "type": "TIME",
+   "attributes": {
+    "note": "duration of consideration"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "six or seven years"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "Blue Cross Blue Shield",
+   "type": "OTHER",
+   "attributes": {
+    "note": "current insurance provider"
+   },
+   "turn_ids": [
+    "t0014",
+    "t0015"
+   ],
+   "mentions": [
+    "Blue Cross Blue Shield",
+    "insurance company"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "husband",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "note": "family member"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "husband"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "symptoms",
+   "type": "PROBLEM",
+   "turn_ids": [
+    "t0015",
+    "t0019"
+   ],
+   "mentions": [
+    "symptoms"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "pictures",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "taking",
+    "context": "for insurance approval"
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "pictures"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "July",
+   "type": "TIME",
+   "attributes": {
+    "note": "new plan start date"
+   },
+   "turn_ids": [
+    "t0016",
+    "t0017"
+   ],
+   "mentions": [
+    "July"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "back pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "location": "back"
+   },
+   "turn_ids": [
+    "t0019",
+    "t0049",
+    "t0069"
+   ],
+   "mentions": [
+    "back pain"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "chiropractor",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "seen for back pain"
+   },
+   "turn_ids": [
+    "t0020",
+    "t0033"
+   ],
+   "mentions": [
+    "chiropractor"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "neck and upper back",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "both",
+    "note": "pain location"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "neck and upper back"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "five years",
+   "type": "TIME",
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "five years"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "ten years",
+   "type": "TIME",
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "ten years"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "puberty",
+   "type": "TIME",
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "puberty"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "high school",
+   "type": "TIME",
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "high school"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "bra strap indentations",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "shoulders",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "bra strap indentations"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "G cup",
+   "type": "OTHER",
+   "attributes": {
+    "note": "bra size"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "G cup"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "34 E sports bra",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "more comfortable"
+   },
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "34 E sports bra"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "children",
+   "type": "OTHER",
+   "attributes": {
+    "note": "future planning"
+   },
+   "turn_ids": [
+    "t0025",
+    "t0026",
+    "t0063"
+   ],
+   "mentions": [
+    "children"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "numbness",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "hands"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "numbness"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "tingling",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "hands"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "tingling"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "nipple pain",
+   "type": "PROBLEM",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "nipple pain"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "rashes",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "underneath breasts"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "rashes"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "sweaty",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "underneath breasts"
+   },
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "sweaty"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "activities",
+   "type": "ACTIVITY",
+   "attributes": {
+    "context": "limited by size"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "activities"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "working out",
+   "type": "ACTIVITY",
+   "attributes": {
+    "note": "limited by size"
+   },
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "working out"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "jumping",
+   "type": "ACTIVITY",
+   "attributes": {
+    "note": "limited by size"
+   },
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "jumping"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "running",
+   "type": "ACTIVITY",
+   "attributes": {
+    "note": "limited by size"
+   },
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "running"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "physical therapy",
+   "type": "PROCEDURE",
+   "attributes": {
+    "body_site": "back",
+    "note": "for back pain"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "physical therapy"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "propranolol",
+   "type": "MEDICATION",
+   "attributes": {
+    "note": "migraine medication"
+   },
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "propranolol"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "breast cancer",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "family history",
+    "status": "past",
+    "location": "family"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "breast cancer"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "mammograms",
+   "type": "TEST_OR_MEASUREMENT",
+   "attributes": {
+    "status": "planned",
+    "onset": "age 30"
+   },
+   "turn_ids": [
+    "t0035",
+    "t0036"
+   ],
+   "mentions": [
+    "mammograms"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "40",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "age",
+    "value": "40",
+    "unit": "years"
+   },
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "40"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "30",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "age",
+    "value": "30",
+    "unit": "years"
+   },
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "30"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "25",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "age",
+    "value": "25",
+    "unit": "years"
+   },
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "25"
+   ]
+  },
+  {
+   "id": "n0037",
+   "name": "10 pounds",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "weight loss",
+    "value": "10",
+    "unit": "pounds"
+   },
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "10 pounds"
+   ]
+  },
+  {
+   "id": "n0038",
+   "name": "20 more pounds",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "desired weight loss",
+    "value": "20",
+    "unit": "pounds"
+   },
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "20 more pounds"
+   ]
+  },
+  {
+   "id": "n0039",
+   "name": "wine",
+   "type": "SOCIAL_OR_EXPOSURE",
+   "attributes": {
+    "quantity": "occasional"
+   },
+   "turn_ids": [
+    "t0042"
+   ],
+   "mentions": [
+    "wine"
+   ]
+  },
+  {
+   "id": "n0040",
+   "name": "psychology",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "field of study"
+   },
+   "turn_ids": [
+    "t0042"
+   ],
+   "mentions": [
+    "psychology"
+   ]
+  },
+  {
+   "id": "n0041",
+   "name": "measurements",
+   "type": "TEST_OR_MEASUREMENT",
+   "attributes": {
+    "note": "taking measurements of breasts"
+   },
+   "turn_ids": [
+    "t0043"
+   ],
+   "mentions": [
+    "measurements"
+   ]
+  },
+  {
+   "id": "n0042",
+   "name": "surgery",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "surgery",
+    "status": "planned",
+    "note": "discussing after taking measurements",
+    "duration": "three hours",
+    "body_site": "breast",
+    "intent": "relief"
+   },
+   "turn_ids": [
+    "t0043",
+    "t0055",
+    "t0057",
+    "t0067",
+    "t0073",
+    "t0075"
+   ],
+   "mentions": [
+    "surgery"
+   ]
+  },
+  {
+   "id": "n0043",
+   "name": "breasts",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "both",
+    "note": "one breast is lower than the other"
+   },
+   "turn_ids": [
+    "t0043",
+    "t0063",
+    "t0065"
+   ],
+   "mentions": [
+    "breasts"
+   ]
+  },
+  {
+   "id": "n0044",
+   "name": "neck pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "neck",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0049",
+    "t0069"
+   ],
+   "mentions": [
+    "neck pain"
+   ]
+  },
+  {
+   "id": "n0045",
+   "name": "plastic surgeon",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "plastic surgeon"
+   ]
+  },
+  {
+   "id": "n0046",
+   "name": "incision",
+   "type": "PROCEDURE",
+   "attributes": {
+    "body_site": "around the nipple",
+    "note": "straight down and then underneath"
+   },
+   "turn_ids": [
+    "t0051",
+    "t0055"
+   ],
+   "mentions": [
+    "incision"
+   ]
+  },
+  {
+   "id": "n0047",
+   "name": "lift the breast",
+   "type": "PROCEDURE",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "lift the breast"
+   ]
+  },
+  {
+   "id": "n0048",
+   "name": "remove",
+   "type": "PROCEDURE",
+   "attributes": {
+    "body_site": "extra fat and breast tissue",
+    "note": "to reduce size"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "remove"
+   ]
+  },
+  {
+   "id": "n0049",
+   "name": "B cup",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "breast size",
+    "value": "B cup"
+   },
+   "turn_ids": [
+    "t0051",
+    "t0053"
+   ],
+   "mentions": [
+    "B cup"
+   ]
+  },
+  {
+   "id": "n0050",
+   "name": "small C",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "breast size",
+    "value": "small C"
+   },
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "small C"
+   ]
+  },
+  {
+   "id": "n0051",
+   "name": "drains",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "prevent fluid buildup",
+    "status": "current",
+    "note": "one in each side",
+    "duration": "about a week"
+   },
+   "turn_ids": [
+    "t0055",
+    "t0073"
+   ],
+   "mentions": [
+    "drains"
+   ]
+  },
+  {
+   "id": "n0052",
+   "name": "clear plastic tape",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "help with scars",
+    "status": "current",
+    "note": "over the incision"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "clear plastic tape"
+   ]
+  },
+  {
+   "id": "n0053",
+   "name": "scars",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "both sides",
+    "note": "red at first, mature in a year"
+   },
+   "turn_ids": [
+    "t0055",
+    "t0057"
+   ],
+   "mentions": [
+    "scars"
+   ]
+  },
+  {
+   "id": "n0054",
+   "name": "pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "planned",
+    "note": "controlled in the hospital"
+   },
+   "turn_ids": [
+    "t0057"
+   ],
+   "mentions": [
+    "pain"
+   ]
+  },
+  {
+   "id": "n0055",
+   "name": "nauseated",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "planned",
+    "note": "monitored in the hospital"
+   },
+   "turn_ids": [
+    "t0057"
+   ],
+   "mentions": [
+    "nauseated"
+   ]
+  },
+  {
+   "id": "n0056",
+   "name": "hospital",
+   "type": "OTHER",
+   "attributes": {
+    "note": "overnight stay"
+   },
+   "turn_ids": [
+    "t0057"
+   ],
+   "mentions": [
+    "hospital"
+   ]
+  },
+  {
+   "id": "n0057",
+   "name": "one night",
+   "type": "TIME",
+   "attributes": {
+    "note": "overnight stay in the hospital"
+   },
+   "turn_ids": [
+    "t0057"
+   ],
+   "mentions": [
+    "one night"
+   ]
+  },
+  {
+   "id": "n0058",
+   "name": "fluid",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "fluid buildup",
+    "note": "prevented by drains"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "fluid"
+   ]
+  },
+  {
+   "id": "n0059",
+   "name": "weight gain",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "gaining weight",
+    "note": "breasts may get larger"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "weight gain"
+   ]
+  },
+  {
+   "id": "n0060",
+   "name": "breastfeeding",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "breastfeeding",
+    "status": "planned",
+    "note": "depends on remaining glands"
+   },
+   "turn_ids": [
+    "t0059",
+    "t0061"
+   ],
+   "mentions": [
+    "breastfeeding"
+   ]
+  },
+  {
+   "id": "n0061",
+   "name": "fat",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "removed during surgery"
+   },
+   "turn_ids": [
+    "t0059"
+   ],
+   "mentions": [
+    "fat"
+   ]
+  },
+  {
+   "id": "n0062",
+   "name": "glands",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "removed during surgery, produce milk"
+   },
+   "turn_ids": [
+    "t0059",
+    "t0061"
+   ],
+   "mentions": [
+    "glands"
+   ]
+  },
+  {
+   "id": "n0063",
+   "name": "milk",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "milk production",
+    "note": "produced by glands"
+   },
+   "turn_ids": [
+    "t0059"
+   ],
+   "mentions": [
+    "milk"
+   ]
+  },
+  {
+   "id": "n0064",
+   "name": "breastfeed",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0063",
+    "t0064"
+   ],
+   "mentions": [
+    "breastfeed"
+   ]
+  },
+  {
+   "id": "n0065",
+   "name": "hormones of pregnancy",
+   "type": "PROBLEM",
+   "turn_ids": [
+    "t0065"
+   ],
+   "mentions": [
+    "hormones of pregnancy"
+   ]
+  },
+  {
+   "id": "n0066",
+   "name": "nipple sensation",
+   "type": "PROBLEM",
+   "turn_ids": [
+    "t0067"
+   ],
+   "mentions": [
+    "nipple sensation"
+   ]
+  },
+  {
+   "id": "n0067",
+   "name": "bruised",
+   "type": "PROBLEM",
+   "turn_ids": [
+    "t0067"
+   ],
+   "mentions": [
+    "bruised"
+   ]
+  },
+  {
+   "id": "n0068",
+   "name": "younger patients",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0065"
+   ],
+   "mentions": [
+    "younger patients"
+   ]
+  },
+  {
+   "id": "n0069",
+   "name": "six weeks",
+   "type": "TIME",
+   "attributes": {
+    "note": "activity restrictions"
+   },
+   "turn_ids": [
+    "t0073"
+   ],
+   "mentions": [
+    "six weeks"
+   ]
+  },
+  {
+   "id": "n0070",
+   "name": "no heavy lifting",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "heavy lifting",
+    "status": "stopped"
+   },
+   "turn_ids": [
+    "t0073"
+   ],
+   "mentions": [
+    "no heavy lifting"
+   ]
+  },
+  {
+   "id": "n0071",
+   "name": "two to three weeks",
+   "type": "TIME",
+   "attributes": {
+    "note": "no driving"
+   },
+   "turn_ids": [
+    "t0073"
+   ],
+   "mentions": [
+    "two to three weeks"
+   ]
+  },
+  {
+   "id": "n0072",
+   "name": "new provider",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "insurance switch"
+   },
+   "turn_ids": [
+    "t0075"
+   ],
+   "mentions": [
+    "new provider"
+   ]
+  },
+  {
+   "id": "n0073",
+   "name": "insurance information",
+   "type": "OTHER",
+   "attributes": {
+    "note": "switch over"
+   },
+   "turn_ids": [
+    "t0076"
+   ],
+   "mentions": [
+    "insurance information"
+   ]
+  },
+  {
+   "id": "n0074",
+   "name": "Catherine",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "Catherine"
+   ]
+  },
+  {
+   "id": "n0075",
+   "name": "25-year-old",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "25-year-old"
+   ]
+  },
+  {
+   "id": "n0076",
+   "name": "female",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "female"
+   ]
+  },
+  {
+   "id": "n0077",
+   "name": "extremely large breasts",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "presenting for evaluation"
+   },
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "extremely large breasts",
+    "symptomatic macromastia"
+   ]
+  },
+  {
+   "id": "n0078",
+   "name": "1,792 grams",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "minimum required resection",
+    "value": "1,792",
+    "unit": "grams"
+   },
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "1,792 grams"
+   ]
+  },
+  {
+   "id": "n0079",
+   "name": "2.65",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "body surface area",
+    "value": "2.65"
+   },
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "2.65"
+   ]
+  },
+  {
+   "id": "n0080",
+   "name": "asymmetrical breasts",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "inspection",
+    "note": "severe ptosis bilaterally"
+   },
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "asymmetrical breasts"
+   ]
+  },
+  {
+   "id": "n0081",
+   "name": "severe ptosis",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "inspection",
+    "note": "bilaterally"
+   },
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "severe ptosis"
+   ]
+  },
+  {
+   "id": "n0082",
+   "name": "no masses",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "inspection",
+    "note": "bilaterally"
+   },
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "no axillary lymphadenopathy",
+    "no breast tenderness",
+    "no masses",
+    "no nipple discharge",
+    "no nipple retraction"
+   ]
+  },
+  {
+   "id": "n0083",
+   "name": "Patient is seeking consultation for breast reduction surgery.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0003"
+   ],
+   "mentions": [
+    "Patient is seeking consultation for breast reduction surgery."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "breast reduction"
+    ]
+   }
+  },
+  {
+   "id": "n0084",
+   "name": "Patient has been considering breast reduction for approximately six or seven years.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "Patient has been considering breast reduction for approximately six or seven years."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "breast reduction"
+    ]
+   }
+  },
+  {
+   "id": "n0085",
+   "name": "Patient currently has Blue Cross Blue Shield insurance.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient currently has Blue Cross Blue Shield insurance."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Blue Cross Blue Shield"
+    ]
+   }
+  },
+  {
+   "id": "n0086",
+   "name": "Patient's insurance may change due to her husband's new job.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient's insurance may change due to her husband's new job."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "insurance provider",
+     "husband"
+    ]
+   }
+  },
+  {
+   "id": "n0087",
+   "name": "Patient's name is Julia Jones",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient's name is Julia Jones"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Julia Jones"
+    ]
+   }
+  },
+  {
+   "id": "n0088",
+   "name": "Julia Jones will be switching to her husband's insurance plan in July",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014",
+    "t0016"
+   ],
+   "mentions": [
+    "Julia Jones will be switching to her husband's insurance plan in July"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "insurance plan",
+     "July"
+    ]
+   }
+  },
+  {
+   "id": "n0089",
+   "name": "Julia Jones experiences back pain and has been going to a chiropractor for a few years",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "Julia Jones experiences back pain and has been going to a chiropractor for a few years"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain",
+     "chiropractor"
+    ]
+   }
+  },
+  {
+   "id": "n0090",
+   "name": "The back pain has been ongoing since Julia Jones was in high school",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "The back pain has been ongoing since Julia Jones was in high school"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain",
+     "high school"
+    ]
+   }
+  },
+  {
+   "id": "n0091",
+   "name": "Julia Jones attributes the pain to working at a desk all day",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "Julia Jones attributes the pain to working at a desk all day"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain",
+     "desk work"
+    ]
+   }
+  },
+  {
+   "id": "n0092",
+   "name": "Julia Jones wears a G cup bra",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Julia Jones wears a G cup bra"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "bra size"
+    ]
+   }
+  },
+  {
+   "id": "n0093",
+   "name": "Dr. Gonzalez observed bra strap indentations on Julia Jones's shoulders",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Dr. Gonzalez observed bra strap indentations on Julia Jones's shoulders"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "bra strap indentations"
+    ]
+   }
+  },
+  {
+   "id": "n0094",
+   "name": "Julia Jones experiences bra strap indentations on Julia Jones's shoulders.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Julia Jones experiences bra strap indentations on Julia Jones's shoulders."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "bra strap indentations"
+    ]
+   }
+  },
+  {
+   "id": "n0095",
+   "name": "Julia Jones typically wears a 34 E sports bra rather than a regular bra.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Julia Jones typically wears a 34 E sports bra rather than a regular bra."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "34 E sports bra"
+    ]
+   }
+  },
+  {
+   "id": "n0096",
+   "name": "Julia Jones does not currently have any children.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Julia Jones does not currently have any children."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "children"
+    ]
+   }
+  },
+  {
+   "id": "n0097",
+   "name": "Julia Jones sometimes experiences numbness or tingling in the hands and nipple pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "Julia Jones sometimes experiences numbness or tingling in the hands and nipple pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "numbness",
+     "tingling",
+     "nipple pain"
+    ]
+   }
+  },
+  {
+   "id": "n0098",
+   "name": "Julia Jones does not experience rashes under the breasts, but they are always sweaty.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "Julia Jones does not experience rashes under the breasts, but they are always sweaty."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "rashes",
+     "sweaty"
+    ]
+   }
+  },
+  {
+   "id": "n0099",
+   "name": "Julia Jones's activities are limited due to discomfort when holding the breasts during exercises such as working out, jumping, and running.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "Julia Jones's activities are limited due to discomfort when holding the breasts during exercises such as working out, jumping, and running."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "activities",
+     "working out",
+     "jumping",
+     "running"
+    ]
+   }
+  },
+  {
+   "id": "n0100",
+   "name": "Julia Jones takes propranolol for migraines.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "Julia Jones takes propranolol for migraines."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "propranolol"
+    ]
+   }
+  },
+  {
+   "id": "n0101",
+   "name": "Julia Jones has a family history of breast cancer.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "Julia Jones has a family history of breast cancer."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "breast cancer"
+    ]
+   }
+  },
+  {
+   "id": "n0102",
+   "name": "Julia Jones's mother had breast cancer at age 40.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "Julia Jones's mother had breast cancer at age 40."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "breast cancer",
+     "mother"
+    ]
+   }
+  },
+  {
+   "id": "n0103",
+   "name": "Julia Jones is recommended to start mammograms at age 30.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "Julia Jones is recommended to start mammograms at age 30."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "mammograms"
+    ]
+   }
+  },
+  {
+   "id": "n0104",
+   "name": "Julia Jones is currently 25 years old.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "Julia Jones is currently 25 years old."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "age"
+    ]
+   }
+  },
+  {
+   "id": "n0105",
+   "name": "Julia Jones has lost about 10 pounds over the past few months.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "Julia Jones has lost about 10 pounds over the past few months."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "weight loss"
+    ]
+   }
+  },
+  {
+   "id": "n0106",
+   "name": "Julia Jones wishes to lose an additional 20 pounds.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "Julia Jones wishes to lose an additional 20 pounds."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "weight loss"
+    ]
+   }
+  },
+  {
+   "id": "n0107",
+   "name": "Julia Jones occasionally drinks wine.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0042"
+   ],
+   "mentions": [
+    "Julia Jones occasionally drinks wine."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "wine"
+    ]
+   }
+  },
+  {
+   "id": "n0108",
+   "name": "Julia Jones is studying psychology in school.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0042"
+   ],
+   "mentions": [
+    "Julia Jones is studying psychology in school."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "school",
+     "psychology"
+    ]
+   }
+  },
+  {
+   "id": "n0109",
+   "name": "Dr. Gonzalez noted that one of Julia Jones's breasts is slightly lower than the other.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0043"
+   ],
+   "mentions": [
+    "Dr. Gonzalez noted that one of Julia Jones's breasts is slightly lower than the other."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "measurements",
+     "breasts"
+    ]
+   }
+  },
+  {
+   "id": "n0110",
+   "name": "Julia Jones is a candidate for breast reduction surgery.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0047"
+   ],
+   "mentions": [
+    "Julia Jones is a candidate for breast reduction surgery."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "breast reduction"
+    ]
+   }
+  },
+  {
+   "id": "n0111",
+   "name": "Breast reduction involves removing tissue from the breast.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0047"
+   ],
+   "mentions": [
+    "Breast reduction involves removing tissue from the breast."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "breast reduction"
+    ]
+   }
+  },
+  {
+   "id": "n0112",
+   "name": "Julia Jones experiences back pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "Julia Jones experiences back pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain",
+     "neck pain"
+    ]
+   }
+  },
+  {
+   "id": "n0113",
+   "name": "The surgery will include lifting the breasts and elevating the nipple position.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "The surgery will include lifting the breasts and elevating the nipple position."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lift the breast",
+     "nipple position"
+    ]
+   }
+  },
+  {
+   "id": "n0114",
+   "name": "Dr. Gonzalez plans to make an incision around the nipple, straight down, and underneath.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Dr. Gonzalez plans to make an incision around the nipple, straight down, and underneath."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "incision"
+    ]
+   }
+  },
+  {
+   "id": "n0115",
+   "name": "Dr. Gonzalez aims to reduce the breast size to a B cup.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Dr. Gonzalez aims to reduce the breast size to a B cup."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "B cup"
+    ]
+   }
+  },
+  {
+   "id": "n0116",
+   "name": "Dr. Gonzalez may adjust the final breast size to a small C during the surgery.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "Dr. Gonzalez may adjust the final breast size to a small C during the surgery."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "small C"
+    ]
+   }
+  },
+  {
+   "id": "n0117",
+   "name": "Surgery for Julia Jones is expected to take about three hours.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0054"
+   ],
+   "mentions": [
+    "Surgery for Julia Jones is expected to take about three hours."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "surgery"
+    ]
+   }
+  },
+  {
+   "id": "n0118",
+   "name": "Julia Jones will have drains placed in each side post-surgery.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0054"
+   ],
+   "mentions": [
+    "Julia Jones will have drains placed in each side post-surgery."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "drains"
+    ]
+   }
+  },
+  {
+   "id": "n0119",
+   "name": "Drains will stay in place for about a week.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0054"
+   ],
+   "mentions": [
+    "Drains will stay in place for about a week."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "drains"
+    ]
+   }
+  },
+  {
+   "id": "n0120",
+   "name": "Clear plastic tape will cover the incision to help with scarring.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0054"
+   ],
+   "mentions": [
+    "Clear plastic tape will cover the incision to help with scarring."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "clear plastic tape",
+     "incision"
+    ]
+   }
+  },
+  {
+   "id": "n0121",
+   "name": "Julia Jones will be kept overnight in the hospital post-surgery.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0057"
+   ],
+   "mentions": [
+    "Julia Jones will be kept overnight in the hospital post-surgery."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hospital",
+     "one night"
+    ]
+   }
+  },
+  {
+   "id": "n0122",
+   "name": "The purpose of keeping Julia Jones overnight is to ensure pain control and prevent nausea.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0057"
+   ],
+   "mentions": [
+    "The purpose of keeping Julia Jones overnight is to ensure pain control and prevent nausea."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain",
+     "nauseated"
+    ]
+   }
+  },
+  {
+   "id": "n0123",
+   "name": "About 30% of patients cannot breastfeed after a breast reduction surgery.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0059"
+   ],
+   "mentions": [
+    "About 30% of patients cannot breastfeed after a breast reduction surgery."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "breastfeeding"
+    ]
+   }
+  },
+  {
+   "id": "n0124",
+   "name": "Breasts may change in size if Julia Jones gains weight in the future.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Breasts may change in size if Julia Jones gains weight in the future."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "weight gain"
+    ]
+   }
+  },
+  {
+   "id": "n0125",
+   "name": "Julia Jones may experience breast enlargement if she decides to breastfeed.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0063"
+   ],
+   "mentions": [
+    "Julia Jones may experience breast enlargement if she decides to breastfeed."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "breasts",
+     "breastfeed"
+    ]
+   }
+  },
+  {
+   "id": "n0126",
+   "name": "Hormones of pregnancy will change Julia Jones' breasts.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0065"
+   ],
+   "mentions": [
+    "Hormones of pregnancy will change Julia Jones' breasts."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hormones of pregnancy",
+     "breasts"
+    ]
+   }
+  },
+  {
+   "id": "n0127",
+   "name": "Nipple sensation is generally fine after a breast reduction.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0067"
+   ],
+   "mentions": [
+    "Nipple sensation is generally fine after a breast reduction."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "nipple sensation",
+     "breast reduction"
+    ]
+   }
+  },
+  {
+   "id": "n0128",
+   "name": "There is a slight chance of altered nipple sensation after a breast reduction.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0067"
+   ],
+   "mentions": [
+    "There is a slight chance of altered nipple sensation after a breast reduction."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "nipple sensation",
+     "breast reduction"
+    ]
+   }
+  },
+  {
+   "id": "n0129",
+   "name": "Bruising is normal after a breast reduction surgery.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0067"
+   ],
+   "mentions": [
+    "Bruising is normal after a breast reduction surgery."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "bruised",
+     "surgery"
+    ]
+   }
+  },
+  {
+   "id": "n0130",
+   "name": "Back pain and neck pain can be relieved almost immediately after a breast reduction.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0069"
+   ],
+   "mentions": [
+    "Back pain and neck pain can be relieved almost immediately after a breast reduction."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain",
+     "neck pain",
+     "breast reduction"
+    ]
+   }
+  },
+  {
+   "id": "n0131",
+   "name": "Dr. Gonzalez considers Julia Jones a good candidate for breast reduction.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0071"
+   ],
+   "mentions": [
+    "Dr. Gonzalez considers Julia Jones a good candidate for breast reduction."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Julia Jones",
+     "breast reduction",
+     "Dr. Gonzalez"
+    ]
+   }
+  },
+  {
+   "id": "n0132",
+   "name": "Patient is ready for surgery as soon as insurance is switched over.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0074"
+   ],
+   "mentions": [
+    "Patient is ready for surgery as soon as insurance is switched over."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "surgery",
+     "insurance information"
+    ]
+   }
+  },
+  {
+   "id": "n0133",
+   "name": "Drains will stay in for about a week post-surgery.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0073"
+   ],
+   "mentions": [
+    "Drains will stay in for about a week post-surgery."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "drains",
+     "surgery"
+    ]
+   }
+  },
+  {
+   "id": "n0134",
+   "name": "Patient will have activity restrictions for about six weeks after surgery.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0073"
+   ],
+   "mentions": [
+    "Patient will have activity restrictions for about six weeks after surgery."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "activity restrictions",
+     "surgery"
+    ]
+   }
+  },
+  {
+   "id": "n0135",
+   "name": "No driving for two to three weeks post-surgery.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0073"
+   ],
+   "mentions": [
+    "No driving for two to three weeks post-surgery."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "no driving",
+     "surgery"
+    ]
+   }
+  },
+  {
+   "id": "n0136",
+   "name": "Clinician will submit documentation to insurance once the new provider is obtained.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0075"
+   ],
+   "mentions": [
+    "Clinician will submit documentation to insurance once the new provider is obtained."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "documentation",
+     "new provider",
+     "insurance information"
+    ]
+   }
+  },
+  {
+   "id": "n0137",
+   "name": "Clinician will schedule a pre-surgery meeting with Patient to review final instructions.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0075"
+   ],
+   "mentions": [
+    "Clinician will schedule a pre-surgery meeting with Patient to review final instructions."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pre-surgery meeting",
+     "surgery"
+    ]
+   }
+  },
+  {
+   "id": "n0138",
+   "name": "Patient is a 25-year-old female named Julia Jones.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "Patient is a 25-year-old female named Julia Jones."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Julia Jones",
+     "25-year-old",
+     "female"
+    ]
+   }
+  },
+  {
+   "id": "n0139",
+   "name": "Patient presents with symptomatic macromastia.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "Patient presents with symptomatic macromastia."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "symptomatic macromastia"
+    ]
+   }
+  },
+  {
+   "id": "n0140",
+   "name": "Patient is presenting for evaluation of breast reduction.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "Patient is presenting for evaluation of breast reduction."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "breast reduction"
+    ]
+   }
+  },
+  {
+   "id": "n0141",
+   "name": "Patient has attempted nonsurgical treatments with minimal relief.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "Patient has attempted nonsurgical treatments with minimal relief."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "nonsurgical treatments"
+    ]
+   }
+  },
+  {
+   "id": "n0142",
+   "name": "Patient is an ideal candidate for bilateral reduction mammoplasty.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "Patient is an ideal candidate for bilateral reduction mammoplasty."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "bilateral reduction mammoplasty"
+    ]
+   }
+  },
+  {
+   "id": "n0143",
+   "name": "Minimum required resection is 1,792 grams based on a body surface area of 2.65.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "Minimum required resection is 1,792 grams based on a body surface area of 2.65."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "1,792 grams",
+     "2.65"
+    ]
+   }
+  },
+  {
+   "id": "n0144",
+   "name": "There is potential for using a nipple graft due to extremely large breasts.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "There is potential for using a nipple graft due to extremely large breasts."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "extremely large breasts",
+     "nipple graft"
+    ]
+   }
+  },
+  {
+   "id": "n0145",
+   "name": "Physical exam reveals asymmetrical breasts with severe ptosis bilaterally.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "Physical exam reveals asymmetrical breasts with severe ptosis bilaterally."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "asymmetrical breasts",
+     "severe ptosis"
+    ]
+   }
+  },
+  {
+   "id": "n0146",
+   "name": "No nipple retraction or discharge is noted bilaterally.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "No nipple retraction or discharge is noted bilaterally."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "no nipple retraction",
+     "no nipple discharge"
+    ]
+   }
+  },
+  {
+   "id": "n0147",
+   "name": "No breast tenderness, masses, or axillary lymphadenopathy is palpable.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "No breast tenderness, masses, or axillary lymphadenopathy is palpable."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "no breast tenderness",
+     "no masses",
+     "no axillary lymphadenopathy"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "Julia Jones",
+   "target_name": "Dr. Gonzalez",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0077"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0003",
+   "source_name": "Julia Jones",
+   "target_name": "breast reduction",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0003",
+    "t0015",
+    "t0047",
+    "t0067",
+    "t0069",
+    "t0077"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0003",
+   "source_name": "Dr. Gonzalez",
+   "target_name": "breast reduction",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0003",
+    "t0047",
+    "t0071"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "Julia Jones",
+   "target_name": "Dr. Gonzalez",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0003"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0001",
+   "source_name": "Dr. Gonzalez",
+   "target_name": "Julia Jones",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0010",
+   "source_name": "Julia Jones",
+   "target_name": "back pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0020",
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0017",
+   "source_name": "Julia Jones",
+   "target_name": "bra strap indentations",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0008",
+   "source_name": "Julia Jones",
+   "target_name": "pictures",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0001",
+   "source_name": "Dr. Gonzalez",
+   "target_name": "Julia Jones",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0014",
+    "t0015",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0043",
+    "t0047",
+    "t0055",
+    "t0057",
+    "t0059",
+    "t0061",
+    "t0069",
+    "t0071",
+    "t0073",
+    "t0075"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0017",
+   "source_name": "Julia Jones",
+   "target_name": "bra strap indentations",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0026",
+   "source_name": "Julia Jones",
+   "target_name": "activities",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0027",
+   "source_name": "Julia Jones",
+   "target_name": "working out",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0028",
+   "source_name": "Julia Jones",
+   "target_name": "jumping",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0029",
+   "source_name": "Julia Jones",
+   "target_name": "running",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0011",
+   "source_name": "Julia Jones",
+   "target_name": "chiropractor",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0031",
+   "source_name": "Julia Jones",
+   "target_name": "propranolol",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0021",
+   "source_name": "Julia Jones",
+   "target_name": "numbness",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0022",
+   "source_name": "Julia Jones",
+   "target_name": "tingling",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0023",
+   "source_name": "Julia Jones",
+   "target_name": "nipple pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0025",
+   "source_name": "Julia Jones",
+   "target_name": "sweaty",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0032",
+   "source_name": "Julia Jones",
+   "target_name": "breast cancer",
+   "relation": "has_family_history_of",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0042",
+   "source_name": "Julia Jones",
+   "target_name": "surgery",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0043",
+    "t0055",
+    "t0067",
+    "t0073",
+    "t0075"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0041",
+   "source_name": "Dr. Gonzalez",
+   "target_name": "measurements",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0043"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0044",
+   "source_name": "Julia Jones",
+   "target_name": "neck pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0002",
+   "source_name": "breast reduction",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0046",
+   "source_name": "Dr. Gonzalez",
+   "target_name": "incision",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0010",
+   "source_name": "breast reduction",
+   "target_name": "back pain",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0049",
+    "t0069"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0044",
+   "source_name": "breast reduction",
+   "target_name": "neck pain",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0049",
+    "t0069"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0053",
+   "source_name": "Julia Jones",
+   "target_name": "scars",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0053",
+   "source_name": "Dr. Gonzalez",
+   "target_name": "scars",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0054",
+   "source_name": "Julia Jones",
+   "target_name": "pain",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0054",
+   "source_name": "Dr. Gonzalez",
+   "target_name": "pain",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0055",
+   "source_name": "Julia Jones",
+   "target_name": "nauseated",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0055",
+   "source_name": "Dr. Gonzalez",
+   "target_name": "nauseated",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0046",
+   "source_name": "Julia Jones",
+   "target_name": "incision",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0046",
+   "source_name": "Dr. Gonzalez",
+   "target_name": "incision",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0059",
+   "source_name": "Julia Jones",
+   "target_name": "weight gain",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0060",
+   "source_name": "Julia Jones",
+   "target_name": "breastfeeding",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0059"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0061",
+   "source_name": "Dr. Gonzalez",
+   "target_name": "fat",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0062",
+   "source_name": "Dr. Gonzalez",
+   "target_name": "glands",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0043",
+   "source_name": "hormones of pregnancy",
+   "target_name": "breasts",
+   "relation": "causes",
+   "evidence_turn_ids": [
+    "t0065"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0067",
+   "source_name": "breast reduction",
+   "target_name": "bruised",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0067"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0066",
+   "source_name": "breast reduction",
+   "target_name": "nipple sensation",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0067"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0070",
+   "source_name": "Dr. Gonzalez",
+   "target_name": "no heavy lifting",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0071",
+   "source_name": "Dr. Gonzalez",
+   "target_name": "two to three weeks",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0069",
+   "source_name": "Dr. Gonzalez",
+   "target_name": "six weeks",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0051",
+   "source_name": "Julia Jones",
+   "target_name": "drains",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0077",
+   "source_name": "Julia Jones",
+   "target_name": "extremely large breasts",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0077",
+   "source_name": "Julia Jones",
+   "target_name": "extremely large breasts",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0080",
+   "source_name": "Julia Jones",
+   "target_name": "asymmetrical breasts",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0081",
+   "source_name": "Julia Jones",
+   "target_name": "severe ptosis",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 9,
+  "n_entities_pre_merge": 89,
+  "n_nodes": 147,
+  "n_relations": 51,
+  "seconds": 342.3,
+  "n_findings": 65,
+  "n_findings_raw": 67,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0083",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0003"
+   ]
+  },
+  {
+   "source": "n0084",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0085",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0086",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0087",
+   "target": "n0001",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0088",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0089",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0089",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0090",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0090",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0091",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0093",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0094",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0095",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0096",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0097",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0097",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0097",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0098",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0098",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0099",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0099",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0099",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0099",
+   "target": "n0029",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0100",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "n0101",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0102",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0103",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0107",
+   "target": "n0039",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0042"
+   ]
+  },
+  {
+   "source": "n0108",
+   "target": "n0040",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0042"
+   ]
+  },
+  {
+   "source": "n0109",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0043"
+   ]
+  },
+  {
+   "source": "n0109",
+   "target": "n0043",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0043"
+   ]
+  },
+  {
+   "source": "n0110",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "n0111",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0047"
+   ]
+  },
+  {
+   "source": "n0112",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0112",
+   "target": "n0044",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0113",
+   "target": "n0047",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0114",
+   "target": "n0046",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0115",
+   "target": "n0049",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0116",
+   "target": "n0050",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "n0117",
+   "target": "n0042",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0118",
+   "target": "n0051",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0119",
+   "target": "n0051",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0120",
+   "target": "n0052",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0120",
+   "target": "n0046",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0121",
+   "target": "n0056",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  },
+  {
+   "source": "n0121",
+   "target": "n0057",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  },
+  {
+   "source": "n0122",
+   "target": "n0054",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  },
+  {
+   "source": "n0122",
+   "target": "n0055",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  },
+  {
+   "source": "n0123",
+   "target": "n0060",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0059"
+   ]
+  },
+  {
+   "source": "n0124",
+   "target": "n0059",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0125",
+   "target": "n0043",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0063"
+   ]
+  },
+  {
+   "source": "n0125",
+   "target": "n0064",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0063"
+   ]
+  },
+  {
+   "source": "n0126",
+   "target": "n0065",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0065"
+   ]
+  },
+  {
+   "source": "n0126",
+   "target": "n0043",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0065"
+   ]
+  },
+  {
+   "source": "n0127",
+   "target": "n0066",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0067"
+   ]
+  },
+  {
+   "source": "n0127",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0067"
+   ]
+  },
+  {
+   "source": "n0128",
+   "target": "n0066",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0067"
+   ]
+  },
+  {
+   "source": "n0128",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0067"
+   ]
+  },
+  {
+   "source": "n0129",
+   "target": "n0067",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0067"
+   ]
+  },
+  {
+   "source": "n0129",
+   "target": "n0042",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0067"
+   ]
+  },
+  {
+   "source": "n0130",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0069"
+   ]
+  },
+  {
+   "source": "n0130",
+   "target": "n0044",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0069"
+   ]
+  },
+  {
+   "source": "n0130",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0069"
+   ]
+  },
+  {
+   "source": "n0131",
+   "target": "n0001",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  },
+  {
+   "source": "n0131",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  },
+  {
+   "source": "n0131",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  },
+  {
+   "source": "n0132",
+   "target": "n0042",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0132",
+   "target": "n0073",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0133",
+   "target": "n0051",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0133",
+   "target": "n0042",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0134",
+   "target": "n0042",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0135",
+   "target": "n0042",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0136",
+   "target": "n0072",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "n0136",
+   "target": "n0073",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0137",
+   "target": "n0042",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "n0138",
+   "target": "n0001",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "n0138",
+   "target": "n0075",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "n0138",
+   "target": "n0076",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "n0139",
+   "target": "n0077",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "n0140",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "n0142",
+   "target": "n0003",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "n0143",
+   "target": "n0078",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "n0143",
+   "target": "n0079",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "n0144",
+   "target": "n0077",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "n0145",
+   "target": "n0080",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "n0145",
+   "target": "n0081",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "n0146",
+   "target": "n0082",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "n0147",
+   "target": "n0082",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  }
+ ]
+}

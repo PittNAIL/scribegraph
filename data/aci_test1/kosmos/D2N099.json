@@ -1,0 +1,1325 @@
+{
+ "nodes": [
+  {
+   "id": "test1_11_n0001",
+   "name": "Randy Gutierrez",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Randy Gutierrez",
+    "age": "2 years",
+    "role": "patient",
+    "hobbies": "rubbing at his nose",
+    "notes": "has cradle cap, older sister has been sick"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "older sister",
+    "patient",
+    "randy gutierrez"
+   ]
+  },
+  {
+   "id": "test1_11_n0002",
+   "name": "Clinician",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "primary care doctor",
+    "patient_agreement": "agrees with the recommended medical treatment plan",
+    "name": "Clinician"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "clinician"
+   ]
+  },
+  {
+   "id": "test1_11_n0003",
+   "name": "Follow-up Visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "follow-up visit",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "monitoring",
+    "procedure_location": "outpatient clinic",
+    "procedure_date": "one week from now"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "follow-up visit"
+   ]
+  },
+  {
+   "id": "test1_11_n0004",
+   "name": "Runny Nose",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "around supper time last night",
+    "severity": "mild",
+    "temporality": "intermittent",
+    "body_site": "nose",
+    "course": "stable",
+    "duration": "since last night",
+    "impact": "wakes him up at night"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "runny nose"
+   ]
+  },
+  {
+   "id": "test1_11_n0005",
+   "name": "Stuffy",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "around supper time last night",
+    "severity": "mild",
+    "temporality": "intermittent",
+    "body_site": "nose",
+    "course": "stable",
+    "duration": "since last night",
+    "impact": "wakes him up at night"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "stuffy"
+   ]
+  },
+  {
+   "id": "test1_11_n0006",
+   "name": "Clear Mucus",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "mucous clear",
+    "value_text": "clear",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "mucous clear"
+   ]
+  },
+  {
+   "id": "test1_11_n0007",
+   "name": "Cough",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "about a month ago",
+    "severity": "mild",
+    "temporality": "intermittent",
+    "notes": "not barky"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "cough"
+   ],
+   "cui": "C0010200"
+  },
+  {
+   "id": "test1_11_n0008",
+   "name": "Pulling on Ears",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "pulling on his ears",
+    "activity_frequency": "daily",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "pulling on his ears"
+   ]
+  },
+  {
+   "id": "test1_11_n0009",
+   "name": "Sore Throat",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "sore throat"
+   ]
+  },
+  {
+   "id": "test1_11_n0010",
+   "name": "fever",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "last night",
+    "severity": "mild",
+    "temporality": "intermittent",
+    "body_site": "general",
+    "duration": "past few hours",
+    "impact": "irritability and difficulty sleeping"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "100.3",
+    "fever"
+   ]
+  },
+  {
+   "id": "test1_11_n0011",
+   "name": "appetite",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "eating",
+    "activity_context": "when sick",
+    "activity_status": "current",
+    "notes": "varies, ate less this morning compared to last night"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "appetite",
+    "bottle",
+    "seven ounces"
+   ]
+  },
+  {
+   "id": "test1_11_n0012",
+   "name": "energy",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "being energetic",
+    "activity_context": "when sick",
+    "activity_status": "current",
+    "notes": "has trouble sleeping"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "energy"
+   ]
+  },
+  {
+   "id": "test1_11_n0013",
+   "name": "irritable",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "intermittent",
+    "impact": "can't go to sleep",
+    "notes": "related to not feeling good"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "irritable"
+   ]
+  },
+  {
+   "id": "test1_11_n0014",
+   "name": "exposed",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "exposure to illness",
+    "activity_context": "play date with nephew",
+    "activity_status": "current",
+    "notes": "nephew had a sinus infection"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "exposed"
+   ]
+  },
+  {
+   "id": "test1_11_n0015",
+   "name": "sinus infection",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "sinuses",
+    "temporality": "intermittent",
+    "notes": "nephew had a sinus infection"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "sinus infection"
+   ]
+  },
+  {
+   "id": "test1_11_n0016",
+   "name": "saline mist (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "route": "nasal",
+    "indication": "for stuffy nose",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "saline mist"
+   ]
+  },
+  {
+   "id": "test1_11_n0017",
+   "name": "tylenol (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "indication": "for fever",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "tylenol"
+   ]
+  },
+  {
+   "id": "test1_11_n0018",
+   "name": "baby vick's (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "route": "topical",
+    "indication": "to help him breathe",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "baby vick's"
+   ]
+  },
+  {
+   "id": "test1_11_n0019",
+   "name": "aveno shampoo (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "route": "topical",
+    "indication": "for cradle cap",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "aveno shampoo"
+   ]
+  },
+  {
+   "id": "test1_11_n0020",
+   "name": "dandruff shampoo (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "route": "topical",
+    "indication": "for cradle cap",
+    "medication_status": "about to start"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "dandruff shampoo"
+   ]
+  },
+  {
+   "id": "test1_11_n0021",
+   "name": "antibiotics (discontinued)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "none"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "antibiotics"
+   ]
+  },
+  {
+   "id": "test1_11_n0022",
+   "name": "cradle cap",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "past few weeks",
+    "severity": "mild",
+    "temporality": "persistent",
+    "body_site": "head",
+    "course": "getting worse",
+    "duration": "past few weeks",
+    "notes": "Using a soft brush and Aveno shampoo."
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "cradle cap"
+   ]
+  },
+  {
+   "id": "test1_11_n0023",
+   "name": "sinus infections",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "about a month ago",
+    "temporality": "intermittent",
+    "body_site": "head",
+    "notes": "Can start as a virus and progress to bacterial infection."
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "sinus infections"
+   ]
+  },
+  {
+   "id": "test1_11_n0024",
+   "name": "barking cough",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true",
+    "body_site": "throat",
+    "notes": "Not present currently, but to be watched for."
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "barking cough"
+   ]
+  },
+  {
+   "id": "test1_11_n0025",
+   "name": "fluids",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "drinking fluids",
+    "activity_frequency": "daily",
+    "activity_status": "current",
+    "notes": "Recommended to maintain hydration during illness."
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "fluids"
+   ]
+  },
+  {
+   "id": "test1_11_n0026",
+   "name": "rest",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "rest",
+    "activity_context": "during illness",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "rest"
+   ]
+  },
+  {
+   "id": "test1_11_n0027",
+   "name": "ears",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "exam",
+    "value_text": "look okay",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "ears"
+   ]
+  },
+  {
+   "id": "test1_11_n0028",
+   "name": "humidifier",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "use",
+    "value_text": "used",
+    "context": "at home"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "humidifier"
+   ]
+  },
+  {
+   "id": "test1_11_n0029",
+   "name": "cradle cap brush",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "use",
+    "value_text": "using",
+    "context": "at home"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "cradle cap brush"
+   ]
+  },
+  {
+   "id": "test1_11_n0030",
+   "name": "Zarbee's (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "half",
+    "dose_unit": "teaspoon",
+    "dose_raw": "half a teaspoon",
+    "frequency_text": "as needed",
+    "route": "oral",
+    "indication": "regular cough",
+    "medication_status": "none"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "half a teaspoon",
+    "zarbee's"
+   ]
+  },
+  {
+   "id": "test1_11_n0031",
+   "name": "Honey (discontinued)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "none"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "honey"
+   ]
+  },
+  {
+   "id": "test1_11_n0032",
+   "name": "Agave (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "none"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "agave"
+   ]
+  },
+  {
+   "id": "test1_11_n0033",
+   "name": "Botulism Spores",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "risk factor",
+    "value_text": "potential harm to infants",
+    "notes": "related to honey consumption"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "botulism spores"
+   ]
+  },
+  {
+   "id": "test1_11_n0034",
+   "name": "Honey Nut Cheerios",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "notes": "package warns against giving to infants"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "honey nut cheerios"
+   ]
+  },
+  {
+   "id": "test1_11_n0035",
+   "name": "One Week",
+   "type": "TIME",
+   "class": "Time",
+   "attributes": {
+    "time_text": "one week",
+    "time_kind": "duration",
+    "time_normalized": "PT1W",
+    "time_value": "1",
+    "time_unit": "week",
+    "time_anchor": "follow_up",
+    "time_reference": "from now"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "one week"
+   ]
+  },
+  {
+   "id": "test1_11_n0036",
+   "name": "Five Days",
+   "type": "TIME",
+   "class": "Time",
+   "attributes": {
+    "time_text": "five days",
+    "time_kind": "duration",
+    "time_value": "5",
+    "time_unit": "days",
+    "notes": "This duration refers to the period for which the child should take the medicine if needed."
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "five days"
+   ]
+  },
+  {
+   "id": "test1_11_n0037",
+   "name": "Head & Shoulders (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "route": "topical",
+    "indication": "for cradle cap",
+    "frequency_text": "two times per week",
+    "medication_status": "about to start",
+    "notes": "Use regular strength, not extra strength."
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "head & shoulder's"
+   ]
+  },
+  {
+   "id": "test1_11_n0038",
+   "name": "Selsun Blue (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "route": "topical",
+    "indication": "for cradle cap",
+    "frequency_text": "two times per week",
+    "medication_status": "about to start",
+    "notes": "Use regular strength, not extra strength."
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "selsun blue"
+   ]
+  },
+  {
+   "id": "test1_11_n0039",
+   "name": "Nizoral AD (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "route": "topical",
+    "indication": "for cradle cap",
+    "frequency_text": "two times per week",
+    "medication_status": "about to start",
+    "notes": "Use regular strength, not extra strength."
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "nizoral ad"
+   ]
+  },
+  {
+   "id": "test1_11_n0040",
+   "name": "Dead Scales",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "dead scales",
+    "value_text": "present",
+    "context": "during visit",
+    "notes": "Associated with cradle cap."
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "dead scales"
+   ]
+  },
+  {
+   "id": "test1_11_n0041",
+   "name": "covid-19",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no",
+    "notes": "They do not have covid-19."
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "covid-19"
+   ]
+  },
+  {
+   "id": "test1_11_n0042",
+   "name": "eyes",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "careful with",
+    "context": "during visit",
+    "notes": "Avoid his eyes when rinsing his hair with certain shampoos."
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "eyes"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_11_n0001",
+   "target": "test1_11_n0002",
+   "source_name": "Randy Gutierrez",
+   "target_name": "Clinician",
+   "relation": "has_provider",
+   "explanation": "The clinician is providing care to Randy Gutierrez during this encounter.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0001",
+   "target": "test1_11_n0003",
+   "source_name": "Randy Gutierrez",
+   "target_name": "Follow-up Visit",
+   "relation": "has_procedure",
+   "explanation": "Randy Gutierrez is scheduled for a follow-up visit.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0001",
+   "target": "test1_11_n0004",
+   "source_name": "Randy Gutierrez",
+   "target_name": "Runny Nose",
+   "relation": "has_symptom",
+   "explanation": "Randy Gutierrez has a runny nose.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0001",
+   "target": "test1_11_n0005",
+   "source_name": "Randy Gutierrez",
+   "target_name": "Stuffy",
+   "relation": "has_symptom",
+   "explanation": "Randy Gutierrez has a stuffy nose.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0001",
+   "target": "test1_11_n0006",
+   "source_name": "Randy Gutierrez",
+   "target_name": "Clear Mucus",
+   "relation": "has_observation",
+   "explanation": "Randy Gutierrez's mucous is clear.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0001",
+   "target": "test1_11_n0007",
+   "source_name": "Randy Gutierrez",
+   "target_name": "Cough",
+   "relation": "has_symptom",
+   "explanation": "Randy Gutierrez has a cough.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0001",
+   "target": "test1_11_n0008",
+   "source_name": "Randy Gutierrez",
+   "target_name": "Pulling on Ears",
+   "relation": "has_activity",
+   "explanation": "Randy Gutierrez is pulling on his ears.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0001",
+   "target": "test1_11_n0011",
+   "source_name": "Randy Gutierrez",
+   "target_name": "appetite",
+   "relation": "has_activity",
+   "explanation": "Randy Gutierrez is energetic but has trouble sleeping.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0001",
+   "target": "test1_11_n0013",
+   "source_name": "Randy Gutierrez",
+   "target_name": "irritable",
+   "relation": "has_symptom",
+   "explanation": "Randy Gutierrez is irritable due to not feeling good.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0001",
+   "target": "test1_11_n0014",
+   "source_name": "Randy Gutierrez",
+   "target_name": "exposed",
+   "relation": "has_activity",
+   "explanation": "The patient mentions that Randy Gutierrez has been exposed to others who have been sick, specifically his older sister and a play date with a nephew who had a sinus infection.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0001",
+   "target": "test1_11_n0016",
+   "source_name": "Randy Gutierrez",
+   "target_name": "saline mist (current)",
+   "relation": "has_medication",
+   "explanation": "The patient states that they have been giving Randy Gutierrez Tylenol for his fever.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0001",
+   "target": "test1_11_n0017",
+   "source_name": "Randy Gutierrez",
+   "target_name": "tylenol (current)",
+   "relation": "has_medication",
+   "explanation": "The patient mentions that they have been applying Baby Vicks to Randy Gutierrez's feet to help him breathe.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0001",
+   "target": "test1_11_n0018",
+   "source_name": "Randy Gutierrez",
+   "target_name": "baby vick's (current)",
+   "relation": "has_medication",
+   "explanation": "The patient mentions that they have been using Aveno shampoo for Randy Gutierrez's cradle cap.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0001",
+   "target": "test1_11_n0023",
+   "source_name": "Randy Gutierrez",
+   "target_name": "sinus infections",
+   "relation": "denies_condition",
+   "explanation": "The clinician mentions watching for a barking cough, implying that Randy Gutierrez does not currently have it.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0001",
+   "target": "test1_11_n0026",
+   "source_name": "Randy Gutierrez",
+   "target_name": "rest",
+   "relation": "has_activity",
+   "explanation": "The patient is advised to rest during his illness.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0001",
+   "target": "test1_11_n0027",
+   "source_name": "Randy Gutierrez",
+   "target_name": "ears",
+   "relation": "has_observation",
+   "explanation": "The clinician examined Randy's ears and found them to look okay.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0001",
+   "target": "test1_11_n0028",
+   "source_name": "Randy Gutierrez",
+   "target_name": "humidifier",
+   "relation": "has_observation",
+   "explanation": "The patient has been using a humidifier at home.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0001",
+   "target": "test1_11_n0031",
+   "source_name": "Randy Gutierrez",
+   "target_name": "Honey (discontinued)",
+   "relation": "has_medication",
+   "explanation": "The patient is advised to use agave instead of honey.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0001",
+   "target": "test1_11_n0038",
+   "source_name": "Randy Gutierrez",
+   "target_name": "Selsun Blue (new)",
+   "relation": "has_medication",
+   "explanation": "The clinician recommends using Selsun Blue for cradle cap, indicating that Randy Gutierrez is about to start using it.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0001",
+   "target": "test1_11_n0039",
+   "source_name": "Randy Gutierrez",
+   "target_name": "Nizoral AD (new)",
+   "relation": "has_medication",
+   "explanation": "The clinician recommends using Nizoral AD for cradle cap, indicating that Randy Gutierrez is about to start using it.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0002",
+   "target": "test1_11_n0003",
+   "source_name": "Clinician",
+   "target_name": "Follow-up Visit",
+   "relation": "recommended",
+   "explanation": "The clinician recommends a follow-up visit for monitoring.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0010",
+   "target": "test1_11_n0002",
+   "source_name": "fever",
+   "target_name": "Clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the presence of fever in the patient.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0011",
+   "target": "test1_11_n0002",
+   "source_name": "appetite",
+   "target_name": "Clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's varying appetite.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0012",
+   "target": "test1_11_n0002",
+   "source_name": "energy",
+   "target_name": "Clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's energy levels and difficulty sleeping.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0013",
+   "target": "test1_11_n0002",
+   "source_name": "irritable",
+   "target_name": "Clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented that the patient was exposed to someone with a sinus infection.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0014",
+   "target": "test1_11_n0002",
+   "source_name": "exposed",
+   "target_name": "Clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented that the patient's nephew had a sinus infection.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0015",
+   "target": "test1_11_n0002",
+   "source_name": "sinus infection",
+   "target_name": "Clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented that the patient is currently using saline mist.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0016",
+   "target": "test1_11_n0002",
+   "source_name": "saline mist (current)",
+   "target_name": "Clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented that the patient is currently using Tylenol.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0017",
+   "target": "test1_11_n0002",
+   "source_name": "tylenol (current)",
+   "target_name": "Clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented that the patient is currently using Baby Vick's.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0018",
+   "target": "test1_11_n0002",
+   "source_name": "baby vick's (current)",
+   "target_name": "Clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented that the patient is currently using Aveeno shampoo.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0019",
+   "target": "test1_11_n0002",
+   "source_name": "aveno shampoo (current)",
+   "target_name": "Clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented that the patient is about to start using dandruff shampoo.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0020",
+   "target": "test1_11_n0002",
+   "source_name": "dandruff shampoo (new)",
+   "target_name": "Clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented that the patient is not currently taking antibiotics.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0022",
+   "target": "test1_11_n0002",
+   "source_name": "cradle cap",
+   "target_name": "Clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documents the condition 'sinus infections' in the context of the patient's illness.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0002",
+   "target": "test1_11_n0025",
+   "source_name": "Clinician",
+   "target_name": "fluids",
+   "relation": "recommended",
+   "explanation": "The clinician recommends maintaining hydration through drinking fluids.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0002",
+   "target": "test1_11_n0026",
+   "source_name": "Clinician",
+   "target_name": "rest",
+   "relation": "recommended",
+   "explanation": "The clinician recommends rest during the illness.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0002",
+   "target": "test1_11_n0027",
+   "source_name": "Clinician",
+   "target_name": "ears",
+   "relation": "has_observation",
+   "explanation": "The clinician notes that the patient has been using a humidifier at home.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0002",
+   "target": "test1_11_n0028",
+   "source_name": "Clinician",
+   "target_name": "humidifier",
+   "relation": "has_observation",
+   "explanation": "The clinician notes that the patient has been using a cradle cap brush at home.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0002",
+   "target": "test1_11_n0034",
+   "source_name": "Clinician",
+   "target_name": "Honey Nut Cheerios",
+   "relation": "denies_observation",
+   "explanation": "The clinician advises against giving honey to babies under a year old, implying that the patient should deny the use of honey.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0002",
+   "target": "test1_11_n0037",
+   "source_name": "Clinician",
+   "target_name": "Head & Shoulders (new)",
+   "relation": "recommended",
+   "explanation": "The clinician recommends Selsun Blue for cradle cap.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0002",
+   "target": "test1_11_n0038",
+   "source_name": "Clinician",
+   "target_name": "Selsun Blue (new)",
+   "relation": "recommended",
+   "explanation": "The clinician recommends Nizoral AD for cradle cap.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0040",
+   "target": "test1_11_n0002",
+   "source_name": "Dead Scales",
+   "target_name": "Clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documents the presence of dead scales associated with cradle cap.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0042",
+   "target": "test1_11_n0002",
+   "source_name": "eyes",
+   "target_name": "Clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documents the observation of clear mucus.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0019",
+   "target": "test1_11_n0037",
+   "source_name": "aveno shampoo (current)",
+   "target_name": "Head & Shoulders (new)",
+   "relation": "duplicate_therapy_with",
+   "explanation": "Aveno shampoo and Head & Shoulders are both used for cradle cap, indicating a duplicate therapy.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0019",
+   "target": "test1_11_n0038",
+   "source_name": "aveno shampoo (current)",
+   "target_name": "Selsun Blue (new)",
+   "relation": "duplicate_therapy_with",
+   "explanation": "Aveno shampoo and Selsun Blue are both used for cradle cap, indicating a duplicate therapy.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0020",
+   "target": "test1_11_n0037",
+   "source_name": "dandruff shampoo (new)",
+   "target_name": "Head & Shoulders (new)",
+   "relation": "duplicate_therapy_with",
+   "explanation": "Both dandruff shampoo and Head & Shoulders are suggested for treating cradle cap, indicating they are similar therapies.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0020",
+   "target": "test1_11_n0038",
+   "source_name": "dandruff shampoo (new)",
+   "target_name": "Selsun Blue (new)",
+   "relation": "duplicate_therapy_with",
+   "explanation": "Both dandruff shampoo and Selsun Blue are suggested for treating cradle cap, indicating they are similar therapies.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0020",
+   "target": "test1_11_n0039",
+   "source_name": "dandruff shampoo (new)",
+   "target_name": "Nizoral AD (new)",
+   "relation": "duplicate_therapy_with",
+   "explanation": "Both dandruff shampoo and Nizoral AD are suggested for treating cradle cap, indicating they are similar therapies.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0031",
+   "target": "test1_11_n0033",
+   "source_name": "Honey (discontinued)",
+   "target_name": "Botulism Spores",
+   "relation": "causes_adverse_effect",
+   "explanation": "Honey is associated with potential harm due to botulism spores in infants.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0037",
+   "target": "test1_11_n0038",
+   "source_name": "Head & Shoulders (new)",
+   "target_name": "Selsun Blue (new)",
+   "relation": "duplicate_therapy_with",
+   "explanation": "Both 'Head & Shoulders' and 'Selsun Blue' are suggested as treatments for cradle cap, indicating they are in the same therapy class.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0037",
+   "target": "test1_11_n0039",
+   "source_name": "Head & Shoulders (new)",
+   "target_name": "Nizoral AD (new)",
+   "relation": "duplicate_therapy_with",
+   "explanation": "Both 'Head & Shoulders' and 'Nizoral AD' are suggested as treatments for cradle cap, indicating they are in the same therapy class.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_11_n0038",
+   "target": "test1_11_n0039",
+   "source_name": "Selsun Blue (new)",
+   "target_name": "Nizoral AD (new)",
+   "relation": "duplicate_therapy_with",
+   "explanation": "Both 'Selsun Blue' and 'Nizoral AD' are suggested as treatments for cradle cap, indicating they are in the same therapy class.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  }
+ ]
+}

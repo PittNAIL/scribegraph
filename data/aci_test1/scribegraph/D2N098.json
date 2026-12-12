@@ -1,0 +1,1881 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "jose james",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0022",
+    "t0023",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0031"
+   ],
+   "mentions": [
+    "jose james",
+    "wife"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "isabella",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "isabella"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "9/29/1957",
+   "type": "TIME",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "9/29/1957"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "shoulder",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "left",
+    "note": "pain since fall"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0021",
+    "t0022",
+    "t0025",
+    "t0027",
+    "t0031"
+   ],
+   "mentions": [
+    "left shoulder",
+    "shoulder"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "elbow",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "left",
+    "note": "pain since fall"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0017",
+    "t0018",
+    "t0019"
+   ],
+   "mentions": [
+    "elbow",
+    "left elbow"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "onset": "five months ago",
+    "duration": "five months",
+    "severity": "pretty bad",
+    "location": "left shoulder, left elbow",
+    "note": "constant, worsens with lifting"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0017",
+    "t0018",
+    "t0027"
+   ],
+   "mentions": [
+    "numbness",
+    "pain",
+    "tingling"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "fall",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "fall",
+    "status": "past",
+    "intent": "accidental",
+    "body_site": "left side",
+    "note": "icy stairs"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0006",
+    "t0019"
+   ],
+   "mentions": [
+    "fall"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "stairs",
+   "type": "SOCIAL_OR_EXPOSURE",
+   "attributes": {
+    "note": "icy, led to fall"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0006"
+   ],
+   "mentions": [
+    "stairs"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "gym",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "lifting weights",
+    "status": "current",
+    "context": "gym",
+    "note": "routine, pain worsens"
+   },
+   "turn_ids": [
+    "t0008",
+    "t0010"
+   ],
+   "mentions": [
+    "exercise",
+    "gym",
+    "lift weights",
+    "walking"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "two days a week",
+   "type": "TIME",
+   "attributes": {
+    "note": "exercise routine"
+   },
+   "turn_ids": [
+    "t0008",
+    "t0031"
+   ],
+   "mentions": [
+    "two days a week",
+    "two days per week"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "15 or 20 pounds",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "weight",
+    "value": "15 or 20",
+    "unit": "pounds"
+   },
+   "turn_ids": [
+    "t0008",
+    "t0019"
+   ],
+   "mentions": [
+    "15 or 20 pounds",
+    "abduction to 90 degrees",
+    "median radial ulnar sensation",
+    "proximal and distal upper extremity strength"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "30 minutes",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "duration",
+    "value": "30",
+    "unit": "minutes"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "30 minutes"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "office job",
+   "type": "DEMOGRAPHIC",
+   "attributes": {
+    "note": "retired from office job"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "office job"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "last year",
+   "type": "TIME",
+   "attributes": {
+    "note": "since jose james retired"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "last year"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "ice",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "icing",
+    "status": "current",
+    "context": "jose james's shoulder"
+   },
+   "turn_ids": [
+    "t0012",
+    "t0025"
+   ],
+   "mentions": [
+    "ice"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "doctor isabella",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0012",
+    "t0019",
+    "t0028",
+    "t0031"
+   ],
+   "mentions": [
+    "doctor isabella",
+    "dr. martha rivera"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "wrist",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "pain due to shoulder"
+   },
+   "turn_ids": [
+    "t0019",
+    "t0021"
+   ],
+   "mentions": [
+    "wrist"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "impingement syndrome",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "left shoulder",
+    "note": "current issue"
+   },
+   "turn_ids": [
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0031"
+   ],
+   "mentions": [
+    "impingement syndrome"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "physical therapy",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "therapy",
+    "status": "planned",
+    "intent": "improve pain",
+    "note": "two sessions per week",
+    "body_site": "shoulder",
+    "destination": "dr. martha rivera"
+   },
+   "turn_ids": [
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0031"
+   ],
+   "mentions": [
+    "physical therapy",
+    "referral",
+    "referral order"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "cortisone injection",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "injection",
+    "status": "planned",
+    "note": "if physical therapy does not help"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "cortisone injection"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "hawkins-kennedy test",
+   "type": "TEST_OR_MEASUREMENT",
+   "attributes": {
+    "result": "positive"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "hawkins-kennedy test"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "neer's test",
+   "type": "TEST_OR_MEASUREMENT",
+   "attributes": {
+    "result": "positive"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "neer's test"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "empty can test",
+   "type": "TEST_OR_MEASUREMENT",
+   "attributes": {
+    "result": "normal"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "empty can test"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "next day or two",
+   "type": "TIME",
+   "attributes": {
+    "note": "timeframe for scheduling"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "next day or two"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "rest",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "rest",
+    "note": "as much as jose james can"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "rest"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "Patient reports pain in Patient's left shoulder and left elbow for five months.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "Patient reports pain in Patient's left shoulder and left elbow for five months."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "left shoulder",
+     "left elbow",
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0027",
+   "name": "Patient fell five months ago while going up icy stairs.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Patient fell five months ago while going up icy stairs."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fall",
+     "stairs"
+    ]
+   }
+  },
+  {
+   "id": "n0028",
+   "name": "The pain in Patient's left shoulder and left wrist started after the fall.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "The pain in Patient's left shoulder and left wrist started after the fall."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "left shoulder",
+     "left wrist",
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0029",
+   "name": "Patient's pain worsens when lifting weights.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "Patient's pain worsens when lifting weights."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain",
+     "lift weights"
+    ]
+   }
+  },
+  {
+   "id": "n0030",
+   "name": "Patient can only lift up to 15 or 20 pounds due to pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "Patient can only lift up to 15 or 20 pounds due to pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain",
+     "15 or 20 pounds"
+    ]
+   }
+  },
+  {
+   "id": "n0031",
+   "name": "Patient has stopped exercising at the gym due to pain over the past one to two weeks.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient has stopped exercising at the gym due to pain over the past one to two weeks."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain",
+     "exercise"
+    ]
+   }
+  },
+  {
+   "id": "n0032",
+   "name": "Patient continues to walk for about 30 minutes almost every day with the patient's wife.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient continues to walk for about 30 minutes almost every day with the patient's wife."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "walking"
+    ]
+   }
+  },
+  {
+   "id": "n0033",
+   "name": "Patient retired from an office job last year.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient retired from an office job last year."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "office job"
+    ]
+   }
+  },
+  {
+   "id": "n0034",
+   "name": "Patient has tried icing to alleviate the pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Patient has tried icing to alleviate the pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ice",
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0035",
+   "name": "Patient has not taken any medication for the pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Patient has not taken any medication for the pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0036",
+   "name": "Patient denies any numbness or tingling associated with the pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient denies any numbness or tingling associated with the pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "numbness",
+     "tingling",
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0037",
+   "name": "Physical examination reveals pain upon palpation of the shoulder and elbow.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Physical examination reveals pain upon palpation of the shoulder and elbow."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "shoulder",
+     "elbow",
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0038",
+   "name": "Patient reports pain in Jose James's left elbow and shoulder upon pressing.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Patient reports pain in Jose James's left elbow and shoulder upon pressing."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "elbow",
+     "shoulder"
+    ]
+   }
+  },
+  {
+   "id": "n0039",
+   "name": "Left shoulder and elbow are tender but without warmth, erythema, or deformity.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "Left shoulder and elbow are tender but without warmth, erythema, or deformity."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "left shoulder",
+     "left elbow"
+    ]
+   }
+  },
+  {
+   "id": "n0040",
+   "name": "Positive Hawkins-Kennedy and Neer's tests for Jose James's left shoulder.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "Positive Hawkins-Kennedy and Neer's tests for Jose James's left shoulder."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hawkins-kennedy test",
+     "neer's test",
+     "left shoulder"
+    ]
+   }
+  },
+  {
+   "id": "n0041",
+   "name": "Normal proximal and distal upper extremity strength in Jose James.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "Normal proximal and distal upper extremity strength in Jose James."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "proximal and distal upper extremity strength"
+    ]
+   }
+  },
+  {
+   "id": "n0042",
+   "name": "Intact median, radial, and ulnar sensation in Jose James.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "Intact median, radial, and ulnar sensation in Jose James."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "median radial ulnar sensation"
+    ]
+   }
+  },
+  {
+   "id": "n0043",
+   "name": "Abduction to 90 degrees is intact in Jose James.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "Abduction to 90 degrees is intact in Jose James."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "abduction to 90 degrees"
+    ]
+   }
+  },
+  {
+   "id": "n0044",
+   "name": "Normal empty can test in Jose James.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "Normal empty can test in Jose James."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "empty can test"
+    ]
+   }
+  },
+  {
+   "id": "n0045",
+   "name": "Clinician suspects impingement syndrome of Jose James's left shoulder.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "Clinician suspects impingement syndrome of Jose James's left shoulder."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "impingement syndrome",
+     "left shoulder"
+    ]
+   }
+  },
+  {
+   "id": "n0046",
+   "name": "No additional injury or issue with Jose James's wrist.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "No additional injury or issue with Jose James's wrist."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "wrist"
+    ]
+   }
+  },
+  {
+   "id": "n0047",
+   "name": "Pain in Jose James's wrist is due to shoulder impingement syndrome.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "Pain in Jose James's wrist is due to shoulder impingement syndrome."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "wrist",
+     "impingement syndrome"
+    ]
+   }
+  },
+  {
+   "id": "n0048",
+   "name": "Impingement syndrome may result from a fall.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "Impingement syndrome may result from a fall."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "impingement syndrome",
+     "fall"
+    ]
+   }
+  },
+  {
+   "id": "n0049",
+   "name": "Treatment plan includes starting with physical therapy twice a week.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "Treatment plan includes starting with physical therapy twice a week."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "physical therapy"
+    ]
+   }
+  },
+  {
+   "id": "n0050",
+   "name": "If physical therapy does not improve shoulder pain, cortisone injection will be considered.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "If physical therapy does not improve shoulder pain, cortisone injection will be considered."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "cortisone injection",
+     "physical therapy"
+    ]
+   }
+  },
+  {
+   "id": "n0051",
+   "name": "Referral order for physical therapy will be initiated.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Referral order for physical therapy will be initiated."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "referral order",
+     "physical therapy"
+    ]
+   }
+  },
+  {
+   "id": "n0052",
+   "name": "Physical therapy scheduling will occur within the next day or two.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Physical therapy scheduling will occur within the next day or two."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "next day or two",
+     "physical therapy"
+    ]
+   }
+  },
+  {
+   "id": "n0053",
+   "name": "Patient has been instructed to continue icing Jose James's shoulder.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Patient has been instructed to continue icing Jose James's shoulder."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "shoulder",
+     "ice"
+    ]
+   }
+  },
+  {
+   "id": "n0054",
+   "name": "Patient has been instructed to rest as much as possible.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Patient has been instructed to rest as much as possible."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "rest"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "Doctor advised to contact them if the pain in Jose James's shoulder worsens or does not improve with therapy.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Doctor advised to contact them if the pain in Jose James's shoulder worsens or does not improve with therapy."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain",
+     "shoulder"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "Assessment is impingement syndrome of Jose James's left shoulder.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Assessment is impingement syndrome of Jose James's left shoulder."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "impingement syndrome",
+     "shoulder"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "Referral requested for Dr. Martha Rivera for physical therapy two days per week.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Referral requested for Dr. Martha Rivera for physical therapy two days per week."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "referral",
+     "physical therapy",
+     "dr. martha rivera"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "jose james",
+   "target_name": "pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0004",
+    "t0010",
+    "t0012",
+    "t0018",
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0009",
+   "source_name": "jose james",
+   "target_name": "gym",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0008",
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0007",
+   "source_name": "jose james",
+   "target_name": "fall",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0007",
+   "target": "n0006",
+   "source_name": "fall",
+   "target_name": "pain",
+   "relation": "causes",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0001",
+   "source_name": "isabella",
+   "target_name": "jose james",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0006",
+   "target": "n0001",
+   "source_name": "pain",
+   "target_name": "jose james",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0010",
+    "t0012",
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0006",
+   "target": "n0002",
+   "source_name": "pain",
+   "target_name": "isabella",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0009",
+   "target": "n0006",
+   "source_name": "gym",
+   "target_name": "pain",
+   "relation": "worsens",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0009",
+   "source_name": "jose james",
+   "target_name": "gym",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0015",
+   "source_name": "jose james",
+   "target_name": "ice",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0012",
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0016",
+   "source_name": "jose james",
+   "target_name": "doctor isabella",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0012",
+    "t0025",
+    "t0027",
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0016",
+   "source_name": "jose james",
+   "target_name": "doctor isabella",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0015",
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0006",
+   "target": "n0016",
+   "source_name": "pain",
+   "target_name": "doctor isabella",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0006",
+   "source_name": "shoulder",
+   "target_name": "pain",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0005",
+   "target": "n0006",
+   "source_name": "elbow",
+   "target_name": "pain",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0005",
+   "source_name": "jose james",
+   "target_name": "elbow",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "jose james",
+   "target_name": "shoulder",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0017",
+   "source_name": "jose james",
+   "target_name": "wrist",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0011",
+   "source_name": "jose james",
+   "target_name": "15 or 20 pounds",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0021",
+   "source_name": "jose james",
+   "target_name": "hawkins-kennedy test",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0022",
+   "source_name": "jose james",
+   "target_name": "neer's test",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0023",
+   "source_name": "jose james",
+   "target_name": "empty can test",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0018",
+   "source_name": "jose james",
+   "target_name": "impingement syndrome",
+   "relation": "has_diagnosis",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0001",
+   "source_name": "doctor isabella",
+   "target_name": "jose james",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0025",
+    "t0027",
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0019",
+   "source_name": "doctor isabella",
+   "target_name": "physical therapy",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0021",
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0016",
+   "target": "n0020",
+   "source_name": "doctor isabella",
+   "target_name": "cortisone injection",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0019",
+   "source_name": "jose james",
+   "target_name": "physical therapy",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0023",
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0018",
+   "target": "n0017",
+   "source_name": "impingement syndrome",
+   "target_name": "wrist",
+   "relation": "causes",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0007",
+   "target": "n0018",
+   "source_name": "fall",
+   "target_name": "impingement syndrome",
+   "relation": "risk_factor_for",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0025",
+   "source_name": "jose james",
+   "target_name": "rest",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0018",
+   "source_name": "jose james",
+   "target_name": "impingement syndrome",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0019",
+   "target": "n0018",
+   "source_name": "physical therapy",
+   "target_name": "impingement syndrome",
+   "relation": "indicated_for",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 4,
+  "n_entities_pre_merge": 40,
+  "n_nodes": 57,
+  "n_relations": 32,
+  "seconds": 176.4,
+  "n_findings": 32,
+  "n_findings_raw": 32,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0026",
+   "target": "n0004",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0026",
+   "target": "n0005",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0026",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0027",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0027",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0028",
+   "target": "n0004",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0028",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0029",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0029",
+   "target": "n0009",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0030",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0030",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0031",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0031",
+   "target": "n0009",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0009",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0033",
+   "target": "n0013",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0034",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0034",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0035",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0036",
+   "target": "n0006",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0004",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0005",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0004",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0011",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0042",
+   "target": "n0011",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0043",
+   "target": "n0011",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0045",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0045",
+   "target": "n0004",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0046",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0048",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0048",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0019",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0019",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0016",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  }
+ ]
+}

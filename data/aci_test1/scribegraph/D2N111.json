@@ -1,0 +1,2738 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "William",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0029",
+    "t0031",
+    "t0034",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0038",
+    "t0039",
+    "t0040",
+    "t0041",
+    "t0043",
+    "t0045",
+    "t0046",
+    "t0047",
+    "t0048",
+    "t0049",
+    "t0050",
+    "t0051",
+    "t0053",
+    "t0057",
+    "t0058",
+    "t0059",
+    "t0060",
+    "t0061"
+   ],
+   "mentions": [
+    "William"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "wife",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "wife"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "trampoline park",
+   "type": "ACTIVITY",
+   "attributes": {
+    "context": "fun"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0005",
+    "t0007",
+    "t0011"
+   ],
+   "mentions": [
+    "trampoline park"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "knee pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "onset": "last week",
+    "location": "right knee"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0011",
+    "t0021"
+   ],
+   "mentions": [
+    "knee pain"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "right",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "right"
+   },
+   "turn_ids": [
+    "t0012",
+    "t0013"
+   ],
+   "mentions": [
+    "right"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "lateral aspect",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "lateral"
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "lateral aspect"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "Tylenol",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "not really helped"
+   },
+   "turn_ids": [
+    "t0018",
+    "t0019",
+    "t0021"
+   ],
+   "mentions": [
+    "Tylenol"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "elevated",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "elevation",
+    "status": "past"
+   },
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "elevated"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "knee",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "right",
+    "note": "elevated, pain"
+   },
+   "turn_ids": [
+    "t0022",
+    "t0025",
+    "t0027",
+    "t0034",
+    "t0053",
+    "t0057",
+    "t0058",
+    "t0059",
+    "t0060"
+   ],
+   "mentions": [
+    "knee"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "hypertension",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "measuring blood pressure more regularly"
+   },
+   "turn_ids": [
+    "t0027",
+    "t0061"
+   ],
+   "mentions": [
+    "hypertension"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "blood pressure",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "measure blood pressure",
+    "status": "not obtained",
+    "measured_item": "blood pressure",
+    "value": "high"
+   },
+   "turn_ids": [
+    "t0027",
+    "t0053"
+   ],
+   "mentions": [
+    "blood pressure",
+    "blood pressure cuff"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "lisinopril",
+   "type": "MEDICATION",
+   "attributes": {
+    "dose": "twenty milligrams",
+    "status": "current",
+    "note": "taking most days"
+   },
+   "turn_ids": [
+    "t0031",
+    "t0061"
+   ],
+   "mentions": [
+    "lisinopril"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "100 and eighty over eighty",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "blood pressure",
+    "value": "180/80",
+    "unit": "mmHg",
+    "note": "still high"
+   },
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "100 and eighty over eighty"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "diabetes",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "blood sugars a little better"
+   },
+   "turn_ids": [
+    "t0035",
+    "t0061"
+   ],
+   "mentions": [
+    "diabetes"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "blood sugar measurements",
+   "type": "LAB_TEST",
+   "attributes": {
+    "note": "not taken recently"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "blood sugar measurements"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "week",
+   "type": "TIME",
+   "attributes": {
+    "note": "ago"
+   },
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "week"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "blood sugar",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "blood sugar",
+    "frequency": "four five times a week",
+    "note": "measuring"
+   },
+   "turn_ids": [
+    "t0037",
+    "t0038",
+    "t0039",
+    "t0040",
+    "t0041",
+    "t0047",
+    "t0048",
+    "t0061"
+   ],
+   "mentions": [
+    "blood sugar",
+    "blood sugars"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "metformin",
+   "type": "MEDICATION",
+   "attributes": {
+    "dose": "five hundred milligrams",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0041",
+    "t0043"
+   ],
+   "mentions": [
+    "metformin"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "diet",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "diet",
+    "context": "watching what William eat more than anything",
+    "note": "not counting carbs"
+   },
+   "turn_ids": [
+    "t0045",
+    "t0046",
+    "t0047",
+    "t0048",
+    "t0049",
+    "t0050",
+    "t0051"
+   ],
+   "mentions": [
+    "diet"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "exercise",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "exercise",
+    "note": "decent could be better"
+   },
+   "turn_ids": [
+    "t0046"
+   ],
+   "mentions": [
+    "exercise"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "salt",
+   "type": "OTHER",
+   "attributes": {
+    "note": "not specifically focused on low salt diet"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "salt"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "carbs",
+   "type": "OTHER",
+   "attributes": {
+    "note": "trying to watch more but not counting"
+   },
+   "turn_ids": [
+    "t0050"
+   ],
+   "mentions": [
+    "carbs"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "keto diet",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "diet",
+    "status": "past",
+    "note": "not following keto diet"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "keto diet"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "heart",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "regular rate and rhythm, no murmur"
+   },
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "heart"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "lungs",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "bilaterally",
+    "note": "clear"
+   },
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "lungs"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "outside",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "of William's knee",
+    "note": "painful when pressed"
+   },
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "outside"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "inside",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "of William's knee",
+    "note": "not painful when pressed"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "inside"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "bend",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "bending",
+    "status": "current",
+    "context": "knee",
+    "note": "limited ability"
+   },
+   "turn_ids": [
+    "t0057",
+    "t0058"
+   ],
+   "mentions": [
+    "bend"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "straighten",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "straightening",
+    "status": "current",
+    "context": "knee"
+   },
+   "turn_ids": [
+    "t0057"
+   ],
+   "mentions": [
+    "straighten"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "walking",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "walking",
+    "status": "current",
+    "note": "problems"
+   },
+   "turn_ids": [
+    "t0059"
+   ],
+   "mentions": [
+    "walking"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "limp",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "severity": "little bit",
+    "note": "when walking",
+    "location": "gait"
+   },
+   "turn_ids": [
+    "t0060",
+    "t0061"
+   ],
+   "mentions": [
+    "limp"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "Doctor",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Doctor"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "ecchymosis",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "location": "lateral aspect of William's knee",
+    "note": "bruising"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "ecchymosis"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "edema",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "location": "lateral aspect of William's knee",
+    "note": "swelling"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "edema"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "range of motion",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "range of motion",
+    "value": "decent",
+    "note": "decent"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "range of motion"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "x-ray",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "x-ray",
+    "body_site": "right knee",
+    "status": "planned",
+    "note": "ordered"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "x-ray"
+   ]
+  },
+  {
+   "id": "n0037",
+   "name": "fracture",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "negative",
+    "note": "no evidence"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "fracture"
+   ]
+  },
+  {
+   "id": "n0038",
+   "name": "bony abnormality",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "negative",
+    "note": "no evidence"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "bony abnormality"
+   ]
+  },
+  {
+   "id": "n0039",
+   "name": "right knee pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "location": "right knee",
+    "note": "lateral ligament strain"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "right knee pain"
+   ]
+  },
+  {
+   "id": "n0040",
+   "name": "meloxicam",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "prescribed",
+    "dose": "fifteen milligrams",
+    "frequency": "daily",
+    "note": "for pain and swelling"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "meloxicam"
+   ]
+  },
+  {
+   "id": "n0041",
+   "name": "physical therapy",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "physical therapy",
+    "status": "planned",
+    "note": "to strengthen muscles, prevent further injury"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "physical therapy"
+   ]
+  },
+  {
+   "id": "n0042",
+   "name": "echo",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "echo",
+    "status": "planned",
+    "note": "ordered"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "echo"
+   ]
+  },
+  {
+   "id": "n0043",
+   "name": "a1c",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "a1c",
+    "status": "planned",
+    "note": "ordered"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "a1c"
+   ]
+  },
+  {
+   "id": "n0044",
+   "name": "lipid panel",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "lipid panel",
+    "status": "planned",
+    "note": "ordered"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "lipid panel"
+   ]
+  },
+  {
+   "id": "n0045",
+   "name": "gait",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "gait",
+    "note": "slight gait correction"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "gait"
+   ]
+  },
+  {
+   "id": "n0046",
+   "name": "effusion",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "absent",
+    "note": "no effusion"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "effusion"
+   ]
+  },
+  {
+   "id": "n0047",
+   "name": "pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "with some movement",
+    "note": "experiencing pain"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "pain"
+   ]
+  },
+  {
+   "id": "n0048",
+   "name": "Patient injured Patient's right knee at a trampoline park.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002",
+    "t0012"
+   ],
+   "mentions": [
+    "Patient injured Patient's right knee at a trampoline park."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "William",
+     "trampoline park",
+     "right"
+    ]
+   }
+  },
+  {
+   "id": "n0049",
+   "name": "Patient heard a snap and experienced instant pain when landing on the trampoline.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "Patient heard a snap and experienced instant pain when landing on the trampoline."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "knee pain"
+    ]
+   }
+  },
+  {
+   "id": "n0050",
+   "name": "This is the first time Patient has visited a trampoline park.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "This is the first time Patient has visited a trampoline park."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "trampoline park"
+    ]
+   }
+  },
+  {
+   "id": "n0051",
+   "name": "The pain is primarily on the lateral aspect of Patient's right knee.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014",
+    "t0015"
+   ],
+   "mentions": [
+    "The pain is primarily on the lateral aspect of Patient's right knee."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lateral aspect",
+     "right"
+    ]
+   }
+  },
+  {
+   "id": "n0052",
+   "name": "Patient has taken Tylenol for the pain but it has not been effective.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018",
+    "t0020"
+   ],
+   "mentions": [
+    "Patient has taken Tylenol for the pain but it has not been effective."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Tylenol",
+     "knee pain"
+    ]
+   }
+  },
+  {
+   "id": "n0053",
+   "name": "Patient has only elevated the knee as a treatment method.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "Patient has only elevated the knee as a treatment method."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "elevated",
+     "knee pain"
+    ]
+   }
+  },
+  {
+   "id": "n0054",
+   "name": "William experienced elevation of the right knee a week ago.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022",
+    "t0024"
+   ],
+   "mentions": [
+    "William experienced elevation of the right knee a week ago."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "knee"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "William has been experiencing knee pain for a week.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024",
+    "t0025"
+   ],
+   "mentions": [
+    "William has been experiencing knee pain for a week."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "knee pain"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "William has hypertension.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "William has hypertension."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hypertension"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "William is not measuring blood pressure regularly.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027",
+    "t0030"
+   ],
+   "mentions": [
+    "William is not measuring blood pressure regularly."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "William is taking lisinopril 20 mg most days.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031",
+    "t0032"
+   ],
+   "mentions": [
+    "William is taking lisinopril 20 mg most days."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lisinopril"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "William's blood pressure is 180/80 mmHg.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "William's blood pressure is 180/80 mmHg."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "William thinks their blood sugars are a little bit better.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "William thinks their blood sugars are a little bit better."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "diabetes",
+     "blood sugar measurements"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "Patient measures William's blood sugar four to five times a week.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0040"
+   ],
+   "mentions": [
+    "Patient measures William's blood sugar four to five times a week."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood sugar"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "Patient takes metformin at a dose of five hundred milligrams.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0043",
+    "t0044"
+   ],
+   "mentions": [
+    "Patient takes metformin at a dose of five hundred milligrams."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "metformin"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "Patient's diet is not strictly controlled and focuses on watching carbohydrate intake.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0050"
+   ],
+   "mentions": [
+    "Patient's diet is not strictly controlled and focuses on watching carbohydrate intake."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "diet",
+     "carbs"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Patient is not following a specific diet such as the keto diet.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0052"
+   ],
+   "mentions": [
+    "Patient is not following a specific diet such as the keto diet."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "diet",
+     "keto diet"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "Patient's exercise routine is described as decent but could be better.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0046"
+   ],
+   "mentions": [
+    "Patient's exercise routine is described as decent but could be better."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "exercise"
+    ]
+   }
+  },
+  {
+   "id": "n0066",
+   "name": "William's blood pressure is a little high.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "William's blood pressure is a little high."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0067",
+   "name": "William's heart has a regular rate and rhythm.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "William's heart has a regular rate and rhythm."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart"
+    ]
+   }
+  },
+  {
+   "id": "n0068",
+   "name": "No murmur is heard upon listening to William's heart.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "No murmur is heard upon listening to William's heart."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart"
+    ]
+   }
+  },
+  {
+   "id": "n0069",
+   "name": "William's lungs sound clear bilaterally.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "William's lungs sound clear bilaterally."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lungs"
+    ]
+   }
+  },
+  {
+   "id": "n0070",
+   "name": "Pressing on the outside of William's knee causes mild pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0053",
+    "t0054"
+   ],
+   "mentions": [
+    "Pressing on the outside of William's knee causes mild pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "knee"
+    ]
+   }
+  },
+  {
+   "id": "n0071",
+   "name": "Pressing on the inside of William's knee does not cause pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0055",
+    "t0056"
+   ],
+   "mentions": [
+    "Pressing on the inside of William's knee does not cause pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "knee"
+    ]
+   }
+  },
+  {
+   "id": "n0072",
+   "name": "William can bend his knee but cannot fully straighten it.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0057",
+    "t0058"
+   ],
+   "mentions": [
+    "William can bend his knee but cannot fully straighten it."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "knee"
+    ]
+   }
+  },
+  {
+   "id": "n0073",
+   "name": "William has a slight limp while walking.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0059",
+    "t0060"
+   ],
+   "mentions": [
+    "William has a slight limp while walking."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "walking",
+     "limp"
+    ]
+   }
+  },
+  {
+   "id": "n0074",
+   "name": "Patient reports that William has a slight limp",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0060"
+   ],
+   "mentions": [
+    "Patient reports that William has a slight limp"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "limp"
+    ]
+   }
+  },
+  {
+   "id": "n0075",
+   "name": "Doctor observes ecchymosis and edema on the lateral aspect of William's knee",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Doctor observes ecchymosis and edema on the lateral aspect of William's knee"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ecchymosis",
+     "edema"
+    ]
+   }
+  },
+  {
+   "id": "n0076",
+   "name": "William has a decent range of motion in the right knee",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "William has a decent range of motion in the right knee"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "range of motion"
+    ]
+   }
+  },
+  {
+   "id": "n0077",
+   "name": "X-ray of William's right knee shows no evidence of fracture or bony abnormality",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "X-ray of William's right knee shows no evidence of fracture or bony abnormality"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "x-ray",
+     "fracture",
+     "bony abnormality",
+     "right knee"
+    ]
+   }
+  },
+  {
+   "id": "n0078",
+   "name": "Doctor prescribes meloxicam 15 mg daily for pain and swelling",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Doctor prescribes meloxicam 15 mg daily for pain and swelling"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "meloxicam",
+     "pain",
+     "swelling"
+    ]
+   }
+  },
+  {
+   "id": "n0079",
+   "name": "Doctor refers William to physical therapy to strengthen muscles around the knee",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Doctor refers William to physical therapy to strengthen muscles around the knee"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "physical therapy",
+     "right knee"
+    ]
+   }
+  },
+  {
+   "id": "n0080",
+   "name": "Doctor continues lisinopril at 20 mg for hypertension",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Doctor continues lisinopril at 20 mg for hypertension"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lisinopril",
+     "hypertension"
+    ]
+   }
+  },
+  {
+   "id": "n0081",
+   "name": "Doctor orders an echocardiogram (echo) for William",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Doctor orders an echocardiogram (echo) for William"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "echo"
+    ]
+   }
+  },
+  {
+   "id": "n0082",
+   "name": "Doctor orders an A1C test for William's diabetes",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Doctor orders an A1C test for William's diabetes"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "a1c",
+     "diabetes"
+    ]
+   }
+  },
+  {
+   "id": "n0083",
+   "name": "Doctor orders a lipid panel for William",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Doctor orders a lipid panel for William"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lipid panel"
+    ]
+   }
+  },
+  {
+   "id": "n0084",
+   "name": "Patient has a slight gait and a limp.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Patient has a slight gait and a limp."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "gait",
+     "limp"
+    ]
+   }
+  },
+  {
+   "id": "n0085",
+   "name": "Patient's right knee shows ecchymosis and edema on the lateral side.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Patient's right knee shows ecchymosis and edema on the lateral side."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ecchymosis",
+     "edema",
+     "right knee"
+    ]
+   }
+  },
+  {
+   "id": "n0086",
+   "name": "No effusion is noted in Patient's right knee.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "No effusion is noted in Patient's right knee."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "effusion",
+     "right knee"
+    ]
+   }
+  },
+  {
+   "id": "n0087",
+   "name": "Patient has a decent range of motion in the right knee.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Patient has a decent range of motion in the right knee."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "range of motion",
+     "right knee"
+    ]
+   }
+  },
+  {
+   "id": "n0088",
+   "name": "Patient experiences pain with some movements of the right knee.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Patient experiences pain with some movements of the right knee."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain",
+     "right knee"
+    ]
+   }
+  },
+  {
+   "id": "n0089",
+   "name": "Patient's hypertension is being managed with lisinopril 20 mg.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Patient's hypertension is being managed with lisinopril 20 mg."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hypertension",
+     "lisinopril"
+    ]
+   }
+  },
+  {
+   "id": "n0090",
+   "name": "Doctor orders an echocardiogram for Patient.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Doctor orders an echocardiogram for Patient."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "echo"
+    ]
+   }
+  },
+  {
+   "id": "n0091",
+   "name": "Doctor is concerned about controlling Patient's blood pressure.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Doctor is concerned about controlling Patient's blood pressure."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0092",
+   "name": "Doctor orders an A1C test for Patient's diabetes.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Doctor orders an A1C test for Patient's diabetes."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "diabetes",
+     "a1c"
+    ]
+   }
+  },
+  {
+   "id": "n0093",
+   "name": "Doctor orders a lipid panel for Patient.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Doctor orders a lipid panel for Patient."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lipid panel"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "William",
+   "target_name": "knee pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0003",
+   "source_name": "William",
+   "target_name": "trampoline park",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0003",
+   "source_name": "William",
+   "target_name": "trampoline park",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0008",
+   "source_name": "William",
+   "target_name": "elevated",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0007",
+   "source_name": "William",
+   "target_name": "Tylenol",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0007",
+   "target": "n0004",
+   "source_name": "Tylenol",
+   "target_name": "knee pain",
+   "relation": "worsens",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0010",
+   "source_name": "William",
+   "target_name": "hypertension",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0012",
+   "source_name": "William",
+   "target_name": "lisinopril",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0014",
+   "source_name": "William",
+   "target_name": "diabetes",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0035",
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0016",
+   "source_name": "William",
+   "target_name": "week",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0015",
+   "source_name": "William",
+   "target_name": "blood sugar measurements",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0017",
+   "source_name": "William",
+   "target_name": "blood sugar",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0038",
+    "t0040"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0018",
+   "source_name": "William",
+   "target_name": "metformin",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0042",
+    "t0044"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0019",
+   "source_name": "William",
+   "target_name": "diet",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0046",
+    "t0048",
+    "t0050"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0020",
+   "source_name": "William",
+   "target_name": "exercise",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0046"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0021",
+   "source_name": "William",
+   "target_name": "salt",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0050"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0022",
+   "source_name": "William",
+   "target_name": "carbs",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0050"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0023",
+   "source_name": "William",
+   "target_name": "keto diet",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0052"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0011",
+   "source_name": "William",
+   "target_name": "blood pressure",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0024",
+   "source_name": "William",
+   "target_name": "heart",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0025",
+   "source_name": "William",
+   "target_name": "lungs",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0026",
+   "source_name": "William",
+   "target_name": "outside",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0053",
+    "t0054"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0027",
+   "source_name": "William",
+   "target_name": "inside",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0055",
+    "t0056"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0028",
+   "source_name": "William",
+   "target_name": "bend",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0058"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0029",
+   "source_name": "William",
+   "target_name": "straighten",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0058"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0030",
+   "source_name": "William",
+   "target_name": "walking",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0060"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0031",
+   "source_name": "William",
+   "target_name": "limp",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0060"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0001",
+   "source_name": "Doctor",
+   "target_name": "William",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0033",
+   "source_name": "William",
+   "target_name": "ecchymosis",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0034",
+   "source_name": "William",
+   "target_name": "edema",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0035",
+   "source_name": "William",
+   "target_name": "range of motion",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0036",
+   "source_name": "William",
+   "target_name": "x-ray",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0036",
+   "target": "n0037",
+   "source_name": "x-ray",
+   "target_name": "fracture",
+   "relation": "rules_out",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0036",
+   "target": "n0038",
+   "source_name": "x-ray",
+   "target_name": "bony abnormality",
+   "relation": "rules_out",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0039",
+   "source_name": "William",
+   "target_name": "right knee pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0040",
+   "source_name": "Doctor",
+   "target_name": "meloxicam",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0039",
+   "source_name": "meloxicam",
+   "target_name": "right knee pain",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0041",
+   "source_name": "Doctor",
+   "target_name": "physical therapy",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0012",
+   "source_name": "Doctor",
+   "target_name": "lisinopril",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0012",
+   "target": "n0010",
+   "source_name": "lisinopril",
+   "target_name": "hypertension",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0042",
+   "source_name": "Doctor",
+   "target_name": "echo",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0043",
+   "source_name": "Doctor",
+   "target_name": "a1c",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0044",
+   "source_name": "Doctor",
+   "target_name": "lipid panel",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0045",
+   "source_name": "William",
+   "target_name": "gait",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0031",
+   "source_name": "William",
+   "target_name": "limp",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0033",
+   "source_name": "William",
+   "target_name": "ecchymosis",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0034",
+   "source_name": "William",
+   "target_name": "edema",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0046",
+   "source_name": "William",
+   "target_name": "effusion",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0047",
+   "source_name": "William",
+   "target_name": "pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0036",
+   "source_name": "Doctor",
+   "target_name": "x-ray",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0037",
+   "source_name": "William",
+   "target_name": "fracture",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0038",
+   "source_name": "William",
+   "target_name": "bony abnormality",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0017",
+   "source_name": "William",
+   "target_name": "blood sugar",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 7,
+  "n_entities_pre_merge": 49,
+  "n_nodes": 93,
+  "n_relations": 53,
+  "seconds": 246.0,
+  "n_findings": 46,
+  "n_findings_raw": 49,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0048",
+   "target": "n0001",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0048",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0048",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0050",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0051",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0052",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0053",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0054",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0056",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0060",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0060",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0061",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0043"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0050"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0050"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0064",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0065",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0046"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "n0067",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "n0070",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "n0071",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0072",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0057",
+    "t0058"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0030",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0059"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0060"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0060"
+   ]
+  },
+  {
+   "source": "n0075",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0075",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0076",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0077",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0077",
+   "target": "n0037",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0077",
+   "target": "n0038",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0078",
+   "target": "n0040",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0078",
+   "target": "n0047",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0079",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0080",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0080",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0081",
+   "target": "n0042",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0082",
+   "target": "n0043",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0082",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0083",
+   "target": "n0044",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0084",
+   "target": "n0045",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0084",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0085",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0085",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0086",
+   "target": "n0046",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0087",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0088",
+   "target": "n0047",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0089",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0089",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0090",
+   "target": "n0042",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0091",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0092",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0092",
+   "target": "n0043",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0093",
+   "target": "n0044",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2474 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "kenneth",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0001",
+    "t0036"
+   ],
+   "mentions": [
+    "kenneth"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "medical assistant",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "medical assistant"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "knee pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "onset": "last weekend",
+    "location": "right knee",
+    "note": "swelling and pain present",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0003",
+    "t0022",
+    "t0023",
+    "t0029",
+    "t0034",
+    "t0036"
+   ],
+   "mentions": [
+    "knee pain",
+    "pain to palpation",
+    "sore"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "right knee",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "right",
+    "note": "edema, effusion, ecchymosis"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0032",
+    "t0034"
+   ],
+   "mentions": [
+    "right knee",
+    "right medial knee"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "five days",
+   "type": "TIME",
+   "attributes": {
+    "note": "since the injury"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "five days"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "last weekend",
+   "type": "TIME",
+   "attributes": {
+    "note": "when the knee pain started"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0003"
+   ],
+   "mentions": [
+    "last weekend"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "swelled up",
+   "type": "PROBLEM",
+   "attributes": {
+    "onset": "afterwards",
+    "location": "right knee"
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "swelled up"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "climbing",
+   "type": "ACTIVITY",
+   "attributes": {
+    "assistance_level": "very sore",
+    "context": "sore to climb up"
+   },
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "climbing"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "squatting",
+   "type": "ACTIVITY",
+   "attributes": {
+    "assistance_level": "very sore",
+    "context": "sore to squat"
+   },
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "squatting"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "bending",
+   "type": "ACTIVITY",
+   "attributes": {
+    "assistance_level": "very sore",
+    "context": "sore to bend"
+   },
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "bending"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "lake martin",
+   "type": "OTHER",
+   "attributes": {
+    "note": "location of boating"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "lake martin"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "ski",
+   "type": "ACTIVITY",
+   "attributes": {
+    "context": "activity during injury",
+    "activity_type": "skiing"
+   },
+   "turn_ids": [
+    "t0006",
+    "t0014",
+    "t0037",
+    "t0038"
+   ],
+   "mentions": [
+    "ski",
+    "water skiing"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "spring",
+   "type": "TIME",
+   "attributes": {
+    "note": "season for outdoor activities"
+   },
+   "turn_ids": [
+    "t0016",
+    "t0017"
+   ],
+   "mentions": [
+    "spring"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "outdoor activities",
+   "type": "ACTIVITY",
+   "attributes": {
+    "context": "enjoyed during spring"
+   },
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "outdoor activities"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "husband",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "note": "makes patient watch meds"
+   },
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "husband"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "meds",
+   "type": "MEDICATION",
+   "attributes": {
+    "note": "watched by husband",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0017",
+    "t0018"
+   ],
+   "mentions": [
+    "blood pressure medication",
+    "meds"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "hypertension",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "ongoing management"
+   },
+   "turn_ids": [
+    "t0018",
+    "t0038"
+   ],
+   "mentions": [
+    "high blood pressure",
+    "hypertension"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "lisinopril",
+   "type": "MEDICATION",
+   "attributes": {
+    "dose": "twenty milligrams",
+    "frequency": "a day",
+    "note": "no side effects reported",
+    "unit": "milligrams",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0020",
+    "t0038"
+   ],
+   "mentions": [
+    "lisinopril"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "one twenty five over eighty",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "blood pressure",
+    "value": "125/80",
+    "unit": "mmHg"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "one twenty five over eighty"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "aleve",
+   "type": "MEDICATION",
+   "attributes": {
+    "dose": "some",
+    "frequency": "twice a day",
+    "route": "oral",
+    "form": "over the counter"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "aleve"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "cold pack",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "pain relief",
+    "note": "helped a fair amount"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "cold pack"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "surgeries",
+   "type": "PROCEDURE",
+   "attributes": {
+    "note": "none seen in record"
+   },
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "surgeries"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "tonsils out",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "tonsillectomy",
+    "status": "past"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "tonsils out"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "tonsils",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "removal",
+    "status": "past"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "tonsils"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "neck exam",
+   "type": "PROCEDURE",
+   "attributes": {
+    "status": "planned",
+    "note": "no lymphadenopathy"
+   },
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "heart exam",
+    "lung exam",
+    "musculoskeletal exam",
+    "neck exam",
+    "physical exam"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "blood pressure",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "blood pressure",
+    "value": "one twenty over seventy seven",
+    "unit": "mmHg"
+   },
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "blood pressure"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "lymphadenopathy",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "negative",
+    "location": "neck"
+   },
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "lymphadenopathy"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "murmur",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "negative",
+    "location": "heart"
+   },
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "murmur"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "ecchymosis",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "location": "right knee"
+   },
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "ecchymosis"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "edema",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "location": "right knee"
+   },
+   "turn_ids": [
+    "t0032",
+    "t0036"
+   ],
+   "mentions": [
+    "edema",
+    "no lower extremity edema"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "effusion",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "location": "right knee"
+   },
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "effusion"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "patient",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "note": "inquiring about activity and medication"
+   },
+   "turn_ids": [
+    "t0036",
+    "t0037",
+    "t0039",
+    "t0041"
+   ],
+   "mentions": [
+    "patient"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "negative lachman sign",
+   "type": "PROBLEM",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "decreased range of motion",
+    "negative lachman sign",
+    "negative varus and valgus test",
+    "palpable dorsalis pedis and posterior tibial pulse"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "fluid in knee",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "knee",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "fluid in knee"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "inflammation",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "knee",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "inflammation"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "medial collateral ligament strain",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "right knee",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "medial collateral ligament strain"
+   ]
+  },
+  {
+   "id": "n0037",
+   "name": "x-ray",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "imaging",
+    "body_site": "right knee",
+    "intent": "ruling out fractures",
+    "status": "planned",
+    "note": "results pending"
+   },
+   "turn_ids": [
+    "t0036",
+    "t0038"
+   ],
+   "mentions": [
+    "x-ray"
+   ]
+  },
+  {
+   "id": "n0038",
+   "name": "physical therapy",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "therapy",
+    "body_site": "knee",
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "physical therapy"
+   ]
+  },
+  {
+   "id": "n0039",
+   "name": "meloxicam",
+   "type": "MEDICATION",
+   "attributes": {
+    "dose": "fifteen milligrams",
+    "unit": "milligrams",
+    "frequency": "once a day",
+    "route": "oral",
+    "status": "prescribed"
+   },
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "meloxicam"
+   ]
+  },
+  {
+   "id": "n0040",
+   "name": "today",
+   "type": "TIME",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "today"
+   ]
+  },
+  {
+   "id": "n0041",
+   "name": "tomorrow",
+   "type": "TIME",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "tomorrow"
+   ]
+  },
+  {
+   "id": "n0042",
+   "name": "medicine",
+   "type": "MEDICATION",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "medicine"
+   ]
+  },
+  {
+   "id": "n0043",
+   "name": "knee",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "right",
+    "note": "resting recommended"
+   },
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "knee"
+   ]
+  },
+  {
+   "id": "n0044",
+   "name": "fall",
+   "type": "ACTIVITY",
+   "attributes": {
+    "note": "risk of further injury"
+   },
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "fall"
+   ]
+  },
+  {
+   "id": "n0045",
+   "name": "lipid panel",
+   "type": "LAB_TEST",
+   "attributes": {
+    "note": "ordered for health check"
+   },
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "lipid panel"
+   ]
+  },
+  {
+   "id": "n0046",
+   "name": "tetanus shot",
+   "type": "VACCINE",
+   "attributes": {
+    "status": "planned",
+    "note": "due for health maintenance"
+   },
+   "turn_ids": [
+    "t0038",
+    "t0040"
+   ],
+   "mentions": [
+    "tetanus shot"
+   ]
+  },
+  {
+   "id": "n0047",
+   "name": "clinician",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "ordering tests and vaccines"
+   },
+   "turn_ids": [
+    "t0038",
+    "t0040"
+   ],
+   "mentions": [
+    "clinician"
+   ]
+  },
+  {
+   "id": "n0048",
+   "name": "Patient reports right knee pain starting five days ago after a water skiing incident.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0001",
+    "t0003"
+   ],
+   "mentions": [
+    "Patient reports right knee pain starting five days ago after a water skiing incident."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "right knee",
+     "knee pain"
+    ]
+   }
+  },
+  {
+   "id": "n0049",
+   "name": "Patient did not hear or feel anything pop during the incident.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "Patient did not hear or feel anything pop during the incident."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "right knee"
+    ]
+   }
+  },
+  {
+   "id": "n0050",
+   "name": "Right knee swelled up after the injury.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "Right knee swelled up after the injury."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "right knee"
+    ]
+   }
+  },
+  {
+   "id": "n0051",
+   "name": "Climbing, squatting, and bending are particularly painful for the patient.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "Climbing, squatting, and bending are particularly painful for the patient."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "climbing",
+     "squatting",
+     "bending"
+    ]
+   }
+  },
+  {
+   "id": "n0052",
+   "name": "This is the first time the patient has injured their right knee.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "This is the first time the patient has injured their right knee."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "right knee"
+    ]
+   }
+  },
+  {
+   "id": "n0053",
+   "name": "Patient frequently engages in water skiing.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "Patient frequently engages in water skiing."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "water skiing"
+    ]
+   }
+  },
+  {
+   "id": "n0054",
+   "name": "Patient takes blood pressure medication daily.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "Patient takes blood pressure medication daily."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressure medication"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "Patient's home blood pressure readings are approximately 125/80 mmHg.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "Patient's home blood pressure readings are approximately 125/80 mmHg."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "Patient is on lisinopril 20 mg daily without side effects.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020",
+    "t0021"
+   ],
+   "mentions": [
+    "Patient is on lisinopril 20 mg daily without side effects."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lisinopril"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "Patient denies numbness or tingling in the foot related to knee pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022",
+    "t0023"
+   ],
+   "mentions": [
+    "Patient denies numbness or tingling in the foot related to knee pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "knee pain",
+     "numbness",
+     "tingling"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "Patient experiences swelling and pain in the knee.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Patient experiences swelling and pain in the knee."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "knee pain",
+     "swelling"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "Patient has taken Aleve twice daily for knee pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "Patient has taken Aleve twice daily for knee pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "aleve",
+     "knee pain"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "Cold pack application has provided some relief for knee pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027",
+    "t0029"
+   ],
+   "mentions": [
+    "Cold pack application has provided some relief for knee pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "cold pack",
+     "knee pain"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "Knee pain persists despite treatment with Aleve and cold packs.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "Knee pain persists despite treatment with Aleve and cold packs."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "knee pain",
+     "aleve",
+     "cold pack"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "Patient had tonsillectomy surgery in the past.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Patient had tonsillectomy surgery in the past."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "surgeries",
+     "tonsils out"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "Patient had their tonsils removed.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Patient had their tonsils removed."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "tonsils"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Patient's blood pressure is 120/77 in the office setting.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "Patient's blood pressure is 120/77 in the office setting."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "No lymphadenopathy is noted on neck exam.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "No lymphadenopathy is noted on neck exam."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neck exam",
+     "lymphadenopathy"
+    ]
+   }
+  },
+  {
+   "id": "n0066",
+   "name": "Heart has a regular rate and rhythm without a murmur.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "Heart has a regular rate and rhythm without a murmur."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart exam",
+     "murmur"
+    ]
+   }
+  },
+  {
+   "id": "n0067",
+   "name": "Lungs are clear to auscultation bilaterally.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "Lungs are clear to auscultation bilaterally."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lung exam"
+    ]
+   }
+  },
+  {
+   "id": "n0068",
+   "name": "Right knee shows ecchymosis, edema, and an effusion.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "Right knee shows ecchymosis, edema, and an effusion."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "right knee",
+     "ecchymosis",
+     "edema",
+     "effusion"
+    ]
+   }
+  },
+  {
+   "id": "n0069",
+   "name": "There is pain to palpation of the right medial knee.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0032",
+    "t0033"
+   ],
+   "mentions": [
+    "There is pain to palpation of the right medial knee."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "right medial knee",
+     "pain to palpation"
+    ]
+   }
+  },
+  {
+   "id": "n0070",
+   "name": "Patient reports decreased range of motion in the right knee.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "Patient reports decreased range of motion in the right knee."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "decreased range of motion"
+    ]
+   }
+  },
+  {
+   "id": "n0071",
+   "name": "Negative varus and valgus test in the right knee.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "Negative varus and valgus test in the right knee."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "negative varus and valgus test"
+    ]
+   }
+  },
+  {
+   "id": "n0072",
+   "name": "Negative Lachman sign in the right knee.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "Negative Lachman sign in the right knee."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "negative lachman sign"
+    ]
+   }
+  },
+  {
+   "id": "n0073",
+   "name": "Palpable dorsalis pedis and posterior tibial pulses in the right leg.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "Palpable dorsalis pedis and posterior tibial pulses in the right leg."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "palpable dorsalis pedis and posterior tibial pulse"
+    ]
+   }
+  },
+  {
+   "id": "n0074",
+   "name": "No lower extremity edema noted.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "No lower extremity edema noted."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "no lower extremity edema"
+    ]
+   }
+  },
+  {
+   "id": "n0075",
+   "name": "Patient has fluid in the right knee.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "Patient has fluid in the right knee."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fluid in knee"
+    ]
+   }
+  },
+  {
+   "id": "n0076",
+   "name": "Inflammation present in the right knee.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "Inflammation present in the right knee."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "inflammation"
+    ]
+   }
+  },
+  {
+   "id": "n0077",
+   "name": "Assessment indicates a medial collateral ligament strain in the right knee.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "Assessment indicates a medial collateral ligament strain in the right knee."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "medial collateral ligament strain"
+    ]
+   }
+  },
+  {
+   "id": "n0078",
+   "name": "Clinician plans to order an x-ray of the right knee.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "Clinician plans to order an x-ray of the right knee."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "x-ray"
+    ]
+   }
+  },
+  {
+   "id": "n0079",
+   "name": "Referral to physical therapy is planned to strengthen muscles around the right knee.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "Referral to physical therapy is planned to strengthen muscles around the right knee."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "physical therapy"
+    ]
+   }
+  },
+  {
+   "id": "n0080",
+   "name": "Meloxicam 15 mg once daily is prescribed for pain and swelling.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "Meloxicam 15 mg once daily is prescribed for pain and swelling."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "meloxicam"
+    ]
+   }
+  },
+  {
+   "id": "n0081",
+   "name": "Patient inquires about skiing after starting meloxicam.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Patient inquires about skiing after starting meloxicam."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ski"
+    ]
+   }
+  },
+  {
+   "id": "n0082",
+   "name": "Patient wants to know if starting the medicine today will allow them to ski tomorrow.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Patient wants to know if starting the medicine today will allow them to ski tomorrow."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "medicine",
+     "ski"
+    ]
+   }
+  },
+  {
+   "id": "n0083",
+   "name": "Clinician advises resting the right knee until x-ray results are available.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "Clinician advises resting the right knee until x-ray results are available."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "knee",
+     "x-ray"
+    ]
+   }
+  },
+  {
+   "id": "n0084",
+   "name": "Clinician is concerned about further injury to the knee if the patient goes skiing.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "Clinician is concerned about further injury to the knee if the patient goes skiing."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "knee",
+     "fall"
+    ]
+   }
+  },
+  {
+   "id": "n0085",
+   "name": "Clinician plans to continue lisinopril 20 mg daily for hypertension.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "Clinician plans to continue lisinopril 20 mg daily for hypertension."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hypertension",
+     "lisinopril"
+    ]
+   }
+  },
+  {
+   "id": "n0086",
+   "name": "Clinician orders a lipid panel to ensure overall health.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "Clinician orders a lipid panel to ensure overall health."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lipid panel"
+    ]
+   }
+  },
+  {
+   "id": "n0087",
+   "name": "Clinician notes that the patient is due for a tetanus shot.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "Clinician notes that the patient is due for a tetanus shot."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "tetanus shot"
+    ]
+   }
+  },
+  {
+   "id": "n0088",
+   "name": "Patient agrees with the proposed plan.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "Patient agrees with the proposed plan."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "clinician",
+     "patient"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0032",
+   "target": "n0003",
+   "source_name": "patient",
+   "target_name": "knee pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0023",
+    "t0029",
+    "t0032",
+    "t0033",
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0012",
+   "source_name": "patient",
+   "target_name": "ski",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0015",
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0007",
+   "source_name": "patient",
+   "target_name": "swelled up",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0008",
+   "source_name": "patient",
+   "target_name": "climbing",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0009",
+   "source_name": "patient",
+   "target_name": "squatting",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0010",
+   "source_name": "patient",
+   "target_name": "bending",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0014",
+   "source_name": "patient",
+   "target_name": "outdoor activities",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0001",
+   "source_name": "patient",
+   "target_name": "kenneth",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0004",
+    "t0008",
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0002",
+   "source_name": "patient",
+   "target_name": "medical assistant",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0032",
+   "source_name": "knee pain",
+   "target_name": "patient",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0007",
+   "target": "n0032",
+   "source_name": "swelled up",
+   "target_name": "patient",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0008",
+   "target": "n0032",
+   "source_name": "climbing",
+   "target_name": "patient",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0009",
+   "target": "n0032",
+   "source_name": "squatting",
+   "target_name": "patient",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0010",
+   "target": "n0032",
+   "source_name": "bending",
+   "target_name": "patient",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0014",
+   "target": "n0032",
+   "source_name": "outdoor activities",
+   "target_name": "patient",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0017",
+   "source_name": "patient",
+   "target_name": "hypertension",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0018",
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0016",
+   "source_name": "patient",
+   "target_name": "meds",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0018",
+   "source_name": "patient",
+   "target_name": "lisinopril",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0018",
+   "target": "n0017",
+   "source_name": "lisinopril",
+   "target_name": "hypertension",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0020",
+   "target": "n0003",
+   "source_name": "aleve",
+   "target_name": "knee pain",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0021",
+   "target": "n0003",
+   "source_name": "cold pack",
+   "target_name": "knee pain",
+   "relation": "improves",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0023",
+   "source_name": "patient",
+   "target_name": "tonsils out",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0024",
+   "source_name": "patient",
+   "target_name": "tonsils",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0025",
+   "source_name": "clinician",
+   "target_name": "neck exam",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0026",
+   "source_name": "patient",
+   "target_name": "blood pressure",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0025",
+   "source_name": "clinician",
+   "target_name": "neck exam",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0027",
+   "source_name": "clinician",
+   "target_name": "lymphadenopathy",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0028",
+   "source_name": "clinician",
+   "target_name": "murmur",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0029",
+   "source_name": "right knee",
+   "target_name": "ecchymosis",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0030",
+   "source_name": "right knee",
+   "target_name": "edema",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0031",
+   "source_name": "right knee",
+   "target_name": "effusion",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0003",
+   "source_name": "right knee",
+   "target_name": "knee pain",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0032",
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0033",
+   "source_name": "patient",
+   "target_name": "negative lachman sign",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0030",
+   "source_name": "patient",
+   "target_name": "edema",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0034",
+   "source_name": "patient",
+   "target_name": "fluid in knee",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0035",
+   "source_name": "patient",
+   "target_name": "inflammation",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0036",
+   "source_name": "patient",
+   "target_name": "medial collateral ligament strain",
+   "relation": "has_diagnosis",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0037",
+   "source_name": "patient",
+   "target_name": "x-ray",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0038",
+   "source_name": "patient",
+   "target_name": "physical therapy",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0039",
+   "source_name": "patient",
+   "target_name": "meloxicam",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0003",
+   "source_name": "meloxicam",
+   "target_name": "knee pain",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0035",
+   "source_name": "meloxicam",
+   "target_name": "inflammation",
+   "relation": "improves",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0012",
+   "source_name": "clinician",
+   "target_name": "ski",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0037",
+   "source_name": "clinician",
+   "target_name": "x-ray",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0046",
+   "source_name": "clinician",
+   "target_name": "tetanus shot",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0018",
+   "source_name": "clinician",
+   "target_name": "lisinopril",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0045",
+   "source_name": "clinician",
+   "target_name": "lipid panel",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0047",
+   "source_name": "patient",
+   "target_name": "clinician",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 5,
+  "n_entities_pre_merge": 61,
+  "n_nodes": 88,
+  "n_relations": 48,
+  "seconds": 213.3,
+  "n_findings": 41,
+  "n_findings_raw": 41,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0048",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0048",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0003"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0050",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0051",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0053",
+   "target": "n0012",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0054",
+   "target": "n0016",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0055",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0056",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0022",
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0060",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0061",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0062",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0062",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0025",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0067",
+   "target": "n0025",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0029",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0030",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0004",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0003",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0070",
+   "target": "n0033",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0071",
+   "target": "n0033",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0072",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0033",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0030",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0075",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0076",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0077",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0078",
+   "target": "n0037",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0079",
+   "target": "n0038",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0080",
+   "target": "n0039",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0081",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0082",
+   "target": "n0042",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0082",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0083",
+   "target": "n0043",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0083",
+   "target": "n0037",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0084",
+   "target": "n0043",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0084",
+   "target": "n0044",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0085",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0085",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0086",
+   "target": "n0045",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0087",
+   "target": "n0046",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0088",
+   "target": "n0047",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0088",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  }
+ ]
+}

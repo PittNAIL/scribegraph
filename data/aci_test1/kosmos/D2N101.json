@@ -1,0 +1,1621 @@
+{
+ "nodes": [
+  {
+   "id": "test1_13_n0001",
+   "name": "Julia Jones",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Julia Jones"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0005",
+    "t0008",
+    "t0011",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0029",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0038",
+    "t0041",
+    "t0043",
+    "t0047",
+    "t0049",
+    "t0051",
+    "t0053",
+    "t0055",
+    "t0056",
+    "t0057",
+    "t0074",
+    "t0075",
+    "t0076",
+    "t0077"
+   ],
+   "mentions": [
+    "25-year-old",
+    "Dr. Gonzalez",
+    "Julia Jones",
+    "breast cancer",
+    "breasts",
+    "chiropractor",
+    "clinic",
+    "female",
+    "hands",
+    "measurements",
+    "mother",
+    "neck pain",
+    "numbness",
+    "pain medicine",
+    "patient",
+    "rashes",
+    "running",
+    "school",
+    "tingling",
+    "vomiting"
+   ]
+  },
+  {
+   "id": "test1_13_n0002",
+   "name": "Dr. Gonzalez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Gonzalez"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0005",
+    "t0009",
+    "t0011",
+    "t0013",
+    "t0017",
+    "t0024",
+    "t0025",
+    "t0032",
+    "t0033",
+    "t0035",
+    "t0043",
+    "t0047",
+    "t0049",
+    "t0051",
+    "t0053",
+    "t0057",
+    "t0059",
+    "t0061",
+    "t0065",
+    "t0069",
+    "t0071",
+    "t0073",
+    "t0074",
+    "t0075",
+    "t0076"
+   ],
+   "mentions": [
+    "B cup",
+    "Dr. Gonzalez",
+    "Julia Jones",
+    "back pain",
+    "blood supply",
+    "breast",
+    "breast reduction",
+    "breast tissue",
+    "clinician",
+    "drains",
+    "fat",
+    "hospital",
+    "incision",
+    "indentations",
+    "insurance",
+    "insurance company",
+    "insurance information",
+    "nauseated",
+    "new provider",
+    "nipple",
+    "overnight",
+    "physical therapy",
+    "plastic surgeon",
+    "removes the tissue out of the breast",
+    "small C",
+    "surgery",
+    "working out"
+   ]
+  },
+  {
+   "id": "test1_13_n0003",
+   "name": "breast reduction",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "turn_ids": [
+    "t0001",
+    "t0005",
+    "t0011",
+    "t0013",
+    "t0026",
+    "t0029",
+    "t0035",
+    "t0036",
+    "t0041",
+    "t0049",
+    "t0053",
+    "t0055",
+    "t0057",
+    "t0063",
+    "t0064",
+    "t0067",
+    "t0069",
+    "t0073",
+    "t0077"
+   ],
+   "mentions": [
+    "Julia Jones",
+    "back pain",
+    "breast reduction",
+    "breast reduction surgeries",
+    "drains",
+    "exam",
+    "kids",
+    "macromastia",
+    "mammogram",
+    "mammograms",
+    "neck pain",
+    "procedure",
+    "surgery",
+    "sweating",
+    "tobacco"
+   ]
+  },
+  {
+   "id": "test1_13_n0004",
+   "name": "symptoms",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "turn_ids": [
+    "t0011",
+    "t0015",
+    "t0019",
+    "t0020",
+    "t0027",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0036",
+    "t0047",
+    "t0049",
+    "t0053",
+    "t0055",
+    "t0057",
+    "t0069",
+    "t0071",
+    "t0072",
+    "t0073"
+   ],
+   "mentions": [
+    "Dr. Gonzalez",
+    "Julia Jones",
+    "back pain",
+    "nipple pain",
+    "pain",
+    "symptoms"
+   ]
+  },
+  {
+   "id": "test1_13_n0005",
+   "name": "neck and upper back pain",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "neck and upper back pain"
+   },
+   "turn_ids": [
+    "t0015",
+    "t0021",
+    "t0031",
+    "t0049",
+    "t0069"
+   ],
+   "mentions": [
+    "Julia Jones",
+    "activities",
+    "neck",
+    "neck pain",
+    "upper back"
+   ]
+  },
+  {
+   "id": "test1_13_n0006",
+   "name": "bra strap indentations in shoulders",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "bra strap indentations",
+    "value_text": "indentations present",
+    "context": "during visit",
+    "notes": "patient mostly wears 34 E sports bra due to comfort and cost"
+   },
+   "turn_ids": [
+    "t0023",
+    "t0024",
+    "t0025"
+   ],
+   "mentions": [
+    "bra strap indentations",
+    "children",
+    "indentations",
+    "shoulders"
+   ]
+  },
+  {
+   "id": "test1_13_n0007",
+   "name": "G cup",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "bra size",
+    "value_text": "G cup",
+    "context": "during visit",
+    "notes": "patient prefers 34 E sports bra for comfort"
+   },
+   "turn_ids": [
+    "t0023",
+    "t0025"
+   ],
+   "mentions": [
+    "Dr. Gonzalez",
+    "G cup"
+   ]
+  },
+  {
+   "id": "test1_13_n0008",
+   "name": "absence of nipple retraction or discharge",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no",
+    "body_site": "breasts",
+    "notes": "mentioned during physical exam"
+   },
+   "turn_ids": [
+    "t0026",
+    "t0077"
+   ],
+   "mentions": [
+    "discharge",
+    "kids",
+    "nipple retraction"
+   ]
+  },
+  {
+   "id": "test1_13_n0009",
+   "name": "absence of breast tenderness, masses, or axillary lymphadenopathy",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no",
+    "body_site": "breasts",
+    "notes": "mentioned during physical exam"
+   },
+   "turn_ids": [
+    "t0027",
+    "t0077"
+   ],
+   "mentions": [
+    "axillary lymphadenopathy",
+    "breast tenderness",
+    "hands",
+    "masses",
+    "numbness",
+    "tingling"
+   ]
+  },
+  {
+   "id": "test1_13_n0010",
+   "name": "family history of breast cancer",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "none"
+   },
+   "turn_ids": [
+    "t0034",
+    "t0035"
+   ],
+   "mentions": [
+    "Julia Jones",
+    "breast cancer",
+    "mother",
+    "propranolol"
+   ]
+  },
+  {
+   "id": "test1_13_n0011",
+   "name": "mammogram",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "notes": "Julia Jones is still a little bit young for mammograms, recommended to start at age 30 due to family history of breast cancer."
+   },
+   "turn_ids": [
+    "t0035",
+    "t0036",
+    "t0057"
+   ],
+   "mentions": [
+    "Dr. Gonzalez",
+    "mammogram",
+    "mammograms"
+   ]
+  },
+  {
+   "id": "test1_13_n0012",
+   "name": "breast reduction surgery",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "breast reduction surgery",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "breast",
+    "procedure_duration": "about six weeks",
+    "procedure_outcome": "relief from back pain and neck pain",
+    "notes": "Activity restrictions include no heavy lifting for about six weeks and no driving for two to three weeks post-surgery."
+   },
+   "turn_ids": [
+    "t0053",
+    "t0055",
+    "t0057",
+    "t0063",
+    "t0064",
+    "t0067",
+    "t0069",
+    "t0073"
+   ],
+   "mentions": [
+    "Julia Jones",
+    "breast reduction",
+    "drains",
+    "procedure",
+    "surgery"
+   ]
+  },
+  {
+   "id": "test1_13_n0013",
+   "name": "activity restriction",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "primary care doctor",
+    "notes": "Discussed activity restrictions for about six weeks after surgery, including no heavy lifting.",
+    "name": "activity restriction"
+   },
+   "turn_ids": [
+    "t0061",
+    "t0073"
+   ],
+   "mentions": [
+    "Dr. Gonzalez",
+    "heavy lifting"
+   ]
+  },
+  {
+   "id": "test1_13_n0014",
+   "name": "Blue Cross Blue Shield",
+   "type": "OTHER",
+   "class": "Observation",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Blue Cross Blue Shield"
+   ]
+  },
+  {
+   "id": "test1_13_n0015",
+   "name": "husband",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "relationship": "husband",
+    "notes": "Accepted a new job, and Julia Jones will be on his insurance plan.",
+    "name": "husband"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "husband"
+   ]
+  },
+  {
+   "id": "test1_13_n0016",
+   "name": "breast reduction consult",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "breast reduction consult",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "medical necessity evaluation",
+    "procedure_body_site": "breasts",
+    "procedure_approach": "document symptoms, take pictures",
+    "procedure_performer": "surgeon",
+    "procedure_location": "outpatient clinic",
+    "notes": "Pictures taken during consult will be sent to the insurance company for approval."
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "breast reduction consult",
+    "pictures"
+   ]
+  },
+  {
+   "id": "test1_13_n0017",
+   "name": "insurance company",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "context": "decides whether the procedure is approved or medically necessary",
+    "notes": "The correct insurance needs to be identified before sending the documentation."
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "insurance company"
+   ]
+  },
+  {
+   "id": "test1_13_n0018",
+   "name": "chiropractor",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "chiropractor",
+    "notes": "Has been treating the patient for several years for back pain.",
+    "name": "chiropractor"
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "chiropractor"
+   ]
+  },
+  {
+   "id": "test1_13_n0019",
+   "name": "jumping",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "jumping",
+    "activity_status": "current",
+    "activity_context": "when working out",
+    "notes": "Jumping causes pain due to the size of the patient's breasts."
+   },
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "jumping"
+   ]
+  },
+  {
+   "id": "test1_13_n0020",
+   "name": "weight loss",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "weight loss",
+    "value_text": "10 pounds over the past few months, aiming to lose 20 more pounds",
+    "context": "during the past few months",
+    "notes": "Patient is healthy overall and has a weight loss goal."
+   },
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "10 pounds",
+    "20 more pounds"
+   ]
+  },
+  {
+   "id": "test1_13_n0021",
+   "name": "drug use",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "using drugs",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "drugs"
+   ]
+  },
+  {
+   "id": "test1_13_n0022",
+   "name": "alcohol consumption",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "drinking alcohol",
+    "activity_frequency": "on occasion",
+    "activity_amount": "a little wine",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "alcohol"
+   ]
+  },
+  {
+   "id": "test1_13_n0023",
+   "name": "Julia Jones",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Julia Jones",
+    "occupation": "student",
+    "hobbies": "studying psychology"
+   },
+   "turn_ids": [
+    "t0042",
+    "t0043",
+    "t0045"
+   ],
+   "mentions": [
+    "Julia Jones"
+   ]
+  },
+  {
+   "id": "test1_13_n0024",
+   "name": "Dr. Gonzalez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Gonzalez",
+    "role": "clinician"
+   },
+   "turn_ids": [
+    "t0043",
+    "t0045"
+   ],
+   "mentions": [
+    "Dr. Gonzalez"
+   ]
+  },
+  {
+   "id": "test1_13_n0025",
+   "name": "wine",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "drinking wine",
+    "activity_frequency": "on occasion",
+    "activity_amount": "a little wine",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0042"
+   ],
+   "mentions": [
+    "wine"
+   ]
+  },
+  {
+   "id": "test1_13_n0026",
+   "name": "psychology",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "Julia Jones is currently studying psychology",
+    "context": "for school"
+   },
+   "turn_ids": [
+    "t0042"
+   ],
+   "mentions": [
+    "psychology"
+   ]
+  },
+  {
+   "id": "test1_13_n0027",
+   "name": "Dr. Gonzalez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Gonzalez",
+    "role": "surgeon"
+   },
+   "turn_ids": [
+    "t0053",
+    "t0055"
+   ],
+   "mentions": [
+    "Dr. Gonzalez"
+   ]
+  },
+  {
+   "id": "test1_13_n0028",
+   "name": "incision",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_body_site": "breast",
+    "procedure_approach": "surgery",
+    "procedure_status": "planned",
+    "procedure_outcome": "help with the scars"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "incision"
+   ]
+  },
+  {
+   "id": "test1_13_n0029",
+   "name": "clear plastic tape over incision",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "clear plastic tape over the incision",
+    "value_text": "should help with the scars"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "clear plastic tape"
+   ]
+  },
+  {
+   "id": "test1_13_n0030",
+   "name": "scars",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "scars",
+    "value_text": "will tend to be red at first",
+    "context": "after surgery"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "red",
+    "scars"
+   ]
+  },
+  {
+   "id": "test1_13_n0031",
+   "name": "Dr. Gonzalez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Gonzalez",
+    "role": "primary care doctor"
+   },
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "Dr. Gonzalez"
+   ]
+  },
+  {
+   "id": "test1_13_n0032",
+   "name": "Catherine",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Catherine",
+    "role": "photographer"
+   },
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "Catherine"
+   ]
+  },
+  {
+   "id": "test1_13_n0033",
+   "name": "bilateral reduction mammoplasty",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "bilateral reduction mammoplasty",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "breasts"
+   },
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "bilateral reduction mammoplasty"
+   ]
+  },
+  {
+   "id": "test1_13_n0034",
+   "name": "nipple graft",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "nipple graft",
+    "procedure_subject": "the patient",
+    "procedure_status": "potential",
+    "procedure_body_site": "breasts"
+   },
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "nipple graft"
+   ]
+  },
+  {
+   "id": "test1_13_n0035",
+   "name": "Schnur scale",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "scale for determining minimum required resection",
+    "value_text": "1,792 grams",
+    "context": "during evaluation of breast reduction"
+   },
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "Schnur scale"
+   ]
+  },
+  {
+   "id": "test1_13_n0036",
+   "name": "1,792 grams (resection amount)",
+   "type": "DOSE_AMOUNT",
+   "class": "Observation",
+   "attributes": {
+    "description": "minimum required resection",
+    "value_text": "1,792 grams",
+    "context": "based on a body surface area of 2.65, with the Schnur scale"
+   },
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "1,792 grams"
+   ]
+  },
+  {
+   "id": "test1_13_n0037",
+   "name": "asymmetrical breasts with severe ptosis",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "severity": "severe",
+    "body_site": "breasts",
+    "temporality": "persistent"
+   },
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "asymmetrical breasts",
+    "severe ptosis"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_13_n0011",
+   "target": "test1_13_n0004",
+   "source_name": "mammogram",
+   "target_name": "symptoms",
+   "relation": "supports_diagnosis_of",
+   "explanation": "The 'breast reduction surgery' is a procedure that addresses the 'symptoms' of macromastia.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0023",
+   "target": "test1_13_n0024",
+   "source_name": "Julia Jones",
+   "target_name": "Dr. Gonzalez",
+   "relation": "evaluated_by",
+   "explanation": "Dr. Gonzalez is evaluating Julia Jones during the consultation.",
+   "evidence_turn_ids": [
+    "t0043",
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_13_n0023",
+   "target": "test1_13_n0025",
+   "source_name": "Julia Jones",
+   "target_name": "wine",
+   "relation": "has_activity",
+   "explanation": "Julia Jones reports drinking wine on occasion.",
+   "evidence_turn_ids": [
+    "t0042"
+   ]
+  },
+  {
+   "source": "test1_13_n0028",
+   "target": "test1_13_n0027",
+   "source_name": "incision",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documents the use of clear plastic tape over the incision.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_13_n0029",
+   "target": "test1_13_n0027",
+   "source_name": "clear plastic tape over incision",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documents the observation of scars tending to be red at first.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_13_n0030",
+   "target": "test1_13_n0027",
+   "source_name": "scars",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documents the observation of scars tending to be red at first.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_13_n0031",
+   "target": "test1_13_n0033",
+   "source_name": "Dr. Gonzalez",
+   "target_name": "bilateral reduction mammoplasty",
+   "relation": "recommended",
+   "explanation": "Dr. Gonzalez recommends bilateral reduction mammoplasty.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0035",
+   "target": "test1_13_n0031",
+   "source_name": "Schnur scale",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documents the Schnur scale and its value.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0036",
+   "target": "test1_13_n0031",
+   "source_name": "1,792 grams (resection amount)",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documented the observation of 1,792 grams as the minimum required resection.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0037",
+   "target": "test1_13_n0031",
+   "source_name": "asymmetrical breasts with severe ptosis",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documented the physical exam findings of asymmetrical breasts with severe ptosis.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0035",
+   "target": "test1_13_n0032",
+   "source_name": "Schnur scale",
+   "target_name": "Catherine",
+   "relation": "documented_by",
+   "explanation": "Catherine is not directly related to the Schnur scale, but the scale is documented by the clinician.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0037",
+   "target": "test1_13_n0032",
+   "source_name": "asymmetrical breasts with severe ptosis",
+   "target_name": "Catherine",
+   "relation": "documented_by",
+   "explanation": "Catherine is not directly related to asymmetrical breasts with severe ptosis, but the condition is documented by the clinician.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0016",
+   "target": "test1_13_n0002",
+   "source_name": "breast reduction consult",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documents the breast reduction consult for Julia Jones.",
+   "evidence_turn_ids": [
+    "t0015",
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0028",
+   "target": "test1_13_n0002",
+   "source_name": "incision",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documents the planned incision for the breast reduction surgery.",
+   "evidence_turn_ids": [
+    "t0055",
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0029",
+   "target": "test1_13_n0002",
+   "source_name": "clear plastic tape over incision",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documents the use of clear plastic tape over the incision.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_13_n0030",
+   "target": "test1_13_n0002",
+   "source_name": "scars",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documents the potential for scars to be red initially after surgery.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_13_n0006",
+   "target": "test1_13_n0013",
+   "source_name": "bra strap indentations in shoulders",
+   "target_name": "activity restriction",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documented the presence of 'bra strap indentations in shoulders' during the visit.",
+   "evidence_turn_ids": [
+    "t0023",
+    "t0024"
+   ]
+  },
+  {
+   "source": "test1_13_n0007",
+   "target": "test1_13_n0013",
+   "source_name": "G cup",
+   "target_name": "activity restriction",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documented the absence of 'nipple retraction or discharge' during the physical exam.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0009",
+   "target": "test1_13_n0013",
+   "source_name": "absence of breast tenderness, masses, or axillary lymphadenopathy",
+   "target_name": "activity restriction",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documented the absence of 'breast tenderness, masses, or axillary lymphadenopathy' during the physical exam.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0023",
+   "target": "test1_13_n0013",
+   "source_name": "Julia Jones",
+   "target_name": "activity restriction",
+   "relation": "has_provider",
+   "explanation": "Dr. Gonzalez is the provider for Julia Jones.",
+   "evidence_turn_ids": [
+    "t0043",
+    "t0045",
+    "t0053",
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_13_n0013",
+   "target": "test1_13_n0033",
+   "source_name": "activity restriction",
+   "target_name": "bilateral reduction mammoplasty",
+   "relation": "recommended",
+   "explanation": "Dr. Gonzalez mentions the potential for a nipple graft, indicating it could be recommended.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0015",
+   "target": "test1_13_n0008",
+   "source_name": "husband",
+   "target_name": "absence of nipple retraction or discharge",
+   "relation": "denies_condition",
+   "explanation": "The patient denies having nipple retraction or discharge.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0023",
+   "target": "test1_13_n0004",
+   "source_name": "Julia Jones",
+   "target_name": "symptoms",
+   "relation": "has_symptom",
+   "explanation": "Julia Jones reports various symptoms such as back pain and nipple pain.",
+   "evidence_turn_ids": [
+    "t0020",
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_13_n0023",
+   "target": "test1_13_n0006",
+   "source_name": "Julia Jones",
+   "target_name": "bra strap indentations in shoulders",
+   "relation": "has_observation",
+   "explanation": "Julia Jones has bra strap indentations in her shoulders.",
+   "evidence_turn_ids": [
+    "t0023",
+    "t0024"
+   ]
+  },
+  {
+   "source": "test1_13_n0023",
+   "target": "test1_13_n0008",
+   "source_name": "Julia Jones",
+   "target_name": "absence of nipple retraction or discharge",
+   "relation": "denies_condition",
+   "explanation": "Julia Jones does not have breast tenderness, masses, or axillary lymphadenopathy.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0023",
+   "target": "test1_13_n0009",
+   "source_name": "Julia Jones",
+   "target_name": "absence of breast tenderness, masses, or axillary lymphadenopathy",
+   "relation": "has_family_history_of",
+   "explanation": "Julia Jones has a family history of breast cancer.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_13_n0023",
+   "target": "test1_13_n0012",
+   "source_name": "Julia Jones",
+   "target_name": "breast reduction surgery",
+   "relation": "has_procedure",
+   "explanation": "Julia Jones is planning to undergo breast reduction surgery.",
+   "evidence_turn_ids": [
+    "t0053",
+    "t0067",
+    "t0069"
+   ]
+  },
+  {
+   "source": "test1_13_n0023",
+   "target": "test1_13_n0016",
+   "source_name": "Julia Jones",
+   "target_name": "breast reduction consult",
+   "relation": "has_procedure",
+   "explanation": "Julia Jones is planning to undergo a breast reduction consult.",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "test1_13_n0023",
+   "target": "test1_13_n0019",
+   "source_name": "Julia Jones",
+   "target_name": "jumping",
+   "relation": "denies_activity",
+   "explanation": "Julia Jones avoids jumping due to pain caused by the size of her breasts.",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "test1_13_n0023",
+   "target": "test1_13_n0020",
+   "source_name": "Julia Jones",
+   "target_name": "weight loss",
+   "relation": "has_observation",
+   "explanation": "Julia Jones has experienced weight loss.",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "test1_13_n0023",
+   "target": "test1_13_n0027",
+   "source_name": "Julia Jones",
+   "target_name": "Dr. Gonzalez",
+   "relation": "has_provider",
+   "explanation": "Julia Jones is under the care of Dr. Gonzalez.",
+   "evidence_turn_ids": [
+    "t0053",
+    "t0055",
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0023",
+   "target": "test1_13_n0029",
+   "source_name": "Julia Jones",
+   "target_name": "clear plastic tape over incision",
+   "relation": "has_observation",
+   "explanation": "Scars will tend to be red at first after surgery.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_13_n0023",
+   "target": "test1_13_n0031",
+   "source_name": "Julia Jones",
+   "target_name": "Dr. Gonzalez",
+   "relation": "has_provider",
+   "explanation": "Julia Jones is under the care of Dr. Gonzalez.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0023",
+   "target": "test1_13_n0033",
+   "source_name": "Julia Jones",
+   "target_name": "bilateral reduction mammoplasty",
+   "relation": "has_procedure",
+   "explanation": "Julia Jones is a candidate for bilateral reduction mammoplasty.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0023",
+   "target": "test1_13_n0034",
+   "source_name": "Julia Jones",
+   "target_name": "nipple graft",
+   "relation": "has_procedure",
+   "explanation": "Nipple graft is a potential procedure for Julia Jones.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0023",
+   "target": "test1_13_n0035",
+   "source_name": "Julia Jones",
+   "target_name": "Schnur scale",
+   "relation": "has_observation",
+   "explanation": "Julia Jones has an observation of 1,792 grams resection amount based on the Schnur scale.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0003",
+   "target": "test1_13_n0024",
+   "source_name": "breast reduction",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documents the breast reduction procedure.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0004",
+   "target": "test1_13_n0024",
+   "source_name": "symptoms",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documents the symptoms Julia Jones is experiencing.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0006",
+   "target": "test1_13_n0024",
+   "source_name": "bra strap indentations in shoulders",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documents the absence of bra strap indentations in shoulders.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0007",
+   "target": "test1_13_n0024",
+   "source_name": "G cup",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documents the G cup bra size.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0008",
+   "target": "test1_13_n0024",
+   "source_name": "absence of nipple retraction or discharge",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documents the absence of nipple retraction or discharge.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0009",
+   "target": "test1_13_n0024",
+   "source_name": "absence of breast tenderness, masses, or axillary lymphadenopathy",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documents the absence of breast tenderness, masses, or axillary lymphadenopathy.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0011",
+   "target": "test1_13_n0024",
+   "source_name": "mammogram",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez will document Julia Jones's symptoms and take pictures during the breast reduction consult.",
+   "evidence_turn_ids": [
+    "t0015",
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_13_n0024",
+   "target": "test1_13_n0012",
+   "source_name": "Dr. Gonzalez",
+   "target_name": "breast reduction surgery",
+   "relation": "recommended",
+   "explanation": "Dr. Gonzalez recommends the breast reduction surgery to Julia Jones.",
+   "evidence_turn_ids": [
+    "t0053",
+    "t0055",
+    "t0067",
+    "t0069"
+   ]
+  },
+  {
+   "source": "test1_13_n0016",
+   "target": "test1_13_n0024",
+   "source_name": "breast reduction consult",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documents the insurance company's decision regarding the medical necessity of the procedure.",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "test1_13_n0028",
+   "target": "test1_13_n0024",
+   "source_name": "incision",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez will document the incision made during the breast reduction surgery.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_13_n0024",
+   "target": "test1_13_n0029",
+   "source_name": "Dr. Gonzalez",
+   "target_name": "clear plastic tape over incision",
+   "relation": "has_observation",
+   "explanation": "Dr. Gonzalez mentions that clear plastic tape over the incision should help with the scars.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_13_n0030",
+   "target": "test1_13_n0024",
+   "source_name": "scars",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez discusses the tendency of scars to be red initially after surgery.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_13_n0024",
+   "target": "test1_13_n0034",
+   "source_name": "Dr. Gonzalez",
+   "target_name": "nipple graft",
+   "relation": "recommended",
+   "explanation": "Dr. Gonzalez mentions the potential for using a nipple graft, implying it could be recommended.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0035",
+   "target": "test1_13_n0024",
+   "source_name": "Schnur scale",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez uses the Schnur scale to determine the minimum required resection amount.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0036",
+   "target": "test1_13_n0024",
+   "source_name": "1,792 grams (resection amount)",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documents the minimum required resection amount of 1,792 grams.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0037",
+   "target": "test1_13_n0024",
+   "source_name": "asymmetrical breasts with severe ptosis",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documents the physical exam findings of asymmetrical breasts with severe ptosis.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0027",
+   "target": "test1_13_n0006",
+   "source_name": "Dr. Gonzalez",
+   "target_name": "bra strap indentations in shoulders",
+   "relation": "has_observation",
+   "explanation": "Dr. Gonzalez observes that the patient has bra strap indentations in her shoulders.",
+   "evidence_turn_ids": [
+    "t0023",
+    "t0024"
+   ]
+  },
+  {
+   "source": "test1_13_n0027",
+   "target": "test1_13_n0007",
+   "source_name": "Dr. Gonzalez",
+   "target_name": "G cup",
+   "relation": "has_observation",
+   "explanation": "Dr. Gonzalez observes that the patient is wearing a G cup bra.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_13_n0014",
+   "target": "test1_13_n0027",
+   "source_name": "Blue Cross Blue Shield",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez is documenting the insurance company's role in approving the procedure.",
+   "evidence_turn_ids": [
+    "t0015",
+    "t0057"
+   ]
+  },
+  {
+   "source": "test1_13_n0027",
+   "target": "test1_13_n0017",
+   "source_name": "Dr. Gonzalez",
+   "target_name": "insurance company",
+   "relation": "has_observation",
+   "explanation": "Dr. Gonzalez documents that the patient has experienced weight loss.",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "test1_13_n0027",
+   "target": "test1_13_n0033",
+   "source_name": "Dr. Gonzalez",
+   "target_name": "bilateral reduction mammoplasty",
+   "relation": "recommended",
+   "explanation": "Dr. Gonzalez recommends bilateral reduction mammoplasty for the patient.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0035",
+   "target": "test1_13_n0027",
+   "source_name": "Schnur scale",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documents the observation of asymmetrical breasts with severe ptosis.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0006",
+   "target": "test1_13_n0031",
+   "source_name": "bra strap indentations in shoulders",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documents the observation of bra strap indentations in the shoulders.",
+   "evidence_turn_ids": [
+    "t0023",
+    "t0024"
+   ]
+  },
+  {
+   "source": "test1_13_n0007",
+   "target": "test1_13_n0031",
+   "source_name": "G cup",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documents the observation of the patient wearing a G cup bra.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_13_n0011",
+   "target": "test1_13_n0031",
+   "source_name": "mammogram",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documents the recommendation for mammograms based on the patient's family history.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_13_n0012",
+   "target": "test1_13_n0031",
+   "source_name": "breast reduction surgery",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez is documenting the breast reduction surgery for Julia Jones.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0016",
+   "target": "test1_13_n0031",
+   "source_name": "breast reduction consult",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez is documenting the breast reduction consult for Julia Jones.",
+   "evidence_turn_ids": [
+    "t0015",
+    "t0053"
+   ]
+  },
+  {
+   "source": "test1_13_n0025",
+   "target": "test1_13_n0031",
+   "source_name": "wine",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez is documenting the use of clear plastic tape over the incision.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_13_n0028",
+   "target": "test1_13_n0031",
+   "source_name": "incision",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez is documenting the incision procedure.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_13_n0029",
+   "target": "test1_13_n0031",
+   "source_name": "clear plastic tape over incision",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez is documenting the use of clear plastic tape over the incision.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_13_n0030",
+   "target": "test1_13_n0031",
+   "source_name": "scars",
+   "target_name": "Dr. Gonzalez",
+   "relation": "documented_by",
+   "explanation": "Dr. Gonzalez documents the observation of scars.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_13_n0012",
+   "target": "test1_13_n0032",
+   "source_name": "breast reduction surgery",
+   "target_name": "Catherine",
+   "relation": "documented_by",
+   "explanation": "Catherine is documenting the breast reduction surgery.",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "test1_13_n0017",
+   "target": "test1_13_n0032",
+   "source_name": "insurance company",
+   "target_name": "Catherine",
+   "relation": "documented_by",
+   "explanation": "Catherine is documenting the patient's weight loss.",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1119 @@
+{
+ "nodes": [
+  {
+   "id": "test1_20_n0001",
+   "name": "Gregory",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Gregory",
+    "role": "patient",
+    "notes": "Has a nonhealing foot ulcer, which has been present for about two months. The foot ulcer has recently become red and is draining. Gregory's biggest concern is the ulcer's healing process. Gregory takes medication for diabetes but does not check blood sugar regularly. Gregory's A1C is around ten, indicating poor diabetes control."
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034"
+   ],
+   "mentions": [
+    "Gregory",
+    "dead tissue",
+    "patient"
+   ]
+  },
+  {
+   "id": "test1_20_n0002",
+   "name": "pcp",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "primary care doctor",
+    "notes": "Discussed A1C levels with Gregory, which were around ten, indicating poor diabetes control. Prescribed some medication for Gregory, which Gregory did not pick up from the pharmacy.",
+    "name": "pcp"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0027",
+    "t0028"
+   ],
+   "mentions": [
+    "pcp"
+   ]
+  },
+  {
+   "id": "test1_20_n0003",
+   "name": "nonhealing foot ulcer",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "about two months ago",
+    "severity": "severe",
+    "temporality": "persistent",
+    "body_site": "foot",
+    "course": "getting worse",
+    "reaction": "redness, drainage",
+    "duration": "about two months",
+    "impact": "stops Gregory from exercising, makes Gregory's diabetes harder to control"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034"
+   ],
+   "mentions": [
+    "drain",
+    "draining",
+    "foot ulcer",
+    "nonhealing foot ulcer",
+    "red",
+    "two months"
+   ]
+  },
+  {
+   "id": "test1_20_n0004",
+   "name": "a1c",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "result_value": "ten",
+    "interpretation": "high",
+    "notes": "Indicates poor diabetes control. Gregory's A1C is around ten."
+   },
+   "turn_ids": [
+    "t0023",
+    "t0024",
+    "t0025"
+   ],
+   "mentions": [
+    "a11c",
+    "a1c",
+    "ten"
+   ]
+  },
+  {
+   "id": "test1_20_n0005",
+   "name": "foot ulcer",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "about two months ago",
+    "severity": "severe",
+    "temporality": "persistent",
+    "body_site": "foot",
+    "course": "getting worse",
+    "reaction": "redness, drainage",
+    "duration": "about two months",
+    "impact": "stops Gregory from exercising, makes Gregory's diabetes harder to control"
+   },
+   "turn_ids": [
+    "t0015",
+    "t0016",
+    "t0018",
+    "t0019",
+    "t0026",
+    "t0027",
+    "t0029"
+   ],
+   "mentions": [
+    "drain",
+    "foot ulcer",
+    "red"
+   ]
+  },
+  {
+   "id": "test1_20_n0006",
+   "name": "diabetes",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "uncontrolled",
+    "impact": "makes my blood sugar harder to control",
+    "notes": "Gregory's A1C is around ten."
+   },
+   "turn_ids": [
+    "t0019",
+    "t0025"
+   ],
+   "mentions": [
+    "diabetes"
+   ]
+  },
+  {
+   "id": "test1_20_n0007",
+   "name": "debridement (new)",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "debridement",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "right foot",
+    "procedure_performer": "primary care doctor",
+    "procedure_location": "outpatient clinic",
+    "procedure_date": "today",
+    "procedure_outcome": "tolerated well"
+   },
+   "turn_ids": [
+    "t0027",
+    "t0029"
+   ],
+   "mentions": [
+    "debridement"
+   ]
+  },
+  {
+   "id": "test1_20_n0008",
+   "name": "walking barefoot on the beach",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "walking barefoot",
+    "activity_context": "on the beach",
+    "activity_status": "never",
+    "notes": "Gregory thinks this may have caused the foot ulcer."
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "beach",
+    "walking barefoot"
+   ]
+  },
+  {
+   "id": "test1_20_n0009",
+   "name": "medication (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "prescribed"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "medication"
+   ]
+  },
+  {
+   "id": "test1_20_n0010",
+   "name": "antibiotics (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "prescribed"
+   },
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "antibiotics"
+   ]
+  },
+  {
+   "id": "test1_20_n0011",
+   "name": "medication (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "used to take"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "medication"
+   ]
+  },
+  {
+   "id": "test1_20_n0012",
+   "name": "dewey beach",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "context": "in the morning"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "dewey beach"
+   ]
+  },
+  {
+   "id": "test1_20_n0013",
+   "name": "ambulance",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "context": "in the morning"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "ambulance"
+   ]
+  },
+  {
+   "id": "test1_20_n0014",
+   "name": "medication (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "medication"
+   ]
+  },
+  {
+   "id": "test1_20_n0015",
+   "name": "fever",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "fever"
+   ]
+  },
+  {
+   "id": "test1_20_n0016",
+   "name": "foot wound",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "dorsal aspect of the lateral right foot",
+    "status": "active",
+    "severity": "moderate",
+    "reaction": "redness, drainage, swelling",
+    "impact": "stops me from exercising",
+    "notes": "proximal to the fifth mtp joint"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "wound"
+   ]
+  },
+  {
+   "id": "test1_20_n0017",
+   "name": "vital signs",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "vital signs",
+    "value_text": "normal",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "vital signs"
+   ]
+  },
+  {
+   "id": "test1_20_n0018",
+   "name": "foot ulcer",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "right foot",
+    "status": "active",
+    "severity": "moderate",
+    "reaction": "redness, drainage, swelling",
+    "impact": "stops me from exercising",
+    "notes": "proximal to the fifth mtp joint"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "bony exposure",
+    "drainage",
+    "edema",
+    "fluid",
+    "foot ulcer",
+    "infection",
+    "necrosis",
+    "odor",
+    "redness"
+   ]
+  },
+  {
+   "id": "test1_20_n0019",
+   "name": "osteomyelitis",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "osteomyelitis"
+   ]
+  },
+  {
+   "id": "test1_20_n0020",
+   "name": "bone infection",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "bone infection"
+   ]
+  },
+  {
+   "id": "test1_20_n0021",
+   "name": "diabetic foot ulcer",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "not distinct",
+    "severity": "not specified",
+    "temporality": "not specified",
+    "body_site": "foot",
+    "course": "not specified",
+    "reaction": "not specified",
+    "duration": "not specified",
+    "impact": "increased pressure",
+    "notes": "redness and drainage present"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "diabetic foot ulcer"
+   ]
+  },
+  {
+   "id": "test1_20_n0022",
+   "name": "x-ray (right foot)",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "interpretation": "normal",
+    "specimen": "not applicable",
+    "collection_time": "before current visit",
+    "notes": "no evidence of osteomyelitis"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "right foot",
+    "x-ray"
+   ]
+  },
+  {
+   "id": "test1_20_n0023",
+   "name": "ABI (ankle brachial index)",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "planned",
+    "notes": "to determine blood supply in foot"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "ABI",
+    "ankle brachial index"
+   ]
+  },
+  {
+   "id": "test1_20_n0024",
+   "name": "blood supply",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "blood supply in foot",
+    "context": "during visit",
+    "notes": "testing to see if we can heal the foot ulcer"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "blood supply"
+   ]
+  },
+  {
+   "id": "test1_20_n0025",
+   "name": "clindamycin (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "400",
+    "dose_unit": "milligrams",
+    "dose_raw": "four hundred milligrams",
+    "frequency_text": "twice a day",
+    "route": "oral",
+    "start_date": "now",
+    "end_date": "seven days",
+    "indication": "for infection",
+    "medication_status": "about to start",
+    "notes": "to get rid of redness and drainage"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "clindamycin",
+    "four hundred milligrams",
+    "seven days",
+    "twice a day"
+   ]
+  },
+  {
+   "id": "test1_20_n0026",
+   "name": "infection",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "body_site": "foot",
+    "impact": "takes Gregory backwards if wearing regular shoes"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "infection"
+   ]
+  },
+  {
+   "id": "test1_20_n0027",
+   "name": "redness and drainage",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "body_site": "foot",
+    "impact": "takes Gregory backwards if wearing regular shoes"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "drainage",
+    "redness"
+   ]
+  },
+  {
+   "id": "test1_20_n0028",
+   "name": "surgical shoe",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "shoe",
+    "value_text": "for foot ulcer healing",
+    "context": "during foot ulcer healing"
+   },
+   "turn_ids": [
+    "t0027",
+    "t0028",
+    "t0029"
+   ],
+   "mentions": [
+    "surgical shoe"
+   ]
+  },
+  {
+   "id": "test1_20_n0029",
+   "name": "urgent care",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "visit",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "emergency",
+    "procedure_location": "urgent care"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "urgent care"
+   ]
+  },
+  {
+   "id": "test1_20_n0030",
+   "name": "ER",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "visit",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "emergency",
+    "procedure_location": "ER"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "er"
+   ],
+   "cui": "C0014239"
+  },
+  {
+   "id": "test1_20_n0031",
+   "name": "Dr.",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Gregory",
+    "role": "primary care doctor"
+   },
+   "turn_ids": [
+    "t0033",
+    "t0034"
+   ],
+   "mentions": [
+    "Dr."
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_20_n0001",
+   "target": "test1_20_n0002",
+   "source_name": "Gregory",
+   "target_name": "pcp",
+   "relation": "has_provider",
+   "explanation": "The patient Gregory has a primary care provider (pcp) who discussed A1C levels and prescribed medication.",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0023",
+    "t0024"
+   ]
+  },
+  {
+   "source": "test1_20_n0001",
+   "target": "test1_20_n0003",
+   "source_name": "Gregory",
+   "target_name": "nonhealing foot ulcer",
+   "relation": "has_condition",
+   "explanation": "Gregory has a nonhealing foot ulcer, which has been present for about two months and has recently become red and is draining.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0002",
+    "t0016"
+   ]
+  },
+  {
+   "source": "test1_20_n0001",
+   "target": "test1_20_n0004",
+   "source_name": "Gregory",
+   "target_name": "a1c",
+   "relation": "has_lab_test",
+   "explanation": "Gregory's A1C is around ten, indicating poor diabetes control.",
+   "evidence_turn_ids": [
+    "t0023",
+    "t0024",
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_20_n0001",
+   "target": "test1_20_n0005",
+   "source_name": "Gregory",
+   "target_name": "foot ulcer",
+   "relation": "has_condition",
+   "explanation": "Gregory has a foot ulcer that has been present for about two months and has recently become red and is draining.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0002",
+    "t0016"
+   ]
+  },
+  {
+   "source": "test1_20_n0001",
+   "target": "test1_20_n0006",
+   "source_name": "Gregory",
+   "target_name": "diabetes",
+   "relation": "has_condition",
+   "explanation": "Gregory has uncontrolled diabetes, which impacts the healing of the foot ulcer.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_20_n0001",
+   "target": "test1_20_n0007",
+   "source_name": "Gregory",
+   "target_name": "debridement (new)",
+   "relation": "has_procedure",
+   "explanation": "Gregory is scheduled to undergo a debridement procedure to remove dead tissue from the foot ulcer.",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_20_n0001",
+   "target": "test1_20_n0008",
+   "source_name": "Gregory",
+   "target_name": "walking barefoot on the beach",
+   "relation": "has_activity",
+   "explanation": "Gregory thinks walking barefoot on the beach may have caused the foot ulcer.",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "test1_20_n0001",
+   "target": "test1_20_n0010",
+   "source_name": "Gregory",
+   "target_name": "antibiotics (new)",
+   "relation": "has_medication",
+   "explanation": "Gregory used to take some medication for diabetes but did not pick it up from the pharmacy.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_20_n0001",
+   "target": "test1_20_n0011",
+   "source_name": "Gregory",
+   "target_name": "medication (current)",
+   "relation": "has_medication",
+   "explanation": "Gregory used to take some medication for diabetes but did not pick it up from the pharmacy.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_20_n0001",
+   "target": "test1_20_n0015",
+   "source_name": "Gregory",
+   "target_name": "fever",
+   "relation": "denies_condition",
+   "explanation": "Gregory does not have a fever.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_20_n0001",
+   "target": "test1_20_n0016",
+   "source_name": "Gregory",
+   "target_name": "foot wound",
+   "relation": "has_condition",
+   "explanation": "Gregory has a foot wound, which is documented as a condition.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_20_n0001",
+   "target": "test1_20_n0017",
+   "source_name": "Gregory",
+   "target_name": "vital signs",
+   "relation": "has_observation",
+   "explanation": "Gregory's vital signs were checked and found to be normal.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_20_n0001",
+   "target": "test1_20_n0018",
+   "source_name": "Gregory",
+   "target_name": "foot ulcer",
+   "relation": "has_condition",
+   "explanation": "Gregory has a diabetic foot ulcer, which is documented as a condition.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_20_n0001",
+   "target": "test1_20_n0019",
+   "source_name": "Gregory",
+   "target_name": "osteomyelitis",
+   "relation": "denies_condition",
+   "explanation": "Gregory's x-ray shows no evidence of osteomyelitis, implying denial of the condition.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_20_n0001",
+   "target": "test1_20_n0020",
+   "source_name": "Gregory",
+   "target_name": "bone infection",
+   "relation": "denies_condition",
+   "explanation": "Gregory's x-ray shows no evidence of bone infection, implying denial of the condition.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_20_n0001",
+   "target": "test1_20_n0028",
+   "source_name": "Gregory",
+   "target_name": "surgical shoe",
+   "relation": "has_observation",
+   "explanation": "The clinician mentions prescribing a surgical shoe for Gregory to wear while the foot ulcer is healing.",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_20_n0001",
+   "target": "test1_20_n0031",
+   "source_name": "Gregory",
+   "target_name": "Dr.",
+   "relation": "has_provider",
+   "explanation": "The clinician is identified as Dr. and is providing care to Gregory.",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "test1_20_n0003",
+   "target": "test1_20_n0002",
+   "source_name": "nonhealing foot ulcer",
+   "target_name": "pcp",
+   "relation": "documented_by",
+   "explanation": "The PCP discussed Gregory's A1C levels, which were around ten, indicating poor diabetes control.",
+   "evidence_turn_ids": [
+    "t0023",
+    "t0024"
+   ]
+  },
+  {
+   "source": "test1_20_n0003",
+   "target": "test1_20_n0006",
+   "source_name": "nonhealing foot ulcer",
+   "target_name": "diabetes",
+   "relation": "complicates",
+   "explanation": "The nonhealing foot ulcer complicates the management of Gregory's diabetes.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_20_n0003",
+   "target": "test1_20_n0021",
+   "source_name": "nonhealing foot ulcer",
+   "target_name": "diabetic foot ulcer",
+   "relation": "associated_with",
+   "explanation": "The clinician states that Gregory's diabetes is likely a major cause of the nonhealing foot ulcer, implying an association between the two conditions.",
+   "evidence_turn_ids": [
+    "t0019",
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_20_n0022",
+   "target": "test1_20_n0003",
+   "source_name": "x-ray (right foot)",
+   "target_name": "nonhealing foot ulcer",
+   "relation": "rules_out",
+   "explanation": "The x-ray (right foot) rules out the presence of osteomyelitis, which is a potential complication of the nonhealing foot ulcer.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_20_n0023",
+   "target": "test1_20_n0003",
+   "source_name": "ABI (ankle brachial index)",
+   "target_name": "nonhealing foot ulcer",
+   "relation": "indicates_severity_of",
+   "explanation": "The clinician plans to order an ABI (ankle brachial index) to determine the blood supply in the foot, which is related to the severity of the nonhealing foot ulcer.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_20_n0004",
+   "target": "test1_20_n0006",
+   "source_name": "a1c",
+   "target_name": "diabetes",
+   "relation": "monitors",
+   "explanation": "The a1c test monitors the patient's diabetes, which is a condition that affects the patient's overall health, including the foot ulcer.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_20_n0022",
+   "target": "test1_20_n0005",
+   "source_name": "x-ray (right foot)",
+   "target_name": "foot ulcer",
+   "relation": "supports_diagnosis_of",
+   "explanation": "The x-ray (right foot) is used to rule out osteomyelitis, supporting the diagnosis of the foot ulcer.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_20_n0023",
+   "target": "test1_20_n0005",
+   "source_name": "ABI (ankle brachial index)",
+   "target_name": "foot ulcer",
+   "relation": "monitors",
+   "explanation": "The ABI (ankle brachial index) is ordered to monitor the blood supply in the foot, which is related to the healing of the foot ulcer.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_20_n0023",
+   "target": "test1_20_n0021",
+   "source_name": "ABI (ankle brachial index)",
+   "target_name": "diabetic foot ulcer",
+   "relation": "monitors",
+   "explanation": "The ABI test is planned to monitor the blood supply in the foot to aid in the healing of the diabetic foot ulcer.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_20_n0025",
+   "target": "test1_20_n0021",
+   "source_name": "clindamycin (new)",
+   "target_name": "diabetic foot ulcer",
+   "relation": "treats",
+   "explanation": "Clindamycin is prescribed to treat the infection associated with the diabetic foot ulcer.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_20_n0026",
+   "target": "test1_20_n0021",
+   "source_name": "infection",
+   "target_name": "diabetic foot ulcer",
+   "relation": "causes",
+   "explanation": "The infection causes the redness and drainage associated with the diabetic foot ulcer.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_20_n0022",
+   "target": "test1_20_n0026",
+   "source_name": "x-ray (right foot)",
+   "target_name": "infection",
+   "relation": "rules_out",
+   "explanation": "The x-ray of the right foot ruled out osteomyelitis, which is a potential cause of infection.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_20_n0025",
+   "target": "test1_20_n0026",
+   "source_name": "clindamycin (new)",
+   "target_name": "infection",
+   "relation": "treats",
+   "explanation": "Clindamycin is prescribed to treat the infection.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_20_n0025",
+   "target": "test1_20_n0027",
+   "source_name": "clindamycin (new)",
+   "target_name": "redness and drainage",
+   "relation": "treats",
+   "explanation": "Clindamycin is prescribed to treat the redness and drainage associated with the foot ulcer.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_20_n0026",
+   "target": "test1_20_n0027",
+   "source_name": "infection",
+   "target_name": "redness and drainage",
+   "relation": "causes",
+   "explanation": "The infection is causing the redness and drainage in the foot ulcer.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_20_n0002",
+   "target": "test1_20_n0011",
+   "source_name": "pcp",
+   "target_name": "medication (current)",
+   "relation": "prescribed",
+   "explanation": "The PCP prescribed some medication for Gregory.",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "test1_20_n0029",
+   "target": "test1_20_n0002",
+   "source_name": "urgent care",
+   "target_name": "pcp",
+   "relation": "documented_by",
+   "explanation": "The primary care provider (pcp) is instructed to document the plan for the patient to go to urgent care if necessary.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_20_n0030",
+   "target": "test1_20_n0002",
+   "source_name": "ER",
+   "target_name": "pcp",
+   "relation": "documented_by",
+   "explanation": "The primary care provider (pcp) is instructed to document the plan for the patient to go to the ER if necessary.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_20_n0004",
+   "target": "test1_20_n0031",
+   "source_name": "a1c",
+   "target_name": "Dr.",
+   "relation": "documented_by",
+   "explanation": "Dr. Gregory documented the patient's A1C level during the encounter.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_20_n0022",
+   "target": "test1_20_n0031",
+   "source_name": "x-ray (right foot)",
+   "target_name": "Dr.",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the x-ray result of Gregory's right foot.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_20_n0031",
+   "target": "test1_20_n0023",
+   "source_name": "Dr.",
+   "target_name": "ABI (ankle brachial index)",
+   "relation": "ordered_test",
+   "explanation": "The clinician ordered an ABI (ankle brachial index) test for Gregory.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_20_n0031",
+   "target": "test1_20_n0025",
+   "source_name": "Dr.",
+   "target_name": "clindamycin (new)",
+   "relation": "prescribed",
+   "explanation": "The clinician prescribed clindamycin to treat the infection.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_20_n0028",
+   "target": "test1_20_n0031",
+   "source_name": "surgical shoe",
+   "target_name": "Dr.",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the need for a surgical shoe for Gregory.",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0028"
+   ]
+  }
+ ]
+}

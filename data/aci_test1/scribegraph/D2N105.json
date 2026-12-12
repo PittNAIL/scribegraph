@@ -1,0 +1,3973 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "diana scott",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0022",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0032",
+    "t0035",
+    "t0036",
+    "t0038",
+    "t0042",
+    "t0047",
+    "t0048",
+    "t0049",
+    "t0051",
+    "t0053",
+    "t0054",
+    "t0055",
+    "t0056",
+    "t0058",
+    "t0060",
+    "t0061",
+    "t0065",
+    "t0066",
+    "t0069",
+    "t0071",
+    "t0072",
+    "t0073",
+    "t0075",
+    "t0078",
+    "t0079",
+    "t0080",
+    "t0081",
+    "t0083",
+    "t0085",
+    "t0087",
+    "t0088",
+    "t0089",
+    "t0090",
+    "t0091"
+   ],
+   "mentions": [
+    "Diana Scott",
+    "diana scott"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "dr. rafael gomez",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0001",
+    "t0003",
+    "t0011",
+    "t0053",
+    "t0057",
+    "t0059",
+    "t0065",
+    "t0069",
+    "t0071",
+    "t0073",
+    "t0075",
+    "t0077",
+    "t0079",
+    "t0080",
+    "t0081",
+    "t0083",
+    "t0085",
+    "t0089",
+    "t0091"
+   ],
+   "mentions": [
+    "dr. rafael gomez"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "12/8/1920",
+   "type": "TIME",
+   "attributes": {
+    "note": "date of birth"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "12/8/1920"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "7/9/2021",
+   "type": "TIME",
+   "attributes": {
+    "note": "date of service"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "7/9/2021"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "100",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "age",
+    "value": "100"
+   },
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "100"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "heart murmur",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "onset": "new",
+    "severity": "worrisome",
+    "note": "reason for visit",
+    "location": "upper right sternal border"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0047",
+    "t0091"
+   ],
+   "mentions": [
+    "cardiac murmur",
+    "heart murmur"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "chest pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "denied by patient"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "chest pain"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "short of breath",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "denied by patient"
+   },
+   "turn_ids": [
+    "t0013",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0022",
+    "t0024"
+   ],
+   "mentions": [
+    "short of breath",
+    "shortness of breath"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "severe",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "legs",
+    "status": "current",
+    "severity": "severe",
+    "duration": "about a month"
+   },
+   "turn_ids": [
+    "t0014",
+    "t0028"
+   ],
+   "mentions": [
+    "severe",
+    "severe pains"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "chest x-ray",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "chest x-ray",
+    "status": "past",
+    "note": "performed last week"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "chest x-ray"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "last week",
+   "type": "TIME",
+   "attributes": {
+    "note": "timeframe for chest x-ray"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "last week"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "pain pills",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "started for leg pain"
+   },
+   "turn_ids": [
+    "t0016",
+    "t0030"
+   ],
+   "mentions": [
+    "pain pills"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "legs",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "leg pain"
+   },
+   "turn_ids": [
+    "t0016",
+    "t0017",
+    "t0027",
+    "t0028"
+   ],
+   "mentions": [
+    "legs"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "driveway",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "walking",
+    "context": "end of driveway"
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "driveway"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "culdesac",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "walking",
+    "context": "around culdesac"
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "culdesac"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "walker",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "walking aid",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "walker"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "six months ago",
+   "type": "TIME",
+   "attributes": {
+    "note": "comparison point for symptoms"
+   },
+   "turn_ids": [
+    "t0025",
+    "t0026"
+   ],
+   "mentions": [
+    "six months ago"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "dizziness",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "managed with a pill"
+   },
+   "turn_ids": [
+    "t0029",
+    "t0065",
+    "t0091"
+   ],
+   "mentions": [
+    "dizziness",
+    "lightheaded",
+    "lightheadedness"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "dizzy",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "managed with a pill"
+   },
+   "turn_ids": [
+    "t0029",
+    "t0030",
+    "t0032"
+   ],
+   "mentions": [
+    "dizzy"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "pill",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "taken for dizziness"
+   },
+   "turn_ids": [
+    "t0030",
+    "t0032",
+    "t0048"
+   ],
+   "mentions": [
+    "medication",
+    "pill"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "passing out",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "no occurrence"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "passing out"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "irregular heartbeats",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "asked about heart skipping a beat"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "irregular heartbeats"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "heart",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "mentioned in relation to heartbeats and testing"
+   },
+   "turn_ids": [
+    "t0035",
+    "t0049"
+   ],
+   "mentions": [
+    "heart"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "swelling",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "legs",
+    "duration": "six months",
+    "note": "worse at times"
+   },
+   "turn_ids": [
+    "t0037",
+    "t0038"
+   ],
+   "mentions": [
+    "swelling"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "ankles",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "swell"
+   },
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "ankles"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "weight loss",
+   "type": "PROBLEM",
+   "attributes": {
+    "value": "120 pounds",
+    "unit": "pounds",
+    "duration": "a year",
+    "note": "gradual"
+   },
+   "turn_ids": [
+    "t0042",
+    "t0044"
+   ],
+   "mentions": [
+    "weight loss"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "fevers",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "asked about"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "fevers"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "chills",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "asked about"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "chills"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "fatigue",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "due to medication"
+   },
+   "turn_ids": [
+    "t0048",
+    "t0049"
+   ],
+   "mentions": [
+    "fatigue"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "testing",
+   "type": "PROCEDURE",
+   "attributes": {
+    "body_site": "heart",
+    "note": "uncertain if done"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "testing"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "surgeries",
+   "type": "PROCEDURE",
+   "attributes": {
+    "note": "had many"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "surgeries"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "madison",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "madison"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "brother",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0055",
+    "t0058"
+   ],
+   "mentions": [
+    "brother"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "son",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0056"
+   ],
+   "mentions": [
+    "son"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "eldest sister",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0058"
+   ],
+   "mentions": [
+    "eldest sister"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "heart attack",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "heart attack"
+   ]
+  },
+  {
+   "id": "n0037",
+   "name": "stroke",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past"
+   },
+   "turn_ids": [
+    "t0058"
+   ],
+   "mentions": [
+    "stroke"
+   ]
+  },
+  {
+   "id": "n0038",
+   "name": "sugar diabetes",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past"
+   },
+   "turn_ids": [
+    "t0058"
+   ],
+   "mentions": [
+    "sugar diabetes"
+   ]
+  },
+  {
+   "id": "n0039",
+   "name": "heart problem",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past"
+   },
+   "turn_ids": [
+    "t0058"
+   ],
+   "mentions": [
+    "heart problem"
+   ]
+  },
+  {
+   "id": "n0040",
+   "name": "heart problems",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "run in diana scott's family"
+   },
+   "turn_ids": [
+    "t0060"
+   ],
+   "mentions": [
+    "heart problems"
+   ]
+  },
+  {
+   "id": "n0041",
+   "name": "smoked",
+   "type": "ACTIVITY",
+   "attributes": {
+    "status": "past",
+    "note": "never"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "smoked"
+   ]
+  },
+  {
+   "id": "n0042",
+   "name": "allergies to medicines",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "no"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "allergies to medicines"
+   ]
+  },
+  {
+   "id": "n0043",
+   "name": "physical exam",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "exam",
+    "note": "quick"
+   },
+   "turn_ids": [
+    "t0063",
+    "t0065"
+   ],
+   "mentions": [
+    "physical exam"
+   ]
+  },
+  {
+   "id": "n0044",
+   "name": "breathe normally",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "breathing",
+    "context": "normal breathing"
+   },
+   "turn_ids": [
+    "t0065"
+   ],
+   "mentions": [
+    "breathe normally"
+   ]
+  },
+  {
+   "id": "n0045",
+   "name": "deep breaths",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "breathing",
+    "context": "deep breathing"
+   },
+   "turn_ids": [
+    "t0065"
+   ],
+   "mentions": [
+    "deep breaths"
+   ]
+  },
+  {
+   "id": "n0046",
+   "name": "echocardiogram",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "echocardiogram",
+    "status": "planned",
+    "intent": "to assess diana scott's overall cardiac structure and function",
+    "performer": "dr. rafael gomez",
+    "body_site": "heart",
+    "note": "results and recommendations will be sent"
+   },
+   "turn_ids": [
+    "t0069",
+    "t0071",
+    "t0073",
+    "t0080",
+    "t0085",
+    "t0089",
+    "t0091"
+   ],
+   "mentions": [
+    "echocardiogram"
+   ]
+  },
+  {
+   "id": "n0047",
+   "name": "today",
+   "type": "TIME",
+   "attributes": {
+    "note": "time to complete echocardiogram"
+   },
+   "turn_ids": [
+    "t0071",
+    "t0073"
+   ],
+   "mentions": [
+    "today"
+   ]
+  },
+  {
+   "id": "n0048",
+   "name": "cardiac structure and function",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "cardiac structure and function"
+   },
+   "turn_ids": [
+    "t0073"
+   ],
+   "mentions": [
+    "cardiac structure and function"
+   ]
+  },
+  {
+   "id": "n0049",
+   "name": "valve view",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "valve view"
+   },
+   "turn_ids": [
+    "t0073"
+   ],
+   "mentions": [
+    "valve view"
+   ]
+  },
+  {
+   "id": "n0050",
+   "name": "aortic stenosis",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "possible suspicion",
+    "note": "main valve of heart has narrowed",
+    "severity": "moderate"
+   },
+   "turn_ids": [
+    "t0075",
+    "t0077",
+    "t0091"
+   ],
+   "mentions": [
+    "aortic stenosis"
+   ]
+  },
+  {
+   "id": "n0051",
+   "name": "tavr",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "transcatheter aortic valve replacement",
+    "status": "planned",
+    "intent": "to replace the valve",
+    "note": "minimally invasive"
+   },
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "tavr",
+    "transcatheter aortic valve replacement"
+   ]
+  },
+  {
+   "id": "n0052",
+   "name": "age",
+   "type": "OTHER",
+   "attributes": {
+    "note": "consideration for procedure"
+   },
+   "turn_ids": [
+    "t0078",
+    "t0079",
+    "t0083"
+   ],
+   "mentions": [
+    "age"
+   ]
+  },
+  {
+   "id": "n0053",
+   "name": "surgical aortic valve replacement",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "savr",
+    "status": "past",
+    "intent": "not suitable due to age and medical history"
+   },
+   "turn_ids": [
+    "t0079"
+   ],
+   "mentions": [
+    "surgical aortic valve replacement"
+   ]
+  },
+  {
+   "id": "n0054",
+   "name": "blood pressure",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "blood pressure",
+    "value": "really good"
+   },
+   "turn_ids": [
+    "t0081"
+   ],
+   "mentions": [
+    "blood pressure"
+   ]
+  },
+  {
+   "id": "n0055",
+   "name": "amlodipine",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0081"
+   ],
+   "mentions": [
+    "amlodipine"
+   ]
+  },
+  {
+   "id": "n0056",
+   "name": "lisinopril",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0081"
+   ],
+   "mentions": [
+    "lisinopril"
+   ]
+  },
+  {
+   "id": "n0057",
+   "name": "statin",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "dose": "20 milligrams",
+    "unit": "mg",
+    "note": "to be discussed with pcp"
+   },
+   "turn_ids": [
+    "t0083",
+    "t0085",
+    "t0087",
+    "t0091"
+   ],
+   "mentions": [
+    "levothyroxine",
+    "simvastatin",
+    "statin"
+   ]
+  },
+  {
+   "id": "n0058",
+   "name": "leg pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "both legs",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0083"
+   ],
+   "mentions": [
+    "leg pain"
+   ]
+  },
+  {
+   "id": "n0059",
+   "name": "coronary artery disease",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "no history"
+   },
+   "turn_ids": [
+    "t0083"
+   ],
+   "mentions": [
+    "coronary artery disease"
+   ]
+  },
+  {
+   "id": "n0060",
+   "name": "pcp",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0085"
+   ],
+   "mentions": [
+    "pcp"
+   ]
+  },
+  {
+   "id": "n0061",
+   "name": "hyperthyroidism",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "no change in treatment"
+   },
+   "turn_ids": [
+    "t0087"
+   ],
+   "mentions": [
+    "hyperthyroidism"
+   ]
+  },
+  {
+   "id": "n0062",
+   "name": "three or four weeks",
+   "type": "TIME",
+   "attributes": {
+    "note": "follow-up appointment"
+   },
+   "turn_ids": [
+    "t0089"
+   ],
+   "mentions": [
+    "three or four weeks"
+   ]
+  },
+  {
+   "id": "n0063",
+   "name": "elderly",
+   "type": "OTHER",
+   "attributes": {
+    "note": "constitutional elderly"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "elderly"
+   ]
+  },
+  {
+   "id": "n0064",
+   "name": "diastolic dysfunction",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "noted in outside records"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "diastolic dysfunction"
+   ]
+  },
+  {
+   "id": "n0065",
+   "name": "pvcs",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "frequent pvcs"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "pvcs"
+   ]
+  },
+  {
+   "id": "n0066",
+   "name": "anterior septum infarct pattern",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "seen on ekg"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "anterior septum infarct pattern"
+   ]
+  },
+  {
+   "id": "n0067",
+   "name": "bilateral leg pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "duration": "last month"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "bilateral leg pain"
+   ]
+  },
+  {
+   "id": "n0068",
+   "name": "meclizine",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "for lightheadedness and dizziness"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "meclizine"
+   ]
+  },
+  {
+   "id": "n0069",
+   "name": "ischemic evaluation",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "ischemic evaluation",
+    "status": "planned",
+    "note": "depending on echocardiogram results"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "ischemic evaluation"
+   ]
+  },
+  {
+   "id": "n0070",
+   "name": "heart monitor",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "to assess overall burden of the pvcs",
+    "status": "planned",
+    "note": "considering"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "heart monitor"
+   ]
+  },
+  {
+   "id": "n0071",
+   "name": "hypolipidemia",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "managed by pcp"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "hypolipidemia"
+   ]
+  },
+  {
+   "id": "n0072",
+   "name": "follow up",
+   "type": "TIME",
+   "attributes": {
+    "note": "three to four weeks after echocardiogram"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "follow up"
+   ]
+  },
+  {
+   "id": "n0073",
+   "name": "tachycardia",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "mentioned in referral"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "tachycardia"
+   ]
+  },
+  {
+   "id": "n0074",
+   "name": "sinus rhythm",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "rhythm",
+    "value": "sinus rhythm",
+    "note": "seen on ekg"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "sinus rhythm"
+   ]
+  },
+  {
+   "id": "n0075",
+   "name": "s2",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "s2",
+    "value": "preserved",
+    "note": "consistent with moderate aortic stenosis"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "s2"
+   ]
+  },
+  {
+   "id": "n0076",
+   "name": "4/6 systolic murmur",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "murmur",
+    "value": "4/6 systolic",
+    "note": "at the right upper sternal border"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "4/6 systolic murmur"
+   ]
+  },
+  {
+   "id": "n0077",
+   "name": "right upper sternal border",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "right",
+    "note": "location of murmur"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "right upper sternal border"
+   ]
+  },
+  {
+   "id": "n0078",
+   "name": "carotids",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "radiation of murmur"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "carotids"
+   ]
+  },
+  {
+   "id": "n0079",
+   "name": "aorta",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "related to lightheadedness and dizziness"
+   },
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "aorta"
+   ]
+  },
+  {
+   "id": "n0080",
+   "name": "Patient has a new heart murmur.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "Patient has a new heart murmur."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart murmur"
+    ]
+   }
+  },
+  {
+   "id": "n0081",
+   "name": "Patient is worried about the heart murmur.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "Patient is worried about the heart murmur."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart murmur"
+    ]
+   }
+  },
+  {
+   "id": "n0082",
+   "name": "Patient does not have any symptoms related to the heart murmur.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient does not have any symptoms related to the heart murmur."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart murmur"
+    ]
+   }
+  },
+  {
+   "id": "n0083",
+   "name": "Patient does not move as quickly as before.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0011",
+    "t0012"
+   ],
+   "mentions": [
+    "Patient does not move as quickly as before."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "mobility"
+    ]
+   }
+  },
+  {
+   "id": "n0084",
+   "name": "Patient does not have chest pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient does not have chest pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chest pain"
+    ]
+   }
+  },
+  {
+   "id": "n0085",
+   "name": "Patient does not report shortness of breath.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient does not report shortness of breath."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "shortness of breath"
+    ]
+   }
+  },
+  {
+   "id": "n0086",
+   "name": "Patient has severe leg pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient has severe leg pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "severe pains"
+    ]
+   }
+  },
+  {
+   "id": "n0087",
+   "name": "Patient recently had a chest x-ray.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient recently had a chest x-ray."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chest x-ray"
+    ]
+   }
+  },
+  {
+   "id": "n0088",
+   "name": "Patient started taking pain medication for leg pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "Patient started taking pain medication for leg pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain pills"
+    ]
+   }
+  },
+  {
+   "id": "n0089",
+   "name": "Patient started taking pain pills for leg pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "Patient started taking pain pills for leg pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain pills",
+     "leg pain"
+    ]
+   }
+  },
+  {
+   "id": "n0090",
+   "name": "Patient experiences shortness of breath when walking too fast or too long.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Patient experiences shortness of breath when walking too fast or too long."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "short of breath"
+    ]
+   }
+  },
+  {
+   "id": "n0091",
+   "name": "Patient uses a walker and can walk to the end of the driveway or around the culdesac before feeling short of breath.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "Patient uses a walker and can walk to the end of the driveway or around the culdesac before feeling short of breath."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "walker",
+     "driveway",
+     "culdesac",
+     "short of breath"
+    ]
+   }
+  },
+  {
+   "id": "n0092",
+   "name": "Shortness of breath is more noticeable if Patient overdoes physical activity.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022",
+    "t0024"
+   ],
+   "mentions": [
+    "Shortness of breath is more noticeable if Patient overdoes physical activity."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "short of breath"
+    ]
+   }
+  },
+  {
+   "id": "n0093",
+   "name": "Leg pain has been severe for about a month.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "Leg pain has been severe for about a month."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "leg pain"
+    ]
+   }
+  },
+  {
+   "id": "n0094",
+   "name": "Patient takes a pill for dizziness when it gets bad.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "Patient takes a pill for dizziness when it gets bad."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "dizziness",
+     "pill"
+    ]
+   }
+  },
+  {
+   "id": "n0095",
+   "name": "Patient does not take the dizziness medication daily; only when needed.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "Patient does not take the dizziness medication daily; only when needed."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "dizziness",
+     "pill"
+    ]
+   }
+  },
+  {
+   "id": "n0096",
+   "name": "Patient does not experience passing out.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "Patient does not experience passing out."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "passing out"
+    ]
+   }
+  },
+  {
+   "id": "n0097",
+   "name": "Patient does not experience irregular heartbeats.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "Patient does not experience irregular heartbeats."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "irregular heartbeats"
+    ]
+   }
+  },
+  {
+   "id": "n0098",
+   "name": "Patient experiences swelling in the ankles.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "Patient experiences swelling in the ankles."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "swelling",
+     "ankles"
+    ]
+   }
+  },
+  {
+   "id": "n0099",
+   "name": "Swelling in the ankles has been present for approximately six months.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0040"
+   ],
+   "mentions": [
+    "Swelling in the ankles has been present for approximately six months."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "swelling",
+     "ankles"
+    ]
+   }
+  },
+  {
+   "id": "n0100",
+   "name": "The swelling fluctuates in severity over time.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0040"
+   ],
+   "mentions": [
+    "The swelling fluctuates in severity over time."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "swelling",
+     "ankles"
+    ]
+   }
+  },
+  {
+   "id": "n0101",
+   "name": "Patient has experienced gradual weight loss over the past year.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0042",
+    "t0044"
+   ],
+   "mentions": [
+    "Patient has experienced gradual weight loss over the past year."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "weight loss"
+    ]
+   }
+  },
+  {
+   "id": "n0102",
+   "name": "Patient currently weighs 120 pounds, down from a normal weight of 130 pounds.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0042"
+   ],
+   "mentions": [
+    "Patient currently weighs 120 pounds, down from a normal weight of 130 pounds."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "weight loss"
+    ]
+   }
+  },
+  {
+   "id": "n0103",
+   "name": "Patient does not have fevers or chills.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0046"
+   ],
+   "mentions": [
+    "Patient does not have fevers or chills."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fevers",
+     "chills"
+    ]
+   }
+  },
+  {
+   "id": "n0104",
+   "name": "Patient experiences fatigue.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0048"
+   ],
+   "mentions": [
+    "Patient experiences fatigue."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fatigue"
+    ]
+   }
+  },
+  {
+   "id": "n0105",
+   "name": "Fatigue may be related to taking multiple medications.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0048"
+   ],
+   "mentions": [
+    "Fatigue may be related to taking multiple medications."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fatigue",
+     "medication"
+    ]
+   }
+  },
+  {
+   "id": "n0106",
+   "name": "Patient is unsure if they have had any heart testing done.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0050"
+   ],
+   "mentions": [
+    "Patient is unsure if they have had any heart testing done."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "testing",
+     "heart"
+    ]
+   }
+  },
+  {
+   "id": "n0107",
+   "name": "Patient has undergone multiple surgeries.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0052"
+   ],
+   "mentions": [
+    "Patient has undergone multiple surgeries."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "surgeries"
+    ]
+   }
+  },
+  {
+   "id": "n0108",
+   "name": "Patient confirms taking all prescribed medications.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0054"
+   ],
+   "mentions": [
+    "Patient confirms taking all prescribed medications."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "medications"
+    ]
+   }
+  },
+  {
+   "id": "n0109",
+   "name": "Patient's son had a heart attack.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0056"
+   ],
+   "mentions": [
+    "Patient's son had a heart attack."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart attack"
+    ]
+   }
+  },
+  {
+   "id": "n0110",
+   "name": "Patient's brother had a stroke due to diabetes.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0058"
+   ],
+   "mentions": [
+    "Patient's brother had a stroke due to diabetes."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "stroke",
+     "diabetes"
+    ]
+   }
+  },
+  {
+   "id": "n0111",
+   "name": "Patient's eldest sister had a heart problem.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0058"
+   ],
+   "mentions": [
+    "Patient's eldest sister had a heart problem."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart problem"
+    ]
+   }
+  },
+  {
+   "id": "n0112",
+   "name": "Heart problems run in Patient's family.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0060"
+   ],
+   "mentions": [
+    "Heart problems run in Patient's family."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart problems"
+    ]
+   }
+  },
+  {
+   "id": "n0113",
+   "name": "Patient has never smoked.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Patient has never smoked."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "smoked"
+    ]
+   }
+  },
+  {
+   "id": "n0114",
+   "name": "Patient has no known allergies to medications.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0062"
+   ],
+   "mentions": [
+    "Patient has no known allergies to medications."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "allergies to medicines"
+    ]
+   }
+  },
+  {
+   "id": "n0115",
+   "name": "Patient feels fine during deep breathing.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0066"
+   ],
+   "mentions": [
+    "Patient feels fine during deep breathing."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "dizziness"
+    ]
+   }
+  },
+  {
+   "id": "n0116",
+   "name": "Dr. Rafael Gomez plans to schedule Diana Scott for an echocardiogram.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0069"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez plans to schedule Diana Scott for an echocardiogram."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "echocardiogram"
+    ]
+   }
+  },
+  {
+   "id": "n0117",
+   "name": "The echocardiogram will be completed today.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0071",
+    "t0073"
+   ],
+   "mentions": [
+    "The echocardiogram will be completed today."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "echocardiogram"
+    ]
+   }
+  },
+  {
+   "id": "n0118",
+   "name": "The echocardiogram is intended to assess Diana Scott's overall cardiac structure and function.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0073"
+   ],
+   "mentions": [
+    "The echocardiogram is intended to assess Diana Scott's overall cardiac structure and function."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "cardiac structure and function"
+    ]
+   }
+  },
+  {
+   "id": "n0119",
+   "name": "The echocardiogram will also assess the valve view for any disease.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0073"
+   ],
+   "mentions": [
+    "The echocardiogram will also assess the valve view for any disease."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "valve view"
+    ]
+   }
+  },
+  {
+   "id": "n0120",
+   "name": "One possible suspicion Dr. Rafael Gomez has is aortic stenosis.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0075"
+   ],
+   "mentions": [
+    "One possible suspicion Dr. Rafael Gomez has is aortic stenosis."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "aortic stenosis"
+    ]
+   }
+  },
+  {
+   "id": "n0121",
+   "name": "Aortic stenosis involves narrowing of one of Diana Scott's main heart valves.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0075"
+   ],
+   "mentions": [
+    "Aortic stenosis involves narrowing of one of Diana Scott's main heart valves."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "aortic stenosis"
+    ]
+   }
+  },
+  {
+   "id": "n0122",
+   "name": "If aortic stenosis is severe, Dr. Rafael Gomez may consider performing a TAVR procedure.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0077"
+   ],
+   "mentions": [
+    "If aortic stenosis is severe, Dr. Rafael Gomez may consider performing a TAVR procedure."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "transcatheter aortic valve replacement",
+     "tavr"
+    ]
+   }
+  },
+  {
+   "id": "n0123",
+   "name": "Diana Scott is hesitant about the TAVR procedure due to her age.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0078"
+   ],
+   "mentions": [
+    "Diana Scott is hesitant about the TAVR procedure due to her age."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "age",
+     "transcatheter aortic valve replacement",
+     "tavr"
+    ]
+   }
+  },
+  {
+   "id": "n0124",
+   "name": "Patient is hesitant about undergoing a surgical aortic valve replacement due to age and medical history.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0078",
+    "t0079"
+   ],
+   "mentions": [
+    "Patient is hesitant about undergoing a surgical aortic valve replacement due to age and medical history."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "surgical aortic valve replacement",
+     "age",
+     "medical history"
+    ]
+   }
+  },
+  {
+   "id": "n0125",
+   "name": "Patient's blood pressure is well-controlled.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0081"
+   ],
+   "mentions": [
+    "Patient's blood pressure is well-controlled."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0126",
+   "name": "Patient is currently taking amlodipine and lisinopril for blood pressure.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0081"
+   ],
+   "mentions": [
+    "Patient is currently taking amlodipine and lisinopril for blood pressure."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "amlodipine",
+     "lisinopril"
+    ]
+   }
+  },
+  {
+   "id": "n0127",
+   "name": "Patient is taking 20 mg of simvastatin for lipid management.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0083"
+   ],
+   "mentions": [
+    "Patient is taking 20 mg of simvastatin for lipid management."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "simvastatin",
+     "lipids"
+    ]
+   }
+  },
+  {
+   "id": "n0128",
+   "name": "Patient has leg pain in both legs.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0083"
+   ],
+   "mentions": [
+    "Patient has leg pain in both legs."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "leg pain"
+    ]
+   }
+  },
+  {
+   "id": "n0129",
+   "name": "Given the patient's age and lack of coronary artery disease history, stopping the statin may be considered.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0083"
+   ],
+   "mentions": [
+    "Given the patient's age and lack of coronary artery disease history, stopping the statin may be considered."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "statin",
+     "coronary artery disease",
+     "age"
+    ]
+   }
+  },
+  {
+   "id": "n0130",
+   "name": "Dr. Rafael Gomez will send over the results of the echocardiogram to Diana Scott's PCP.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0085"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez will send over the results of the echocardiogram to Diana Scott's PCP."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "echocardiogram"
+    ]
+   }
+  },
+  {
+   "id": "n0131",
+   "name": "Diana Scott is taking levothyroxine for hyperthyroidism.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0087"
+   ],
+   "mentions": [
+    "Diana Scott is taking levothyroxine for hyperthyroidism."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "levothyroxine",
+     "hyperthyroidism"
+    ]
+   }
+  },
+  {
+   "id": "n0132",
+   "name": "No changes are recommended for Diana Scott's levothyroxine.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0087"
+   ],
+   "mentions": [
+    "No changes are recommended for Diana Scott's levothyroxine."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "levothyroxine"
+    ]
+   }
+  },
+  {
+   "id": "n0133",
+   "name": "Diana Scott will be seen by Dr. Rafael Gomez in about three or four weeks to discuss the results and next steps.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0089"
+   ],
+   "mentions": [
+    "Diana Scott will be seen by Dr. Rafael Gomez in about three or four weeks to discuss the results and next steps."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "three or four weeks"
+    ]
+   }
+  },
+  {
+   "id": "n0134",
+   "name": "Patient has a 4/6 systolic murmur at the right upper sternal border with mild radiation to the carotids.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "Patient has a 4/6 systolic murmur at the right upper sternal border with mild radiation to the carotids."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "cardiac murmur"
+    ]
+   }
+  },
+  {
+   "id": "n0135",
+   "name": "The murmur is most likely representative of aortic stenosis.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "The murmur is most likely representative of aortic stenosis."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "aortic stenosis"
+    ]
+   }
+  },
+  {
+   "id": "n0136",
+   "name": "S2 is relatively preserved, suggesting moderate aortic stenosis.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "S2 is relatively preserved, suggesting moderate aortic stenosis."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "s2",
+     "aortic stenosis"
+    ]
+   }
+  },
+  {
+   "id": "n0137",
+   "name": "Outside records note diastolic dysfunction.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "Outside records note diastolic dysfunction."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "diastolic dysfunction"
+    ]
+   }
+  },
+  {
+   "id": "n0138",
+   "name": "Patient does not appear significantly volume overloaded today.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "Patient does not appear significantly volume overloaded today."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "volume overload"
+    ]
+   }
+  },
+  {
+   "id": "n0139",
+   "name": "Patient has frequent PVCs and an anterior septal infarct pattern on EKG.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "Patient has frequent PVCs and an anterior septal infarct pattern on EKG."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pvcs",
+     "anterior septum infarct pattern"
+    ]
+   }
+  },
+  {
+   "id": "n0140",
+   "name": "Patient does not have significant palpitations.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "Patient does not have significant palpitations."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "palpitations"
+    ]
+   }
+  },
+  {
+   "id": "n0141",
+   "name": "Patient has been prescribed meclizine for lightheadedness and dizziness.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "Patient has been prescribed meclizine for lightheadedness and dizziness."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "meclizine",
+     "lightheadedness",
+     "dizziness"
+    ]
+   }
+  },
+  {
+   "id": "n0142",
+   "name": "Due to bilateral leg pain over the last month, TAVR evaluation is being considered following echocardiogram.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "Due to bilateral leg pain over the last month, TAVR evaluation is being considered following echocardiogram."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "bilateral leg pain",
+     "TAVR evaluation"
+    ]
+   }
+  },
+  {
+   "id": "n0143",
+   "name": "An echocardiogram is planned to assess overall cardiac structure and function.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "An echocardiogram is planned to assess overall cardiac structure and function."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "echocardiogram"
+    ]
+   }
+  },
+  {
+   "id": "n0144",
+   "name": "Depending on echocardiogram results and severity of aortic stenosis, an ischemic evaluation may be needed.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "Depending on echocardiogram results and severity of aortic stenosis, an ischemic evaluation may be needed."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ischemic evaluation",
+     "aortic stenosis"
+    ]
+   }
+  },
+  {
+   "id": "n0145",
+   "name": "A heart monitor may be considered to assess the overall burden of PVCs.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "A heart monitor may be considered to assess the overall burden of PVCs."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart monitor",
+     "pvcs"
+    ]
+   }
+  },
+  {
+   "id": "n0146",
+   "name": "Follow-up is scheduled three to four weeks after the echocardiogram is done to discuss results and next steps.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0091"
+   ],
+   "mentions": [
+    "Follow-up is scheduled three to four weeks after the echocardiogram is done to discuss results and next steps."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "follow up",
+     "echocardiogram"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "diana scott",
+   "target_name": "dr. rafael gomez",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0003"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "diana scott",
+   "target_name": "heart murmur",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0009",
+   "source_name": "diana scott",
+   "target_name": "severe",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0014",
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0010",
+   "source_name": "diana scott",
+   "target_name": "chest x-ray",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0010",
+   "target": "n0001",
+   "source_name": "chest x-ray",
+   "target_name": "diana scott",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0010",
+   "target": "n0002",
+   "source_name": "chest x-ray",
+   "target_name": "dr. rafael gomez",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0011",
+   "source_name": "diana scott",
+   "target_name": "last week",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0012",
+   "source_name": "diana scott",
+   "target_name": "pain pills",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0014",
+   "source_name": "diana scott",
+   "target_name": "driveway",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0015",
+   "source_name": "diana scott",
+   "target_name": "culdesac",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0016",
+   "source_name": "diana scott",
+   "target_name": "walker",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0008",
+   "source_name": "diana scott",
+   "target_name": "short of breath",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0018",
+    "t0022",
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0018",
+   "source_name": "diana scott",
+   "target_name": "dizziness",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0030",
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0019",
+   "source_name": "diana scott",
+   "target_name": "dizzy",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0030",
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0058",
+   "source_name": "diana scott",
+   "target_name": "leg pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0083"
+   ]
+  },
+  {
+   "source": "n0012",
+   "target": "n0058",
+   "source_name": "pain pills",
+   "target_name": "leg pain",
+   "relation": "indicated_for",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0020",
+   "target": "n0019",
+   "source_name": "pill",
+   "target_name": "dizzy",
+   "relation": "indicated_for",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0024",
+   "source_name": "diana scott",
+   "target_name": "swelling",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0026",
+   "source_name": "diana scott",
+   "target_name": "weight loss",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0042",
+    "t0044"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0029",
+   "source_name": "diana scott",
+   "target_name": "fatigue",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0048"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0031",
+   "source_name": "diana scott",
+   "target_name": "surgeries",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0052"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "diana scott",
+   "target_name": "dr. rafael gomez",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0053",
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0036",
+   "source_name": "diana scott",
+   "target_name": "heart attack",
+   "relation": "has_family_history_of",
+   "evidence_turn_ids": [
+    "t0056"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0037",
+   "source_name": "diana scott",
+   "target_name": "stroke",
+   "relation": "has_family_history_of",
+   "evidence_turn_ids": [
+    "t0058"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0038",
+   "source_name": "diana scott",
+   "target_name": "sugar diabetes",
+   "relation": "has_family_history_of",
+   "evidence_turn_ids": [
+    "t0058"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0039",
+   "source_name": "diana scott",
+   "target_name": "heart problem",
+   "relation": "has_family_history_of",
+   "evidence_turn_ids": [
+    "t0058"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0041",
+   "source_name": "diana scott",
+   "target_name": "smoked",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0042",
+   "source_name": "diana scott",
+   "target_name": "allergies to medicines",
+   "relation": "denies_condition",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0044",
+   "source_name": "diana scott",
+   "target_name": "breathe normally",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0065"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0045",
+   "source_name": "diana scott",
+   "target_name": "deep breaths",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0065"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0001",
+   "source_name": "dr. rafael gomez",
+   "target_name": "diana scott",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0053",
+    "t0065",
+    "t0069",
+    "t0085",
+    "t0089"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0043",
+   "source_name": "dr. rafael gomez",
+   "target_name": "physical exam",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0063"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0046",
+   "source_name": "diana scott",
+   "target_name": "echocardiogram",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0069",
+    "t0089",
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0046",
+   "source_name": "dr. rafael gomez",
+   "target_name": "echocardiogram",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0069",
+    "t0089"
+   ]
+  },
+  {
+   "source": "n0046",
+   "target": "n0002",
+   "source_name": "echocardiogram",
+   "target_name": "dr. rafael gomez",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0069"
+   ]
+  },
+  {
+   "source": "n0046",
+   "target": "n0050",
+   "source_name": "echocardiogram",
+   "target_name": "aortic stenosis",
+   "relation": "supports_diagnosis_of",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0051",
+   "source_name": "dr. rafael gomez",
+   "target_name": "tavr",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0051",
+   "source_name": "diana scott",
+   "target_name": "tavr",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0078"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "diana scott",
+   "target_name": "dr. rafael gomez",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0079"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0053",
+   "source_name": "diana scott",
+   "target_name": "surgical aortic valve replacement",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0079"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0054",
+   "source_name": "diana scott",
+   "target_name": "blood pressure",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0081"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0055",
+   "source_name": "dr. rafael gomez",
+   "target_name": "amlodipine",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0081"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0056",
+   "source_name": "dr. rafael gomez",
+   "target_name": "lisinopril",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0081"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0055",
+   "source_name": "diana scott",
+   "target_name": "amlodipine",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0081"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0056",
+   "source_name": "diana scott",
+   "target_name": "lisinopril",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0081"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0057",
+   "source_name": "diana scott",
+   "target_name": "statin",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0083",
+    "t0087"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0059",
+   "source_name": "diana scott",
+   "target_name": "coronary artery disease",
+   "relation": "denies_condition",
+   "evidence_turn_ids": [
+    "t0083"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0057",
+   "source_name": "dr. rafael gomez",
+   "target_name": "statin",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0083"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0060",
+   "source_name": "diana scott",
+   "target_name": "pcp",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0085"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0061",
+   "source_name": "diana scott",
+   "target_name": "hyperthyroidism",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0087"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0061",
+   "source_name": "statin",
+   "target_name": "hyperthyroidism",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0087"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0067",
+   "source_name": "diana scott",
+   "target_name": "bilateral leg pain",
+   "relation": "denies_condition",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0006",
+   "source_name": "dr. rafael gomez",
+   "target_name": "heart murmur",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0050",
+   "source_name": "dr. rafael gomez",
+   "target_name": "aortic stenosis",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0064",
+   "source_name": "dr. rafael gomez",
+   "target_name": "diastolic dysfunction",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0065",
+   "source_name": "dr. rafael gomez",
+   "target_name": "pvcs",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0066",
+   "source_name": "dr. rafael gomez",
+   "target_name": "anterior septum infarct pattern",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0071",
+   "source_name": "dr. rafael gomez",
+   "target_name": "hypolipidemia",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0073",
+   "source_name": "dr. rafael gomez",
+   "target_name": "tachycardia",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0074",
+   "source_name": "dr. rafael gomez",
+   "target_name": "sinus rhythm",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0075",
+   "source_name": "dr. rafael gomez",
+   "target_name": "s2",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0076",
+   "source_name": "dr. rafael gomez",
+   "target_name": "4/6 systolic murmur",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0077",
+   "source_name": "dr. rafael gomez",
+   "target_name": "right upper sternal border",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0078",
+   "source_name": "dr. rafael gomez",
+   "target_name": "carotids",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0079",
+   "source_name": "dr. rafael gomez",
+   "target_name": "aorta",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0046",
+   "source_name": "dr. rafael gomez",
+   "target_name": "echocardiogram",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0069",
+   "source_name": "dr. rafael gomez",
+   "target_name": "ischemic evaluation",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0070",
+   "source_name": "dr. rafael gomez",
+   "target_name": "heart monitor",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0068",
+   "source_name": "diana scott",
+   "target_name": "meclizine",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0068",
+   "source_name": "dr. rafael gomez",
+   "target_name": "meclizine",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0057",
+   "source_name": "dr. rafael gomez",
+   "target_name": "statin",
+   "relation": "indicated_for",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0018",
+   "source_name": "aortic stenosis",
+   "target_name": "dizziness",
+   "relation": "causes",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0018",
+   "source_name": "pvcs",
+   "target_name": "dizziness",
+   "relation": "causes",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 8,
+  "n_entities_pre_merge": 88,
+  "n_nodes": 146,
+  "n_relations": 73,
+  "seconds": 353.5,
+  "n_findings": 67,
+  "n_findings_raw": 67,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0080",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0081",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0082",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0084",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0085",
+   "target": "n0008",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0086",
+   "target": "n0009",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0087",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0088",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0089",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0089",
+   "target": "n0058",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0090",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0091",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0091",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0091",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0091",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0092",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0022",
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0093",
+   "target": "n0058",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0094",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0094",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0095",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0095",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0096",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0097",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0098",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0098",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0099",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0099",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0100",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0100",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0101",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0042",
+    "t0044"
+   ]
+  },
+  {
+   "source": "n0102",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0042"
+   ]
+  },
+  {
+   "source": "n0103",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0103",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0104",
+   "target": "n0029",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0048"
+   ]
+  },
+  {
+   "source": "n0105",
+   "target": "n0029",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0048"
+   ]
+  },
+  {
+   "source": "n0105",
+   "target": "n0020",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0048"
+   ]
+  },
+  {
+   "source": "n0106",
+   "target": "n0030",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0106",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0107",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0108",
+   "target": "n0020",
+   "relation": "about",
+   "match": "fuzzy",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0109",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0110",
+   "target": "n0037",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0058"
+   ]
+  },
+  {
+   "source": "n0111",
+   "target": "n0039",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0058"
+   ]
+  },
+  {
+   "source": "n0112",
+   "target": "n0040",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0060"
+   ]
+  },
+  {
+   "source": "n0113",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0114",
+   "target": "n0042",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0115",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0116",
+   "target": "n0046",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0069"
+   ]
+  },
+  {
+   "source": "n0117",
+   "target": "n0046",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0071",
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0118",
+   "target": "n0048",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0119",
+   "target": "n0049",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  },
+  {
+   "source": "n0120",
+   "target": "n0050",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "n0121",
+   "target": "n0050",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "n0122",
+   "target": "n0051",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0077"
+   ]
+  },
+  {
+   "source": "n0123",
+   "target": "n0052",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0078"
+   ]
+  },
+  {
+   "source": "n0123",
+   "target": "n0051",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0124",
+   "target": "n0053",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0079"
+   ]
+  },
+  {
+   "source": "n0124",
+   "target": "n0052",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0078",
+    "t0079"
+   ]
+  },
+  {
+   "source": "n0125",
+   "target": "n0054",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0081"
+   ]
+  },
+  {
+   "source": "n0126",
+   "target": "n0055",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0081"
+   ]
+  },
+  {
+   "source": "n0126",
+   "target": "n0056",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0081"
+   ]
+  },
+  {
+   "source": "n0127",
+   "target": "n0057",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0083"
+   ]
+  },
+  {
+   "source": "n0128",
+   "target": "n0058",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0083"
+   ]
+  },
+  {
+   "source": "n0129",
+   "target": "n0057",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0083"
+   ]
+  },
+  {
+   "source": "n0129",
+   "target": "n0059",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0083"
+   ]
+  },
+  {
+   "source": "n0129",
+   "target": "n0052",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0083"
+   ]
+  },
+  {
+   "source": "n0130",
+   "target": "n0046",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0085"
+   ]
+  },
+  {
+   "source": "n0131",
+   "target": "n0057",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0087"
+   ]
+  },
+  {
+   "source": "n0131",
+   "target": "n0061",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0087"
+   ]
+  },
+  {
+   "source": "n0132",
+   "target": "n0057",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0087"
+   ]
+  },
+  {
+   "source": "n0133",
+   "target": "n0062",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0089"
+   ]
+  },
+  {
+   "source": "n0134",
+   "target": "n0006",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0135",
+   "target": "n0050",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0136",
+   "target": "n0075",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0136",
+   "target": "n0050",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0137",
+   "target": "n0064",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0139",
+   "target": "n0065",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0139",
+   "target": "n0066",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0141",
+   "target": "n0068",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0141",
+   "target": "n0018",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0142",
+   "target": "n0067",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0143",
+   "target": "n0046",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0144",
+   "target": "n0069",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0144",
+   "target": "n0050",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0145",
+   "target": "n0070",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0145",
+   "target": "n0065",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0146",
+   "target": "n0072",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  },
+  {
+   "source": "n0146",
+   "target": "n0046",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0091"
+   ]
+  }
+ ]
+}

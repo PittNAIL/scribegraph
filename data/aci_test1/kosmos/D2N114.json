@@ -1,0 +1,1081 @@
+{
+ "nodes": [
+  {
+   "id": "test1_26_n0001",
+   "name": "Julie",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Julie",
+    "role": "neuro-ophthalmologist"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0022",
+    "t0028"
+   ],
+   "mentions": [
+    "Julie",
+    "clinician",
+    "doctor white",
+    "neuro-ophthalmologist"
+   ]
+  },
+  {
+   "id": "test1_26_n0002",
+   "name": "headaches",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "years now",
+    "severity": "severe",
+    "temporality": "intermittent",
+    "body_site": "head",
+    "course": "getting worse",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0003",
+    "t0005",
+    "t0009",
+    "t0028",
+    "t0030"
+   ],
+   "mentions": [
+    "frequently",
+    "headaches",
+    "idiopathic intracranial hypertension",
+    "pressure",
+    "severe",
+    "teenager",
+    "years now"
+   ]
+  },
+  {
+   "id": "test1_26_n0003",
+   "name": "patient",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "role": "patient",
+    "name": "patient"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "patient"
+   ]
+  },
+  {
+   "id": "test1_26_n0004",
+   "name": "follow-up visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "follow-up visit",
+    "procedure_status": "completed",
+    "procedure_date": "today"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "follow-up visit"
+   ]
+  },
+  {
+   "id": "test1_26_n0005",
+   "name": "menses",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "menses",
+    "activity_context": "when i would have my menstrual",
+    "activity_duration": "since childhood",
+    "activity_status": "former"
+   },
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "menses"
+   ]
+  },
+  {
+   "id": "test1_26_n0006",
+   "name": "stressed",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "being stressed",
+    "activity_context": "when experiencing headaches",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "stressed"
+   ]
+  },
+  {
+   "id": "test1_26_n0007",
+   "name": "pulsing sensation",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "right side, behind the eye",
+    "severity": "severe",
+    "temporality": "intermittent",
+    "impact": "triggers headaches"
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "pulsing sensation"
+   ]
+  },
+  {
+   "id": "test1_26_n0008",
+   "name": "ringing in my ears",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "ears",
+    "duration": "few months",
+    "temporality": "intermittent",
+    "impact": "associated with headaches"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "ringing in my ears"
+   ]
+  },
+  {
+   "id": "test1_26_n0009",
+   "name": "blurred vision",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "vision",
+    "temporality": "intermittent",
+    "impact": "associated with headaches"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "blurred vision"
+   ]
+  },
+  {
+   "id": "test1_26_n0010",
+   "name": "exercise",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "exercise, jogging",
+    "activity_context": "for weight loss",
+    "activity_status": "current",
+    "notes": "Headaches worsen during exercise."
+   },
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "exercise",
+    "jog"
+   ]
+  },
+  {
+   "id": "test1_26_n0011",
+   "name": "lose weight",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "exercise more",
+    "activity_context": "to lose weight",
+    "activity_status": "current",
+    "notes": "Experiencing headaches when exercising."
+   },
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "lose weight"
+   ]
+  },
+  {
+   "id": "test1_26_n0012",
+   "name": "right side",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "headache location",
+    "value_text": "right side",
+    "context": "when headaches occur"
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "right side"
+   ]
+  },
+  {
+   "id": "test1_26_n0013",
+   "name": "eye",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "headache location",
+    "value_text": "behind my eye",
+    "context": "when headaches occur"
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "eye"
+   ]
+  },
+  {
+   "id": "test1_26_n0014",
+   "name": "numbness and tingling",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no",
+    "body_site": "hands, feet, face"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "face",
+    "feet",
+    "hands",
+    "numbness",
+    "tingling"
+   ]
+  },
+  {
+   "id": "test1_26_n0015",
+   "name": "run",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "run",
+    "activity_context": "using specific shoes",
+    "activity_status": "current",
+    "notes": "Starting to get back into running."
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "run"
+   ]
+  },
+  {
+   "id": "test1_26_n0016",
+   "name": "New Balance",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "brand preference",
+    "value_text": "big New Balance person",
+    "context": "for running shoes"
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "new balance"
+   ]
+  },
+  {
+   "id": "test1_26_n0017",
+   "name": "Asics",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "brand preference",
+    "value_text": "wear Asics",
+    "context": "for running shoes"
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "asics"
+   ]
+  },
+  {
+   "id": "test1_26_n0018",
+   "name": "Nike",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "brand preference",
+    "value_text": "moved over to Nike",
+    "context": "for running shoes"
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "nike"
+   ]
+  },
+  {
+   "id": "test1_26_n0019",
+   "name": "MRI (brain)",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "notes": "recent MRI not done yet"
+   },
+   "turn_ids": [
+    "t0022",
+    "t0024"
+   ],
+   "mentions": [
+    "brain",
+    "mri"
+   ]
+  },
+  {
+   "id": "test1_26_n0020",
+   "name": "Vitals",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "vital signs check",
+    "procedure_status": "completed",
+    "procedure_performer": "assistant",
+    "procedure_location": "outpatient clinic",
+    "procedure_outcome": "everything looks good"
+   },
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "vitals"
+   ]
+  },
+  {
+   "id": "test1_26_n0021",
+   "name": "Blood Pressure",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "blood pressure reading",
+    "value_text": "elevated blood pressure",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "blood pressure"
+   ]
+  },
+  {
+   "id": "test1_26_n0022",
+   "name": "Heart Exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "heart exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "heart",
+    "procedure_outcome": "no murmurs rubs or gallops"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "heart exam",
+    "normal sinus rhythm"
+   ]
+  },
+  {
+   "id": "test1_26_n0023",
+   "name": "Cardiac Abnormalities",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true",
+    "body_site": "heart",
+    "notes": "No cardiac abnormalities such as murmurs, rubs, or gallops were found during the heart exam."
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "gallops",
+    "murmurs",
+    "rubs"
+   ]
+  },
+  {
+   "id": "test1_26_n0024",
+   "name": "funduscopic exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "funduscopic exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "eyes",
+    "procedure_outcome": "shows papilledema"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "funduscopic exam"
+   ]
+  },
+  {
+   "id": "test1_26_n0025",
+   "name": "papilledema",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "eye",
+    "notes": "Detected during funduscopic exam."
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "papilledema"
+   ]
+  },
+  {
+   "id": "test1_26_n0026",
+   "name": "neurological exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "neurological exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "cranial nerves",
+    "procedure_outcome": "normal cranial reflex"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "cranial nerves",
+    "neurological exam",
+    "normal cranial reflex"
+   ]
+  },
+  {
+   "id": "test1_26_n0027",
+   "name": "musculoskeletal exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "musculoskeletal exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "gait",
+    "procedure_outcome": "normal"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "gait",
+    "musculoskeletal exam",
+    "normal"
+   ]
+  },
+  {
+   "id": "test1_26_n0028",
+   "name": "increased pressure (brain)",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "body_site": "brain",
+    "temporality": "persistent",
+    "impact": "can lead to some permanent changes in your vision"
+   },
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "increased pressure",
+    "pressure in the brain"
+   ]
+  },
+  {
+   "id": "test1_26_n0029",
+   "name": "ringing in the ears",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "ears",
+    "temporality": "intermittent"
+   },
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "ringing in the ears"
+   ]
+  },
+  {
+   "id": "test1_26_n0030",
+   "name": "changes in your vision",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "eyes",
+    "temporality": "intermittent"
+   },
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "changes in your vision",
+    "vision"
+   ]
+  },
+  {
+   "id": "test1_26_n0031",
+   "name": "mri",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "notes": "To check for any other condition that could be contributing to the patient's symptoms."
+   },
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "mri"
+   ]
+  },
+  {
+   "id": "test1_26_n0032",
+   "name": "spinal tap",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "spinal tap",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "brain",
+    "procedure_outcome": "can help you feel better if you do have an increased pressure"
+   },
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "spinal tap"
+   ]
+  },
+  {
+   "id": "test1_26_n0033",
+   "name": "eye exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "complete eye exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "eyes",
+    "procedure_performer": "neuro-ophthalmologist"
+   },
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "eye exam"
+   ]
+  },
+  {
+   "id": "test1_26_n0034",
+   "name": "referral",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "referral",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "consultation"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "referred"
+   ]
+  },
+  {
+   "id": "test1_26_n0035",
+   "name": "surgery",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_status": "not necessarily planned",
+    "procedure_intent": "therapeutic",
+    "notes": "Not necessarily required if the patient has idiopathic intracranial hypertension."
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "surgery"
+   ]
+  },
+  {
+   "id": "test1_26_n0036",
+   "name": "medications (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "none"
+   },
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "medications"
+   ]
+  },
+  {
+   "id": "test1_26_n0037",
+   "name": "exercise",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "exercise",
+    "activity_context": "when you exercise",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "exercise"
+   ]
+  },
+  {
+   "id": "test1_26_n0038",
+   "name": "weight loss",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "weight loss",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "weight loss"
+   ]
+  },
+  {
+   "id": "test1_26_n0039",
+   "name": "mri",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "mri"
+   ]
+  },
+  {
+   "id": "test1_26_n0040",
+   "name": "insurance company preapproval",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "preapproval from your insurance company",
+    "value_text": "preapproved",
+    "context": "for the mri"
+   },
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "insurance company",
+    "preapproved"
+   ]
+  },
+  {
+   "id": "test1_26_n0041",
+   "name": "schedule mri",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "mri",
+    "procedure_status": "planned",
+    "procedure_intent": "diagnostic",
+    "procedure_location": "outpatient clinic",
+    "procedure_date": "once preapproval is done"
+   },
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "schedule"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_26_n0001",
+   "target": "test1_26_n0031",
+   "source_name": "Julie",
+   "target_name": "mri",
+   "relation": "ordered_test",
+   "explanation": "The clinician Julie ordered a spinal tap for the patient.",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "test1_26_n0001",
+   "target": "test1_26_n0032",
+   "source_name": "Julie",
+   "target_name": "spinal tap",
+   "relation": "recommended",
+   "explanation": "The clinician Julie recommended a complete eye exam for the patient.",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "test1_26_n0028",
+   "target": "test1_26_n0002",
+   "source_name": "increased pressure (brain)",
+   "target_name": "headaches",
+   "relation": "causes",
+   "explanation": "Increased pressure in the brain is causing the patient's headaches.",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "test1_26_n0031",
+   "target": "test1_26_n0002",
+   "source_name": "mri",
+   "target_name": "headaches",
+   "relation": "monitors",
+   "explanation": "The MRI is used to monitor the patient's condition and rule out other causes of the headaches.",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "test1_26_n0008",
+   "target": "test1_26_n0009",
+   "source_name": "ringing in my ears",
+   "target_name": "blurred vision",
+   "relation": "associated_with",
+   "explanation": "Ringing in the ears and blurred vision are both symptoms associated with the patient's headaches.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_26_n0028",
+   "target": "test1_26_n0029",
+   "source_name": "increased pressure (brain)",
+   "target_name": "ringing in the ears",
+   "relation": "causes",
+   "explanation": "Increased pressure in the brain can cause ringing in the ears.",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "test1_26_n0028",
+   "target": "test1_26_n0030",
+   "source_name": "increased pressure (brain)",
+   "target_name": "changes in your vision",
+   "relation": "causes",
+   "explanation": "Increased pressure in the brain can cause changes in vision.",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "test1_26_n0031",
+   "target": "test1_26_n0028",
+   "source_name": "mri",
+   "target_name": "increased pressure (brain)",
+   "relation": "supports_diagnosis_of",
+   "explanation": "The MRI is being done to support the diagnosis of increased pressure in the brain.",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "test1_26_n0020",
+   "target": "test1_26_n0001",
+   "source_name": "Vitals",
+   "target_name": "Julie",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the vitals collected by the assistant.",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "test1_26_n0022",
+   "target": "test1_26_n0001",
+   "source_name": "Heart Exam",
+   "target_name": "Julie",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the absence of cardiac abnormalities during the heart exam.",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_26_n0024",
+   "target": "test1_26_n0001",
+   "source_name": "funduscopic exam",
+   "target_name": "Julie",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the findings of the funduscopic exam.",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_26_n0026",
+   "target": "test1_26_n0001",
+   "source_name": "neurological exam",
+   "target_name": "Julie",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the neurological exam findings.",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_26_n0001",
+   "target": "test1_26_n0039",
+   "source_name": "Julie",
+   "target_name": "mri",
+   "relation": "ordered_test",
+   "explanation": "The clinician orders an MRI for the patient.",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "test1_26_n0040",
+   "target": "test1_26_n0001",
+   "source_name": "insurance company preapproval",
+   "target_name": "Julie",
+   "relation": "documented_by",
+   "explanation": "The clinician documents the need for insurance company preapproval for the MRI.",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "test1_26_n0041",
+   "target": "test1_26_n0001",
+   "source_name": "schedule mri",
+   "target_name": "Julie",
+   "relation": "documented_by",
+   "explanation": "The clinician documents the scheduling of the MRI.",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "test1_26_n0003",
+   "target": "test1_26_n0002",
+   "source_name": "patient",
+   "target_name": "headaches",
+   "relation": "has_symptom",
+   "explanation": "The patient reports having headaches related to menses.",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "test1_26_n0003",
+   "target": "test1_26_n0007",
+   "source_name": "patient",
+   "target_name": "pulsing sensation",
+   "relation": "has_symptom",
+   "explanation": "The patient reports a pulsing sensation as part of their headache symptoms.",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "test1_26_n0003",
+   "target": "test1_26_n0008",
+   "source_name": "patient",
+   "target_name": "ringing in my ears",
+   "relation": "has_symptom",
+   "explanation": "The patient reports ringing in the ears as a symptom.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_26_n0003",
+   "target": "test1_26_n0009",
+   "source_name": "patient",
+   "target_name": "blurred vision",
+   "relation": "has_symptom",
+   "explanation": "The patient reports blurred vision as a symptom.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_26_n0003",
+   "target": "test1_26_n0010",
+   "source_name": "patient",
+   "target_name": "exercise",
+   "relation": "has_activity",
+   "explanation": "The patient reports exercising/jogging as an activity.",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "test1_26_n0003",
+   "target": "test1_26_n0011",
+   "source_name": "patient",
+   "target_name": "lose weight",
+   "relation": "has_activity",
+   "explanation": "The patient reports trying to lose weight as an activity.",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "test1_26_n0003",
+   "target": "test1_26_n0012",
+   "source_name": "patient",
+   "target_name": "right side",
+   "relation": "has_observation",
+   "explanation": "The patient reports that the headache occurs on the right side.",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "test1_26_n0003",
+   "target": "test1_26_n0016",
+   "source_name": "patient",
+   "target_name": "New Balance",
+   "relation": "has_observation",
+   "explanation": "The patient currently wears Asics shoes for running.",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "test1_26_n0003",
+   "target": "test1_26_n0017",
+   "source_name": "patient",
+   "target_name": "Asics",
+   "relation": "has_observation",
+   "explanation": "The patient previously used Nike shoes for running.",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "test1_26_n0003",
+   "target": "test1_26_n0025",
+   "source_name": "patient",
+   "target_name": "papilledema",
+   "relation": "has_condition",
+   "explanation": "The patient has papilledema detected during the funduscopic exam.",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_26_n0003",
+   "target": "test1_26_n0028",
+   "source_name": "patient",
+   "target_name": "increased pressure (brain)",
+   "relation": "has_symptom",
+   "explanation": "The patient presents with changes in vision, as described by the clinician.",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "test1_26_n0003",
+   "target": "test1_26_n0032",
+   "source_name": "patient",
+   "target_name": "spinal tap",
+   "relation": "has_procedure",
+   "explanation": "The patient is scheduled to undergo an MRI.",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "test1_26_n0003",
+   "target": "test1_26_n0033",
+   "source_name": "patient",
+   "target_name": "eye exam",
+   "relation": "has_procedure",
+   "explanation": "The patient was referred to the clinician.",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_26_n0003",
+   "target": "test1_26_n0037",
+   "source_name": "patient",
+   "target_name": "exercise",
+   "relation": "has_activity",
+   "explanation": "The patient mentions that exercise is part of the treatment plan.",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "test1_26_n0003",
+   "target": "test1_26_n0038",
+   "source_name": "patient",
+   "target_name": "weight loss",
+   "relation": "has_activity",
+   "explanation": "The patient mentions that weight loss is part of the treatment plan.",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  }
+ ]
+}

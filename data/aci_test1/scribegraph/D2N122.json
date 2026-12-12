@@ -1,0 +1,3454 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "Kyle",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0005",
+    "t0006",
+    "t0008",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0016",
+    "t0018",
+    "t0020",
+    "t0021",
+    "t0023",
+    "t0024",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0031"
+   ],
+   "mentions": [
+    "Kyle"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "primary care physician",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0002",
+    "t0005",
+    "t0006"
+   ],
+   "mentions": [
+    "primary care physician"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0002",
+    "t0027",
+    "t0029",
+    "t0032"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "cough",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "duration": "about three months",
+    "onset": "when Kyle was loading some hay",
+    "note": "related to hay exposure"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0005",
+    "t0006"
+   ],
+   "mentions": [
+    "cough"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "bronchitis",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "diagnosed by primary care physician"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "bronchitis"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "pneumonia",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "relevant negative",
+    "note": "ruled out by chest x-ray"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0025"
+   ],
+   "mentions": [
+    "pneumonia"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "lung nodule",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "found by chest x-ray and confirmed by CAT scan",
+    "location": "right upper lobe"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0006",
+    "t0027"
+   ],
+   "mentions": [
+    "benign lung nodule",
+    "lung nodule",
+    "solitary two centimeter nodule"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "chest CT",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "imaging",
+    "status": "past",
+    "note": "performed to rule out pneumonia",
+    "result": "solitary two centimeter nodule in the lateral aspect of the right upper lobe"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0027"
+   ],
+   "mentions": [
+    "chest CT",
+    "chest x-ray"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "CAT scan",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "imaging",
+    "status": "past",
+    "note": "confirmed lung nodule"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "CAT scan"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "three months",
+   "type": "TIME",
+   "attributes": {
+    "note": "duration of cough"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "three months"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "hay",
+   "type": "SOCIAL_OR_EXPOSURE",
+   "attributes": {
+    "note": "exposure causing cough"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "hay"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "horses",
+   "type": "OTHER",
+   "attributes": {
+    "note": "Kyle's occupation"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "horses"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "four hundred bales a day",
+   "type": "OTHER",
+   "attributes": {
+    "note": "amount of hay Kyle handles"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "four hundred bales a day"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "cold",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "sent Kyle to primary care physician"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "cold"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "exercise",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "exercise",
+    "note": "Kyle typically exercises"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "exercise"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "biking",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "biking",
+    "note": "Kyle typically bikes"
+   },
+   "turn_ids": [
+    "t0006",
+    "t0007"
+   ],
+   "mentions": [
+    "biking"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "seventy one hundred hybrid",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "biking",
+    "note": "clinician's bike"
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "seventy one hundred hybrid"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "new trails",
+   "type": "OTHER",
+   "attributes": {
+    "note": "recently opened for biking"
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "new trails"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "old railroad right away",
+   "type": "OTHER",
+   "attributes": {
+    "note": "description of new trails"
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "old railroad right away"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "sixty miles of trails",
+   "type": "OTHER",
+   "attributes": {
+    "note": "length of new trails"
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "sixty miles of trails"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "rheumatoid arthritis",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "under control, takes methotrexate"
+   },
+   "turn_ids": [
+    "t0013",
+    "t0014",
+    "t0016",
+    "t0027"
+   ],
+   "mentions": [
+    "rheumatoid arthritis"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "methotrexate",
+   "type": "MEDICATION",
+   "attributes": {
+    "dose": "seven and a half milligrams",
+    "unit": "mg",
+    "frequency": "every week",
+    "note": "taken for rheumatoid arthritis"
+   },
+   "turn_ids": [
+    "t0014",
+    "t0016"
+   ],
+   "mentions": [
+    "methotrexate"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "hands",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "problems with rheumatoid arthritis"
+   },
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "hands"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "smoker",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "smoking",
+    "status": "past",
+    "note": "stopped about seven years ago"
+   },
+   "turn_ids": [
+    "t0017",
+    "t0018",
+    "t0020"
+   ],
+   "mentions": [
+    "smoker"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "seven years ago",
+   "type": "TIME",
+   "attributes": {
+    "note": "time Kyle stopped smoking"
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "seven years ago"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "kids",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "note": "Kyle's children"
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "kids"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "young",
+   "type": "OTHER",
+   "attributes": {
+    "note": "describes Kyle"
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "young"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "tobacco",
+   "type": "SOCIAL_OR_EXPOSURE",
+   "attributes": {
+    "status": "stopped",
+    "note": "Kyle stopped using"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "tobacco"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "Kyle does not have pain"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "pain"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "shortness of breath",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "Kyle does not have shortness of breath"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "shortness of breath"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "family history",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "refers to Kyle's family"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "family history"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "lung cancer",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "not in Kyle's family"
+   },
+   "turn_ids": [
+    "t0023",
+    "t0024"
+   ],
+   "mentions": [
+    "lung cancer"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "breast cancer",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "Kyle's mom had it"
+   },
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "breast cancer"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "mom",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "note": "Kyle's mother"
+   },
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "mom"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "lung infections",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "Kyle does not have history"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "lung infections"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "PFT",
+   "type": "LAB_TEST",
+   "attributes": {
+    "note": "pulmonary function test, check and baseline for lung function"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "PFT"
+   ]
+  },
+  {
+   "id": "n0037",
+   "name": "PET CT",
+   "type": "LAB_TEST",
+   "attributes": {
+    "note": "determine if lung nodule is metabolically active"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "PET CT"
+   ]
+  },
+  {
+   "id": "n0038",
+   "name": "video-assisted thoracoscopy",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "removal of lung nodule",
+    "body_site": "right chest",
+    "note": "three small incisions, general anesthesia, 1.5 hours"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "video-assisted thoracoscopy"
+   ]
+  },
+  {
+   "id": "n0039",
+   "name": "chest tube",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "post-procedure drainage",
+    "note": "until the following day"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "chest tube"
+   ]
+  },
+  {
+   "id": "n0040",
+   "name": "smoking history",
+   "type": "OTHER",
+   "attributes": {
+    "note": "relevant to lung nodule"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "smoking history"
+   ]
+  },
+  {
+   "id": "n0041",
+   "name": "blood pressure",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "blood pressure",
+    "value": "124/76",
+    "unit": "mmHg"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "blood pressure",
+    "one twenty four over seventy six"
+   ]
+  },
+  {
+   "id": "n0042",
+   "name": "seventy",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "heart rate",
+    "value": "70",
+    "unit": "bpm"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "seventy"
+   ]
+  },
+  {
+   "id": "n0043",
+   "name": "sixteen",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "respiration rate",
+    "value": "16",
+    "unit": "breaths per minute"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "sixteen"
+   ]
+  },
+  {
+   "id": "n0044",
+   "name": "ninety eight percent",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "O2 saturation",
+    "value": "98",
+    "unit": "%"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "ninety eight percent"
+   ]
+  },
+  {
+   "id": "n0045",
+   "name": "afebrile",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "no fever today",
+    "measured_item": "temperature",
+    "value": "normal"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "afebrile"
+   ]
+  },
+  {
+   "id": "n0046",
+   "name": "clear and equal bilateral",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "lung auscultation",
+    "value": "clear and equal bilateral"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "clear and equal bilateral"
+   ]
+  },
+  {
+   "id": "n0047",
+   "name": "regular",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "heart rate and rhythm",
+    "value": "regular",
+    "note": "no clicks, rubs, or murmurs"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "regular"
+   ]
+  },
+  {
+   "id": "n0048",
+   "name": "pink",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "skin color",
+    "value": "pink",
+    "note": "warm and dry"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "pink"
+   ]
+  },
+  {
+   "id": "n0049",
+   "name": "intact",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "pulses",
+    "value": "intact",
+    "note": "in all extremities"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "intact"
+   ]
+  },
+  {
+   "id": "n0050",
+   "name": "brisk",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "capillary refill",
+    "value": "brisk"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "brisk"
+   ]
+  },
+  {
+   "id": "n0051",
+   "name": "swelling",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "knuckles on the third digit on each hand",
+    "note": "can be normal for rheumatoid arthritis"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "swelling"
+   ]
+  },
+  {
+   "id": "n0052",
+   "name": "cancer",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "possible outcome"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "cancer"
+   ]
+  },
+  {
+   "id": "n0053",
+   "name": "inflammatory",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "possible outcome"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "inflammatory"
+   ]
+  },
+  {
+   "id": "n0054",
+   "name": "one night",
+   "type": "TIME",
+   "attributes": {
+    "note": "hospital stay"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "one night"
+   ]
+  },
+  {
+   "id": "n0055",
+   "name": "following day",
+   "type": "TIME",
+   "attributes": {
+    "note": "chest tube removal"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "following day"
+   ]
+  },
+  {
+   "id": "n0056",
+   "name": "general anesthesia",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "note": "used during procedure"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "general anesthesia"
+   ]
+  },
+  {
+   "id": "n0057",
+   "name": "one and a half hours",
+   "type": "TIME",
+   "attributes": {
+    "note": "duration of procedure"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "one and a half hours"
+   ]
+  },
+  {
+   "id": "n0058",
+   "name": "heart rate",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "heart rate",
+    "value": "seventy",
+    "unit": "bpm"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "heart rate"
+   ]
+  },
+  {
+   "id": "n0059",
+   "name": "respiration rate",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "respiration rate",
+    "value": "sixteen",
+    "unit": "breaths per minute"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "respiration rate"
+   ]
+  },
+  {
+   "id": "n0060",
+   "name": "O2 saturation",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "O2 saturation",
+    "value": "ninety eight percent",
+    "unit": "%"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "O2 saturation"
+   ]
+  },
+  {
+   "id": "n0061",
+   "name": "lungs",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "bilateral",
+    "note": "clear and equal"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "lungs"
+   ]
+  },
+  {
+   "id": "n0062",
+   "name": "heart",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "rate and rhythm are regular"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "heart"
+   ]
+  },
+  {
+   "id": "n0063",
+   "name": "extremities",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "skin is pink, warm, and dry"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "extremities"
+   ]
+  },
+  {
+   "id": "n0064",
+   "name": "lower extremities",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "no edema"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "lower extremities"
+   ]
+  },
+  {
+   "id": "n0065",
+   "name": "knuckles",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "third digit on each hand",
+    "note": "swelling"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "knuckles"
+   ]
+  },
+  {
+   "id": "n0066",
+   "name": "hospital stay",
+   "type": "TIME",
+   "attributes": {
+    "note": "one night"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "hospital stay"
+   ]
+  },
+  {
+   "id": "n0067",
+   "name": "rheumatologist",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "follow up with"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "rheumatologist"
+   ]
+  },
+  {
+   "id": "n0068",
+   "name": "medication therapy",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "continue",
+    "note": "for rheumatoid arthritis"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "medication therapy"
+   ]
+  },
+  {
+   "id": "n0069",
+   "name": "scared",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "Kyle's emotional state",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0028",
+    "t0029"
+   ],
+   "mentions": [
+    "scared"
+   ]
+  },
+  {
+   "id": "n0070",
+   "name": "paperwork",
+   "type": "OTHER",
+   "attributes": {
+    "note": "will get some paperwork"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "paperwork"
+   ]
+  },
+  {
+   "id": "n0071",
+   "name": "a few minutes",
+   "type": "TIME",
+   "attributes": {
+    "note": "will see Kyle again"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "a few minutes"
+   ]
+  },
+  {
+   "id": "n0072",
+   "name": "Patient reports a cough that has persisted off and on for about three months.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Patient reports a cough that has persisted off and on for about three months."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "cough"
+    ]
+   }
+  },
+  {
+   "id": "n0073",
+   "name": "Patient's cough worsened after spending a day loading hay.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Patient's cough worsened after spending a day loading hay."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "cough",
+     "hay"
+    ]
+   }
+  },
+  {
+   "id": "n0074",
+   "name": "Patient's primary care physician diagnosed the cough as bronchitis.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "Patient's primary care physician diagnosed the cough as bronchitis."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "primary care physician",
+     "bronchitis"
+    ]
+   }
+  },
+  {
+   "id": "n0075",
+   "name": "Chest x-ray found a lung nodule.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "Chest x-ray found a lung nodule."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chest x-ray",
+     "lung nodule"
+    ]
+   }
+  },
+  {
+   "id": "n0076",
+   "name": "CAT scan confirmed the presence of the lung nodule.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "CAT scan confirmed the presence of the lung nodule."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "CAT scan",
+     "lung nodule"
+    ]
+   }
+  },
+  {
+   "id": "n0077",
+   "name": "Patient has horses and loads four hundred bales of hay daily.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Patient has horses and loads four hundred bales of hay daily."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "horses",
+     "four hundred bales a day"
+    ]
+   }
+  },
+  {
+   "id": "n0078",
+   "name": "Patient recently had a cold which led to a visit to the primary care physician.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Patient recently had a cold which led to a visit to the primary care physician."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "cold",
+     "primary care physician"
+    ]
+   }
+  },
+  {
+   "id": "n0079",
+   "name": "Patient typically exercises regularly, including biking.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Patient typically exercises regularly, including biking."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "exercise",
+     "biking"
+    ]
+   }
+  },
+  {
+   "id": "n0080",
+   "name": "Patient's cough has now resolved.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Patient's cough has now resolved."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "cough"
+    ]
+   }
+  },
+  {
+   "id": "n0081",
+   "name": "Kyle prefers biking on trails rather than on the road.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008",
+    "t0010"
+   ],
+   "mentions": [
+    "Kyle prefers biking on trails rather than on the road."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "biking"
+    ]
+   }
+  },
+  {
+   "id": "n0082",
+   "name": "Kyle has a history of rheumatoid arthritis.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "Kyle has a history of rheumatoid arthritis."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "rheumatoid arthritis"
+    ]
+   }
+  },
+  {
+   "id": "n0083",
+   "name": "Kyle takes methotrexate for rheumatoid arthritis.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Kyle takes methotrexate for rheumatoid arthritis."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "methotrexate",
+     "rheumatoid arthritis"
+    ]
+   }
+  },
+  {
+   "id": "n0084",
+   "name": "The dose of methotrexate Kyle takes is 7.5 mg weekly.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "The dose of methotrexate Kyle takes is 7.5 mg weekly."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "methotrexate"
+    ]
+   }
+  },
+  {
+   "id": "n0085",
+   "name": "Kyle's rheumatoid arthritis is currently fair.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Kyle's rheumatoid arthritis is currently fair."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "rheumatoid arthritis"
+    ]
+   }
+  },
+  {
+   "id": "n0086",
+   "name": "Kyle's joints feel okay when active.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "Kyle's joints feel okay when active."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "joints"
+    ]
+   }
+  },
+  {
+   "id": "n0087",
+   "name": "Kyle experiences problems mainly with the hands due to rheumatoid arthritis.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "Kyle experiences problems mainly with the hands due to rheumatoid arthritis."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hands",
+     "rheumatoid arthritis"
+    ]
+   }
+  },
+  {
+   "id": "n0088",
+   "name": "Kyle has not had any recent flares of rheumatoid arthritis.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "Kyle has not had any recent flares of rheumatoid arthritis."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "rheumatoid arthritis"
+    ]
+   }
+  },
+  {
+   "id": "n0089",
+   "name": "Kyle stopped smoking seven years ago.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Kyle stopped smoking seven years ago."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "smoker"
+    ]
+   }
+  },
+  {
+   "id": "n0090",
+   "name": "Kyle stopped using tobacco.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "Kyle stopped using tobacco."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "tobacco"
+    ]
+   }
+  },
+  {
+   "id": "n0091",
+   "name": "Kyle feels better after stopping tobacco use.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "Kyle feels better after stopping tobacco use."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "tobacco"
+    ]
+   }
+  },
+  {
+   "id": "n0092",
+   "name": "Kyle does not have any pain or shortness of breath.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "Kyle does not have any pain or shortness of breath."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain",
+     "shortness of breath"
+    ]
+   }
+  },
+  {
+   "id": "n0093",
+   "name": "Kyle's mother had breast cancer, but she is currently doing well.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Kyle's mother had breast cancer, but she is currently doing well."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "breast cancer",
+     "mom"
+    ]
+   }
+  },
+  {
+   "id": "n0094",
+   "name": "Kyle has no known family history of lung cancer.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Kyle has no known family history of lung cancer."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lung cancer",
+     "family history"
+    ]
+   }
+  },
+  {
+   "id": "n0095",
+   "name": "Kyle has no previous history of lung infections or pneumonia.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Kyle has no previous history of lung infections or pneumonia."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lung infections",
+     "pneumonia"
+    ]
+   }
+  },
+  {
+   "id": "n0096",
+   "name": "Kyle's vital signs are within normal limits.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle's vital signs are within normal limits."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "vital signs"
+    ]
+   }
+  },
+  {
+   "id": "n0097",
+   "name": "Kyle's blood pressure is 124/76 mmHg.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle's blood pressure is 124/76 mmHg."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0098",
+   "name": "Kyle's heart rate is 70 bpm.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle's heart rate is 70 bpm."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart rate"
+    ]
+   }
+  },
+  {
+   "id": "n0099",
+   "name": "Kyle's respiration rate is 16 breaths per minute.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle's respiration rate is 16 breaths per minute."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "respiration rate"
+    ]
+   }
+  },
+  {
+   "id": "n0100",
+   "name": "Kyle's O2 saturation on room air is 98%.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle's O2 saturation on room air is 98%."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "O2 saturation"
+    ]
+   }
+  },
+  {
+   "id": "n0101",
+   "name": "Kyle is afebrile.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle is afebrile."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "afebrile"
+    ]
+   }
+  },
+  {
+   "id": "n0102",
+   "name": "Kyle's lungs are clear and equal bilaterally.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle's lungs are clear and equal bilaterally."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lungs"
+    ]
+   }
+  },
+  {
+   "id": "n0103",
+   "name": "Kyle's heart rate and rhythm are regular.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle's heart rate and rhythm are regular."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart rate and rhythm",
+     "heart"
+    ]
+   }
+  },
+  {
+   "id": "n0104",
+   "name": "Kyle's skin is pink, warm, and dry.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle's skin is pink, warm, and dry."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "skin"
+    ]
+   }
+  },
+  {
+   "id": "n0105",
+   "name": "Kyle does not have edema in the lower extremities.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle does not have edema in the lower extremities."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "edema",
+     "lower extremities"
+    ]
+   }
+  },
+  {
+   "id": "n0106",
+   "name": "Kyle has swelling to the knuckles on the third digit of each hand.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle has swelling to the knuckles on the third digit of each hand."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "swelling"
+    ]
+   }
+  },
+  {
+   "id": "n0107",
+   "name": "Kyle's pulses are intact in all extremities.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle's pulses are intact in all extremities."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pulses"
+    ]
+   }
+  },
+  {
+   "id": "n0108",
+   "name": "Kyle's capillary refill is brisk.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle's capillary refill is brisk."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "capillary refill"
+    ]
+   }
+  },
+  {
+   "id": "n0109",
+   "name": "The chest CT shows a solitary 2 cm nodule in the lateral aspect of the right upper lobe.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "The chest CT shows a solitary 2 cm nodule in the lateral aspect of the right upper lobe."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chest CT",
+     "solitary two centimeter nodule"
+    ]
+   }
+  },
+  {
+   "id": "n0110",
+   "name": "The lung nodule is smooth in appearance.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "The lung nodule is smooth in appearance."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lung nodule"
+    ]
+   }
+  },
+  {
+   "id": "n0111",
+   "name": "There is no evidence of emphysematous disease present.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "There is no evidence of emphysematous disease present."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "emphysematous disease"
+    ]
+   }
+  },
+  {
+   "id": "n0112",
+   "name": "Kyle has a smoking history.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle has a smoking history."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "smoking history"
+    ]
+   }
+  },
+  {
+   "id": "n0113",
+   "name": "Kyle has rheumatoid arthritis.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle has rheumatoid arthritis."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "rheumatoid arthritis"
+    ]
+   }
+  },
+  {
+   "id": "n0114",
+   "name": "Kyle will undergo a pulmonary function test (PFT).",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle will undergo a pulmonary function test (PFT)."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "PFT"
+    ]
+   }
+  },
+  {
+   "id": "n0115",
+   "name": "Kyle will undergo a PET CT.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle will undergo a PET CT."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "PET CT"
+    ]
+   }
+  },
+  {
+   "id": "n0116",
+   "name": "Kyle will have a video-assisted thoracoscopy to remove the lung nodule.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle will have a video-assisted thoracoscopy to remove the lung nodule."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "video-assisted thoracoscopy"
+    ]
+   }
+  },
+  {
+   "id": "n0117",
+   "name": "Kyle will be under general anesthesia for approximately 1.5 hours.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle will be under general anesthesia for approximately 1.5 hours."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "general anesthesia"
+    ]
+   }
+  },
+  {
+   "id": "n0118",
+   "name": "Kyle will be admitted post-procedure with a chest tube for one night.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle will be admitted post-procedure with a chest tube for one night."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chest tube",
+     "admission"
+    ]
+   }
+  },
+  {
+   "id": "n0119",
+   "name": "Kyle will be discharged the following day after the procedure.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle will be discharged the following day after the procedure."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "discharge"
+    ]
+   }
+  },
+  {
+   "id": "n0120",
+   "name": "Kyle's extremities have intact pulses and brisk capillary refill.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle's extremities have intact pulses and brisk capillary refill."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "extremities"
+    ]
+   }
+  },
+  {
+   "id": "n0121",
+   "name": "Kyle has a little bit of swelling to the knuckles on the third digit of each hand.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle has a little bit of swelling to the knuckles on the third digit of each hand."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "knuckles"
+    ]
+   }
+  },
+  {
+   "id": "n0122",
+   "name": "Kyle has a solitary 2 cm nodule in the lateral aspect of the right upper lobe.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle has a solitary 2 cm nodule in the lateral aspect of the right upper lobe."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lung nodule"
+    ]
+   }
+  },
+  {
+   "id": "n0123",
+   "name": "Kyle is scheduled to undergo a pulmonary function test (PFT).",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle is scheduled to undergo a pulmonary function test (PFT)."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "PFT"
+    ]
+   }
+  },
+  {
+   "id": "n0124",
+   "name": "Kyle is scheduled to undergo a PET CT.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle is scheduled to undergo a PET CT."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "PET CT"
+    ]
+   }
+  },
+  {
+   "id": "n0125",
+   "name": "Kyle is recommended to have the lung nodule removed via video-assisted thoracoscopy.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle is recommended to have the lung nodule removed via video-assisted thoracoscopy."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "video-assisted thoracoscopy"
+    ]
+   }
+  },
+  {
+   "id": "n0126",
+   "name": "Kyle will be under general anesthesia for the procedure.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle will be under general anesthesia for the procedure."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "general anesthesia"
+    ]
+   }
+  },
+  {
+   "id": "n0127",
+   "name": "Kyle will have a chest tube post-procedure.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle will have a chest tube post-procedure."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chest tube"
+    ]
+   }
+  },
+  {
+   "id": "n0128",
+   "name": "Kyle will be admitted to the hospital for one night post-procedure.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle will be admitted to the hospital for one night post-procedure."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hospital stay"
+    ]
+   }
+  },
+  {
+   "id": "n0129",
+   "name": "Kyle is advised to continue following up with the rheumatologist and continue medication therapy.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Kyle is advised to continue following up with the rheumatologist and continue medication therapy."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "rheumatologist",
+     "medication therapy"
+    ]
+   }
+  },
+  {
+   "id": "n0130",
+   "name": "Kyle is scared about the upcoming procedures.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "Kyle is scared about the upcoming procedures."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "scared"
+    ]
+   }
+  },
+  {
+   "id": "n0131",
+   "name": "Kyle is scared.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "Kyle is scared."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "scared"
+    ]
+   }
+  },
+  {
+   "id": "n0132",
+   "name": "Dr. Rafael Gomez will be with Kyle during the entire process.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez will be with Kyle during the entire process."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Dr. Rafael Gomez"
+    ]
+   }
+  },
+  {
+   "id": "n0133",
+   "name": "The doctor will return to see Kyle in a few minutes.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "The doctor will return to see Kyle in a few minutes."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "a few minutes"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "Kyle",
+   "target_name": "primary care physician",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "Kyle",
+   "target_name": "cough",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0005",
+   "source_name": "primary care physician",
+   "target_name": "bronchitis",
+   "relation": "has_diagnosis",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0008",
+   "source_name": "primary care physician",
+   "target_name": "chest CT",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0008",
+   "target": "n0007",
+   "source_name": "chest CT",
+   "target_name": "lung nodule",
+   "relation": "supports_diagnosis_of",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0009",
+   "target": "n0007",
+   "source_name": "CAT scan",
+   "target_name": "lung nodule",
+   "relation": "supports_diagnosis_of",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0003",
+   "source_name": "Kyle",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0003",
+    "t0027",
+    "t0029",
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0015",
+   "source_name": "Kyle",
+   "target_name": "exercise",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0016",
+   "source_name": "Kyle",
+   "target_name": "biking",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0021",
+   "source_name": "Kyle",
+   "target_name": "rheumatoid arthritis",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0013",
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0023",
+   "source_name": "Kyle",
+   "target_name": "hands",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0022",
+   "source_name": "Kyle",
+   "target_name": "methotrexate",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0024",
+   "source_name": "Kyle",
+   "target_name": "smoker",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0021",
+   "source_name": "methotrexate",
+   "target_name": "rheumatoid arthritis",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0028",
+   "source_name": "Kyle",
+   "target_name": "tobacco",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0032",
+   "source_name": "Kyle",
+   "target_name": "lung cancer",
+   "relation": "denies_family_history_of",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0034",
+   "target": "n0033",
+   "source_name": "mom",
+   "target_name": "breast cancer",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0035",
+   "source_name": "Kyle",
+   "target_name": "lung infections",
+   "relation": "denies_condition",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "Kyle",
+   "target_name": "pneumonia",
+   "relation": "denies_condition",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0045",
+   "source_name": "Kyle",
+   "target_name": "afebrile",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0046",
+   "source_name": "Kyle",
+   "target_name": "clear and equal bilateral",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0047",
+   "source_name": "Kyle",
+   "target_name": "regular",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0048",
+   "source_name": "Kyle",
+   "target_name": "pink",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0049",
+   "source_name": "Kyle",
+   "target_name": "intact",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0050",
+   "source_name": "Kyle",
+   "target_name": "brisk",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0051",
+   "source_name": "Kyle",
+   "target_name": "swelling",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0038",
+   "source_name": "Kyle",
+   "target_name": "video-assisted thoracoscopy",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0007",
+   "source_name": "Kyle",
+   "target_name": "lung nodule",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0052",
+   "source_name": "Kyle",
+   "target_name": "cancer",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0053",
+   "source_name": "Kyle",
+   "target_name": "inflammatory",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0040",
+   "source_name": "Kyle",
+   "target_name": "smoking history",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0008",
+   "source_name": "Kyle",
+   "target_name": "chest CT",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0036",
+   "source_name": "Kyle",
+   "target_name": "PFT",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0037",
+   "source_name": "Kyle",
+   "target_name": "PET CT",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0001",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "Kyle",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0008",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "chest CT",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0036",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "PFT",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0037",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "PET CT",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0038",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "video-assisted thoracoscopy",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0007",
+   "target": "n0052",
+   "source_name": "lung nodule",
+   "target_name": "cancer",
+   "relation": "supports_diagnosis_of",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0007",
+   "target": "n0053",
+   "source_name": "lung nodule",
+   "target_name": "inflammatory",
+   "relation": "supports_diagnosis_of",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0021",
+   "target": "n0051",
+   "source_name": "rheumatoid arthritis",
+   "target_name": "swelling",
+   "relation": "causes",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0052",
+   "source_name": "smoking history",
+   "target_name": "cancer",
+   "relation": "risk_factor_for",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0041",
+   "source_name": "Kyle",
+   "target_name": "blood pressure",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0058",
+   "source_name": "Kyle",
+   "target_name": "heart rate",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0059",
+   "source_name": "Kyle",
+   "target_name": "respiration rate",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0060",
+   "source_name": "Kyle",
+   "target_name": "O2 saturation",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0061",
+   "source_name": "Kyle",
+   "target_name": "lungs",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0062",
+   "source_name": "Kyle",
+   "target_name": "heart",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0063",
+   "source_name": "Kyle",
+   "target_name": "extremities",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0064",
+   "source_name": "Kyle",
+   "target_name": "lower extremities",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0065",
+   "source_name": "Kyle",
+   "target_name": "knuckles",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0008",
+   "source_name": "Kyle",
+   "target_name": "chest CT",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0007",
+   "source_name": "Kyle",
+   "target_name": "lung nodule",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0036",
+   "source_name": "Kyle",
+   "target_name": "PFT",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0037",
+   "source_name": "Kyle",
+   "target_name": "PET CT",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0056",
+   "source_name": "Kyle",
+   "target_name": "general anesthesia",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0039",
+   "source_name": "Kyle",
+   "target_name": "chest tube",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0066",
+   "source_name": "Kyle",
+   "target_name": "hospital stay",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0003",
+   "source_name": "Kyle",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0067",
+   "source_name": "Kyle",
+   "target_name": "rheumatologist",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0068",
+   "source_name": "Kyle",
+   "target_name": "medication therapy",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0069",
+   "source_name": "Kyle",
+   "target_name": "scared",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0069",
+   "source_name": "Kyle",
+   "target_name": "scared",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0028",
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0070",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "paperwork",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 6,
+  "n_entities_pre_merge": 75,
+  "n_nodes": 133,
+  "n_relations": 65,
+  "seconds": 295.0,
+  "n_findings": 62,
+  "n_findings_raw": 74,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0072",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0075",
+   "target": "n0008",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0075",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0076",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0076",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0077",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0077",
+   "target": "n0013",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0078",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0078",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0079",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0079",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0080",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0081",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0082",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "n0083",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0083",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0084",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0085",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0087",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0087",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0088",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0089",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0090",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0091",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0092",
+   "target": "n0029",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0092",
+   "target": "n0030",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0093",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0093",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0094",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0094",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0095",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0095",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0097",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0098",
+   "target": "n0058",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0099",
+   "target": "n0059",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0100",
+   "target": "n0060",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0101",
+   "target": "n0045",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0102",
+   "target": "n0061",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0103",
+   "target": "n0062",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0105",
+   "target": "n0064",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0106",
+   "target": "n0051",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0109",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0109",
+   "target": "n0007",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0110",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0112",
+   "target": "n0040",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0113",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0114",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0115",
+   "target": "n0037",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0116",
+   "target": "n0038",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0117",
+   "target": "n0056",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0118",
+   "target": "n0039",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0120",
+   "target": "n0063",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0121",
+   "target": "n0065",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0122",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0123",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0124",
+   "target": "n0037",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0125",
+   "target": "n0038",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0126",
+   "target": "n0056",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0127",
+   "target": "n0039",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0128",
+   "target": "n0066",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0129",
+   "target": "n0067",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0129",
+   "target": "n0068",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0130",
+   "target": "n0069",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0131",
+   "target": "n0069",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0132",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0133",
+   "target": "n0071",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  }
+ ]
+}

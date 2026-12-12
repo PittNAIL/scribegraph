@@ -1,0 +1,1325 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "mrs. anderson",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0005"
+   ],
+   "mentions": [
+    "mrs. anderson"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "doctor",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "clinician advising on pain management and rest"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0004",
+    "t0006",
+    "t0007",
+    "t0009",
+    "t0011",
+    "t0012",
+    "t0014",
+    "t0016",
+    "t0018",
+    "t0019",
+    "t0021",
+    "t0023",
+    "t0029",
+    "t0031",
+    "t0033",
+    "t0035",
+    "t0039",
+    "t0041",
+    "t0043",
+    "t0045",
+    "t0047",
+    "t0049",
+    "t0051",
+    "t0053",
+    "t0055",
+    "t0057",
+    "t0059",
+    "t0061",
+    "t0063",
+    "t0065",
+    "t0067",
+    "t0069",
+    "t0071",
+    "t0073",
+    "t0074",
+    "t0084"
+   ],
+   "mentions": [
+    "clinician",
+    "doctor",
+    "dragon"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "left shoulder pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "onset": "a week",
+    "location": "left shoulder",
+    "severity": "paining a lot",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0014",
+    "t0016",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0022",
+    "t0024"
+   ],
+   "mentions": [
+    "left shoulder pain"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "44-years-old",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "44-years-old"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "female",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "female"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "pain reliever",
+   "type": "MEDICATION",
+   "attributes": {
+    "frequency": "two or three days",
+    "note": "did not help",
+    "status": "current",
+    "dose": "600 milligram",
+    "unit": "mg",
+    "duration": "for a week"
+   },
+   "turn_ids": [
+    "t0010",
+    "t0029",
+    "t0065",
+    "t0076"
+   ],
+   "mentions": [
+    "pain reliever",
+    "tylenol"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "gymnastics class",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "gymnastics class",
+    "context": "possible cause of pain"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "gymnastics class"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "a week",
+   "type": "TIME",
+   "attributes": {
+    "note": "duration of using pain reliever and follow-up"
+   },
+   "turn_ids": [
+    "t0006",
+    "t0007",
+    "t0029",
+    "t0031",
+    "t0032",
+    "t0057",
+    "t0069"
+   ],
+   "mentions": [
+    "a week",
+    "week"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "x-ray",
+   "type": "LAB_TEST",
+   "attributes": {
+    "result": "no broken bone or fracture",
+    "procedure_type": "imaging",
+    "status": "planned",
+    "intent": "evaluate pain improvement"
+   },
+   "turn_ids": [
+    "t0025",
+    "t0068"
+   ],
+   "mentions": [
+    "x-ray"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "joint",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "left",
+    "note": "hurt"
+   },
+   "turn_ids": [
+    "t0026",
+    "t0038",
+    "t0040",
+    "t0043",
+    "t0045",
+    "t0053"
+   ],
+   "mentions": [
+    "joint",
+    "left arm",
+    "right hand"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "ibuprofen",
+   "type": "MEDICATION",
+   "attributes": {
+    "dose": "600 milligram",
+    "unit": "mg",
+    "frequency": "three times a day",
+    "duration": "for a week",
+    "note": "helps with pain"
+   },
+   "turn_ids": [
+    "t0029",
+    "t0076",
+    "t0079"
+   ],
+   "mentions": [
+    "advil",
+    "ibuprofen"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "ice",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "application",
+    "context": "relieve pain"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "ice"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "heat pad",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "relieve pain"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "heat pad"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "carry heavy weights",
+   "type": "ACTIVITY",
+   "attributes": {
+    "status": "planned",
+    "note": "not allowed"
+   },
+   "turn_ids": [
+    "t0048",
+    "t0050"
+   ],
+   "mentions": [
+    "carry heavy weights"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "rest",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "resting",
+    "body_site": "left arm",
+    "duration": "at least three to four weeks"
+   },
+   "turn_ids": [
+    "t0043",
+    "t0045"
+   ],
+   "mentions": [
+    "rest"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "three weeks",
+   "type": "TIME",
+   "attributes": {
+    "note": "duration of rest"
+   },
+   "turn_ids": [
+    "t0057",
+    "t0059",
+    "t0078"
+   ],
+   "mentions": [
+    "three to four weeks",
+    "three weeks"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "patient",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "note": "patient discussing pain management and past surgery"
+   },
+   "turn_ids": [
+    "t0028",
+    "t0030",
+    "t0032",
+    "t0034",
+    "t0036",
+    "t0038",
+    "t0040",
+    "t0042",
+    "t0044",
+    "t0046",
+    "t0048",
+    "t0050",
+    "t0052",
+    "t0054",
+    "t0056",
+    "t0058",
+    "t0060",
+    "t0062",
+    "t0064",
+    "t0066",
+    "t0068",
+    "t0070"
+   ],
+   "mentions": [
+    "patient"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "medications",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0071"
+   ],
+   "mentions": [
+    "medications"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "procedures",
+   "type": "PROCEDURE",
+   "attributes": {
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0071"
+   ],
+   "mentions": [
+    "procedures"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0076",
+    "t0078"
+   ],
+   "mentions": [
+    "pain"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "aleve",
+   "type": "MEDICATION",
+   "attributes": {
+    "note": "alternative to ibuprofen"
+   },
+   "turn_ids": [
+    "t0083"
+   ],
+   "mentions": [
+    "aleve"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "Patient is a 44-year-old female.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "Patient is a 44-year-old female."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "mrs. anderson"
+    ]
+   }
+  },
+  {
+   "id": "n0023",
+   "name": "Patient reports left shoulder pain for a week.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004",
+    "t0006"
+   ],
+   "mentions": [
+    "Patient reports left shoulder pain for a week."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "left shoulder pain"
+    ]
+   }
+  },
+  {
+   "id": "n0024",
+   "name": "Patient took Tylenol for two or three days without relief.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient took Tylenol for two or three days without relief."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Tylenol",
+     "left shoulder pain"
+    ]
+   }
+  },
+  {
+   "id": "n0025",
+   "name": "Left shoulder pain onset during gymnastics class.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012",
+    "t0014"
+   ],
+   "mentions": [
+    "Left shoulder pain onset during gymnastics class."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "left shoulder pain",
+     "gymnastics class"
+    ]
+   }
+  },
+  {
+   "id": "n0026",
+   "name": "Any movement of the left shoulder causes pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Any movement of the left shoulder causes pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "left shoulder pain"
+    ]
+   }
+  },
+  {
+   "id": "n0027",
+   "name": "X-ray shows no broken bone or fracture.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "X-ray shows no broken bone or fracture."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "x-ray"
+    ]
+   }
+  },
+  {
+   "id": "n0028",
+   "name": "Clinician suspects joint injury.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025",
+    "t0027"
+   ],
+   "mentions": [
+    "Clinician suspects joint injury."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "joint"
+    ]
+   }
+  },
+  {
+   "id": "n0029",
+   "name": "Patient should continue using pain reliever, specifically 600 mg of ibuprofen three times a day for a week.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "Patient should continue using pain reliever, specifically 600 mg of ibuprofen three times a day for a week."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain reliever",
+     "ibuprofen"
+    ]
+   }
+  },
+  {
+   "id": "n0030",
+   "name": "Patient had past surgery on their left arm.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "Patient had past surgery on their left arm."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "left arm"
+    ]
+   }
+  },
+  {
+   "id": "n0031",
+   "name": "Clinician does not believe the past surgery on the left arm is related to the current pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "Clinician does not believe the past surgery on the left arm is related to the current pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "left arm",
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0032",
+   "name": "Patient should rest their left arm while it is healing.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0043"
+   ],
+   "mentions": [
+    "Patient should rest their left arm while it is healing."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "left arm"
+    ]
+   }
+  },
+  {
+   "id": "n0033",
+   "name": "Patient should avoid carrying heavy weights for at least three to four weeks.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0049",
+    "t0057"
+   ],
+   "mentions": [
+    "Patient should avoid carrying heavy weights for at least three to four weeks."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "carry heavy weights",
+     "three to four weeks"
+    ]
+   }
+  },
+  {
+   "id": "n0034",
+   "name": "Patient should use their right hand instead of the left arm for the next three to four weeks.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0053",
+    "t0055"
+   ],
+   "mentions": [
+    "Patient should use their right hand instead of the left arm for the next three to four weeks."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "right hand",
+     "three to four weeks"
+    ]
+   }
+  },
+  {
+   "id": "n0035",
+   "name": "Patient should return to the clinician if the pain persists after three weeks.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0059"
+   ],
+   "mentions": [
+    "Patient should return to the clinician if the pain persists after three weeks."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain",
+     "three weeks"
+    ]
+   }
+  },
+  {
+   "id": "n0036",
+   "name": "Clinician suggests taking a further look if the pain does not improve after three weeks.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Clinician suggests taking a further look if the pain does not improve after three weeks."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain",
+     "three weeks"
+    ]
+   }
+  },
+  {
+   "id": "n0037",
+   "name": "Clinician may consider an x-ray if the pain does not improve after three weeks.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0069"
+   ],
+   "mentions": [
+    "Clinician may consider an x-ray if the pain does not improve after three weeks."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "x-ray",
+     "three weeks"
+    ]
+   }
+  },
+  {
+   "id": "n0038",
+   "name": "Patient hopes that ibuprofen helps with pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0076"
+   ],
+   "mentions": [
+    "Patient hopes that ibuprofen helps with pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ibuprofen",
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0039",
+   "name": "Patient inquires about scheduling an earlier appointment if pain persists.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0078"
+   ],
+   "mentions": [
+    "Patient inquires about scheduling an earlier appointment if pain persists."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "appointment",
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0040",
+   "name": "Doctor suggests trying Advil for pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0079"
+   ],
+   "mentions": [
+    "Doctor suggests trying Advil for pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "advil",
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0041",
+   "name": "Doctor recommends Aleve for pain management.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0083"
+   ],
+   "mentions": [
+    "Doctor recommends Aleve for pain management."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "aleve",
+     "pain"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0003",
+   "source_name": "mrs. anderson",
+   "target_name": "left shoulder pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0007",
+   "source_name": "mrs. anderson",
+   "target_name": "gymnastics class",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "mrs. anderson",
+   "target_name": "pain reliever",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0009",
+   "source_name": "mrs. anderson",
+   "target_name": "x-ray",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0001",
+   "source_name": "doctor",
+   "target_name": "mrs. anderson",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0001",
+   "source_name": "left shoulder pain",
+   "target_name": "mrs. anderson",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0002",
+   "source_name": "left shoulder pain",
+   "target_name": "doctor",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0006",
+   "target": "n0001",
+   "source_name": "pain reliever",
+   "target_name": "mrs. anderson",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0007",
+   "target": "n0001",
+   "source_name": "gymnastics class",
+   "target_name": "mrs. anderson",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0009",
+   "target": "n0002",
+   "source_name": "x-ray",
+   "target_name": "doctor",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0006",
+   "source_name": "doctor",
+   "target_name": "pain reliever",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0015",
+   "source_name": "doctor",
+   "target_name": "rest",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0043",
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0014",
+   "source_name": "doctor",
+   "target_name": "carry heavy weights",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0049",
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0010",
+   "source_name": "doctor",
+   "target_name": "joint",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0012",
+   "source_name": "doctor",
+   "target_name": "ice",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0013",
+   "source_name": "doctor",
+   "target_name": "heat pad",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0008",
+   "source_name": "doctor",
+   "target_name": "a week",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0029",
+    "t0031",
+    "t0032",
+    "t0035",
+    "t0047",
+    "t0057"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0016",
+   "source_name": "doctor",
+   "target_name": "three weeks",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0057",
+    "t0059"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0009",
+   "source_name": "doctor",
+   "target_name": "x-ray",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0068"
+   ]
+  },
+  {
+   "source": "n0006",
+   "target": "n0020",
+   "source_name": "pain reliever",
+   "target_name": "pain",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0029",
+    "t0055",
+    "t0065"
+   ]
+  },
+  {
+   "source": "n0011",
+   "target": "n0006",
+   "source_name": "ibuprofen",
+   "target_name": "pain reliever",
+   "relation": "duplicate_therapy_with",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0020",
+   "source_name": "doctor",
+   "target_name": "pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0076",
+    "t0078"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0006",
+   "source_name": "doctor",
+   "target_name": "pain reliever",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0076"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0011",
+   "source_name": "doctor",
+   "target_name": "ibuprofen",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0076",
+    "t0079"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0021",
+   "source_name": "doctor",
+   "target_name": "aleve",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0083"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0019",
+   "source_name": "doctor",
+   "target_name": "procedures",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0018",
+   "source_name": "doctor",
+   "target_name": "medications",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 3,
+  "n_entities_pre_merge": 28,
+  "n_nodes": 41,
+  "n_relations": 27,
+  "seconds": 119.3,
+  "n_findings": 20,
+  "n_findings_raw": 20,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0022",
+   "target": "n0001",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0023",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0024",
+   "target": "n0006",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0024",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0025",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0025",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0026",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0027",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0028",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0029",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0029",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0030",
+   "target": "n0010",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0031",
+   "target": "n0010",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0031",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0032",
+   "target": "n0010",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0043"
+   ]
+  },
+  {
+   "source": "n0033",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0033",
+   "target": "n0016",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  },
+  {
+   "source": "n0034",
+   "target": "n0010",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "n0034",
+   "target": "n0016",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0035",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0035",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0059"
+   ]
+  },
+  {
+   "source": "n0036",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0036",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0037",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0037",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0038",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0076"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0076"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0078"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0011",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0079"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0041",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0083"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  }
+ ]
+}

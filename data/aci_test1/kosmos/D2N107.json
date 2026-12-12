@@ -1,0 +1,797 @@
+{
+ "nodes": [
+  {
+   "id": "test1_19_n0001",
+   "name": "Bryan",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Bryan",
+    "role": "patient",
+    "notes": "Doesn't do any physical activity."
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0038",
+    "t0040",
+    "t0042",
+    "t0043"
+   ],
+   "mentions": [
+    "Bryan",
+    "Bryan's partner",
+    "Bryan's right leg",
+    "patient",
+    "right leg"
+   ]
+  },
+  {
+   "id": "test1_19_n0002",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "physician"
+   },
+   "turn_ids": [
+    "t0011",
+    "t0015",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0035",
+    "t0037",
+    "t0041"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez"
+   ]
+  },
+  {
+   "id": "test1_19_n0003",
+   "name": "Bryan's partner",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Bryan's partner",
+    "relationship": "partners",
+    "notes": "Worried about Bryan's back pain due to Bryan's high pain tolerance."
+   },
+   "turn_ids": [
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026"
+   ],
+   "mentions": [
+    "Bryan's partner",
+    "back pain",
+    "long term injury",
+    "partner",
+    "partners"
+   ]
+  },
+  {
+   "id": "test1_19_n0004",
+   "name": "family history of back pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "turn_ids": [
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024"
+   ],
+   "mentions": [
+    "Bryan",
+    "Bryan's partner"
+   ]
+  },
+  {
+   "id": "test1_19_n0005",
+   "name": "back pain (current)",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "yesterday",
+    "body_site": "low back",
+    "course": "stable",
+    "duration": "about two hours",
+    "impact": "stops Bryan from exercising",
+    "notes": "Sprain suspected."
+   },
+   "turn_ids": [
+    "t0002",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0008",
+    "t0012",
+    "t0014",
+    "t0016",
+    "t0018",
+    "t0020",
+    "t0021",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0028",
+    "t0035",
+    "t0040"
+   ],
+   "mentions": [
+    "Bryan's back",
+    "Bryan's low back",
+    "back pain",
+    "sprained"
+   ]
+  },
+  {
+   "id": "test1_19_n0006",
+   "name": "raking leaves",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "raking leaves",
+    "activity_context": "in Bryan's yard",
+    "activity_status": "former",
+    "notes": "Bryan's back started tightening up after raking leaves"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0007",
+    "t0008",
+    "t0009"
+   ],
+   "mentions": [
+    "hot shower",
+    "laying down",
+    "raking leaves",
+    "sits",
+    "sitting",
+    "standing"
+   ]
+  },
+  {
+   "id": "test1_19_n0007",
+   "name": "physical activity",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "physical activity",
+    "activity_status": "never",
+    "notes": "Bryan normally doesn't do any physical activity"
+   },
+   "turn_ids": [
+    "t0010",
+    "t0011",
+    "t0012"
+   ],
+   "mentions": [
+    "bends over",
+    "physical activity",
+    "yard work"
+   ]
+  },
+  {
+   "id": "test1_19_n0008",
+   "name": "X-ray (of low back)",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "resolved",
+    "notes": "X-ray of Bryan's low back showed everything normal"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "X-ray",
+    "low back"
+   ]
+  },
+  {
+   "id": "test1_19_n0009",
+   "name": "MRI (future)",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "planned",
+    "collection_time": "in two weeks if the back pain is still not improving",
+    "notes": "Dr. Rafael Gomez will consider an MRI if Bryan's back pain does not improve within two weeks"
+   },
+   "turn_ids": [
+    "t0037",
+    "t0040",
+    "t0041"
+   ],
+   "mentions": [
+    "MRI"
+   ]
+  },
+  {
+   "id": "test1_19_n0010",
+   "name": "pins and needles",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "right foot",
+    "onset": "about two hours after raking leaves",
+    "temporality": "intermittent",
+    "notes": "Occurred after Bryan finished raking leaves"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "pins and needles"
+   ]
+  },
+  {
+   "id": "test1_19_n0011",
+   "name": "right foot pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "about two hours later",
+    "body_site": "right foot",
+    "temporality": "intermittent",
+    "notes": "started after Bryan got into Bryan's house"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "Bryan's right foot"
+   ]
+  },
+  {
+   "id": "test1_19_n0012",
+   "name": "follow-up visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "follow-up visit",
+    "procedure_status": "completed",
+    "procedure_location": "office",
+    "procedure_date": "today"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "follow-up visit"
+   ]
+  },
+  {
+   "id": "test1_19_n0013",
+   "name": "Advil (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "two",
+    "route": "oral",
+    "medication_status": "currently taking",
+    "notes": "did not help with back pain"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0006"
+   ],
+   "mentions": [
+    "Advils"
+   ]
+  },
+  {
+   "id": "test1_19_n0014",
+   "name": "ice",
+   "type": "OTHER",
+   "class": "Observation",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "ice"
+   ]
+  },
+  {
+   "id": "test1_19_n0015",
+   "name": "husband",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "role": "patient",
+    "relationship": "married",
+    "notes": "does not do any physical activity",
+    "name": "husband"
+   },
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "husband"
+   ]
+  },
+  {
+   "id": "test1_19_n0016",
+   "name": "low back pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "past few weeks",
+    "severity": "mild",
+    "temporality": "intermittent",
+    "body_site": "low back",
+    "impact": "hurts a little bit when Bryan bends over"
+   },
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "low back"
+   ]
+  },
+  {
+   "id": "test1_19_n0017",
+   "name": "meloxicam (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "about to start"
+   },
+   "turn_ids": [
+    "t0035",
+    "t0036",
+    "t0037"
+   ],
+   "mentions": [
+    "meloxicam"
+   ]
+  },
+  {
+   "id": "test1_19_n0018",
+   "name": "physical therapy",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "physical therapy",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "low back"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "PT",
+    "physical therapy"
+   ]
+  },
+  {
+   "id": "test1_19_n0019",
+   "name": "stretches",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "stretches",
+    "activity_context": "during physical therapy"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "stretches"
+   ]
+  },
+  {
+   "id": "test1_19_n0020",
+   "name": "exercises",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "exercises",
+    "activity_context": "during physical therapy"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "exercises"
+   ]
+  },
+  {
+   "id": "test1_19_n0021",
+   "name": "surgery (past)",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_subject": "Bryan",
+    "procedure_status": "completed",
+    "procedure_date": "yesterday",
+    "procedure_body_site": "back",
+    "notes": "Bryan's partner thinks Bryan should have an MRI now due to persistent back pain."
+   },
+   "turn_ids": [
+    "t0040"
+   ],
+   "mentions": [
+    "surgery"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_19_n0001",
+   "target": "test1_19_n0002",
+   "source_name": "Bryan",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "has_provider",
+   "explanation": "Dr. Rafael Gomez is Bryan's provider as he is conducting the consultation.",
+   "evidence_turn_ids": [
+    "t0011",
+    "t0015"
+   ]
+  },
+  {
+   "source": "test1_19_n0001",
+   "target": "test1_19_n0005",
+   "source_name": "Bryan",
+   "target_name": "back pain (current)",
+   "relation": "has_symptom",
+   "explanation": "Bryan reports having back pain after raking leaves.",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0005",
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_19_n0001",
+   "target": "test1_19_n0006",
+   "source_name": "Bryan",
+   "target_name": "raking leaves",
+   "relation": "denies_activity",
+   "explanation": "Bryan normally does not do any physical activity.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_19_n0001",
+   "target": "test1_19_n0010",
+   "source_name": "Bryan",
+   "target_name": "pins and needles",
+   "relation": "has_symptom",
+   "explanation": "Bryan experienced pins and needles in his right foot.",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "test1_19_n0001",
+   "target": "test1_19_n0014",
+   "source_name": "Bryan",
+   "target_name": "ice",
+   "relation": "denies_observation",
+   "explanation": "Bryan denied that ice helped the back pain.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_19_n0001",
+   "target": "test1_19_n0016",
+   "source_name": "Bryan",
+   "target_name": "low back pain",
+   "relation": "has_symptom",
+   "explanation": "Bryan has low back pain.",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0005",
+    "t0006",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0038",
+    "t0039",
+    "t0040",
+    "t0041",
+    "t0042",
+    "t0043"
+   ]
+  },
+  {
+   "source": "test1_19_n0001",
+   "target": "test1_19_n0017",
+   "source_name": "Bryan",
+   "target_name": "meloxicam (new)",
+   "relation": "has_medication",
+   "explanation": "Bryan is about to start taking meloxicam.",
+   "evidence_turn_ids": [
+    "t0035",
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_19_n0001",
+   "target": "test1_19_n0018",
+   "source_name": "Bryan",
+   "target_name": "physical therapy",
+   "relation": "has_procedure",
+   "explanation": "Bryan is scheduled to undergo physical therapy.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_19_n0001",
+   "target": "test1_19_n0019",
+   "source_name": "Bryan",
+   "target_name": "stretches",
+   "relation": "has_activity",
+   "explanation": "Bryan is expected to perform stretches during physical therapy.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_19_n0001",
+   "target": "test1_19_n0020",
+   "source_name": "Bryan",
+   "target_name": "exercises",
+   "relation": "has_activity",
+   "explanation": "Bryan is expected to perform exercises during physical therapy.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_19_n0002",
+   "target": "test1_19_n0008",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "X-ray (of low back)",
+   "relation": "ordered_test",
+   "explanation": "Dr. Rafael Gomez ordered an X-ray of Bryan's low back.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_19_n0002",
+   "target": "test1_19_n0009",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "MRI (future)",
+   "relation": "ordered_test",
+   "explanation": "Dr. Rafael Gomez considered ordering an MRI if Bryan's back pain does not improve.",
+   "evidence_turn_ids": [
+    "t0037",
+    "t0041"
+   ]
+  },
+  {
+   "source": "test1_19_n0002",
+   "target": "test1_19_n0017",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "meloxicam (new)",
+   "relation": "prescribed",
+   "explanation": "Dr. Rafael Gomez prescribes meloxicam to Bryan.",
+   "evidence_turn_ids": [
+    "t0035",
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_19_n0002",
+   "target": "test1_19_n0018",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "physical therapy",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends physical therapy to Bryan.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_19_n0019",
+   "target": "test1_19_n0002",
+   "source_name": "stretches",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents the recommendation for physical therapy and exercises.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_19_n0020",
+   "target": "test1_19_n0002",
+   "source_name": "exercises",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents the discussion about potential surgery.",
+   "evidence_turn_ids": [
+    "t0040",
+    "t0041"
+   ]
+  },
+  {
+   "source": "test1_19_n0008",
+   "target": "test1_19_n0005",
+   "source_name": "X-ray (of low back)",
+   "target_name": "back pain (current)",
+   "relation": "supports_diagnosis_of",
+   "explanation": "The X-ray of Bryan's low back supports the diagnosis of the current back pain.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_19_n0009",
+   "target": "test1_19_n0005",
+   "source_name": "MRI (future)",
+   "target_name": "back pain (current)",
+   "relation": "rules_out",
+   "explanation": "The future MRI is considered to rule out further issues related to the current back pain.",
+   "evidence_turn_ids": [
+    "t0037",
+    "t0041"
+   ]
+  },
+  {
+   "source": "test1_19_n0005",
+   "target": "test1_19_n0010",
+   "source_name": "back pain (current)",
+   "target_name": "pins and needles",
+   "relation": "associated_with",
+   "explanation": "Bryan's current back pain is associated with the pins and needles sensation in the right foot.",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0005"
+   ]
+  },
+  {
+   "source": "test1_19_n0003",
+   "target": "test1_19_n0002",
+   "source_name": "Bryan's partner",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "evaluated_by",
+   "explanation": "Bryan's partner is evaluated by Dr. Rafael Gomez during the encounter.",
+   "evidence_turn_ids": [
+    "t0021",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_19_n0002",
+   "target": "test1_19_n0013",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "Advil (current)",
+   "relation": "prescribed",
+   "explanation": "Dr. Rafael Gomez prescribed Advil to Bryan.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_19_n0002",
+   "target": "test1_19_n0014",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "ice",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez noted that Bryan applied ice to the back pain.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_19_n0003",
+   "target": "test1_19_n0005",
+   "source_name": "Bryan's partner",
+   "target_name": "back pain (current)",
+   "relation": "has_condition",
+   "explanation": "Bryan's partner reports that Bryan has back pain.",
+   "evidence_turn_ids": [
+    "t0024",
+    "t0040"
+   ]
+  },
+  {
+   "source": "test1_19_n0003",
+   "target": "test1_19_n0006",
+   "source_name": "Bryan's partner",
+   "target_name": "raking leaves",
+   "relation": "denies_activity",
+   "explanation": "Bryan's partner reports that Bryan normally does not do any physical activity.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_19_n0003",
+   "target": "test1_19_n0008",
+   "source_name": "Bryan's partner",
+   "target_name": "X-ray (of low back)",
+   "relation": "has_lab_test",
+   "explanation": "Bryan's partner suggests that Bryan should have an MRI now.",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "test1_19_n0003",
+   "target": "test1_19_n0010",
+   "source_name": "Bryan's partner",
+   "target_name": "pins and needles",
+   "relation": "has_symptom",
+   "explanation": "Bryan's partner reports that Bryan experienced pins and needles in the right foot.",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  }
+ ]
+}

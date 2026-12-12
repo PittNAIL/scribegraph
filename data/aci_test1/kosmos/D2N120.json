@@ -1,0 +1,1619 @@
+{
+ "nodes": [
+  {
+   "id": "test1_32_n0001",
+   "name": "Larry",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Larry",
+    "role": "patient",
+    "hobbies": "playing golf",
+    "notes": "has gained weight due to back pain, difficulty being active."
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0006",
+    "t0010",
+    "t0016",
+    "t0018",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0024",
+    "t0026",
+    "t0027",
+    "t0029",
+    "t0030",
+    "t0032",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0038",
+    "t0039",
+    "t0040",
+    "t0041",
+    "t0042",
+    "t0043",
+    "t0044",
+    "t0045",
+    "t0046",
+    "t0047",
+    "t0048"
+   ],
+   "mentions": [
+    "Larry",
+    "patient"
+   ]
+  },
+  {
+   "id": "test1_32_n0002",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "clinician"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0005",
+    "t0021",
+    "t0025",
+    "t0033",
+    "t0035",
+    "t0037",
+    "t0039",
+    "t0045"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez",
+    "clinician",
+    "primary care doctor"
+   ]
+  },
+  {
+   "id": "test1_32_n0003",
+   "name": "back pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "couple of years ago",
+    "body_site": "back",
+    "impact": "stops Larry from exercising, has set Larry back from getting into golf."
+   },
+   "turn_ids": [
+    "t0002",
+    "t0006",
+    "t0008",
+    "t0010",
+    "t0012",
+    "t0016",
+    "t0022",
+    "t0024",
+    "t0026",
+    "t0027",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0043"
+   ],
+   "mentions": [
+    "back pain",
+    "chronic lumbar back pain",
+    "l4 l5 herniated disk",
+    "nerve impingement",
+    "radiculopathy",
+    "tingling"
+   ]
+  },
+  {
+   "id": "test1_32_n0004",
+   "name": "numbness and tingling in right leg",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "numbness and tingling",
+    "value_text": "present in right leg and foot",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0008",
+    "t0012"
+   ],
+   "mentions": [
+    "big toe",
+    "foot",
+    "numbness",
+    "right leg",
+    "tingling"
+   ]
+  },
+  {
+   "id": "test1_32_n0005",
+   "name": "chronic lumbar back pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "chronic",
+    "body_site": "lumbar spine",
+    "duration": "couple of years",
+    "impact": "difficulty being active, has led to weight gain."
+   },
+   "turn_ids": [
+    "t0035",
+    "t0037"
+   ],
+   "mentions": [
+    "chronic lumbar back pain",
+    "disk herniation",
+    "l4 l5 disk space",
+    "l4 l5 herniated disk",
+    "midline tenderness",
+    "nerve impingement",
+    "radiculopathy",
+    "tingling"
+   ]
+  },
+  {
+   "id": "test1_32_n0006",
+   "name": "spinal injection",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "spinal injection",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "pain relief",
+    "procedure_body_site": "lumbar spine",
+    "procedure_approach": "under fluoroscopy",
+    "procedure_performer": "primary care doctor",
+    "procedure_location": "outpatient clinic",
+    "procedure_outcome": "help the inflammation that is causing the pain",
+    "notes": "monitor patient response and schedule up to four times a year"
+   },
+   "turn_ids": [
+    "t0022",
+    "t0037",
+    "t0039",
+    "t0045"
+   ],
+   "mentions": [
+    "injection",
+    "physical therapy",
+    "spinal injection"
+   ]
+  },
+  {
+   "id": "test1_32_n0007",
+   "name": "follow-up visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "follow-up visit",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "evaluate chronic lumbar back pain",
+    "notes": "initiated due to recommendation from primary care doctor"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "follow-up visit"
+   ]
+  },
+  {
+   "id": "test1_32_n0008",
+   "name": "moving furniture",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "moving furniture",
+    "activity_context": "one weekend",
+    "activity_status": "former"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "moving furniture"
+   ]
+  },
+  {
+   "id": "test1_32_n0009",
+   "name": "sharp stabbing pain",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "back pain",
+    "value_text": "sharp stabbing pain",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "sharp stabbing pain"
+   ]
+  },
+  {
+   "id": "test1_32_n0010",
+   "name": "right leg",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "location of pain",
+    "value_text": "right leg",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "right leg"
+   ]
+  },
+  {
+   "id": "test1_32_n0011",
+   "name": "sit down",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "sit down",
+    "activity_context": "when experiencing back pain",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "sit down"
+   ]
+  },
+  {
+   "id": "test1_32_n0012",
+   "name": "weakness",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no",
+    "status": "resolved"
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "weakness"
+   ]
+  },
+  {
+   "id": "test1_32_n0013",
+   "name": "surgery",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_subject": "the patient",
+    "procedure_date": "in the past",
+    "notes": "patient would like to avoid surgery"
+   },
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "surgery"
+   ]
+  },
+  {
+   "id": "test1_32_n0014",
+   "name": "weight",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "weight gain",
+    "value_text": "gained some weight",
+    "context": "over the past years due to back pain"
+   },
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "weight"
+   ]
+  },
+  {
+   "id": "test1_32_n0015",
+   "name": "Larry",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Larry",
+    "hobbies": "playing golf"
+   },
+   "turn_ids": [
+    "t0025",
+    "t0026"
+   ],
+   "mentions": [
+    "Larry"
+   ]
+  },
+  {
+   "id": "test1_32_n0016",
+   "name": "playing golf",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "playing golf",
+    "activity_status": "former",
+    "activity_context": "learning it",
+    "notes": "back pain has made it difficult to continue"
+   },
+   "turn_ids": [
+    "t0025",
+    "t0026",
+    "t0027"
+   ],
+   "mentions": [
+    "golf"
+   ]
+  },
+  {
+   "id": "test1_32_n0017",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "clinician"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez"
+   ]
+  },
+  {
+   "id": "test1_32_n0018",
+   "name": "family history of spine conditions",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no",
+    "body_site": "spine"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "family members",
+    "spine conditions"
+   ]
+  },
+  {
+   "id": "test1_32_n0019",
+   "name": "Larry",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Larry",
+    "role": "patient",
+    "hobbies": "playing golf",
+    "notes": "has back pain and difficulty with physical activities due to it"
+   },
+   "turn_ids": [
+    "t0033",
+    "t0035"
+   ],
+   "mentions": [
+    "Larry"
+   ]
+  },
+  {
+   "id": "test1_32_n0020",
+   "name": "right-sided lumbar paravertebral tenderness",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "right-sided lumbar paravertebral",
+    "impact": "causes pain when bending forward"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "right-sided lumbar paravertebral tenderness"
+   ]
+  },
+  {
+   "id": "test1_32_n0021",
+   "name": "painful movement",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "persistent",
+    "body_site": "lumbar spine",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "painful"
+   ]
+  },
+  {
+   "id": "test1_32_n0022",
+   "name": "physical exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "neurological examination",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "lumbar spine",
+    "procedure_location": "outpatient clinic"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "lumbar flexion",
+    "supine straight leg test"
+   ]
+  },
+  {
+   "id": "test1_32_n0023",
+   "name": "decreased sensation to light touch (right lateral thigh)",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "decreased sensation to light touch",
+    "value_text": "decreased sensation",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "decreased sensation to light touch",
+    "l4 dermatome",
+    "right lateral thigh"
+   ]
+  },
+  {
+   "id": "test1_32_n0024",
+   "name": "symmetrical reflexes",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "reflexes",
+    "value_text": "symmetrical reflexes",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "achilles reflexes",
+    "patellar",
+    "symmetrical"
+   ]
+  },
+  {
+   "id": "test1_32_n0025",
+   "name": "MRI",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "interpretation": "shows disk herniation with nerve impingement",
+    "status": "completed"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "mri"
+   ],
+   "cui": "C0024485"
+  },
+  {
+   "id": "test1_32_n0026",
+   "name": "corticosteroid (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "route": "injection",
+    "indication": "for the inflammation that is causing the pain",
+    "medication_status": "about to start"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "corticosteroid"
+   ]
+  },
+  {
+   "id": "test1_32_n0027",
+   "name": "spinal vertebrae",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "disks that sit between spinal vertebrae",
+    "value_text": "one of Larry's disks is bulging out",
+    "context": "MRI results"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "spinal vertebrae"
+   ]
+  },
+  {
+   "id": "test1_32_n0028",
+   "name": "bulging out",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "disk bulging out",
+    "value_text": "bulging out",
+    "context": "MRI results"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "bulging out"
+   ]
+  },
+  {
+   "id": "test1_32_n0029",
+   "name": "pinching on some nerves",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "nerve impingement",
+    "value_text": "pinching on some nerves",
+    "context": "MRI results"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "pinching on some nerves"
+   ]
+  },
+  {
+   "id": "test1_32_n0030",
+   "name": "leg",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "tingling sensation",
+    "value_text": "tingling in Larry's leg",
+    "context": "neurological examination"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "leg"
+   ]
+  },
+  {
+   "id": "test1_32_n0031",
+   "name": "lumbar spine",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "neurological examination",
+    "value_text": "decreased sensation to light touch at the right lateral thigh at l4 dermatome",
+    "context": "during visit",
+    "notes": "spinal injection recommended"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "lumbar spine"
+   ]
+  },
+  {
+   "id": "test1_32_n0032",
+   "name": "fluoroscopy",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "fluoroscopy",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "lumbar spine",
+    "procedure_approach": "x-ray",
+    "procedure_performer": "Dr. Rafael Gomez",
+    "procedure_outcome": "help localize to the exact area of pain"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "fluoroscopy"
+   ]
+  },
+  {
+   "id": "test1_32_n0033",
+   "name": "x-ray",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "fluoroscopy",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "lumbar spine",
+    "procedure_approach": "x-ray",
+    "procedure_performer": "Dr. Rafael Gomez",
+    "procedure_outcome": "help localize to the exact area of pain"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "x-ray"
+   ]
+  },
+  {
+   "id": "test1_32_n0034",
+   "name": "inflammation",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "body_site": "lumbar spine",
+    "impact": "causing pain"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "inflammation"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_32_n0001",
+   "target": "test1_32_n0002",
+   "source_name": "Larry",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "has_provider",
+   "explanation": "Dr. Rafael Gomez is the clinician providing care to Larry.",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0021"
+   ]
+  },
+  {
+   "source": "test1_32_n0001",
+   "target": "test1_32_n0003",
+   "source_name": "Larry",
+   "target_name": "back pain",
+   "relation": "has_condition",
+   "explanation": "Larry has been experiencing chronic lumbar back pain for a couple of years.",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0001",
+   "target": "test1_32_n0011",
+   "source_name": "Larry",
+   "target_name": "sit down",
+   "relation": "denies_activity",
+   "explanation": "Larry currently avoids sitting down due to back pain.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_32_n0001",
+   "target": "test1_32_n0016",
+   "source_name": "Larry",
+   "target_name": "playing golf",
+   "relation": "denies_activity",
+   "explanation": "Larry is unable to play golf due to his back pain.",
+   "evidence_turn_ids": [
+    "t0025",
+    "t0026",
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_32_n0001",
+   "target": "test1_32_n0018",
+   "source_name": "Larry",
+   "target_name": "family history of spine conditions",
+   "relation": "denies_family_history_of",
+   "explanation": "Larry explicitly denies having a family history of spine conditions.",
+   "evidence_turn_ids": [
+    "t0029",
+    "t0030"
+   ]
+  },
+  {
+   "source": "test1_32_n0001",
+   "target": "test1_32_n0021",
+   "source_name": "Larry",
+   "target_name": "painful movement",
+   "relation": "has_symptom",
+   "explanation": "Larry reports painful movement as a symptom.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_32_n0001",
+   "target": "test1_32_n0022",
+   "source_name": "Larry",
+   "target_name": "physical exam",
+   "relation": "has_procedure",
+   "explanation": "Larry underwent a physical exam.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0001",
+   "target": "test1_32_n0023",
+   "source_name": "Larry",
+   "target_name": "decreased sensation to light touch (right lateral thigh)",
+   "relation": "has_observation",
+   "explanation": "Larry has decreased sensation to light touch on the right lateral thigh.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0001",
+   "target": "test1_32_n0024",
+   "source_name": "Larry",
+   "target_name": "symmetrical reflexes",
+   "relation": "has_observation",
+   "explanation": "Larry has symmetrical reflexes.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0001",
+   "target": "test1_32_n0025",
+   "source_name": "Larry",
+   "target_name": "MRI",
+   "relation": "has_lab_test",
+   "explanation": "Larry had an MRI.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0001",
+   "target": "test1_32_n0027",
+   "source_name": "Larry",
+   "target_name": "spinal vertebrae",
+   "relation": "has_observation",
+   "explanation": "Larry's MRI showed one of his disks is bulging out.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0001",
+   "target": "test1_32_n0028",
+   "source_name": "Larry",
+   "target_name": "bulging out",
+   "relation": "has_observation",
+   "explanation": "Larry's MRI showed the disk is pinching on some nerves.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0001",
+   "target": "test1_32_n0030",
+   "source_name": "Larry",
+   "target_name": "leg",
+   "relation": "has_observation",
+   "explanation": "Larry's neurological examination showed decreased sensation to light touch at the right lateral thigh at L4 dermatome.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0001",
+   "target": "test1_32_n0031",
+   "source_name": "Larry",
+   "target_name": "lumbar spine",
+   "relation": "has_observation",
+   "explanation": "Larry's neurological examination involved the lumbar spine.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0001",
+   "target": "test1_32_n0032",
+   "source_name": "Larry",
+   "target_name": "fluoroscopy",
+   "relation": "has_procedure",
+   "explanation": "Dr. Rafael Gomez plans to perform a spinal injection with fluoroscopy for Larry.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0001",
+   "target": "test1_32_n0033",
+   "source_name": "Larry",
+   "target_name": "x-ray",
+   "relation": "has_procedure",
+   "explanation": "Dr. Rafael Gomez plans to perform a spinal injection under fluoroscopy (which uses x-ray) for Larry.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0001",
+   "target": "test1_32_n0034",
+   "source_name": "Larry",
+   "target_name": "inflammation",
+   "relation": "has_condition",
+   "explanation": "Larry has inflammation in his lumbar spine causing pain.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0014",
+   "target": "test1_32_n0002",
+   "source_name": "weight",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents Larry's weight gain due to back pain.",
+   "evidence_turn_ids": [
+    "t0024",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0022",
+   "target": "test1_32_n0002",
+   "source_name": "physical exam",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the physical exam findings.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0023",
+   "target": "test1_32_n0002",
+   "source_name": "decreased sensation to light touch (right lateral thigh)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the observation of decreased sensation to light touch.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0024",
+   "target": "test1_32_n0002",
+   "source_name": "symmetrical reflexes",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the observation of symmetrical reflexes.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0025",
+   "target": "test1_32_n0002",
+   "source_name": "MRI",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the MRI results.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0026",
+   "target": "test1_32_n0002",
+   "source_name": "corticosteroid (current)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the observation of spinal vertebrae.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0027",
+   "target": "test1_32_n0002",
+   "source_name": "spinal vertebrae",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the observation of a bulging disk.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0028",
+   "target": "test1_32_n0002",
+   "source_name": "bulging out",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the observation of nerve impingement.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0029",
+   "target": "test1_32_n0002",
+   "source_name": "pinching on some nerves",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the observation of tingling in the leg.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0030",
+   "target": "test1_32_n0002",
+   "source_name": "leg",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the observation of decreased sensation in the lumbar spine.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0032",
+   "target": "test1_32_n0002",
+   "source_name": "fluoroscopy",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the use of fluoroscopy during the procedure.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0033",
+   "target": "test1_32_n0002",
+   "source_name": "x-ray",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents the x-ray procedure for the patient.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0034",
+   "target": "test1_32_n0002",
+   "source_name": "inflammation",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents the presence of inflammation in the patient.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0003",
+   "target": "test1_32_n0004",
+   "source_name": "back pain",
+   "target_name": "numbness and tingling in right leg",
+   "relation": "causes",
+   "explanation": "Back pain causes numbness and tingling in the right leg.",
+   "evidence_turn_ids": [
+    "t0012",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0003",
+   "target": "test1_32_n0010",
+   "source_name": "back pain",
+   "target_name": "right leg",
+   "relation": "causes",
+   "explanation": "Back pain causes pain in the right leg.",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "test1_32_n0015",
+   "target": "test1_32_n0003",
+   "source_name": "Larry",
+   "target_name": "back pain",
+   "relation": "has_symptom",
+   "explanation": "Larry has back pain as a symptom.",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0006",
+    "t0008",
+    "t0022",
+    "t0024",
+    "t0026",
+    "t0027",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0025",
+   "target": "test1_32_n0003",
+   "source_name": "MRI",
+   "target_name": "back pain",
+   "relation": "supports_diagnosis_of",
+   "explanation": "The MRI results support the diagnosis of chronic lumbar back pain.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0026",
+   "target": "test1_32_n0005",
+   "source_name": "corticosteroid (current)",
+   "target_name": "chronic lumbar back pain",
+   "relation": "treats",
+   "explanation": "The corticosteroid injection is intended to treat the inflammation causing Larry's chronic lumbar back pain.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0015",
+   "target": "test1_32_n0016",
+   "source_name": "Larry",
+   "target_name": "playing golf",
+   "relation": "has_activity",
+   "explanation": "Larry used to play golf but has found it difficult due to his back pain.",
+   "evidence_turn_ids": [
+    "t0025",
+    "t0026",
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_32_n0019",
+   "target": "test1_32_n0020",
+   "source_name": "Larry",
+   "target_name": "right-sided lumbar paravertebral tenderness",
+   "relation": "has_condition",
+   "explanation": "Larry has right-sided lumbar paravertebral tenderness.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_32_n0019",
+   "target": "test1_32_n0021",
+   "source_name": "Larry",
+   "target_name": "painful movement",
+   "relation": "has_condition",
+   "explanation": "Larry experiences painful movement.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_32_n0025",
+   "target": "test1_32_n0034",
+   "source_name": "MRI",
+   "target_name": "inflammation",
+   "relation": "supports_diagnosis_of",
+   "explanation": "The MRI results support the diagnosis of inflammation.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0026",
+   "target": "test1_32_n0034",
+   "source_name": "corticosteroid (current)",
+   "target_name": "inflammation",
+   "relation": "treats",
+   "explanation": "The corticosteroid is indicated to treat the inflammation.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0001",
+   "target": "test1_32_n0008",
+   "source_name": "Larry",
+   "target_name": "moving furniture",
+   "relation": "has_activity",
+   "explanation": "Larry mentions moving furniture one weekend, which is an activity he performed.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_32_n0001",
+   "target": "test1_32_n0009",
+   "source_name": "Larry",
+   "target_name": "sharp stabbing pain",
+   "relation": "has_observation",
+   "explanation": "Larry reports having sharp stabbing pain in his back, which extends to his right leg.",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "test1_32_n0001",
+   "target": "test1_32_n0010",
+   "source_name": "Larry",
+   "target_name": "right leg",
+   "relation": "has_observation",
+   "explanation": "Larry reports having sharp stabbing pain in his back, which extends to his right leg.",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "test1_32_n0001",
+   "target": "test1_32_n0012",
+   "source_name": "Larry",
+   "target_name": "weakness",
+   "relation": "denies_condition",
+   "explanation": "Larry denies having any weakness.",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "test1_32_n0004",
+   "target": "test1_32_n0002",
+   "source_name": "numbness and tingling in right leg",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents Larry's numbness and tingling in his right leg.",
+   "evidence_turn_ids": [
+    "t0012",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0002",
+   "target": "test1_32_n0009",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "sharp stabbing pain",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez is documenting the sharp stabbing pain in Larry's back during the visit.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_32_n0002",
+   "target": "test1_32_n0010",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "right leg",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez is documenting the presence of right-sided lumbar paravertebral tenderness during the visit.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_32_n0015",
+   "target": "test1_32_n0005",
+   "source_name": "Larry",
+   "target_name": "chronic lumbar back pain",
+   "relation": "has_condition",
+   "explanation": "Larry has chronic lumbar back pain.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0015",
+   "target": "test1_32_n0006",
+   "source_name": "Larry",
+   "target_name": "spinal injection",
+   "relation": "has_procedure",
+   "explanation": "Larry is scheduled to undergo a spinal injection.",
+   "evidence_turn_ids": [
+    "t0037",
+    "t0039",
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_32_n0015",
+   "target": "test1_32_n0008",
+   "source_name": "Larry",
+   "target_name": "moving furniture",
+   "relation": "has_activity",
+   "explanation": "Larry mentions moving furniture one weekend, which is an activity he performed.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_32_n0015",
+   "target": "test1_32_n0009",
+   "source_name": "Larry",
+   "target_name": "sharp stabbing pain",
+   "relation": "has_observation",
+   "explanation": "Larry reports experiencing a sharp stabbing pain in his back.",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "test1_32_n0015",
+   "target": "test1_32_n0010",
+   "source_name": "Larry",
+   "target_name": "right leg",
+   "relation": "has_observation",
+   "explanation": "Larry reports that the back pain goes down to his right leg.",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "test1_32_n0015",
+   "target": "test1_32_n0018",
+   "source_name": "Larry",
+   "target_name": "family history of spine conditions",
+   "relation": "has_condition",
+   "explanation": "Larry has midline tenderness at L4-L5 disk space with right-sided lumbar paravertebral tenderness.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_32_n0015",
+   "target": "test1_32_n0024",
+   "source_name": "Larry",
+   "target_name": "symmetrical reflexes",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez noted that Larry's patellar and Achilles reflexes are symmetrical during the visit.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0015",
+   "target": "test1_32_n0025",
+   "source_name": "Larry",
+   "target_name": "MRI",
+   "relation": "has_lab_test",
+   "explanation": "Larry's MRI was completed and showed disk herniation with nerve impingement.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0015",
+   "target": "test1_32_n0028",
+   "source_name": "Larry",
+   "target_name": "bulging out",
+   "relation": "has_observation",
+   "explanation": "Larry has a tingling sensation in his leg, as noted during the neurological examination.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0015",
+   "target": "test1_32_n0030",
+   "source_name": "Larry",
+   "target_name": "leg",
+   "relation": "has_observation",
+   "explanation": "Larry has decreased sensation to light touch at the right lateral thigh at L4 dermatome, as noted during the neurological examination.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0015",
+   "target": "test1_32_n0032",
+   "source_name": "Larry",
+   "target_name": "fluoroscopy",
+   "relation": "has_procedure",
+   "explanation": "Larry is recommended to undergo a spinal injection with corticosteroid under fluoroscopy, which involves an x-ray approach.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0015",
+   "target": "test1_32_n0034",
+   "source_name": "Larry",
+   "target_name": "inflammation",
+   "relation": "has_condition",
+   "explanation": "Larry has active inflammation in his lumbar spine that is causing pain.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0017",
+   "target": "test1_32_n0006",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "spinal injection",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommended a spinal injection with a corticosteroid.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0020",
+   "target": "test1_32_n0017",
+   "source_name": "right-sided lumbar paravertebral tenderness",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the presence of painful movement during the physical exam.",
+   "evidence_turn_ids": [
+    "t0036",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0021",
+   "target": "test1_32_n0017",
+   "source_name": "painful movement",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the physical exam findings including lumbar flexion and supine straight leg test.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0022",
+   "target": "test1_32_n0017",
+   "source_name": "physical exam",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the observation of decreased sensation to light touch during the neurological examination.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0023",
+   "target": "test1_32_n0017",
+   "source_name": "decreased sensation to light touch (right lateral thigh)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the observation of symmetrical reflexes during the neurological examination.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0024",
+   "target": "test1_32_n0017",
+   "source_name": "symmetrical reflexes",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the MRI results showing disk herniation with nerve impingement.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0025",
+   "target": "test1_32_n0017",
+   "source_name": "MRI",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the observation of spinal vertebrae from the MRI results.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0026",
+   "target": "test1_32_n0017",
+   "source_name": "corticosteroid (current)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the observation of a bulging disk from the MRI results.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0027",
+   "target": "test1_32_n0017",
+   "source_name": "spinal vertebrae",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the observation of pinching on some nerves from the MRI results.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0028",
+   "target": "test1_32_n0017",
+   "source_name": "bulging out",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the observation of tingling in the leg during the neurological examination.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0017",
+   "target": "test1_32_n0031",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "lumbar spine",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez notes the observation of decreased sensation to light touch at the right lateral thigh at L4 dermatome during the neurological examination.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0032",
+   "target": "test1_32_n0017",
+   "source_name": "fluoroscopy",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "The procedure of fluoroscopy is documented by Dr. Rafael Gomez.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0033",
+   "target": "test1_32_n0017",
+   "source_name": "x-ray",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "The procedure of x-ray is documented by Dr. Rafael Gomez.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0019",
+   "target": "test1_32_n0003",
+   "source_name": "Larry",
+   "target_name": "back pain",
+   "relation": "has_symptom",
+   "explanation": "Larry reports numbness and tingling in the right leg and foot.",
+   "evidence_turn_ids": [
+    "t0012",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0019",
+   "target": "test1_32_n0006",
+   "source_name": "Larry",
+   "target_name": "spinal injection",
+   "relation": "has_procedure",
+   "explanation": "Larry is scheduled to undergo a spinal injection.",
+   "evidence_turn_ids": [
+    "t0037",
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_32_n0019",
+   "target": "test1_32_n0012",
+   "source_name": "Larry",
+   "target_name": "weakness",
+   "relation": "denies_condition",
+   "explanation": "The patient explicitly denies having weakness.",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "test1_32_n0019",
+   "target": "test1_32_n0013",
+   "source_name": "Larry",
+   "target_name": "surgery",
+   "relation": "has_procedure",
+   "explanation": "The patient has considered surgery in the past, but would like to avoid it.",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "test1_32_n0019",
+   "target": "test1_32_n0014",
+   "source_name": "Larry",
+   "target_name": "weight",
+   "relation": "has_observation",
+   "explanation": "The patient has gained weight over the past years due to back pain.",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "test1_32_n0019",
+   "target": "test1_32_n0023",
+   "source_name": "Larry",
+   "target_name": "decreased sensation to light touch (right lateral thigh)",
+   "relation": "has_observation",
+   "explanation": "The patient has symmetrical reflexes during the neurological examination.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0019",
+   "target": "test1_32_n0029",
+   "source_name": "Larry",
+   "target_name": "pinching on some nerves",
+   "relation": "has_observation",
+   "explanation": "The clinician mentions that the MRI shows disk herniation with nerve impingement, indicating that Larry has this observation.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0019",
+   "target": "test1_32_n0030",
+   "source_name": "Larry",
+   "target_name": "leg",
+   "relation": "has_observation",
+   "explanation": "The clinician mentions that Larry has decreased sensation to light touch at the right lateral thigh at L4 dermatome, indicating that Larry has this observation.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0019",
+   "target": "test1_32_n0032",
+   "source_name": "Larry",
+   "target_name": "fluoroscopy",
+   "relation": "has_procedure",
+   "explanation": "The clinician mentions that the fluoroscopy (which is an x-ray) will be used to help localize the exact area of pain, indicating that Larry is scheduled for this procedure.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_32_n0019",
+   "target": "test1_32_n0034",
+   "source_name": "Larry",
+   "target_name": "inflammation",
+   "relation": "has_condition",
+   "explanation": "The clinician states that the inflammation is causing Larry's pain, indicating that Larry has this condition.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  }
+ ]
+}

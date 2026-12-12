@@ -1,0 +1,1209 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "Judy Gomez",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0031",
+    "t0033"
+   ],
+   "mentions": [
+    "Judy Gomez"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "will see patient in three months"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0003",
+    "t0009",
+    "t0017",
+    "t0023",
+    "t0031",
+    "t0032"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "joints",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "ongoing management",
+    "side": "multiple"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0009",
+    "t0025",
+    "t0026"
+   ],
+   "mentions": [
+    "feet joints",
+    "joint pain",
+    "joints",
+    "psoriatic arthritis"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "prednisone",
+   "type": "MEDICATION",
+   "attributes": {
+    "dose": "one",
+    "status": "current",
+    "note": "decreasing dose"
+   },
+   "turn_ids": [
+    "t0003",
+    "t0004",
+    "t0006",
+    "t0009",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0031"
+   ],
+   "mentions": [
+    "prednisone"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "feet",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "pain"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "feet"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "desk job",
+   "type": "DEMOGRAPHIC",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "desk job"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "once a week",
+   "type": "TIME",
+   "attributes": {
+    "note": "extra prednisone"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "once a week"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "methotrexate",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "helped with joint pain",
+    "dose": "second"
+   },
+   "turn_ids": [
+    "t0009",
+    "t0010",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0028",
+    "t0031"
+   ],
+   "mentions": [
+    "methotrexate"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "first shot",
+   "type": "TIME",
+   "attributes": {
+    "note": "week off methotrexate"
+   },
+   "turn_ids": [
+    "t0009",
+    "t0010",
+    "t0015",
+    "t0016"
+   ],
+   "mentions": [
+    "COVID shots",
+    "appointment",
+    "first shot",
+    "next visit"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "onset": "with the first dose",
+    "severity": "horrible",
+    "note": "resolved after taking methotrexate"
+   },
+   "turn_ids": [
+    "t0012",
+    "t0014"
+   ],
+   "mentions": [
+    "pain"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "bruises",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "increased by prednisone"
+   },
+   "turn_ids": [
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021"
+   ],
+   "mentions": [
+    "bruises"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "hotline",
+   "type": "OTHER",
+   "attributes": {
+    "note": "called in due to pain"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "hotline"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "blood draw",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "blood draw",
+    "status": "planned",
+    "note": "to monitor methotrexate"
+   },
+   "turn_ids": [
+    "t0015",
+    "t0016",
+    "t0031"
+   ],
+   "mentions": [
+    "blood draw",
+    "blood work"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "bending the knee",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "bending the knee",
+    "status": "current",
+    "note": "being assessed"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "bending the knee"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "knee",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "right",
+    "note": "bending, flexing"
+   },
+   "turn_ids": [
+    "t0027",
+    "t0029"
+   ],
+   "mentions": [
+    "knee"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "psoriasis",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "causes nail ridges"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "psoriasis"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "range of motion",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "toes",
+    "note": "good"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "range of motion"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "three months",
+   "type": "TIME",
+   "attributes": {
+    "note": "follow-up appointment"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "three months"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "Patient is currently taking one dose of prednisone per day.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "Patient is currently taking one dose of prednisone per day."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "prednisone"
+    ]
+   }
+  },
+  {
+   "id": "n0020",
+   "name": "Patient occasionally takes an extra dose of prednisone due to increased foot pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Patient occasionally takes an extra dose of prednisone due to increased foot pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "prednisone",
+     "foot pain"
+    ]
+   }
+  },
+  {
+   "id": "n0021",
+   "name": "Patient's foot pain increases when moving around more than usual.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Patient's foot pain increases when moving around more than usual."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "foot pain"
+    ]
+   }
+  },
+  {
+   "id": "n0022",
+   "name": "Patient takes an extra dose of prednisone approximately once a week.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "Patient takes an extra dose of prednisone approximately once a week."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "prednisone"
+    ]
+   }
+  },
+  {
+   "id": "n0023",
+   "name": "Patient plans to discontinue prednisone and will report back at the next visit.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "Patient plans to discontinue prednisone and will report back at the next visit."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "prednisone",
+     "next visit"
+    ]
+   }
+  },
+  {
+   "id": "n0024",
+   "name": "Patient experienced significant discomfort when not taking methotrexate during the week of the first COVID shot.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Patient experienced significant discomfort when not taking methotrexate during the week of the first COVID shot."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "methotrexate",
+     "COVID shots"
+    ]
+   }
+  },
+  {
+   "id": "n0025",
+   "name": "Patient felt better after taking methotrexate again.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Patient felt better after taking methotrexate again."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "methotrexate"
+    ]
+   }
+  },
+  {
+   "id": "n0026",
+   "name": "Patient experienced significant pain before taking the second dose of methotrexate.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012",
+    "t0014"
+   ],
+   "mentions": [
+    "Patient experienced significant pain before taking the second dose of methotrexate."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain",
+     "methotrexate"
+    ]
+   }
+  },
+  {
+   "id": "n0027",
+   "name": "Patient contacted a hotline due to pain from the first dose of methotrexate.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient contacted a hotline due to pain from the first dose of methotrexate."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hotline",
+     "pain",
+     "methotrexate"
+    ]
+   }
+  },
+  {
+   "id": "n0028",
+   "name": "Patient does not have an appointment scheduled for blood draw.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "Patient does not have an appointment scheduled for blood draw."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "appointment",
+     "blood draw"
+    ]
+   }
+  },
+  {
+   "id": "n0029",
+   "name": "Patient has been experiencing unexplained bruising.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Patient has been experiencing unexplained bruising."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "bruises"
+    ]
+   }
+  },
+  {
+   "id": "n0030",
+   "name": "Bruising is likely due to prednisone use.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "Bruising is likely due to prednisone use."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "bruises",
+     "prednisone"
+    ]
+   }
+  },
+  {
+   "id": "n0031",
+   "name": "Patient experiences joint pain, including in the feet.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Patient experiences joint pain, including in the feet."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "joints",
+     "feet joints"
+    ]
+   }
+  },
+  {
+   "id": "n0032",
+   "name": "Patient reports knee pain improved after increasing methotrexate dosage.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "Patient reports knee pain improved after increasing methotrexate dosage."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "knee pain",
+     "methotrexate"
+    ]
+   }
+  },
+  {
+   "id": "n0033",
+   "name": "Patient has good range of motion in the toes.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "Patient has good range of motion in the toes."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "range of motion"
+    ]
+   }
+  },
+  {
+   "id": "n0034",
+   "name": "Patient has nail ridges due to psoriasis.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "Patient has nail ridges due to psoriasis."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "psoriasis",
+     "nail ridges"
+    ]
+   }
+  },
+  {
+   "id": "n0035",
+   "name": "Nail ridges have been present for a long time.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "Nail ridges have been present for a long time."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "nail ridges"
+    ]
+   }
+  },
+  {
+   "id": "n0036",
+   "name": "Prednisone will be discontinued.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Prednisone will be discontinued."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "prednisone"
+    ]
+   }
+  },
+  {
+   "id": "n0037",
+   "name": "Methotrexate will continue as part of the treatment.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Methotrexate will continue as part of the treatment."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "methotrexate"
+    ]
+   }
+  },
+  {
+   "id": "n0038",
+   "name": "Patient instructed to schedule blood work at the front desk.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Patient instructed to schedule blood work at the front desk."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood work"
+    ]
+   }
+  },
+  {
+   "id": "n0039",
+   "name": "Next follow-up appointment scheduled with Dr. Rafael Gomez in three months.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Next follow-up appointment scheduled with Dr. Rafael Gomez in three months."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Dr. Rafael Gomez",
+     "three months"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0003",
+   "source_name": "Judy Gomez",
+   "target_name": "joints",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "Judy Gomez",
+   "target_name": "prednisone",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0005",
+   "source_name": "Judy Gomez",
+   "target_name": "feet",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "Judy Gomez",
+   "target_name": "desk job",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0007",
+   "source_name": "Judy Gomez",
+   "target_name": "once a week",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0008",
+   "source_name": "Judy Gomez",
+   "target_name": "methotrexate",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0010",
+    "t0028",
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0003",
+   "source_name": "Judy Gomez",
+   "target_name": "joints",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0008",
+   "target": "n0003",
+   "source_name": "methotrexate",
+   "target_name": "joints",
+   "relation": "improves",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0001",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "Judy Gomez",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0003",
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0002",
+   "source_name": "joints",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0002",
+   "source_name": "prednisone",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0003"
+   ]
+  },
+  {
+   "source": "n0008",
+   "target": "n0002",
+   "source_name": "methotrexate",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0010",
+   "source_name": "Judy Gomez",
+   "target_name": "pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0011",
+   "source_name": "Judy Gomez",
+   "target_name": "bruises",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0018",
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0008",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "methotrexate",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0012",
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0004",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "prednisone",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0011",
+   "source_name": "prednisone",
+   "target_name": "bruises",
+   "relation": "causes",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0014",
+   "source_name": "Judy Gomez",
+   "target_name": "bending the knee",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0013",
+   "source_name": "Judy Gomez",
+   "target_name": "blood draw",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0015",
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0008",
+   "target": "n0010",
+   "source_name": "methotrexate",
+   "target_name": "pain",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0003",
+   "source_name": "Judy Gomez",
+   "target_name": "joints",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0025",
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0013",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "blood draw",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "Judy Gomez",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0029",
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "Judy Gomez",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0031",
+    "t0032"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 3,
+  "n_entities_pre_merge": 25,
+  "n_nodes": 39,
+  "n_relations": 24,
+  "seconds": 113.1,
+  "n_findings": 21,
+  "n_findings_raw": 21,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0019",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0020",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0023",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0023",
+   "target": "n0009",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0024",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0024",
+   "target": "n0009",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0025",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0026",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012",
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0026",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012",
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0027",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0027",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0027",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0028",
+   "target": "n0009",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0028",
+   "target": "n0013",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0029",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0030",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0030",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0031",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0033",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0034",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0036",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0013",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  }
+ ]
+}

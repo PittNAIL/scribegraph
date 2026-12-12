@@ -1,0 +1,38 @@
+# Free CPU-basic Spaces sleep after 48 hours without visitors. Every 12 hours this visits the Space so it stays
+# awake, and restarts it if it is already asleep. A Space paused on purpose (Settings > Pause) is left alone.
+# Uses the same HF_TOKEN repository secret as sync-hf-space.yml.
+name: Keep the Hugging Face Space awake
+
+on:
+  schedule:
+    - cron: "17 */12 * * *"      # every 12 hours (UTC)
+  workflow_dispatch:
+
+jobs:
+  wake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install "huggingface_hub==2.5.0"
+      - name: Visit or restart the Space
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          python - <<'EOF'
+          import urllib.request
+          from huggingface_hub import HfApi
+          SPACE, URL = "PittNAIL/scribegraph", "https://pittnail-scribegraph.hf.space/api/meta"
+          api = HfApi()
+          stage = api.get_space_runtime(SPACE).stage
+          print("stage:", stage)
+          if stage == "SLEEPING":
+              api.restart_space(SPACE)
+              print("restarted")
+          elif stage == "RUNNING":
+              with urllib.request.urlopen(URL, timeout=60) as r:
+                  print("visited:", r.status)
+          else:
+              print("left alone")
+          EOF

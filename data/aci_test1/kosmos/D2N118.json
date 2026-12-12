@@ -1,0 +1,2133 @@
+{
+ "nodes": [
+  {
+   "id": "test1_30_n0001",
+   "name": "Angela Brown",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Angela Brown",
+    "patient_agreement": "will follow up in 2 weeks or sooner if symptoms worsen",
+    "notes": "has recurrent kidney stones, hypertension, and diabetes."
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0006",
+    "t0008",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0025",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0038",
+    "t0039",
+    "t0040",
+    "t0041",
+    "t0042",
+    "t0043",
+    "t0044",
+    "t0045",
+    "t0046",
+    "t0047",
+    "t0048",
+    "t0049",
+    "t0050",
+    "t0051",
+    "t0052",
+    "t0053",
+    "t0054",
+    "t0055",
+    "t0056",
+    "t0057",
+    "t0058",
+    "t0059",
+    "t0060",
+    "t0061",
+    "t0062",
+    "t0063",
+    "t0064",
+    "t0065",
+    "t0066",
+    "t0067",
+    "t0068",
+    "t0069",
+    "t0070",
+    "t0071",
+    "t0072",
+    "t0073",
+    "t0074",
+    "t0075",
+    "t0076",
+    "t0077",
+    "t0078",
+    "t0079",
+    "t0080",
+    "t0081",
+    "t0082",
+    "t0083",
+    "t0084",
+    "t0085",
+    "t0086",
+    "t0087",
+    "t0088",
+    "t0089",
+    "t0090",
+    "t0091",
+    "t0092",
+    "t0093",
+    "t0094",
+    "t0095",
+    "t0096",
+    "t0097",
+    "t0098",
+    "t0099",
+    "t0100",
+    "t0101",
+    "t0102",
+    "t0103",
+    "t0104",
+    "t0105",
+    "t0106",
+    "t0107",
+    "t0108"
+   ],
+   "mentions": [
+    "Angela Brown",
+    "as needed",
+    "iphone",
+    "melatonin",
+    "patient",
+    "ten milligrams"
+   ]
+  },
+  {
+   "id": "test1_30_n0002",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "primary care doctor"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0029",
+    "t0062",
+    "t0063",
+    "t0080"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez",
+    "clinician",
+    "doctor harris",
+    "provider"
+   ]
+  },
+  {
+   "id": "test1_30_n0003",
+   "name": "kidney stone (current)",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "resolved",
+    "onset": "last week",
+    "temporality": "episodic",
+    "body_site": "kidneys",
+    "course": "improving",
+    "duration": "past few weeks",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0003",
+    "t0006",
+    "t0008",
+    "t0010",
+    "t0021",
+    "t0049",
+    "t0053",
+    "t0057"
+   ],
+   "mentions": [
+    "crackles",
+    "kidney stone",
+    "kidney stones",
+    "lungs",
+    "passed",
+    "stone",
+    "three days ago",
+    "type two diabetes",
+    "year ago"
+   ]
+  },
+  {
+   "id": "test1_30_n0004",
+   "name": "hypertension",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "severity": "moderate",
+    "temporality": "persistent",
+    "body_site": "blood vessels",
+    "course": "stable",
+    "impact": "makes my blood sugar harder to control"
+   },
+   "turn_ids": [
+    "t0003",
+    "t0025",
+    "t0065"
+   ],
+   "mentions": [
+    "hypertension"
+   ]
+  },
+  {
+   "id": "test1_30_n0005",
+   "name": "diabetes",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "persistent",
+    "body_site": "pancreas",
+    "course": "stable",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0003",
+    "t0041",
+    "t0071"
+   ],
+   "mentions": [
+    "diabetes"
+   ]
+  },
+  {
+   "id": "test1_30_n0006",
+   "name": "norvasc",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "2.5",
+    "dose_unit": "mg",
+    "indication": "for hypertension",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0025",
+    "t0041",
+    "t0042"
+   ],
+   "mentions": [
+    "daily",
+    "five hundred milligrams",
+    "metformin",
+    "norvasc"
+   ]
+  },
+  {
+   "id": "test1_30_n0007",
+   "name": "metformin",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "500",
+    "dose_unit": "mg",
+    "dose_raw": "five hundred milligrams",
+    "frequency_text": "daily",
+    "indication": "for diabetes",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0041",
+    "t0042",
+    "t0071"
+   ],
+   "mentions": [
+    "daily",
+    "five hundred milligrams",
+    "metformin"
+   ]
+  },
+  {
+   "id": "test1_30_n0008",
+   "name": "referral to urology",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "referral to urology",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "diagnostic",
+    "notes": "to check up on recurrent kidney stones"
+   },
+   "turn_ids": [
+    "t0023",
+    "t0059",
+    "t0061"
+   ],
+   "mentions": [
+    "referral",
+    "urology"
+   ]
+  },
+  {
+   "id": "test1_30_n0009",
+   "name": "respiratory exam",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "respiratory exam",
+    "value_text": "clear bilaterally, no crackles",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "crackles",
+    "grade two out of six systolic ejection murmur",
+    "heart",
+    "lungs"
+   ]
+  },
+  {
+   "id": "test1_30_n0010",
+   "name": "abdominal exam",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "abdominal exam",
+    "value_text": "does not hurt",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0053",
+    "t0065",
+    "t0066",
+    "t0067",
+    "t0069",
+    "t0071"
+   ],
+   "mentions": [
+    "Angela Brown",
+    "abdomen"
+   ]
+  },
+  {
+   "id": "test1_30_n0011",
+   "name": "insomnia",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "temporality": "intermittent",
+    "impact": "wakes me up at night",
+    "notes": "has tried meditation apps which help"
+   },
+   "turn_ids": [
+    "t0081",
+    "t0084"
+   ],
+   "mentions": [
+    "insomnia"
+   ]
+  },
+  {
+   "id": "test1_30_n0012",
+   "name": "follow-up visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "follow-up visit",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_date": "in 3 months"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "follow-up visit"
+   ]
+  },
+  {
+   "id": "test1_30_n0013",
+   "name": "emergency room visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "emergency room visit",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_date": "last week"
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "emergency room",
+    "last week"
+   ]
+  },
+  {
+   "id": "test1_30_n0014",
+   "name": "blood in urine",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "blood in urine",
+    "value_text": "negative",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0011",
+    "t0012"
+   ],
+   "mentions": [
+    "blood",
+    "no",
+    "urine"
+   ]
+  },
+  {
+   "id": "test1_30_n0015",
+   "name": "pain medicine (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "used to take"
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "pain medicine"
+   ]
+  },
+  {
+   "id": "test1_30_n0016",
+   "name": "percocet (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "percocet"
+   ]
+  },
+  {
+   "id": "test1_30_n0017",
+   "name": "kidney stones",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "recurrent"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "kidney stones"
+   ]
+  },
+  {
+   "id": "test1_30_n0018",
+   "name": "blood pressure (current)",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "blood pressure reading",
+    "value_text": "elevated blood pressure",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "blood pressure",
+    "one fifty over ninety"
+   ]
+  },
+  {
+   "id": "test1_30_n0019",
+   "name": "white coat syndrome",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "impact": "causes elevated blood pressure during visits"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "white coat syndrome"
+   ]
+  },
+  {
+   "id": "test1_30_n0020",
+   "name": "blood pressure monitoring",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "blood pressure monitoring",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_duration": "about two to three times a week"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "blood pressure cuff"
+   ]
+  },
+  {
+   "id": "test1_30_n0021",
+   "name": "Norvasc",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking",
+    "indication": "for blood pressure"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "norvasc"
+   ]
+  },
+  {
+   "id": "test1_30_n0022",
+   "name": "diet",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_status": "current",
+    "activity_context": "on the go"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "diet"
+   ]
+  },
+  {
+   "id": "test1_30_n0023",
+   "name": "fast food consumption",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_status": "current",
+    "activity_context": "on the go"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "fast food"
+   ]
+  },
+  {
+   "id": "test1_30_n0024",
+   "name": "dietitian",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "dietitian",
+    "name": "dietitian"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "dietitian"
+   ]
+  },
+  {
+   "id": "test1_30_n0025",
+   "name": "appointment",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "appointment",
+    "procedure_status": "planned"
+   },
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "appointment"
+   ]
+  },
+  {
+   "id": "test1_30_n0026",
+   "name": "sodium intake",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "sodium intake",
+    "activity_amount": "twenty three hundred milligrams or less per day",
+    "activity_context": "diet",
+    "activity_status": "current",
+    "notes": "difficult due to prepackaged foods"
+   },
+   "turn_ids": [
+    "t0031",
+    "t0039"
+   ],
+   "mentions": [
+    "cakes",
+    "cookies",
+    "sodium"
+   ]
+  },
+  {
+   "id": "test1_30_n0027",
+   "name": "blood sugars",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "blood sugars",
+    "context": "daily",
+    "notes": "not checked very often"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "blood sugars"
+   ]
+  },
+  {
+   "id": "test1_30_n0028",
+   "name": "Angela Brown",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Angela Brown",
+    "role": "patient",
+    "patient_agreement": "thinks blood sugars have been pretty good but does not check them very often"
+   },
+   "turn_ids": [
+    "t0046",
+    "t0048",
+    "t0049"
+   ],
+   "mentions": [
+    "Angela Brown"
+   ]
+  },
+  {
+   "id": "test1_30_n0029",
+   "name": "A1C",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "result_value": "6.7",
+    "interpretation": "high",
+    "status": "active",
+    "notes": "has decreased since diagnosis a year ago"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "A1C",
+    "six . seven"
+   ]
+  },
+  {
+   "id": "test1_30_n0030",
+   "name": "chest pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no",
+    "body_site": "chest",
+    "temporality": "intermittent",
+    "notes": "checked during physical exam"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "chest pain"
+   ]
+  },
+  {
+   "id": "test1_30_n0031",
+   "name": "Angela Brown",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Angela Brown",
+    "role": "patient"
+   },
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "Angela Brown"
+   ]
+  },
+  {
+   "id": "test1_30_n0032",
+   "name": "belly pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "yes"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "belly pain"
+   ]
+  },
+  {
+   "id": "test1_30_n0033",
+   "name": "Angela Brown",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Angela Brown",
+    "role": "patient",
+    "notes": "had kidney stones but they are passed this time."
+   },
+   "turn_ids": [
+    "t0055",
+    "t0057"
+   ],
+   "mentions": [
+    "Angela Brown"
+   ]
+  },
+  {
+   "id": "test1_30_n0034",
+   "name": "abdominal exam",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "abdominal exam",
+    "value_text": "no tenderness to palpation",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0057"
+   ],
+   "mentions": [
+    "abdomen",
+    "cva",
+    "right side",
+    "tenderness to palpation"
+   ]
+  },
+  {
+   "id": "test1_30_n0035",
+   "name": "norvasc (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "2.5",
+    "dose_unit": "mg",
+    "dose_raw": "two . five of norvasc",
+    "indication": "hypertension",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0065"
+   ],
+   "mentions": [
+    "norvasc"
+   ]
+  },
+  {
+   "id": "test1_30_n0036",
+   "name": "nutrition consultation",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_subject": "Angela Brown",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_location": "not specified",
+    "notes": "Consultation to nutrition was suggested by the doctor."
+   },
+   "turn_ids": [
+    "t0067"
+   ],
+   "mentions": [
+    "nutrition"
+   ]
+  },
+  {
+   "id": "test1_30_n0037",
+   "name": "Angela Brown",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Angela Brown",
+    "role": "patient",
+    "notes": "Angela Brown sometimes stays awake worrying about things but has tried meditation apps which help."
+   },
+   "turn_ids": [
+    "t0083",
+    "t0085",
+    "t0088",
+    "t0089"
+   ],
+   "mentions": [
+    "Angela Brown"
+   ]
+  },
+  {
+   "id": "test1_30_n0038",
+   "name": "meditation apps",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "using meditation apps",
+    "activity_status": "current",
+    "notes": "Meditation apps have helped Angela Brown with worrying at night."
+   },
+   "turn_ids": [
+    "t0084"
+   ],
+   "mentions": [
+    "meditation apps"
+   ]
+  },
+  {
+   "id": "test1_30_n0039",
+   "name": "sleep hygiene",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "practicing proper sleep hygiene",
+    "activity_status": "current",
+    "notes": "Proper sleep hygiene involves turning off electronics and ensuring a dark room."
+   },
+   "turn_ids": [
+    "t0085"
+   ],
+   "mentions": [
+    "sleep hygiene"
+   ]
+  },
+  {
+   "id": "test1_30_n0040",
+   "name": "tv",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "context": "while sleeping",
+    "notes": "Angela Brown likes to sleep with the tv on."
+   },
+   "turn_ids": [
+    "t0088"
+   ],
+   "mentions": [
+    "tv"
+   ]
+  },
+  {
+   "id": "test1_30_n0041",
+   "name": "phone",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "phone placement",
+    "value_text": "by Angela Brown's bed",
+    "context": "while sleeping"
+   },
+   "turn_ids": [
+    "t0088"
+   ],
+   "mentions": [
+    "phone"
+   ]
+  },
+  {
+   "id": "test1_30_n0042",
+   "name": "sleep mode",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "device feature",
+    "value_text": "to reduce disturbance",
+    "context": "during sleep"
+   },
+   "turn_ids": [
+    "t0089"
+   ],
+   "mentions": [
+    "sleep mode"
+   ]
+  },
+  {
+   "id": "test1_30_n0043",
+   "name": "sleeping pills (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "none"
+   },
+   "turn_ids": [
+    "t0096"
+   ],
+   "mentions": [
+    "sleeping pills"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_30_n0001",
+   "target": "test1_30_n0040",
+   "source_name": "Angela Brown",
+   "target_name": "tv",
+   "relation": "has_observation",
+   "explanation": "Angela Brown likes to sleep with the TV on, as indicated by her response.",
+   "evidence_turn_ids": [
+    "t0088"
+   ]
+  },
+  {
+   "source": "test1_30_n0001",
+   "target": "test1_30_n0041",
+   "source_name": "Angela Brown",
+   "target_name": "phone",
+   "relation": "has_observation",
+   "explanation": "Angela Brown keeps her phone by her bed while sleeping, as indicated by her response.",
+   "evidence_turn_ids": [
+    "t0088"
+   ]
+  },
+  {
+   "source": "test1_30_n0001",
+   "target": "test1_30_n0042",
+   "source_name": "Angela Brown",
+   "target_name": "sleep mode",
+   "relation": "has_observation",
+   "explanation": "Angela Brown's device has a sleep mode feature to reduce disturbance during sleep, as suggested by the clinician.",
+   "evidence_turn_ids": [
+    "t0089"
+   ]
+  },
+  {
+   "source": "test1_30_n0002",
+   "target": "test1_30_n0008",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "referral to urology",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends a referral to urology for Angela Brown.",
+   "evidence_turn_ids": [
+    "t0023",
+    "t0059",
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_30_n0011",
+   "target": "test1_30_n0002",
+   "source_name": "insomnia",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents Angela Brown's intermittent insomnia.",
+   "evidence_turn_ids": [
+    "t0081",
+    "t0084"
+   ]
+  },
+  {
+   "source": "test1_30_n0002",
+   "target": "test1_30_n0012",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "follow-up visit",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends a follow-up visit for Angela Brown in 3 months.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_30_n0003",
+   "target": "test1_30_n0004",
+   "source_name": "kidney stone (current)",
+   "target_name": "hypertension",
+   "relation": "associated_with",
+   "explanation": "Kidney stones and hypertension are both conditions Angela Brown has, and they are associated with each other.",
+   "evidence_turn_ids": [
+    "t0003",
+    "t0025",
+    "t0065"
+   ]
+  },
+  {
+   "source": "test1_30_n0003",
+   "target": "test1_30_n0005",
+   "source_name": "kidney stone (current)",
+   "target_name": "diabetes",
+   "relation": "associated_with",
+   "explanation": "Kidney stones and diabetes are both conditions Angela Brown has, and they are associated with each other.",
+   "evidence_turn_ids": [
+    "t0003",
+    "t0041",
+    "t0071"
+   ]
+  },
+  {
+   "source": "test1_30_n0006",
+   "target": "test1_30_n0004",
+   "source_name": "norvasc",
+   "target_name": "hypertension",
+   "relation": "indicated_for",
+   "explanation": "Norvasc is indicated for treating hypertension.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_30_n0035",
+   "target": "test1_30_n0004",
+   "source_name": "norvasc (current)",
+   "target_name": "hypertension",
+   "relation": "indicated_for",
+   "explanation": "Norvasc is indicated for treating hypertension.",
+   "evidence_turn_ids": [
+    "t0025",
+    "t0065"
+   ]
+  },
+  {
+   "source": "test1_30_n0028",
+   "target": "test1_30_n0030",
+   "source_name": "Angela Brown",
+   "target_name": "chest pain",
+   "relation": "denies_condition",
+   "explanation": "Angela Brown denies having chest pain.",
+   "evidence_turn_ids": [
+    "t0049",
+    "t0050"
+   ]
+  },
+  {
+   "source": "test1_30_n0037",
+   "target": "test1_30_n0040",
+   "source_name": "Angela Brown",
+   "target_name": "tv",
+   "relation": "has_observation",
+   "explanation": "Angela Brown likes to sleep with the TV on, indicating she has this observation.",
+   "evidence_turn_ids": [
+    "t0088"
+   ]
+  },
+  {
+   "source": "test1_30_n0037",
+   "target": "test1_30_n0041",
+   "source_name": "Angela Brown",
+   "target_name": "phone",
+   "relation": "has_observation",
+   "explanation": "Angela Brown keeps her phone by her bed while sleeping, indicating she has this observation.",
+   "evidence_turn_ids": [
+    "t0088"
+   ]
+  },
+  {
+   "source": "test1_30_n0037",
+   "target": "test1_30_n0042",
+   "source_name": "Angela Brown",
+   "target_name": "sleep mode",
+   "relation": "denies_observation",
+   "explanation": "Angela Brown denies using the sleep mode feature on her device during sleep.",
+   "evidence_turn_ids": [
+    "t0089"
+   ]
+  },
+  {
+   "source": "test1_30_n0001",
+   "target": "test1_30_n0009",
+   "source_name": "Angela Brown",
+   "target_name": "respiratory exam",
+   "relation": "has_observation",
+   "explanation": "Angela Brown's respiratory exam results indicate clear lungs bilaterally with no crackles.",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "test1_30_n0001",
+   "target": "test1_30_n0010",
+   "source_name": "Angela Brown",
+   "target_name": "abdominal exam",
+   "relation": "has_observation",
+   "explanation": "Angela Brown's abdominal exam results indicate no pain upon pressing.",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "test1_30_n0001",
+   "target": "test1_30_n0014",
+   "source_name": "Angela Brown",
+   "target_name": "blood in urine",
+   "relation": "denies_observation",
+   "explanation": "Angela Brown denies having blood in her urine.",
+   "evidence_turn_ids": [
+    "t0011",
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_30_n0001",
+   "target": "test1_30_n0029",
+   "source_name": "Angela Brown",
+   "target_name": "A1C",
+   "relation": "has_lab_test",
+   "explanation": "Angela Brown has an A1C lab test result.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_30_n0001",
+   "target": "test1_30_n0030",
+   "source_name": "Angela Brown",
+   "target_name": "chest pain",
+   "relation": "denies_condition",
+   "explanation": "Angela Brown denies having chest pain.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_30_n0001",
+   "target": "test1_30_n0032",
+   "source_name": "Angela Brown",
+   "target_name": "belly pain",
+   "relation": "denies_condition",
+   "explanation": "The patient explicitly denies having belly pain when asked by the clinician.",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "test1_30_n0001",
+   "target": "test1_30_n0034",
+   "source_name": "Angela Brown",
+   "target_name": "abdominal exam",
+   "relation": "has_observation",
+   "explanation": "The patient's abdominal exam shows no tenderness to palpation.",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  },
+  {
+   "source": "test1_30_n0001",
+   "target": "test1_30_n0035",
+   "source_name": "Angela Brown",
+   "target_name": "norvasc (current)",
+   "relation": "has_medication",
+   "explanation": "The patient is currently taking norvasc for hypertension.",
+   "evidence_turn_ids": [
+    "t0065"
+   ]
+  },
+  {
+   "source": "test1_30_n0001",
+   "target": "test1_30_n0036",
+   "source_name": "Angela Brown",
+   "target_name": "nutrition consultation",
+   "relation": "has_procedure",
+   "explanation": "The patient is scheduled for a nutrition consultation.",
+   "evidence_turn_ids": [
+    "t0067"
+   ]
+  },
+  {
+   "source": "test1_30_n0001",
+   "target": "test1_30_n0038",
+   "source_name": "Angela Brown",
+   "target_name": "meditation apps",
+   "relation": "has_activity",
+   "explanation": "The patient uses meditation apps to help with worrying at night.",
+   "evidence_turn_ids": [
+    "t0084"
+   ]
+  },
+  {
+   "source": "test1_30_n0001",
+   "target": "test1_30_n0039",
+   "source_name": "Angela Brown",
+   "target_name": "sleep hygiene",
+   "relation": "has_activity",
+   "explanation": "The patient is advised to practice proper sleep hygiene.",
+   "evidence_turn_ids": [
+    "t0085"
+   ]
+  },
+  {
+   "source": "test1_30_n0006",
+   "target": "test1_30_n0002",
+   "source_name": "norvasc",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "The clinician documented that the patient is currently taking norvasc for hypertension.",
+   "evidence_turn_ids": [
+    "t0025",
+    "t0065"
+   ]
+  },
+  {
+   "source": "test1_30_n0002",
+   "target": "test1_30_n0007",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "metformin",
+   "relation": "prescribed",
+   "explanation": "Dr. Rafael Gomez prescribed metformin for Angela Brown's diabetes.",
+   "evidence_turn_ids": [
+    "t0041"
+   ]
+  },
+  {
+   "source": "test1_30_n0002",
+   "target": "test1_30_n0009",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "respiratory exam",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez noted the respiratory exam findings during the visit.",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "test1_30_n0002",
+   "target": "test1_30_n0010",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "abdominal exam",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez noted the abdominal exam findings during the visit.",
+   "evidence_turn_ids": [
+    "t0053",
+    "t0065"
+   ]
+  },
+  {
+   "source": "test1_30_n0002",
+   "target": "test1_30_n0014",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "blood in urine",
+   "relation": "denies_observation",
+   "explanation": "Dr. Rafael Gomez asked about blood in urine, and Angela Brown denied it.",
+   "evidence_turn_ids": [
+    "t0011",
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_30_n0002",
+   "target": "test1_30_n0018",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "blood pressure (current)",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez noted the blood pressure reading during the visit.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_30_n0002",
+   "target": "test1_30_n0021",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "Norvasc",
+   "relation": "prescribed",
+   "explanation": "Dr. Rafael Gomez prescribed Norvasc for Angela Brown's blood pressure.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_30_n0002",
+   "target": "test1_30_n0022",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "diet",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommended a consultation to nutrition for Angela Brown's diet.",
+   "evidence_turn_ids": [
+    "t0067"
+   ]
+  },
+  {
+   "source": "test1_30_n0027",
+   "target": "test1_30_n0002",
+   "source_name": "blood sugars",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the observation of Angela Brown's blood sugars during the encounter.",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_30_n0032",
+   "target": "test1_30_n0002",
+   "source_name": "belly pain",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the observation of Angela Brown's abdominal exam during the encounter.",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  },
+  {
+   "source": "test1_30_n0002",
+   "target": "test1_30_n0036",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "nutrition consultation",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends a nutrition consultation for Angela Brown.",
+   "evidence_turn_ids": [
+    "t0067"
+   ]
+  },
+  {
+   "source": "test1_30_n0002",
+   "target": "test1_30_n0040",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "tv",
+   "relation": "denies_observation",
+   "explanation": "Angela Brown denies the observation of having a phone near the bed during sleep.",
+   "evidence_turn_ids": [
+    "t0088"
+   ]
+  },
+  {
+   "source": "test1_30_n0035",
+   "target": "test1_30_n0024",
+   "source_name": "norvasc (current)",
+   "target_name": "dietitian",
+   "relation": "documented_by",
+   "explanation": "The doctor suggested a nutrition consultation for Angela Brown, implying the dietitian will document it.",
+   "evidence_turn_ids": [
+    "t0067"
+   ]
+  },
+  {
+   "source": "test1_30_n0028",
+   "target": "test1_30_n0004",
+   "source_name": "Angela Brown",
+   "target_name": "hypertension",
+   "relation": "has_condition",
+   "explanation": "Angela Brown has a past medical history of hypertension.",
+   "evidence_turn_ids": [
+    "t0003",
+    "t0025",
+    "t0065"
+   ]
+  },
+  {
+   "source": "test1_30_n0028",
+   "target": "test1_30_n0005",
+   "source_name": "Angela Brown",
+   "target_name": "diabetes",
+   "relation": "has_condition",
+   "explanation": "Angela Brown is documented as having diabetes.",
+   "evidence_turn_ids": [
+    "t0041"
+   ]
+  },
+  {
+   "source": "test1_30_n0028",
+   "target": "test1_30_n0006",
+   "source_name": "Angela Brown",
+   "target_name": "norvasc",
+   "relation": "has_medication",
+   "explanation": "Angela Brown is currently taking norvasc for hypertension.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_30_n0028",
+   "target": "test1_30_n0007",
+   "source_name": "Angela Brown",
+   "target_name": "metformin",
+   "relation": "has_medication",
+   "explanation": "Angela Brown is currently taking metformin for diabetes.",
+   "evidence_turn_ids": [
+    "t0041",
+    "t0042"
+   ]
+  },
+  {
+   "source": "test1_30_n0028",
+   "target": "test1_30_n0009",
+   "source_name": "Angela Brown",
+   "target_name": "respiratory exam",
+   "relation": "has_observation",
+   "explanation": "Angela Brown's abdominal exam during the visit did not hurt.",
+   "evidence_turn_ids": [
+    "t0065",
+    "t0066"
+   ]
+  },
+  {
+   "source": "test1_30_n0028",
+   "target": "test1_30_n0012",
+   "source_name": "Angela Brown",
+   "target_name": "follow-up visit",
+   "relation": "has_procedure",
+   "explanation": "Angela Brown is scheduled for a follow-up visit in 3 months.",
+   "evidence_turn_ids": [
+    "t0080"
+   ]
+  },
+  {
+   "source": "test1_30_n0028",
+   "target": "test1_30_n0017",
+   "source_name": "Angela Brown",
+   "target_name": "kidney stones",
+   "relation": "has_condition",
+   "explanation": "Angela Brown is documented as having recurrent kidney stones.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_30_n0028",
+   "target": "test1_30_n0018",
+   "source_name": "Angela Brown",
+   "target_name": "blood pressure (current)",
+   "relation": "has_observation",
+   "explanation": "Angela Brown had an elevated blood pressure reading during the visit.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_30_n0028",
+   "target": "test1_30_n0019",
+   "source_name": "Angela Brown",
+   "target_name": "white coat syndrome",
+   "relation": "has_condition",
+   "explanation": "Angela Brown is documented as having white coat syndrome which causes elevated blood pressure during visits.",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_30_n0028",
+   "target": "test1_30_n0026",
+   "source_name": "Angela Brown",
+   "target_name": "sodium intake",
+   "relation": "has_activity",
+   "explanation": "Angela Brown is currently managing sodium intake as part of her diet.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_30_n0028",
+   "target": "test1_30_n0032",
+   "source_name": "Angela Brown",
+   "target_name": "belly pain",
+   "relation": "denies_condition",
+   "explanation": "Angela Brown denies having belly pain.",
+   "evidence_turn_ids": [
+    "t0052"
+   ]
+  },
+  {
+   "source": "test1_30_n0028",
+   "target": "test1_30_n0034",
+   "source_name": "Angela Brown",
+   "target_name": "abdominal exam",
+   "relation": "has_observation",
+   "explanation": "The clinician noted that Angela Brown's abdominal exam showed no tenderness to palpation during the visit.",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  },
+  {
+   "source": "test1_30_n0028",
+   "target": "test1_30_n0035",
+   "source_name": "Angela Brown",
+   "target_name": "norvasc (current)",
+   "relation": "has_medication",
+   "explanation": "Angela Brown is currently taking norvasc for hypertension.",
+   "evidence_turn_ids": [
+    "t0065"
+   ]
+  },
+  {
+   "source": "test1_30_n0028",
+   "target": "test1_30_n0038",
+   "source_name": "Angela Brown",
+   "target_name": "meditation apps",
+   "relation": "denies_activity",
+   "explanation": "Angela Brown denies practicing proper sleep hygiene as recommended.",
+   "evidence_turn_ids": [
+    "t0088"
+   ]
+  },
+  {
+   "source": "test1_30_n0028",
+   "target": "test1_30_n0040",
+   "source_name": "Angela Brown",
+   "target_name": "tv",
+   "relation": "has_observation",
+   "explanation": "Angela Brown keeps her phone by her bed while sleeping.",
+   "evidence_turn_ids": [
+    "t0088"
+   ]
+  },
+  {
+   "source": "test1_30_n0031",
+   "target": "test1_30_n0004",
+   "source_name": "Angela Brown",
+   "target_name": "hypertension",
+   "relation": "has_condition",
+   "explanation": "Angela Brown has a past medical history of hypertension.",
+   "evidence_turn_ids": [
+    "t0003",
+    "t0025",
+    "t0065"
+   ]
+  },
+  {
+   "source": "test1_30_n0031",
+   "target": "test1_30_n0005",
+   "source_name": "Angela Brown",
+   "target_name": "diabetes",
+   "relation": "has_condition",
+   "explanation": "Angela Brown has a past medical history of diabetes.",
+   "evidence_turn_ids": [
+    "t0003",
+    "t0041",
+    "t0071"
+   ]
+  },
+  {
+   "source": "test1_30_n0031",
+   "target": "test1_30_n0006",
+   "source_name": "Angela Brown",
+   "target_name": "norvasc",
+   "relation": "has_medication",
+   "explanation": "Angela Brown is currently taking norvasc for hypertension.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_30_n0031",
+   "target": "test1_30_n0007",
+   "source_name": "Angela Brown",
+   "target_name": "metformin",
+   "relation": "has_medication",
+   "explanation": "Angela Brown is currently taking metformin for diabetes.",
+   "evidence_turn_ids": [
+    "t0041",
+    "t0042"
+   ]
+  },
+  {
+   "source": "test1_30_n0031",
+   "target": "test1_30_n0008",
+   "source_name": "Angela Brown",
+   "target_name": "referral to urology",
+   "relation": "has_procedure",
+   "explanation": "Angela Brown is planned to receive a referral to urology.",
+   "evidence_turn_ids": [
+    "t0059",
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_30_n0031",
+   "target": "test1_30_n0011",
+   "source_name": "Angela Brown",
+   "target_name": "insomnia",
+   "relation": "has_condition",
+   "explanation": "Angela Brown has a history of insomnia.",
+   "evidence_turn_ids": [
+    "t0081",
+    "t0084"
+   ]
+  },
+  {
+   "source": "test1_30_n0031",
+   "target": "test1_30_n0012",
+   "source_name": "Angela Brown",
+   "target_name": "follow-up visit",
+   "relation": "has_procedure",
+   "explanation": "Angela Brown had an emergency room visit last week.",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "test1_30_n0031",
+   "target": "test1_30_n0014",
+   "source_name": "Angela Brown",
+   "target_name": "blood in urine",
+   "relation": "denies_observation",
+   "explanation": "Angela Brown denies having blood in her urine.",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_30_n0031",
+   "target": "test1_30_n0019",
+   "source_name": "Angela Brown",
+   "target_name": "white coat syndrome",
+   "relation": "has_condition",
+   "explanation": "Angela Brown has white coat syndrome, which causes elevated blood pressure during visits.",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_30_n0031",
+   "target": "test1_30_n0020",
+   "source_name": "Angela Brown",
+   "target_name": "blood pressure monitoring",
+   "relation": "has_procedure",
+   "explanation": "The clinician mentions that Angela Brown had been instructed to take blood pressure readings about two to three times a week.",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_30_n0031",
+   "target": "test1_30_n0021",
+   "source_name": "Angela Brown",
+   "target_name": "Norvasc",
+   "relation": "has_medication",
+   "explanation": "The clinician mentions that Angela Brown is currently taking Norvasc for blood pressure.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_30_n0031",
+   "target": "test1_30_n0022",
+   "source_name": "Angela Brown",
+   "target_name": "diet",
+   "relation": "has_activity",
+   "explanation": "The clinician mentions that Angela Brown has been consuming fast food, which is an ongoing activity.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_30_n0031",
+   "target": "test1_30_n0023",
+   "source_name": "Angela Brown",
+   "target_name": "fast food consumption",
+   "relation": "has_activity",
+   "explanation": "The clinician mentions that Angela Brown has been consuming cakes and cookies, which is an ongoing activity.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_30_n0031",
+   "target": "test1_30_n0027",
+   "source_name": "Angela Brown",
+   "target_name": "blood sugars",
+   "relation": "has_observation",
+   "explanation": "The clinician asks Angela Brown if she is experiencing chest pain, and she responds negatively.",
+   "evidence_turn_ids": [
+    "t0049",
+    "t0050"
+   ]
+  },
+  {
+   "source": "test1_30_n0031",
+   "target": "test1_30_n0034",
+   "source_name": "Angela Brown",
+   "target_name": "abdominal exam",
+   "relation": "has_observation",
+   "explanation": "The clinician performs an abdominal exam on Angela Brown and finds no tenderness to palpation.",
+   "evidence_turn_ids": [
+    "t0057"
+   ]
+  },
+  {
+   "source": "test1_30_n0031",
+   "target": "test1_30_n0035",
+   "source_name": "Angela Brown",
+   "target_name": "norvasc (current)",
+   "relation": "has_medication",
+   "explanation": "Angela Brown is currently taking norvasc for hypertension.",
+   "evidence_turn_ids": [
+    "t0065"
+   ]
+  },
+  {
+   "source": "test1_30_n0031",
+   "target": "test1_30_n0036",
+   "source_name": "Angela Brown",
+   "target_name": "nutrition consultation",
+   "relation": "has_procedure",
+   "explanation": "Angela Brown is planned to receive a nutrition consultation.",
+   "evidence_turn_ids": [
+    "t0067"
+   ]
+  },
+  {
+   "source": "test1_30_n0031",
+   "target": "test1_30_n0038",
+   "source_name": "Angela Brown",
+   "target_name": "meditation apps",
+   "relation": "denies_activity",
+   "explanation": "Angela Brown denies practicing proper sleep hygiene.",
+   "evidence_turn_ids": [
+    "t0088"
+   ]
+  },
+  {
+   "source": "test1_30_n0033",
+   "target": "test1_30_n0004",
+   "source_name": "Angela Brown",
+   "target_name": "hypertension",
+   "relation": "has_condition",
+   "explanation": "Angela Brown has active hypertension.",
+   "evidence_turn_ids": [
+    "t0003",
+    "t0025",
+    "t0065"
+   ]
+  },
+  {
+   "source": "test1_30_n0033",
+   "target": "test1_30_n0005",
+   "source_name": "Angela Brown",
+   "target_name": "diabetes",
+   "relation": "has_condition",
+   "explanation": "Angela Brown has active diabetes.",
+   "evidence_turn_ids": [
+    "t0003",
+    "t0041",
+    "t0071"
+   ]
+  },
+  {
+   "source": "test1_30_n0033",
+   "target": "test1_30_n0006",
+   "source_name": "Angela Brown",
+   "target_name": "norvasc",
+   "relation": "has_medication",
+   "explanation": "Angela Brown is currently taking norvasc for hypertension.",
+   "evidence_turn_ids": [
+    "t0025",
+    "t0065"
+   ]
+  },
+  {
+   "source": "test1_30_n0033",
+   "target": "test1_30_n0007",
+   "source_name": "Angela Brown",
+   "target_name": "metformin",
+   "relation": "has_medication",
+   "explanation": "Angela Brown is currently taking metformin for diabetes.",
+   "evidence_turn_ids": [
+    "t0041",
+    "t0042"
+   ]
+  },
+  {
+   "source": "test1_30_n0033",
+   "target": "test1_30_n0008",
+   "source_name": "Angela Brown",
+   "target_name": "referral to urology",
+   "relation": "has_procedure",
+   "explanation": "Angela Brown is planned to receive a referral to urology.",
+   "evidence_turn_ids": [
+    "t0059",
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_30_n0033",
+   "target": "test1_30_n0009",
+   "source_name": "Angela Brown",
+   "target_name": "respiratory exam",
+   "relation": "has_observation",
+   "explanation": "During the visit, Angela Brown's respiratory exam showed clear lungs bilaterally with no crackles.",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "test1_30_n0033",
+   "target": "test1_30_n0010",
+   "source_name": "Angela Brown",
+   "target_name": "abdominal exam",
+   "relation": "has_observation",
+   "explanation": "During the visit, Angela Brown's abdominal exam showed no tenderness to palpation.",
+   "evidence_turn_ids": [
+    "t0053",
+    "t0055",
+    "t0056"
+   ]
+  },
+  {
+   "source": "test1_30_n0033",
+   "target": "test1_30_n0012",
+   "source_name": "Angela Brown",
+   "target_name": "follow-up visit",
+   "relation": "has_procedure",
+   "explanation": "Angela Brown had an emergency room visit last week.",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "test1_30_n0033",
+   "target": "test1_30_n0020",
+   "source_name": "Angela Brown",
+   "target_name": "blood pressure monitoring",
+   "relation": "has_procedure",
+   "explanation": "Angela Brown is instructed to monitor her blood pressure with a cuff.",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_30_n0033",
+   "target": "test1_30_n0023",
+   "source_name": "Angela Brown",
+   "target_name": "fast food consumption",
+   "relation": "has_activity",
+   "explanation": "Angela Brown is advised to limit her sodium intake, indicating she is currently consuming sodium.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_30_n0033",
+   "target": "test1_30_n0035",
+   "source_name": "Angela Brown",
+   "target_name": "norvasc (current)",
+   "relation": "has_medication",
+   "explanation": "Angela Brown is currently taking Norvasc for hypertension.",
+   "evidence_turn_ids": [
+    "t0065"
+   ]
+  },
+  {
+   "source": "test1_30_n0033",
+   "target": "test1_30_n0036",
+   "source_name": "Angela Brown",
+   "target_name": "nutrition consultation",
+   "relation": "has_procedure",
+   "explanation": "The clinician suggests a nutrition consultation for Angela Brown.",
+   "evidence_turn_ids": [
+    "t0067"
+   ]
+  },
+  {
+   "source": "test1_30_n0033",
+   "target": "test1_30_n0038",
+   "source_name": "Angela Brown",
+   "target_name": "meditation apps",
+   "relation": "has_activity",
+   "explanation": "Angela Brown uses meditation apps to help with worrying at night.",
+   "evidence_turn_ids": [
+    "t0084"
+   ]
+  },
+  {
+   "source": "test1_30_n0033",
+   "target": "test1_30_n0039",
+   "source_name": "Angela Brown",
+   "target_name": "sleep hygiene",
+   "relation": "denies_activity",
+   "explanation": "Angela Brown admits to not following proper sleep hygiene practices.",
+   "evidence_turn_ids": [
+    "t0088"
+   ]
+  },
+  {
+   "source": "test1_30_n0033",
+   "target": "test1_30_n0040",
+   "source_name": "Angela Brown",
+   "target_name": "tv",
+   "relation": "has_observation",
+   "explanation": "Angela Brown keeps her phone by her bed while sleeping.",
+   "evidence_turn_ids": [
+    "t0088"
+   ]
+  },
+  {
+   "source": "test1_30_n0033",
+   "target": "test1_30_n0041",
+   "source_name": "Angela Brown",
+   "target_name": "phone",
+   "relation": "has_observation",
+   "explanation": "Angela Brown keeps her TV on while sleeping.",
+   "evidence_turn_ids": [
+    "t0088"
+   ]
+  },
+  {
+   "source": "test1_30_n0033",
+   "target": "test1_30_n0042",
+   "source_name": "Angela Brown",
+   "target_name": "sleep mode",
+   "relation": "denies_observation",
+   "explanation": "Angela Brown has not used the sleep mode feature on her device.",
+   "evidence_turn_ids": [
+    "t0089"
+   ]
+  },
+  {
+   "source": "test1_30_n0037",
+   "target": "test1_30_n0003",
+   "source_name": "Angela Brown",
+   "target_name": "kidney stone (current)",
+   "relation": "has_condition",
+   "explanation": "Angela Brown has a history of kidney stones.",
+   "evidence_turn_ids": [
+    "t0003",
+    "t0006",
+    "t0008",
+    "t0010",
+    "t0021",
+    "t0053",
+    "t0057"
+   ]
+  },
+  {
+   "source": "test1_30_n0037",
+   "target": "test1_30_n0004",
+   "source_name": "Angela Brown",
+   "target_name": "hypertension",
+   "relation": "has_condition",
+   "explanation": "Angela Brown has hypertension.",
+   "evidence_turn_ids": [
+    "t0003",
+    "t0025",
+    "t0065"
+   ]
+  },
+  {
+   "source": "test1_30_n0037",
+   "target": "test1_30_n0005",
+   "source_name": "Angela Brown",
+   "target_name": "diabetes",
+   "relation": "has_condition",
+   "explanation": "Angela Brown has diabetes.",
+   "evidence_turn_ids": [
+    "t0003",
+    "t0041",
+    "t0071"
+   ]
+  },
+  {
+   "source": "test1_30_n0037",
+   "target": "test1_30_n0006",
+   "source_name": "Angela Brown",
+   "target_name": "norvasc",
+   "relation": "has_medication",
+   "explanation": "Angela Brown is currently taking norvasc.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_30_n0037",
+   "target": "test1_30_n0007",
+   "source_name": "Angela Brown",
+   "target_name": "metformin",
+   "relation": "has_medication",
+   "explanation": "Angela Brown is currently taking metformin for diabetes.",
+   "evidence_turn_ids": [
+    "t0041",
+    "t0042"
+   ]
+  },
+  {
+   "source": "test1_30_n0037",
+   "target": "test1_30_n0008",
+   "source_name": "Angela Brown",
+   "target_name": "referral to urology",
+   "relation": "has_procedure",
+   "explanation": "Angela Brown is planned to receive a referral to urology.",
+   "evidence_turn_ids": [
+    "t0059",
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_30_n0037",
+   "target": "test1_30_n0009",
+   "source_name": "Angela Brown",
+   "target_name": "respiratory exam",
+   "relation": "has_observation",
+   "explanation": "During the visit, Angela Brown's respiratory exam showed clear lungs bilaterally with no crackles.",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "test1_30_n0037",
+   "target": "test1_30_n0010",
+   "source_name": "Angela Brown",
+   "target_name": "abdominal exam",
+   "relation": "has_observation",
+   "explanation": "During the visit, Angela Brown's abdominal exam did not show any pain.",
+   "evidence_turn_ids": [
+    "t0065",
+    "t0066"
+   ]
+  },
+  {
+   "source": "test1_30_n0037",
+   "target": "test1_30_n0012",
+   "source_name": "Angela Brown",
+   "target_name": "follow-up visit",
+   "relation": "has_procedure",
+   "explanation": "Angela Brown had an emergency room visit last week.",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "test1_30_n0037",
+   "target": "test1_30_n0014",
+   "source_name": "Angela Brown",
+   "target_name": "blood in urine",
+   "relation": "denies_observation",
+   "explanation": "Angela Brown denied having blood in her urine during the visit.",
+   "evidence_turn_ids": [
+    "t0011",
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_30_n0037",
+   "target": "test1_30_n0017",
+   "source_name": "Angela Brown",
+   "target_name": "kidney stones",
+   "relation": "has_condition",
+   "explanation": "Angela Brown has a history of kidney stones.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_30_n0037",
+   "target": "test1_30_n0018",
+   "source_name": "Angela Brown",
+   "target_name": "blood pressure (current)",
+   "relation": "has_observation",
+   "explanation": "During the visit, Angela Brown's blood pressure was elevated.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_30_n0037",
+   "target": "test1_30_n0019",
+   "source_name": "Angela Brown",
+   "target_name": "white coat syndrome",
+   "relation": "has_condition",
+   "explanation": "Angela Brown has white coat syndrome, which causes elevated blood pressure during visits.",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_30_n0037",
+   "target": "test1_30_n0020",
+   "source_name": "Angela Brown",
+   "target_name": "blood pressure monitoring",
+   "relation": "has_procedure",
+   "explanation": "Angela Brown is instructed to take blood pressure readings about two to three times a week.",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_30_n0037",
+   "target": "test1_30_n0021",
+   "source_name": "Angela Brown",
+   "target_name": "Norvasc",
+   "relation": "has_medication",
+   "explanation": "Angela Brown is currently taking Norvasc for her hypertension.",
+   "evidence_turn_ids": [
+    "t0031",
+    "t0065"
+   ]
+  },
+  {
+   "source": "test1_30_n0037",
+   "target": "test1_30_n0022",
+   "source_name": "Angela Brown",
+   "target_name": "diet",
+   "relation": "has_activity",
+   "explanation": "Angela Brown consumes fast food, which is part of her diet.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_30_n0037",
+   "target": "test1_30_n0030",
+   "source_name": "Angela Brown",
+   "target_name": "chest pain",
+   "relation": "denies_condition",
+   "explanation": "Angela Brown denies having chest pain.",
+   "evidence_turn_ids": [
+    "t0049",
+    "t0050"
+   ]
+  },
+  {
+   "source": "test1_30_n0037",
+   "target": "test1_30_n0036",
+   "source_name": "Angela Brown",
+   "target_name": "nutrition consultation",
+   "relation": "has_procedure",
+   "explanation": "The clinician suggests a nutrition consultation for Angela Brown.",
+   "evidence_turn_ids": [
+    "t0067"
+   ]
+  }
+ ]
+}

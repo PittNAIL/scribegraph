@@ -1,0 +1,2992 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "Matthew",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0022",
+    "t0024",
+    "t0025",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0033"
+   ],
+   "mentions": [
+    "Matthew"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "back pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "duration": "for a while",
+    "onset": "a long time",
+    "location": "lower back",
+    "severity": "thirteen out of ten",
+    "note": "radiates down left leg"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0015",
+    "t0016",
+    "t0018",
+    "t0020",
+    "t0024",
+    "t0028",
+    "t0031"
+   ],
+   "mentions": [
+    "back pain",
+    "pain"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0001",
+    "t0003",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0011",
+    "t0013",
+    "t0014",
+    "t0018",
+    "t0020",
+    "t0022",
+    "t0024",
+    "t0025",
+    "t0027",
+    "t0029",
+    "t0031",
+    "t0033"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "PCP",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0001",
+    "t0007"
+   ],
+   "mentions": [
+    "PCP"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "weather",
+   "type": "OTHER",
+   "attributes": {
+    "note": "has been all over the place"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0003"
+   ],
+   "mentions": [
+    "weather"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "waiting area",
+   "type": "OTHER",
+   "attributes": {
+    "note": "sitting in"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "waiting area"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "thirty minutes",
+   "type": "TIME",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "thirty minutes"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "shoes",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "tying"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "shoes"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "mall",
+   "type": "OTHER",
+   "attributes": {
+    "note": "going to"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "mall"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "bedridden",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "due to pain"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "bedridden"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "month",
+   "type": "TIME",
+   "attributes": {
+    "note": "ago"
+   },
+   "turn_ids": [
+    "t0007",
+    "t0031"
+   ],
+   "mentions": [
+    "month"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "back",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "pain location"
+   },
+   "turn_ids": [
+    "t0007",
+    "t0008",
+    "t0011",
+    "t0024",
+    "t0025",
+    "t0027",
+    "t0028",
+    "t0029"
+   ],
+   "mentions": [
+    "back",
+    "lower back"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "legs",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "left",
+    "note": "pain radiation",
+    "procedure_type": "strength test",
+    "status": "tested"
+   },
+   "turn_ids": [
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0019",
+    "t0024",
+    "t0029",
+    "t0031"
+   ],
+   "mentions": [
+    "left leg",
+    "leg",
+    "legs",
+    "lower extremities",
+    "right leg"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "fall off the roof",
+   "type": "PROBLEM",
+   "attributes": {
+    "onset": "thirty years ago",
+    "note": "possible fracture"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "fall off the roof"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "fracture",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "possible injury from fall"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "fracture"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "football",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "sport",
+    "status": "past",
+    "note": "couldn't play due to back pain"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "football"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "sitting",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "posture",
+    "status": "planned",
+    "note": "makes back pain better"
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "sitting"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "laying down",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "posture",
+    "status": "planned",
+    "note": "makes back pain better"
+   },
+   "turn_ids": [
+    "t0015",
+    "t0016"
+   ],
+   "mentions": [
+    "laying down"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "six out of ten",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "pain",
+    "value": "6",
+    "unit": "out of ten"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "six out of ten"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "thirteen out of ten",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "pain",
+    "value": "13",
+    "unit": "out of ten"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "thirteen out of ten"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "NSAIDs",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "stopped",
+    "note": "not taken before appointment"
+   },
+   "turn_ids": [
+    "t0014",
+    "t0031"
+   ],
+   "mentions": [
+    "NSAIDs",
+    "anti-inflammatory medication",
+    "medications"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "a month ago",
+   "type": "TIME",
+   "attributes": {
+    "note": "onset of severe pain"
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "a month ago"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "thirty years ago",
+   "type": "TIME",
+   "attributes": {
+    "note": "time of fall"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "thirty years ago"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "standing",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "standing",
+    "status": "current",
+    "note": "makes back pain worse"
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "standing"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "walking",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "walking",
+    "status": "current",
+    "note": "makes back pain worse"
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "walking"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "coughing",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "coughing",
+    "status": "current",
+    "note": "makes back pain worse"
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "coughing"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "sneezing",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "sneezing",
+    "status": "current",
+    "note": "makes back pain worse"
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "sneezing"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "motor and sensory",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "nerve burning",
+    "note": "performed by Dr. Rafael Gomez"
+   },
+   "turn_ids": [
+    "t0018",
+    "t0031"
+   ],
+   "mentions": [
+    "burned some nerves",
+    "motor and sensory"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "numbness",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "lower extremities"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "numbness",
+    "tingling",
+    "weakness"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "leg pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "legs"
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "leg pain"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "hip",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "leg side",
+    "note": "pain radiates to"
+   },
+   "turn_ids": [
+    "t0020",
+    "t0024"
+   ],
+   "mentions": [
+    "hip"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "calf",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "leg side",
+    "note": "pain radiates to"
+   },
+   "turn_ids": [
+    "t0020",
+    "t0024"
+   ],
+   "mentions": [
+    "big toe",
+    "calf",
+    "foot"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "MRI",
+   "type": "LAB_TEST",
+   "attributes": {
+    "note": "four five disk seen"
+   },
+   "turn_ids": [
+    "t0020",
+    "t0031"
+   ],
+   "mentions": [
+    "MRI"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "disk",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "four five disk seen on the MRI",
+    "procedure_type": "physical exam",
+    "body_site": "back",
+    "status": "no abnormalities",
+    "location": "L4 L5 vertebrae"
+   },
+   "turn_ids": [
+    "t0020",
+    "t0025",
+    "t0027",
+    "t0031"
+   ],
+   "mentions": [
+    "L4 vertebrae",
+    "bony abnormalities",
+    "disk",
+    "disk herniation",
+    "nerve root impingement"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "every single day",
+   "type": "TIME",
+   "attributes": {
+    "note": "Matthew deals with problems"
+   },
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "every single day"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "cane",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "walking aid",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "cane"
+   ]
+  },
+  {
+   "id": "n0037",
+   "name": "flexion",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "physical exam",
+    "body_site": "back",
+    "status": "positive for pain"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "flexion"
+   ]
+  },
+  {
+   "id": "n0038",
+   "name": "extension",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "physical exam",
+    "body_site": "back",
+    "status": "positive for pain"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "extension"
+   ]
+  },
+  {
+   "id": "n0039",
+   "name": "vitals",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "physical exam",
+    "status": "look good"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "vitals"
+   ]
+  },
+  {
+   "id": "n0040",
+   "name": "redness",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "physical exam",
+    "body_site": "back",
+    "status": "no redness"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "redness"
+   ]
+  },
+  {
+   "id": "n0041",
+   "name": "bruising",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "physical exam",
+    "body_site": "back",
+    "status": "no bruising"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "bruising"
+   ]
+  },
+  {
+   "id": "n0042",
+   "name": "run office desks",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "sitting",
+    "context": "office environment"
+   },
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "run office desks"
+   ]
+  },
+  {
+   "id": "n0043",
+   "name": "four out of five strength",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "strength",
+    "value": "four out of five"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "four out of five strength"
+   ]
+  },
+  {
+   "id": "n0044",
+   "name": "five out of five",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "strength",
+    "value": "five out of five"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "five out of five"
+   ]
+  },
+  {
+   "id": "n0045",
+   "name": "reflexes",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "note": "brisk"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "reflexes"
+   ]
+  },
+  {
+   "id": "n0046",
+   "name": "PT",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "physical therapy",
+    "status": "past"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "PT"
+   ]
+  },
+  {
+   "id": "n0047",
+   "name": "injection",
+   "type": "PROCEDURE",
+   "attributes": {
+    "status": "planned",
+    "note": "today",
+    "procedure_type": "injection"
+   },
+   "turn_ids": [
+    "t0031",
+    "t0033"
+   ],
+   "mentions": [
+    "epidural steroid injection",
+    "injection"
+   ]
+  },
+  {
+   "id": "n0048",
+   "name": "two to three weeks",
+   "type": "TIME",
+   "attributes": {
+    "note": "for injection to take full effect"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "two to three weeks"
+   ]
+  },
+  {
+   "id": "n0049",
+   "name": "young",
+   "type": "OTHER",
+   "attributes": {
+    "note": "healthy"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "young"
+   ]
+  },
+  {
+   "id": "n0050",
+   "name": "healthy",
+   "type": "OTHER",
+   "attributes": {
+    "note": "young"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "healthy"
+   ]
+  },
+  {
+   "id": "n0051",
+   "name": "nurse",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "nurse"
+   ]
+  },
+  {
+   "id": "n0052",
+   "name": "Patient reports back pain for a long time",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "Patient reports back pain for a long time"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0053",
+   "name": "Patient's back pain worsened about a month ago",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "Patient's back pain worsened about a month ago"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0054",
+   "name": "Patient experiences increased back pain when standing",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Patient experiences increased back pain when standing"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "Patient has difficulty performing activities such as tying shoes due to back pain",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Patient has difficulty performing activities such as tying shoes due to back pain"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain",
+     "shoes"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "Patient's back pain is exacerbated by prolonged sitting, such as in the waiting area for thirty minutes",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "Patient's back pain is exacerbated by prolonged sitting, such as in the waiting area for thirty minutes"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain",
+     "waiting area"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "Patient has been mostly bedridden due to severe back pain",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Patient has been mostly bedridden due to severe back pain"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain",
+     "bedridden"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "Patient reports lower back pain that started a month ago",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "Patient reports lower back pain that started a month ago"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "Patient had a fall off the roof thirty years ago which may have caused a fracture",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "Patient had a fall off the roof thirty years ago which may have caused a fracture"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fall off the roof",
+     "fracture"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "Patient's back pain radiates down the left leg",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient's back pain radiates down the left leg"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain",
+     "left leg"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "Patient describes the pain as an electrical toothache sensation",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Patient describes the pain as an electrical toothache sensation"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "Patient rates current back pain as six out of ten",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient rates current back pain as six out of ten"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "Patient mentions that the pain can get as severe as thirteen out of ten when really bad",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient mentions that the pain can get as severe as thirteen out of ten when really bad"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Patient did not take medications prior to the visit",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient did not take medications prior to the visit"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "medications"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "Sitting or laying down can make the back pain better",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "Sitting or laying down can make the back pain better"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0066",
+   "name": "Patient reports that laying down makes the back pain better.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "Patient reports that laying down makes the back pain better."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0067",
+   "name": "Standing and walking worsen the back pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Standing and walking worsen the back pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0068",
+   "name": "Coughing and sneezing worsen the back pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Coughing and sneezing worsen the back pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0069",
+   "name": "Patient has consulted a friend who saw Dr. Rafael Gomez for similar issues.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Patient has consulted a friend who saw Dr. Rafael Gomez for similar issues."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Dr. Rafael Gomez"
+    ]
+   }
+  },
+  {
+   "id": "n0070",
+   "name": "Patient is interested in procedures such as nerve ablation performed by Dr. Rafael Gomez.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Patient is interested in procedures such as nerve ablation performed by Dr. Rafael Gomez."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "burned some nerves"
+    ]
+   }
+  },
+  {
+   "id": "n0071",
+   "name": "Clinician inquires about numbness, tingling, or weakness in the lower extremities and legs.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "Clinician inquires about numbness, tingling, or weakness in the lower extremities and legs."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lower extremities",
+     "legs"
+    ]
+   }
+  },
+  {
+   "id": "n0072",
+   "name": "Patient reports weakness in Matthew's back and legs",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "Patient reports weakness in Matthew's back and legs"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "weakness",
+     "back",
+     "legs"
+    ]
+   }
+  },
+  {
+   "id": "n0073",
+   "name": "Coughing and sneezing exacerbate Matthew's back pain",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "Coughing and sneezing exacerbate Matthew's back pain"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain",
+     "coughing",
+     "sneezing"
+    ]
+   }
+  },
+  {
+   "id": "n0074",
+   "name": "Matthew has pain in the hip, calf, and big toe",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "Matthew has pain in the hip, calf, and big toe"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "leg pain",
+     "hip",
+     "calf",
+     "big toe"
+    ]
+   }
+  },
+  {
+   "id": "n0075",
+   "name": "MRI shows a four-five disk issue",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "MRI shows a four-five disk issue"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "disk",
+     "MRI"
+    ]
+   }
+  },
+  {
+   "id": "n0076",
+   "name": "Patient experiences symptoms daily",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Patient experiences symptoms daily"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "every single day"
+    ]
+   }
+  },
+  {
+   "id": "n0077",
+   "name": "Patient reports Matthew's pain as eight out of ten",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Patient reports Matthew's pain as eight out of ten"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0078",
+   "name": "Matthew's pain radiates from the back to the hip, leg, calf, and big toe",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Matthew's pain radiates from the back to the hip, leg, calf, and big toe"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back",
+     "hip",
+     "leg",
+     "calf",
+     "big toe"
+    ]
+   }
+  },
+  {
+   "id": "n0079",
+   "name": "Matthew's foot drags when walking",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Matthew's foot drags when walking"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "foot"
+    ]
+   }
+  },
+  {
+   "id": "n0080",
+   "name": "Matthew has been using a cane due to pain",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Matthew has been using a cane due to pain"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "cane"
+    ]
+   }
+  },
+  {
+   "id": "n0081",
+   "name": "No bony abnormalities, redness, or bruising are present on Matthew's back exam",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "No bony abnormalities, redness, or bruising are present on Matthew's back exam"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "bony abnormalities",
+     "redness",
+     "bruising"
+    ]
+   }
+  },
+  {
+   "id": "n0082",
+   "name": "Positive for pain to palpation at the L4 vertebrae",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Positive for pain to palpation at the L4 vertebrae"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "L4 vertebrae"
+    ]
+   }
+  },
+  {
+   "id": "n0083",
+   "name": "Matthew experiences pain with flexion and extension of the back",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "Matthew experiences pain with flexion and extension of the back"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "flexion",
+     "extension",
+     "back"
+    ]
+   }
+  },
+  {
+   "id": "n0084",
+   "name": "Sitting in office desks exacerbates Matthew's back pain",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "Sitting in office desks exacerbates Matthew's back pain"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain",
+     "run office desks"
+    ]
+   }
+  },
+  {
+   "id": "n0085",
+   "name": "Matthew has four out of five strength in the left leg",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Matthew has four out of five strength in the left leg"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "left leg"
+    ]
+   }
+  },
+  {
+   "id": "n0086",
+   "name": "Matthew has five out of five strength in the right leg",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Matthew has five out of five strength in the right leg"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "right leg"
+    ]
+   }
+  },
+  {
+   "id": "n0087",
+   "name": "Reflexes are brisk in both lower extremities",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Reflexes are brisk in both lower extremities"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "reflexes"
+    ]
+   }
+  },
+  {
+   "id": "n0088",
+   "name": "Motor and sensory function is intact in both lower extremities",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Motor and sensory function is intact in both lower extremities"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "motor and sensory"
+    ]
+   }
+  },
+  {
+   "id": "n0089",
+   "name": "MRI shows a disk herniation at L4-L5 vertebrae",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "MRI shows a disk herniation at L4-L5 vertebrae"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "disk herniation"
+    ]
+   }
+  },
+  {
+   "id": "n0090",
+   "name": "Disk herniation at L4-L5 is associated with nerve root impingement",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Disk herniation at L4-L5 is associated with nerve root impingement"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "nerve root impingement"
+    ]
+   }
+  },
+  {
+   "id": "n0091",
+   "name": "NSAIDs were previously tried without relief",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "NSAIDs were previously tried without relief"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "NSAIDs"
+    ]
+   }
+  },
+  {
+   "id": "n0092",
+   "name": "PT was previously attempted",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "PT was previously attempted"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "PT"
+    ]
+   }
+  },
+  {
+   "id": "n0093",
+   "name": "Epidural steroid injection is recommended",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Epidural steroid injection is recommended"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "epidural steroid injection"
+    ]
+   }
+  },
+  {
+   "id": "n0094",
+   "name": "Anti-inflammatory medication will be placed at the site of inflammation",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Anti-inflammatory medication will be placed at the site of inflammation"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "anti-inflammatory medication"
+    ]
+   }
+  },
+  {
+   "id": "n0095",
+   "name": "It takes about two to three weeks for the injection to fully take effect",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "It takes about two to three weeks for the injection to fully take effect"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "two to three weeks"
+    ]
+   }
+  },
+  {
+   "id": "n0096",
+   "name": "Matthew is referred back to PT after the injection",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Matthew is referred back to PT after the injection"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "PT"
+    ]
+   }
+  },
+  {
+   "id": "n0097",
+   "name": "Matthew is scheduled to see Dr. Rafael Gomez again in about a month",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Matthew is scheduled to see Dr. Rafael Gomez again in about a month"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "month"
+    ]
+   }
+  },
+  {
+   "id": "n0098",
+   "name": "Matthew is young and otherwise healthy",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "Matthew is young and otherwise healthy"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "young",
+     "healthy"
+    ]
+   }
+  },
+  {
+   "id": "n0099",
+   "name": "Dr. Rafael Gomez will administer an injection to Matthew",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez will administer an injection to Matthew"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "injection",
+     "Dr. Rafael Gomez",
+     "Matthew"
+    ]
+   }
+  },
+  {
+   "id": "n0100",
+   "name": "A nurse will prepare Matthew for the injection",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "A nurse will prepare Matthew for the injection"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "nurse",
+     "Matthew",
+     "injection"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "Matthew",
+   "target_name": "back pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0008",
+    "t0010",
+    "t0012",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0020",
+    "t0024",
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "Matthew",
+   "target_name": "back pain",
+   "relation": "worsens",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0001",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "Matthew",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0003",
+    "t0007",
+    "t0009",
+    "t0011",
+    "t0013",
+    "t0015",
+    "t0020",
+    "t0025",
+    "t0031",
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0005",
+   "target": "n0002",
+   "source_name": "weather",
+   "target_name": "back pain",
+   "relation": "causes",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0003"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0010",
+   "source_name": "Matthew",
+   "target_name": "bedridden",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0002",
+   "source_name": "PCP",
+   "target_name": "back pain",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0004",
+   "target": "n0011",
+   "source_name": "PCP",
+   "target_name": "month",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0016",
+   "source_name": "Matthew",
+   "target_name": "football",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0016",
+   "source_name": "Matthew",
+   "target_name": "football",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0017",
+   "source_name": "Matthew",
+   "target_name": "sitting",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0015",
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0018",
+   "source_name": "Matthew",
+   "target_name": "laying down",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0015",
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0014",
+   "source_name": "Matthew",
+   "target_name": "fall off the roof",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0015",
+   "source_name": "Matthew",
+   "target_name": "fracture",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0019",
+   "source_name": "Matthew",
+   "target_name": "six out of ten",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0020",
+   "source_name": "Matthew",
+   "target_name": "thirteen out of ten",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0021",
+   "source_name": "Matthew",
+   "target_name": "NSAIDs",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0014",
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0001",
+   "source_name": "back pain",
+   "target_name": "Matthew",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0008",
+    "t0010",
+    "t0012",
+    "t0014",
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0014",
+   "target": "n0001",
+   "source_name": "fall off the roof",
+   "target_name": "Matthew",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0015",
+   "target": "n0001",
+   "source_name": "fracture",
+   "target_name": "Matthew",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0024",
+   "source_name": "Matthew",
+   "target_name": "standing",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0025",
+   "source_name": "Matthew",
+   "target_name": "walking",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0026",
+   "source_name": "Matthew",
+   "target_name": "coughing",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0027",
+   "source_name": "Matthew",
+   "target_name": "sneezing",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0003",
+   "source_name": "Matthew",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0028",
+   "source_name": "Matthew",
+   "target_name": "motor and sensory",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0018",
+   "source_name": "back pain",
+   "target_name": "laying down",
+   "relation": "improves",
+   "evidence_turn_ids": [
+    "t0015",
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0024",
+   "source_name": "back pain",
+   "target_name": "standing",
+   "relation": "worsens",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0025",
+   "source_name": "back pain",
+   "target_name": "walking",
+   "relation": "worsens",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0026",
+   "source_name": "back pain",
+   "target_name": "coughing",
+   "relation": "worsens",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0027",
+   "source_name": "back pain",
+   "target_name": "sneezing",
+   "relation": "worsens",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0029",
+   "source_name": "Matthew",
+   "target_name": "numbness",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0030",
+   "source_name": "Matthew",
+   "target_name": "leg pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0030",
+   "target": "n0001",
+   "source_name": "leg pain",
+   "target_name": "Matthew",
+   "relation": "reported_by",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0033",
+   "target": "n0001",
+   "source_name": "MRI",
+   "target_name": "Matthew",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0034",
+   "target": "n0002",
+   "source_name": "disk",
+   "target_name": "back pain",
+   "relation": "supports_diagnosis_of",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0034",
+   "target": "n0030",
+   "source_name": "disk",
+   "target_name": "leg pain",
+   "relation": "supports_diagnosis_of",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0043",
+   "source_name": "Matthew",
+   "target_name": "four out of five strength",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0044",
+   "source_name": "Matthew",
+   "target_name": "five out of five",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0045",
+   "source_name": "Matthew",
+   "target_name": "reflexes",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0028",
+   "source_name": "Matthew",
+   "target_name": "motor and sensory",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0033",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "MRI",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0034",
+   "source_name": "Matthew",
+   "target_name": "disk",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0034",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "disk",
+   "relation": "diagnosed",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0034",
+   "target": "n0002",
+   "source_name": "disk",
+   "target_name": "back pain",
+   "relation": "causes",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0046",
+   "source_name": "Matthew",
+   "target_name": "PT",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0047",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "injection",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0046",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "PT",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0021",
+   "target": "n0034",
+   "source_name": "NSAIDs",
+   "target_name": "disk",
+   "relation": "indicated_for",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0047",
+   "source_name": "Matthew",
+   "target_name": "injection",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0031",
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0046",
+   "source_name": "Matthew",
+   "target_name": "PT",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0034",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "disk",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0002",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "back pain",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0021",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "NSAIDs",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0046",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "PT",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0047",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "injection",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0048",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "two to three weeks",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0011",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "month",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0003",
+   "source_name": "Matthew",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0031",
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0003",
+   "source_name": "injection",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 7,
+  "n_entities_pre_merge": 69,
+  "n_nodes": 100,
+  "n_relations": 59,
+  "seconds": 274.4,
+  "n_findings": 49,
+  "n_findings_raw": 49,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0052",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0053",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0060",
+   "target": "n0013",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0062",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0063",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0064",
+   "target": "n0021",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0067",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0070",
+   "target": "n0028",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0071",
+   "target": "n0013",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0072",
+   "target": "n0029",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0072",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0072",
+   "target": "n0013",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0073",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0073",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0074",
+   "target": "n0030",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0075",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0075",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0076",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0077",
+   "target": "n0002",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0078",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0078",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0078",
+   "target": "n0013",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0078",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0079",
+   "target": "n0032",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0080",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0081",
+   "target": "n0034",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0081",
+   "target": "n0040",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0081",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0082",
+   "target": "n0034",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0083",
+   "target": "n0037",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0083",
+   "target": "n0038",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0083",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0084",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0084",
+   "target": "n0042",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0085",
+   "target": "n0013",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0086",
+   "target": "n0013",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0087",
+   "target": "n0045",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0088",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0089",
+   "target": "n0034",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0090",
+   "target": "n0034",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0091",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0092",
+   "target": "n0046",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0093",
+   "target": "n0047",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0094",
+   "target": "n0021",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0095",
+   "target": "n0048",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0096",
+   "target": "n0046",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0097",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0098",
+   "target": "n0049",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0098",
+   "target": "n0050",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0099",
+   "target": "n0047",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0099",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0099",
+   "target": "n0001",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0100",
+   "target": "n0051",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0100",
+   "target": "n0001",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0100",
+   "target": "n0047",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  }
+ ]
+}

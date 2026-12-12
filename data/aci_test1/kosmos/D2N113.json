@@ -1,0 +1,1081 @@
+{
+ "nodes": [
+  {
+   "id": "test1_25_n0001",
+   "name": "Jacqueline",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "role": "patient",
+    "notes": "Jacqueline has been feeling fine despite having hepatitis C, and she feels tired at the end of the day.",
+    "name": "Jacqueline"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0016",
+    "t0020",
+    "t0029",
+    "t0031",
+    "t0034",
+    "t0036",
+    "t0037"
+   ],
+   "mentions": [
+    "jacqueline",
+    "patient"
+   ]
+  },
+  {
+   "id": "test1_25_n0002",
+   "name": "clinician",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "primary care doctor",
+    "notes": "The clinician is discussing Jacqueline's recent blood work and her family's need for screening.",
+    "name": "clinician"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0007",
+    "t0009",
+    "t0011",
+    "t0015",
+    "t0017",
+    "t0019",
+    "t0023",
+    "t0025",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0036",
+    "t0037",
+    "t0039",
+    "t0041",
+    "t0043"
+   ],
+   "mentions": [
+    "clinician",
+    "family doctor",
+    "nurse",
+    "pcp"
+   ]
+  },
+  {
+   "id": "test1_25_n0003",
+   "name": "hepatitis c",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "persistent",
+    "body_site": "liver",
+    "notes": "Jacqueline recently discovered she has hepatitis C and the clinician plans to confirm the diagnosis with additional tests."
+   },
+   "turn_ids": [
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0038",
+    "t0039",
+    "t0040",
+    "t0041",
+    "t0042",
+    "t0043"
+   ],
+   "mentions": [
+    "hepatitis c"
+   ]
+  },
+  {
+   "id": "test1_25_n0004",
+   "name": "Hypertension (family history)",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "notes": "Hypertension runs in Jacqueline's family."
+   },
+   "turn_ids": [
+    "t0025",
+    "t0026",
+    "t0028",
+    "t0034"
+   ],
+   "mentions": [
+    "hypertension",
+    "kids",
+    "wife"
+   ]
+  },
+  {
+   "id": "test1_25_n0005",
+   "name": "Diabetes (family history)",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "notes": "Diabetes runs in Jacqueline's family."
+   },
+   "turn_ids": [
+    "t0025",
+    "t0026",
+    "t0028",
+    "t0034"
+   ],
+   "mentions": [
+    "diabetes",
+    "kids",
+    "wife"
+   ]
+  },
+  {
+   "id": "test1_25_n0006",
+   "name": "Depression (family history)",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0026",
+    "t0028",
+    "t0029",
+    "t0034"
+   ],
+   "mentions": [
+    "depression",
+    "kids",
+    "wife"
+   ]
+  },
+  {
+   "id": "test1_25_n0007",
+   "name": "physical exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "physical exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "general appearance",
+    "procedure_outcome": "no distress, no jaundice, regular heart rate and rhythm, systolic murmur, clear lungs, soft abdomen, no gait disturbance, no edema"
+   },
+   "turn_ids": [
+    "t0029",
+    "t0031"
+   ],
+   "mentions": [
+    "abdomen",
+    "bowel sounds",
+    "distress",
+    "edema",
+    "gait disturbance",
+    "heart",
+    "hepatosplenomegaly",
+    "jaundice",
+    "lungs",
+    "monitor",
+    "musculoskeletal exam",
+    "rales",
+    "rate",
+    "rhonchi",
+    "rhythm",
+    "skin exam",
+    "soft",
+    "systolic murmur",
+    "vitals",
+    "wheezes"
+   ]
+  },
+  {
+   "id": "test1_25_n0008",
+   "name": "liver panel",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "result_value": "thirty nine",
+    "interpretation": "elevated",
+    "specimen": "blood",
+    "collection_time": "recent",
+    "notes": "AST elevated, ALT, albumin, and total bilirubin within normal limits"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "albumin",
+    "alt",
+    "ast",
+    "liver panel",
+    "thirty nine",
+    "total bilirubin"
+   ]
+  },
+  {
+   "id": "test1_25_n0009",
+   "name": "additional blood work (procedure)",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "additional blood work",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "diagnostic",
+    "notes": "Includes checking hep c rna and hcv genotype"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "additional blood work",
+    "hcv genotype",
+    "hep c rna"
+   ]
+  },
+  {
+   "id": "test1_25_n0010",
+   "name": "anxious",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "intermittent",
+    "impact": "stops me from exercising",
+    "notes": "related to recent blood work indicating hepatitis C"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "anxious"
+   ]
+  },
+  {
+   "id": "test1_25_n0011",
+   "name": "blood work",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "collection_time": "recent",
+    "notes": "related to hepatitis C diagnosis"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0038",
+    "t0039",
+    "t0040",
+    "t0041",
+    "t0042",
+    "t0043"
+   ],
+   "mentions": [
+    "blood work"
+   ]
+  },
+  {
+   "id": "test1_25_n0012",
+   "name": "feeling fine",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "resolved",
+    "temporality": "intermittent",
+    "notes": "contrasts with recent hepatitis C diagnosis"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "feeling fine"
+   ]
+  },
+  {
+   "id": "test1_25_n0013",
+   "name": "iv drug use",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "iv drug use",
+    "activity_duration": "years ago",
+    "activity_status": "former",
+    "activity_end_date": "over fifteen years ago"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0006"
+   ],
+   "mentions": [
+    "iv drug use",
+    "iv drugs"
+   ]
+  },
+  {
+   "id": "test1_25_n0014",
+   "name": "past alcohol use",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "drinking alcohol",
+    "activity_status": "former",
+    "activity_end_date": "now",
+    "activity_amount": "a beer a day",
+    "notes": "reduced from heavy drinking"
+   },
+   "turn_ids": [
+    "t0007",
+    "t0008",
+    "t0010"
+   ],
+   "mentions": [
+    "alcohol use",
+    "drink about a beer a day"
+   ]
+  },
+  {
+   "id": "test1_25_n0015",
+   "name": "hepatitis c positive partners",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "partners with hepatitis c",
+    "value_text": "no",
+    "context": "history inquiry"
+   },
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "hepatitis c positive partners"
+   ]
+  },
+  {
+   "id": "test1_25_n0016",
+   "name": "party a lot",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "party a lot",
+    "activity_duration": "years",
+    "activity_status": "former",
+    "notes": "included IV drug use"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "used to party a lot"
+   ]
+  },
+  {
+   "id": "test1_25_n0017",
+   "name": "smoking (current)",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "smoking cigarettes",
+    "activity_frequency": "one to two cigarettes a day",
+    "activity_amount": "one to two cigarettes",
+    "activity_status": "current",
+    "activity_start_date": "not specified",
+    "activity_end_date": "not specified",
+    "notes": "Used to smoke a pack and a half a day"
+   },
+   "turn_ids": [
+    "t0011",
+    "t0012"
+   ],
+   "mentions": [
+    "one to two cigarettes a day",
+    "pack and a half a day",
+    "smoke",
+    "smoked"
+   ]
+  },
+  {
+   "id": "test1_25_n0018",
+   "name": "fatigue",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "persistent",
+    "duration": "recently",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0016",
+    "t0020"
+   ],
+   "mentions": [
+    "tired"
+   ]
+  },
+  {
+   "id": "test1_25_n0019",
+   "name": "Jacqueline",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Jacqueline",
+    "hobbies": "workaholic",
+    "relationship": "mother of two",
+    "patient_agreement": "working on reducing work hours"
+   },
+   "turn_ids": [
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024"
+   ],
+   "mentions": [
+    "jacqueline's"
+   ]
+  },
+  {
+   "id": "test1_25_n0020",
+   "name": "blood work",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "specimen": "blood",
+    "status": "active",
+    "notes": "Includes HCV antibody test and liver panel"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "blood work"
+   ]
+  },
+  {
+   "id": "test1_25_n0021",
+   "name": "hcv antibody test",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "result_value": "positive",
+    "interpretation": "consistent with hepatitis c",
+    "specimen": "blood",
+    "collection_time": "recent",
+    "notes": "hepatitis C is a viral infection that affects the liver"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "hcv antibody test",
+    "positive"
+   ]
+  },
+  {
+   "id": "test1_25_n0022",
+   "name": "normal limits",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "liver panel results",
+    "value_text": "within normal limits",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "normal limits"
+   ]
+  },
+  {
+   "id": "test1_25_n0023",
+   "name": "viral infection",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "years ago",
+    "body_site": "liver",
+    "notes": "hepatitis C is a viral infection that affects the liver"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "viral infection"
+   ]
+  },
+  {
+   "id": "test1_25_n0024",
+   "name": "liver",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "organ affected by hepatitis C",
+    "value_text": "soft with no hepatosplenomegaly",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "liver"
+   ]
+  },
+  {
+   "id": "test1_25_n0025",
+   "name": "fibrosis",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "liver",
+    "notes": "to be determined by special ultrasound"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "fibrosis"
+   ]
+  },
+  {
+   "id": "test1_25_n0026",
+   "name": "special ultrasound",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "special ultrasound",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "determine the severity of liver disease",
+    "procedure_body_site": "liver",
+    "procedure_approach": "ultrasound",
+    "procedure_outcome": "none",
+    "notes": "To check for fibrosis of the liver."
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "special ultrasound"
+   ]
+  },
+  {
+   "id": "test1_25_n0027",
+   "name": "treatment",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "treatment",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "notes": "Treatment plan will be determined after confirming the diagnosis and assessing the severity of liver disease."
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "treatment"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_25_n0001",
+   "target": "test1_25_n0002",
+   "source_name": "Jacqueline",
+   "target_name": "clinician",
+   "relation": "has_provider",
+   "explanation": "The clinician is providing care to Jacqueline.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_25_n0001",
+   "target": "test1_25_n0003",
+   "source_name": "Jacqueline",
+   "target_name": "hepatitis c",
+   "relation": "has_condition",
+   "explanation": "Jacqueline has been diagnosed with hepatitis C.",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_25_n0001",
+   "target": "test1_25_n0004",
+   "source_name": "Jacqueline",
+   "target_name": "Hypertension (family history)",
+   "relation": "has_family_history_of",
+   "explanation": "Jacqueline mentions that hypertension runs in her family.",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "test1_25_n0001",
+   "target": "test1_25_n0005",
+   "source_name": "Jacqueline",
+   "target_name": "Diabetes (family history)",
+   "relation": "has_family_history_of",
+   "explanation": "Jacqueline mentions that diabetes runs in her family.",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "test1_25_n0001",
+   "target": "test1_25_n0010",
+   "source_name": "Jacqueline",
+   "target_name": "anxious",
+   "relation": "has_symptom",
+   "explanation": "Jacqueline is anxious about her recent blood work.",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "test1_25_n0001",
+   "target": "test1_25_n0011",
+   "source_name": "Jacqueline",
+   "target_name": "blood work",
+   "relation": "has_lab_test",
+   "explanation": "Jacqueline recently had blood work done.",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "test1_25_n0001",
+   "target": "test1_25_n0012",
+   "source_name": "Jacqueline",
+   "target_name": "feeling fine",
+   "relation": "denies_condition",
+   "explanation": "Jacqueline states she has been feeling fine despite the diagnosis.",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "test1_25_n0001",
+   "target": "test1_25_n0018",
+   "source_name": "Jacqueline",
+   "target_name": "fatigue",
+   "relation": "has_symptom",
+   "explanation": "Jacqueline reports feeling tired at the end of the day.",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_25_n0001",
+   "target": "test1_25_n0020",
+   "source_name": "Jacqueline",
+   "target_name": "blood work",
+   "relation": "has_lab_test",
+   "explanation": "Jacqueline had recent blood work done by her PCP.",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_25_n0001",
+   "target": "test1_25_n0021",
+   "source_name": "Jacqueline",
+   "target_name": "hcv antibody test",
+   "relation": "has_lab_test",
+   "explanation": "Jacqueline's recent blood work included an HCV antibody test.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_25_n0001",
+   "target": "test1_25_n0022",
+   "source_name": "Jacqueline",
+   "target_name": "normal limits",
+   "relation": "has_observation",
+   "explanation": "Jacqueline's liver panel showed normal limits.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_25_n0002",
+   "target": "test1_25_n0011",
+   "source_name": "clinician",
+   "target_name": "blood work",
+   "relation": "ordered_test",
+   "explanation": "The clinician ordered blood work for Jacqueline.",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_25_n0003",
+   "target": "test1_25_n0022",
+   "source_name": "hepatitis c",
+   "target_name": "normal limits",
+   "relation": "causes",
+   "explanation": "Hepatitis C causes a viral infection that affects the liver.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_25_n0021",
+   "target": "test1_25_n0023",
+   "source_name": "hcv antibody test",
+   "target_name": "viral infection",
+   "relation": "consistent_with",
+   "explanation": "'hcv antibody test' being positive is consistent with 'viral infection' (hepatitis C).",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_25_n0023",
+   "target": "test1_25_n0024",
+   "source_name": "viral infection",
+   "target_name": "liver",
+   "relation": "causes",
+   "explanation": "'Viral infection' (hepatitis C) causes 'liver' issues such as hepatosplenomegaly.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_25_n0001",
+   "target": "test1_25_n0014",
+   "source_name": "Jacqueline",
+   "target_name": "past alcohol use",
+   "relation": "has_activity",
+   "explanation": "Jacqueline currently drinks alcohol, approximately one beer a day.",
+   "evidence_turn_ids": [
+    "t0008",
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_25_n0001",
+   "target": "test1_25_n0016",
+   "source_name": "Jacqueline",
+   "target_name": "party a lot",
+   "relation": "has_activity",
+   "explanation": "Jacqueline used to party a lot, which included IV drug use.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_25_n0001",
+   "target": "test1_25_n0017",
+   "source_name": "Jacqueline",
+   "target_name": "smoking (current)",
+   "relation": "has_activity",
+   "explanation": "Jacqueline currently smokes one to two cigarettes a day.",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_25_n0004",
+   "target": "test1_25_n0002",
+   "source_name": "Hypertension (family history)",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented that hypertension runs in Jacqueline's family.",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "test1_25_n0005",
+   "target": "test1_25_n0002",
+   "source_name": "Diabetes (family history)",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented that diabetes runs in Jacqueline's family.",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "test1_25_n0006",
+   "target": "test1_25_n0002",
+   "source_name": "Depression (family history)",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented that depression runs in Jacqueline's family.",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "test1_25_n0008",
+   "target": "test1_25_n0002",
+   "source_name": "liver panel",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the results of the liver panel.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_25_n0002",
+   "target": "test1_25_n0009",
+   "source_name": "clinician",
+   "target_name": "additional blood work (procedure)",
+   "relation": "recommended",
+   "explanation": "The clinician recommended additional blood work for the patient.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_25_n0016",
+   "target": "test1_25_n0002",
+   "source_name": "party a lot",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's fatigue.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_25_n0018",
+   "target": "test1_25_n0002",
+   "source_name": "fatigue",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's blood work.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_25_n0020",
+   "target": "test1_25_n0002",
+   "source_name": "blood work",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented that the liver panel results were within normal limits.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_25_n0024",
+   "target": "test1_25_n0002",
+   "source_name": "liver",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documents the observation of the liver during the physical exam.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_25_n0019",
+   "target": "test1_25_n0003",
+   "source_name": "Jacqueline",
+   "target_name": "hepatitis c",
+   "relation": "has_condition",
+   "explanation": "Jacqueline has hepatitis C as indicated by her recent blood work.",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_25_n0019",
+   "target": "test1_25_n0012",
+   "source_name": "Jacqueline",
+   "target_name": "feeling fine",
+   "relation": "denies_condition",
+   "explanation": "Jacqueline mentions she felt fine in the past, which implies denial of the condition 'feeling fine' now.",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "test1_25_n0019",
+   "target": "test1_25_n0013",
+   "source_name": "Jacqueline",
+   "target_name": "iv drug use",
+   "relation": "has_activity",
+   "explanation": "Jacqueline admits to past IV drug use.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_25_n0019",
+   "target": "test1_25_n0014",
+   "source_name": "Jacqueline",
+   "target_name": "past alcohol use",
+   "relation": "denies_activity",
+   "explanation": "Jacqueline denies having hepatitis C positive partners.",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_25_n0019",
+   "target": "test1_25_n0016",
+   "source_name": "Jacqueline",
+   "target_name": "party a lot",
+   "relation": "has_activity",
+   "explanation": "Jacqueline admits to past partying and IV drug use.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_25_n0019",
+   "target": "test1_25_n0017",
+   "source_name": "Jacqueline",
+   "target_name": "smoking (current)",
+   "relation": "has_activity",
+   "explanation": "Jacqueline currently smokes one to two cigarettes a day.",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_25_n0019",
+   "target": "test1_25_n0020",
+   "source_name": "Jacqueline",
+   "target_name": "blood work",
+   "relation": "has_lab_test",
+   "explanation": "Jacqueline's recent blood work was reviewed by the clinician.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_25_n0019",
+   "target": "test1_25_n0021",
+   "source_name": "Jacqueline",
+   "target_name": "hcv antibody test",
+   "relation": "has_lab_test",
+   "explanation": "Jacqueline's recent HCV antibody test was positive.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_25_n0019",
+   "target": "test1_25_n0022",
+   "source_name": "Jacqueline",
+   "target_name": "normal limits",
+   "relation": "has_observation",
+   "explanation": "Jacqueline's liver panel results were within normal limits.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_25_n0019",
+   "target": "test1_25_n0026",
+   "source_name": "Jacqueline",
+   "target_name": "special ultrasound",
+   "relation": "has_procedure",
+   "explanation": "The clinician mentions that a special ultrasound is being ordered to determine the severity of Jacqueline's liver disease.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_25_n0019",
+   "target": "test1_25_n0027",
+   "source_name": "Jacqueline",
+   "target_name": "treatment",
+   "relation": "has_procedure",
+   "explanation": "The clinician states that the treatment plan will be determined after confirming the diagnosis and assessing the severity of Jacqueline's liver disease.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  }
+ ]
+}

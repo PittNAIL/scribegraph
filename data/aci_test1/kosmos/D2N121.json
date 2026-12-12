@@ -1,0 +1,1448 @@
+{
+ "nodes": [
+  {
+   "id": "test1_33_n0001",
+   "name": "Kenneth",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Kenneth",
+    "role": "patient",
+    "patient_agreement": "will follow up in 2 weeks or sooner if symptoms worsen"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0036",
+    "t0037"
+   ],
+   "mentions": [
+    "kenneth",
+    "patient"
+   ]
+  },
+  {
+   "id": "test1_33_n0002",
+   "name": "Right Knee Pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "about five days ago",
+    "body_site": "right knee",
+    "course": "stable",
+    "duration": "about five days",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0005",
+    "t0007",
+    "t0009",
+    "t0020",
+    "t0027",
+    "t0033",
+    "t0034",
+    "t0036"
+   ],
+   "mentions": [
+    "cold pack",
+    "decreased range of motion",
+    "knee pain",
+    "lisinopril",
+    "pain to palpation",
+    "right knee",
+    "right knee pain",
+    "right medial knee",
+    "sore",
+    "swelled up",
+    "twenty milligrams a day"
+   ]
+  },
+  {
+   "id": "test1_33_n0003",
+   "name": "Hypertension (current)",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "persistent",
+    "course": "stable",
+    "notes": "Blood pressure readings at home have been about 125/80."
+   },
+   "turn_ids": [
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0038"
+   ],
+   "mentions": [
+    "blood pressure",
+    "high blood pressure",
+    "hypertension",
+    "one twenty five over eighty"
+   ]
+  },
+  {
+   "id": "test1_33_n0004",
+   "name": "Lisinopril (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "20",
+    "dose_unit": "mg",
+    "dose_raw": "twenty milligrams a day",
+    "frequency_text": "daily",
+    "route": "oral",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0020",
+    "t0038"
+   ],
+   "mentions": [
+    "lisinopril",
+    "twenty milligrams",
+    "twenty milligrams a day"
+   ]
+  },
+  {
+   "id": "test1_33_n0005",
+   "name": "X-ray (right knee)",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "active",
+    "notes": "Ordered to rule out broken bones."
+   },
+   "turn_ids": [
+    "t0036",
+    "t0038"
+   ],
+   "mentions": [
+    "right knee",
+    "x-ray"
+   ]
+  },
+  {
+   "id": "test1_33_n0006",
+   "name": "meloxicam",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "15",
+    "dose_unit": "milligrams",
+    "dose_raw": "fifteen milligrams",
+    "frequency_text": "once a day",
+    "route": "oral",
+    "medication_status": "about to start",
+    "indication": "help take down the swelling and help with some of the pain",
+    "start_date": "today"
+   },
+   "turn_ids": [
+    "t0036",
+    "t0037"
+   ],
+   "mentions": [
+    "fifteen milligrams",
+    "medicine",
+    "meloxicam",
+    "once a day"
+   ]
+  },
+  {
+   "id": "test1_33_n0007",
+   "name": "clinician",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "primary care doctor",
+    "name": "clinician"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "clinician"
+   ]
+  },
+  {
+   "id": "test1_33_n0008",
+   "name": "follow-up visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "follow-up visit"
+   ]
+  },
+  {
+   "id": "test1_33_n0009",
+   "name": "jump",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "jump",
+    "activity_context": "while skiing",
+    "activity_status": "former"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "jump"
+   ]
+  },
+  {
+   "id": "test1_33_n0010",
+   "name": "twisted",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "twisting",
+    "activity_context": "when landing after a jump while skiing",
+    "activity_status": "former"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "twisted"
+   ]
+  },
+  {
+   "id": "test1_33_n0011",
+   "name": "stretching activity",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "stretching",
+    "activity_context": "after water skiing incident",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "stretched"
+   ]
+  },
+  {
+   "id": "test1_33_n0012",
+   "name": "squatting activity",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "squatting",
+    "activity_context": "post-injury",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "squatting"
+   ]
+  },
+  {
+   "id": "test1_33_n0013",
+   "name": "bending activity",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "bending",
+    "activity_context": "post-injury",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "bending"
+   ]
+  },
+  {
+   "id": "test1_33_n0014",
+   "name": "lake martin",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "location of boating activity",
+    "context": "during water skiing incident"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "lake martin"
+   ]
+  },
+  {
+   "id": "test1_33_n0015",
+   "name": "right knee pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "right knee",
+    "status": "active",
+    "impact": "swelling and pain"
+   },
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "knee pain"
+   ]
+  },
+  {
+   "id": "test1_33_n0016",
+   "name": "swelling and pain (right knee)",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "right knee",
+    "impact": "still pretty sore though"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "pain",
+    "swelling"
+   ]
+  },
+  {
+   "id": "test1_33_n0017",
+   "name": "aleve (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "frequency_text": "twice a day",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "aleve",
+    "twice a day"
+   ]
+  },
+  {
+   "id": "test1_33_n0018",
+   "name": "surgeries",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "surgeries"
+   ]
+  },
+  {
+   "id": "test1_33_n0019",
+   "name": "tonsillectomy",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "tonsillectomy",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_body_site": "tonsils"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "tonsils"
+   ]
+  },
+  {
+   "id": "test1_33_n0020",
+   "name": "physical exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "physical exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned"
+   },
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "physical exam"
+   ]
+  },
+  {
+   "id": "test1_33_n0021",
+   "name": "blood pressure",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "result_value": "120/77",
+    "result_unit": "mmHg",
+    "interpretation": "normal",
+    "collection_time": "today"
+   },
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "blood pressure",
+    "one twenty over seventy seven"
+   ]
+  },
+  {
+   "id": "test1_33_n0022",
+   "name": "neck exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "neck exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "neck",
+    "procedure_location": "outpatient clinic",
+    "procedure_date": "today",
+    "procedure_outcome": "tolerated well"
+   },
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "neck exam"
+   ]
+  },
+  {
+   "id": "test1_33_n0023",
+   "name": "lymphadenopathy",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true",
+    "body_site": "neck"
+   },
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "lymphadenopathy"
+   ]
+  },
+  {
+   "id": "test1_33_n0024",
+   "name": "heart exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "heart exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "heart",
+    "procedure_location": "outpatient clinic",
+    "procedure_date": "today",
+    "procedure_outcome": "tolerated well"
+   },
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "heart exam",
+    "murmur"
+   ]
+  },
+  {
+   "id": "test1_33_n0025",
+   "name": "lung exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "lung exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "lungs",
+    "procedure_location": "outpatient clinic",
+    "procedure_date": "today",
+    "procedure_outcome": "tolerated well"
+   },
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "clear to auscultation",
+    "lung exam"
+   ]
+  },
+  {
+   "id": "test1_33_n0026",
+   "name": "musculoskeletal exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "musculoskeletal exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "right knee",
+    "procedure_location": "outpatient clinic",
+    "procedure_date": "today"
+   },
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "ecchymosis",
+    "edema",
+    "effusion",
+    "musculoskeletal exam",
+    "right knee"
+   ]
+  },
+  {
+   "id": "test1_33_n0027",
+   "name": "physical exam findings",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "palpable dorsalis pedis and posterior tibial pulse",
+    "value_text": "present",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "palpable dorsalis pedis",
+    "posterior tibial pulse"
+   ]
+  },
+  {
+   "id": "test1_33_n0028",
+   "name": "negative varus and valgus test",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "varus and valgus test",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "knee",
+    "procedure_outcome": "negative",
+    "procedure_location": "outpatient clinic",
+    "procedure_date": "today"
+   },
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "negative varus and valgus test"
+   ]
+  },
+  {
+   "id": "test1_33_n0029",
+   "name": "negative lachman sign",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "lachman sign",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "knee",
+    "procedure_outcome": "negative",
+    "procedure_location": "outpatient clinic",
+    "procedure_date": "today"
+   },
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "negative lachman sign"
+   ]
+  },
+  {
+   "id": "test1_33_n0030",
+   "name": "lower extremity edema",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "lower extremity edema",
+    "value_text": "absent",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "lower extremity edema"
+   ]
+  },
+  {
+   "id": "test1_33_n0031",
+   "name": "medial collateral ligament strain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "about a month ago",
+    "severity": "mild",
+    "temporality": "persistent",
+    "body_site": "knee",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "medial collateral ligament strain"
+   ]
+  },
+  {
+   "id": "test1_33_n0032",
+   "name": "broken bones",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "broken bones"
+   ]
+  },
+  {
+   "id": "test1_33_n0033",
+   "name": "physical therapy",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "physical therapy",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "knee"
+   },
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "surgery"
+   ]
+  },
+  {
+   "id": "test1_33_n0034",
+   "name": "resting the knee",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "rest",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "knee"
+   },
+   "turn_ids": [
+    "t0036"
+   ],
+   "mentions": [
+    "physical therapy"
+   ]
+  },
+  {
+   "id": "test1_33_n0035",
+   "name": "resting the knee",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "knee",
+    "rest"
+   ]
+  },
+  {
+   "id": "test1_33_n0036",
+   "name": "water skiing",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "water skiing",
+    "activity_context": "during weekends",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0037",
+    "t0038"
+   ],
+   "mentions": [
+    "ski",
+    "skying"
+   ]
+  },
+  {
+   "id": "test1_33_n0037",
+   "name": "falling",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "falling",
+    "activity_context": "while skiing"
+   },
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "fall"
+   ]
+  },
+  {
+   "id": "test1_33_n0038",
+   "name": "injury",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "knee",
+    "course": "improving",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "injure"
+   ]
+  },
+  {
+   "id": "test1_33_n0039",
+   "name": "lipid panel",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "lipid panel"
+   ]
+  },
+  {
+   "id": "test1_33_n0040",
+   "name": "tetanus shot",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "tetanus shot",
+    "procedure_status": "planned",
+    "procedure_intent": "health maintenance"
+   },
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "tetanus shot"
+   ]
+  },
+  {
+   "id": "test1_33_n0041",
+   "name": "health maintenance",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "tetanus shot",
+    "context": "during visit",
+    "notes": "due for tetanus shot"
+   },
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "health maintenance"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0002",
+   "source_name": "Kenneth",
+   "target_name": "Right Knee Pain",
+   "relation": "has_condition",
+   "explanation": "The patient is documented as having right knee pain.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0005",
+   "source_name": "Kenneth",
+   "target_name": "X-ray (right knee)",
+   "relation": "has_lab_test",
+   "explanation": "The patient is scheduled to undergo an X-ray of the right knee.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0006",
+   "source_name": "Kenneth",
+   "target_name": "meloxicam",
+   "relation": "has_medication",
+   "explanation": "The patient is about to start taking meloxicam.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0007",
+   "source_name": "Kenneth",
+   "target_name": "clinician",
+   "relation": "has_provider",
+   "explanation": "The patient is linked to the clinician as their provider.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0009",
+   "source_name": "Kenneth",
+   "target_name": "jump",
+   "relation": "denies_activity",
+   "explanation": "The patient denies twisting again soon.",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0027",
+   "source_name": "Kenneth",
+   "target_name": "physical exam findings",
+   "relation": "has_observation",
+   "explanation": "The patient has a palpable dorsalis pedis and posterior tibial pulse.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0030",
+   "source_name": "Kenneth",
+   "target_name": "lower extremity edema",
+   "relation": "denies_observation",
+   "explanation": "The patient does not have lower extremity edema.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0031",
+   "source_name": "Kenneth",
+   "target_name": "medial collateral ligament strain",
+   "relation": "has_condition",
+   "explanation": "The patient is documented as having a medial collateral ligament strain.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0032",
+   "source_name": "Kenneth",
+   "target_name": "broken bones",
+   "relation": "denies_condition",
+   "explanation": "The clinician mentions broken bones as a possibility, but states that they do not think there are any broken bones based on the examination.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0034",
+   "source_name": "Kenneth",
+   "target_name": "resting the knee",
+   "relation": "has_procedure",
+   "explanation": "The clinician recommends resting the knee as part of the treatment plan.",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0036",
+   "source_name": "Kenneth",
+   "target_name": "water skiing",
+   "relation": "denies_activity",
+   "explanation": "The patient is advised to rest the knee and not to ski again until further notice.",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "test1_33_n0005",
+   "target": "test1_33_n0002",
+   "source_name": "X-ray (right knee)",
+   "target_name": "Right Knee Pain",
+   "relation": "supports_diagnosis_of",
+   "explanation": "The X-ray is ordered to rule out broken bones, which supports the diagnosis of right knee pain.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_33_n0006",
+   "target": "test1_33_n0002",
+   "source_name": "meloxicam",
+   "target_name": "Right Knee Pain",
+   "relation": "treats",
+   "explanation": "Meloxicam is prescribed to help with the swelling and pain associated with the right knee pain.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_33_n0002",
+   "target": "test1_33_n0031",
+   "source_name": "Right Knee Pain",
+   "target_name": "medial collateral ligament strain",
+   "relation": "causes",
+   "explanation": "The clinician suggests that the right knee pain could be due to a medial collateral ligament strain.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_33_n0005",
+   "target": "test1_33_n0031",
+   "source_name": "X-ray (right knee)",
+   "target_name": "medial collateral ligament strain",
+   "relation": "rules_out",
+   "explanation": "The X-ray was ordered to rule out broken bones.",
+   "evidence_turn_ids": [
+    "t0036",
+    "t0038"
+   ]
+  },
+  {
+   "source": "test1_33_n0005",
+   "target": "test1_33_n0038",
+   "source_name": "X-ray (right knee)",
+   "target_name": "injury",
+   "relation": "rules_out",
+   "explanation": "The X-ray is ordered to rule out broken bones.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_33_n0006",
+   "target": "test1_33_n0031",
+   "source_name": "meloxicam",
+   "target_name": "medial collateral ligament strain",
+   "relation": "treats",
+   "explanation": "Meloxicam is prescribed to help with swelling and pain related to the medial collateral ligament strain.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0003",
+   "source_name": "Kenneth",
+   "target_name": "Hypertension (current)",
+   "relation": "has_condition",
+   "explanation": "The patient Kenneth has hypertension.",
+   "evidence_turn_ids": [
+    "t0018",
+    "t0019",
+    "t0038"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0004",
+   "source_name": "Kenneth",
+   "target_name": "Lisinopril (current)",
+   "relation": "has_medication",
+   "explanation": "The patient Kenneth is currently taking lisinopril.",
+   "evidence_turn_ids": [
+    "t0020",
+    "t0038"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0011",
+   "source_name": "Kenneth",
+   "target_name": "stretching activity",
+   "relation": "denies_activity",
+   "explanation": "The patient Kenneth denies the ability to perform squats post-injury.",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0012",
+   "source_name": "Kenneth",
+   "target_name": "squatting activity",
+   "relation": "denies_activity",
+   "explanation": "The patient Kenneth denies the ability to perform squats post-injury.",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0013",
+   "source_name": "Kenneth",
+   "target_name": "bending activity",
+   "relation": "denies_activity",
+   "explanation": "The patient Kenneth denies the ability to perform bending post-injury.",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0014",
+   "source_name": "Kenneth",
+   "target_name": "lake martin",
+   "relation": "has_observation",
+   "explanation": "Patient Kenneth mentions that he was skiing on Lake Martin when the knee injury occurred.",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0015",
+   "source_name": "Kenneth",
+   "target_name": "right knee pain",
+   "relation": "has_condition",
+   "explanation": "Patient Kenneth reports right knee pain due to a recent injury.",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0016",
+   "source_name": "Kenneth",
+   "target_name": "swelling and pain (right knee)",
+   "relation": "has_symptom",
+   "explanation": "Patient Kenneth reports swelling and pain in his right knee.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0017",
+   "source_name": "Kenneth",
+   "target_name": "aleve (current)",
+   "relation": "has_medication",
+   "explanation": "Patient Kenneth mentions taking Aleve for pain management.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0018",
+   "source_name": "Kenneth",
+   "target_name": "surgeries",
+   "relation": "has_procedure",
+   "explanation": "Patient Kenneth mentions having a tonsillectomy in the past.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0019",
+   "source_name": "Kenneth",
+   "target_name": "tonsillectomy",
+   "relation": "has_procedure",
+   "explanation": "Clinician plans to perform a physical exam on the patient.",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0024",
+   "source_name": "Kenneth",
+   "target_name": "heart exam",
+   "relation": "has_procedure",
+   "explanation": "Clinician mentions performing a lung exam on the patient.",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0026",
+   "source_name": "Kenneth",
+   "target_name": "musculoskeletal exam",
+   "relation": "has_procedure",
+   "explanation": "The patient underwent a musculoskeletal exam of the right knee.",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0035",
+   "source_name": "Kenneth",
+   "target_name": "resting the knee",
+   "relation": "has_procedure",
+   "explanation": "The patient is instructed to rest the knee.",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0037",
+   "source_name": "Kenneth",
+   "target_name": "falling",
+   "relation": "has_activity",
+   "explanation": "The patient fell while skiing, leading to an injury.",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0040",
+   "source_name": "Kenneth",
+   "target_name": "tetanus shot",
+   "relation": "has_procedure",
+   "explanation": "The patient is due for a tetanus shot.",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "test1_33_n0001",
+   "target": "test1_33_n0041",
+   "source_name": "Kenneth",
+   "target_name": "health maintenance",
+   "relation": "has_observation",
+   "explanation": "The patient is due for a tetanus shot for health maintenance.",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "test1_33_n0003",
+   "target": "test1_33_n0007",
+   "source_name": "Hypertension (current)",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's hypertension.",
+   "evidence_turn_ids": [
+    "t0018",
+    "t0038"
+   ]
+  },
+  {
+   "source": "test1_33_n0007",
+   "target": "test1_33_n0004",
+   "source_name": "clinician",
+   "target_name": "Lisinopril (current)",
+   "relation": "prescribed",
+   "explanation": "The clinician prescribed lisinopril to the patient.",
+   "evidence_turn_ids": [
+    "t0020",
+    "t0038"
+   ]
+  },
+  {
+   "source": "test1_33_n0007",
+   "target": "test1_33_n0005",
+   "source_name": "clinician",
+   "target_name": "X-ray (right knee)",
+   "relation": "ordered_test",
+   "explanation": "The clinician ordered an X-ray of the right knee.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_33_n0007",
+   "target": "test1_33_n0006",
+   "source_name": "clinician",
+   "target_name": "meloxicam",
+   "relation": "prescribed",
+   "explanation": "The clinician prescribed meloxicam to the patient.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_33_n0014",
+   "target": "test1_33_n0007",
+   "source_name": "lake martin",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's swelling and pain in the right knee.",
+   "evidence_turn_ids": [
+    "t0023",
+    "t0032"
+   ]
+  },
+  {
+   "source": "test1_33_n0015",
+   "target": "test1_33_n0007",
+   "source_name": "right knee pain",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's knee pain.",
+   "evidence_turn_ids": [
+    "t0022",
+    "t0032"
+   ]
+  },
+  {
+   "source": "test1_33_n0016",
+   "target": "test1_33_n0007",
+   "source_name": "swelling and pain (right knee)",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's use of Aleve.",
+   "evidence_turn_ids": [
+    "t0025",
+    "t0032"
+   ]
+  },
+  {
+   "source": "test1_33_n0017",
+   "target": "test1_33_n0007",
+   "source_name": "aleve (current)",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's history of tonsillectomy.",
+   "evidence_turn_ids": [
+    "t0031",
+    "t0032"
+   ]
+  },
+  {
+   "source": "test1_33_n0018",
+   "target": "test1_33_n0007",
+   "source_name": "surgeries",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the physical exam findings.",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "test1_33_n0019",
+   "target": "test1_33_n0007",
+   "source_name": "tonsillectomy",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the absence of lymphadenopathy during the neck exam.",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "test1_33_n0020",
+   "target": "test1_33_n0007",
+   "source_name": "physical exam",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's blood pressure reading.",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "test1_33_n0021",
+   "target": "test1_33_n0007",
+   "source_name": "blood pressure",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the neck exam findings.",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "test1_33_n0022",
+   "target": "test1_33_n0007",
+   "source_name": "neck exam",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the absence of lymphadenopathy.",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "test1_33_n0024",
+   "target": "test1_33_n0007",
+   "source_name": "heart exam",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the heart exam findings.",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "test1_33_n0025",
+   "target": "test1_33_n0007",
+   "source_name": "lung exam",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the lung exam findings.",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "test1_33_n0026",
+   "target": "test1_33_n0007",
+   "source_name": "musculoskeletal exam",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the musculoskeletal exam findings.",
+   "evidence_turn_ids": [
+    "t0032",
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_33_n0027",
+   "target": "test1_33_n0007",
+   "source_name": "physical exam findings",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the negative varus and valgus test findings.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_33_n0028",
+   "target": "test1_33_n0007",
+   "source_name": "negative varus and valgus test",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the negative lachman sign findings.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_33_n0030",
+   "target": "test1_33_n0007",
+   "source_name": "lower extremity edema",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the absence of broken bones.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_33_n0031",
+   "target": "test1_33_n0007",
+   "source_name": "medial collateral ligament strain",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the absence of lower extremity edema.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_33_n0007",
+   "target": "test1_33_n0033",
+   "source_name": "clinician",
+   "target_name": "physical therapy",
+   "relation": "recommended",
+   "explanation": "The clinician recommended physical therapy for the patient.",
+   "evidence_turn_ids": [
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_33_n0007",
+   "target": "test1_33_n0034",
+   "source_name": "clinician",
+   "target_name": "resting the knee",
+   "relation": "recommended",
+   "explanation": "The clinician recommended resting the knee.",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "test1_33_n0007",
+   "target": "test1_33_n0035",
+   "source_name": "clinician",
+   "target_name": "resting the knee",
+   "relation": "recommended",
+   "explanation": "The clinician recommended resting the knee.",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "test1_33_n0007",
+   "target": "test1_33_n0039",
+   "source_name": "clinician",
+   "target_name": "lipid panel",
+   "relation": "ordered_test",
+   "explanation": "The clinician orders a lipid panel for the patient.",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "test1_33_n0007",
+   "target": "test1_33_n0040",
+   "source_name": "clinician",
+   "target_name": "tetanus shot",
+   "relation": "recommended",
+   "explanation": "The clinician recommends a tetanus shot for the patient.",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "test1_33_n0041",
+   "target": "test1_33_n0007",
+   "source_name": "health maintenance",
+   "target_name": "clinician",
+   "relation": "documented_by",
+   "explanation": "The clinician documents the health maintenance context, including the tetanus shot.",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2538 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "Andrew",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0007",
+    "t0008",
+    "t0014"
+   ],
+   "mentions": [
+    "Andrew"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "59-year-old",
+   "type": "OTHER",
+   "attributes": {
+    "note": "age of Andrew"
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "59-year-old"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "male",
+   "type": "OTHER",
+   "attributes": {
+    "note": "gender of Andrew"
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "male"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "depression",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "not on medication, doing well"
+   },
+   "turn_ids": [
+    "t0007",
+    "t0021",
+    "t0055"
+   ],
+   "mentions": [
+    "depression"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "type two diabetes",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "managing with metformin"
+   },
+   "turn_ids": [
+    "t0007",
+    "t0023",
+    "t0061"
+   ],
+   "mentions": [
+    "diabetes",
+    "type two diabetes"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "high blood pressure",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "under control"
+   },
+   "turn_ids": [
+    "t0007",
+    "t0027",
+    "t0065"
+   ],
+   "mentions": [
+    "high blood pressure",
+    "hypertension"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "upper respiratory infection",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "viral syndrome, will resolve in a couple of days"
+   },
+   "turn_ids": [
+    "t0007",
+    "t0008",
+    "t0049"
+   ],
+   "mentions": [
+    "cold",
+    "upper respiratory infection"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "fatigue",
+   "type": "PROBLEM",
+   "attributes": {
+    "onset": "last week or so",
+    "status": "relevant negative"
+   },
+   "turn_ids": [
+    "t0008",
+    "t0019"
+   ],
+   "mentions": [
+    "fatigue",
+    "tired"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "short of breath",
+   "type": "PROBLEM",
+   "attributes": {
+    "onset": "lifting or carrying something",
+    "context": "landscaping"
+   },
+   "turn_ids": [
+    "t0008",
+    "t0014",
+    "t0031"
+   ],
+   "mentions": [
+    "short of breath",
+    "shortness of breath"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "cough",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "planned",
+    "note": "treated with robitussin"
+   },
+   "turn_ids": [
+    "t0016",
+    "t0053"
+   ],
+   "mentions": [
+    "cough",
+    "coughing"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "fever",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "new",
+    "note": "felt a little warm"
+   },
+   "turn_ids": [
+    "t0018",
+    "t0037",
+    "t0053"
+   ],
+   "mentions": [
+    "fever"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "muscle aches",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "relevant negative"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "muscle aches"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "joint pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "relevant negative"
+   },
+   "turn_ids": [
+    "t0019",
+    "t0031"
+   ],
+   "mentions": [
+    "joint pain"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "work out",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "yard work",
+    "duration": "last week or so"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "work out"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "landscaping",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "carrying heavy bags of soil",
+    "note": "caused shortness of breath"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "landscaping"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "exerting himself",
+   "type": "ACTIVITY",
+   "attributes": {
+    "note": "felt warm"
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "exerting himself"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "Dax",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "Dax"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "nurse",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "help you make a follow-up appointment"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0071"
+   ],
+   "mentions": [
+    "nurse"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "last week or so",
+   "type": "TIME",
+   "attributes": {
+    "note": "onset of symptoms"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "last week or so"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "end of the summer",
+   "type": "TIME",
+   "attributes": {
+    "note": "time of reduced mask use"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "end of the summer"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "both",
+   "type": "VACCINE",
+   "attributes": {
+    "note": "received both doses of COVID vaccine"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "both"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "elbows",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "hurt quite a bit",
+    "side": "bilaterally"
+   },
+   "turn_ids": [
+    "t0020",
+    "t0039"
+   ],
+   "mentions": [
+    "elbows"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "knees",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "pretty tired, tension around"
+   },
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "knees"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "barre classes",
+   "type": "ACTIVITY",
+   "attributes": {
+    "note": "helps relax"
+   },
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "barre classes"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "diet",
+   "type": "ACTIVITY",
+   "attributes": {
+    "note": "good for the most part"
+   },
+   "turn_ids": [
+    "t0023",
+    "t0024"
+   ],
+   "mentions": [
+    "diet"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "cuff",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "monitoring blood pressure",
+    "status": "bought"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "cuff"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "work",
+   "type": "ACTIVITY",
+   "attributes": {
+    "note": "regular monitoring during work days"
+   },
+   "turn_ids": [
+    "t0024",
+    "t0028"
+   ],
+   "mentions": [
+    "work"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "weekend",
+   "type": "TIME",
+   "attributes": {
+    "note": "irregular monitoring"
+   },
+   "turn_ids": [
+    "t0024",
+    "t0028"
+   ],
+   "mentions": [
+    "weekend"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "house parties",
+   "type": "ACTIVITY",
+   "attributes": {
+    "note": "exception to good diet"
+   },
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "house parties"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "monitoring",
+   "type": "ACTIVITY",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "monitoring"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "medication",
+   "type": "MEDICATION",
+   "turn_ids": [
+    "t0029",
+    "t0030"
+   ],
+   "mentions": [
+    "medication"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "nausea",
+   "type": "PROBLEM",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "nausea"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "vomiting",
+   "type": "PROBLEM",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "vomiting"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "diarrhea",
+   "type": "PROBLEM",
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "diarrhea"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "physical exam",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "exam",
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0035",
+    "t0037",
+    "t0039"
+   ],
+   "mentions": [
+    "physical exam"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "heart",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "sounds nice and strong"
+   },
+   "turn_ids": [
+    "t0037",
+    "t0039"
+   ],
+   "mentions": [
+    "heart"
+   ]
+  },
+  {
+   "id": "n0037",
+   "name": "lungs",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "have scattered ronchi bilaterally, clears with cough"
+   },
+   "turn_ids": [
+    "t0037",
+    "t0039"
+   ],
+   "mentions": [
+    "lungs"
+   ]
+  },
+  {
+   "id": "n0038",
+   "name": "edema",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "lower extremities",
+    "note": "present"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "edema"
+   ]
+  },
+  {
+   "id": "n0039",
+   "name": "chest x-ray",
+   "type": "TEST_OR_MEASUREMENT",
+   "attributes": {
+    "note": "results reviewed, no airspace disease, no pneumonia"
+   },
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "chest x-ray"
+   ]
+  },
+  {
+   "id": "n0040",
+   "name": "dragon",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "note": "order tests and medications"
+   },
+   "turn_ids": [
+    "t0043",
+    "t0065",
+    "t0071",
+    "t0075"
+   ],
+   "mentions": [
+    "dragon"
+   ]
+  },
+  {
+   "id": "n0041",
+   "name": "hemoglobin a1c",
+   "type": "LAB_TEST",
+   "attributes": {
+    "value": "eight",
+    "unit": "%",
+    "result": "elevated",
+    "note": "should be around six or seven"
+   },
+   "turn_ids": [
+    "t0043",
+    "t0045",
+    "t0063",
+    "t0065"
+   ],
+   "mentions": [
+    "hemoglobin a1c"
+   ]
+  },
+  {
+   "id": "n0042",
+   "name": "covid test",
+   "type": "TEST_OR_MEASUREMENT",
+   "attributes": {
+    "note": "to ensure no COVID"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "covid test"
+   ]
+  },
+  {
+   "id": "n0043",
+   "name": "robitussin",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "planned",
+    "note": "for cough"
+   },
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "robitussin"
+   ]
+  },
+  {
+   "id": "n0044",
+   "name": "ibuprofen",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "planned",
+    "note": "for fever"
+   },
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "ibuprofen"
+   ]
+  },
+  {
+   "id": "n0045",
+   "name": "tylenol",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "planned",
+    "note": "for fever"
+   },
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "tylenol"
+   ]
+  },
+  {
+   "id": "n0046",
+   "name": "metformin",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "planned",
+    "dose": "1000 milligrams",
+    "frequency": "twice daily",
+    "note": "increase dosage"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "metformin"
+   ]
+  },
+  {
+   "id": "n0047",
+   "name": "four months",
+   "type": "TIME",
+   "attributes": {
+    "note": "follow-up hemoglobin a1c"
+   },
+   "turn_ids": [
+    "t0063",
+    "t0071"
+   ],
+   "mentions": [
+    "four months"
+   ]
+  },
+  {
+   "id": "n0048",
+   "name": "psychotherapy",
+   "type": "PROCEDURE",
+   "attributes": {
+    "status": "planned",
+    "note": "if patient thinks it would be helpful"
+   },
+   "turn_ids": [
+    "t0057"
+   ],
+   "mentions": [
+    "psychotherapy"
+   ]
+  },
+  {
+   "id": "n0049",
+   "name": "few months",
+   "type": "TIME",
+   "attributes": {
+    "note": "re-evaluate depression"
+   },
+   "turn_ids": [
+    "t0060"
+   ],
+   "mentions": [
+    "few months"
+   ]
+  },
+  {
+   "id": "n0050",
+   "name": "lisinopril",
+   "type": "MEDICATION",
+   "attributes": {
+    "dose": "20 milligrams",
+    "unit": "daily",
+    "status": "current",
+    "note": "continue on"
+   },
+   "turn_ids": [
+    "t0065",
+    "t0069",
+    "t0071"
+   ],
+   "mentions": [
+    "lisinopril"
+   ]
+  },
+  {
+   "id": "n0051",
+   "name": "lipid panel",
+   "type": "LAB_TEST",
+   "turn_ids": [
+    "t0067"
+   ],
+   "mentions": [
+    "lipid panel"
+   ]
+  },
+  {
+   "id": "n0052",
+   "name": "follow-up appointment",
+   "type": "TIME",
+   "attributes": {
+    "note": "make a follow-up appointment with me"
+   },
+   "turn_ids": [
+    "t0071"
+   ],
+   "mentions": [
+    "follow-up appointment"
+   ]
+  },
+  {
+   "id": "n0053",
+   "name": "symptoms",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "let me know if your symptoms worsen"
+   },
+   "turn_ids": [
+    "t0073"
+   ],
+   "mentions": [
+    "symptoms"
+   ]
+  },
+  {
+   "id": "n0054",
+   "name": "patient",
+   "type": "PERSON_PATIENT"
+  },
+  {
+   "id": "n0055",
+   "name": "clinician",
+   "type": "PERSON_CLINICIAN"
+  },
+  {
+   "id": "n0056",
+   "name": "Patient is a 59-year-old male.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "Patient is a 59-year-old male."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "age",
+     "gender"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "Patient has a history of depression.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "Patient has a history of depression."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "depression"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "Patient has a history of type two diabetes.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "Patient has a history of type two diabetes."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "type two diabetes"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "Patient has a history of hypertension.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "Patient has a history of hypertension."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hypertension"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "Patient presents with an upper respiratory infection.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "Patient presents with an upper respiratory infection."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "upper respiratory infection"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "Patient reports feeling tired after working out in the yard.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "Patient reports feeling tired after working out in the yard."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "tired"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "Patient reports shortness of breath while lifting or carrying heavy items.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient reports shortness of breath while lifting or carrying heavy items."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "short of breath"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "Patient believes he caught a cold recently.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "Patient believes he caught a cold recently."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "cold"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Patient does not have any history of seasonal allergies.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Patient does not have any history of seasonal allergies."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "seasonal allergies"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "Patient has received both COVID vaccines.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient has received both COVID vaccines."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "COVID vaccines"
+    ]
+   }
+  },
+  {
+   "id": "n0066",
+   "name": "Patient anticipates coughing up something soon.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "Patient anticipates coughing up something soon."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "coughing"
+    ]
+   }
+  },
+  {
+   "id": "n0067",
+   "name": "Patient feels slightly warm but attributes it to exertion.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Patient feels slightly warm but attributes it to exertion."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fever"
+    ]
+   }
+  },
+  {
+   "id": "n0068",
+   "name": "Patient reports elbow pain",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "Patient reports elbow pain"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "elbows"
+    ]
+   }
+  },
+  {
+   "id": "n0069",
+   "name": "Patient reports knee pain",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "Patient reports knee pain"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "knees"
+    ]
+   }
+  },
+  {
+   "id": "n0070",
+   "name": "Knee pain is associated with lifting heavy bags",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0020"
+   ],
+   "mentions": [
+    "Knee pain is associated with lifting heavy bags"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "knee pain"
+    ]
+   }
+  },
+  {
+   "id": "n0071",
+   "name": "Patient has been managing depression well with barre classes",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "Patient has been managing depression well with barre classes"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "depression",
+     "barre classes"
+    ]
+   }
+  },
+  {
+   "id": "n0072",
+   "name": "Patient monitors blood glucose levels during weekdays",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Patient monitors blood glucose levels during weekdays"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "diabetes",
+     "sugar levels"
+    ]
+   }
+  },
+  {
+   "id": "n0073",
+   "name": "Patient does not consistently monitor blood glucose levels on weekends",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Patient does not consistently monitor blood glucose levels on weekends"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "sugar levels"
+    ]
+   }
+  },
+  {
+   "id": "n0074",
+   "name": "Patient's diet is generally good, except during social events",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Patient's diet is generally good, except during social events"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "diet"
+    ]
+   }
+  },
+  {
+   "id": "n0075",
+   "name": "Patient's blood glucose levels have not been elevated recently",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Patient's blood glucose levels have not been elevated recently"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "sugar levels"
+    ]
+   }
+  },
+  {
+   "id": "n0076",
+   "name": "Patient monitors blood pressure during weekdays",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "Patient monitors blood pressure during weekdays"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "high blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0077",
+   "name": "Patient does not consistently monitor blood pressure on weekends",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "Patient does not consistently monitor blood pressure on weekends"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "high blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0078",
+   "name": "Patient's blood pressure is under control",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "Patient's blood pressure is under control"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "high blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0079",
+   "name": "Patient monitors blood pressure regularly during weekdays but less on weekends.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "Patient monitors blood pressure regularly during weekdays but less on weekends."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "monitoring"
+    ]
+   }
+  },
+  {
+   "id": "n0080",
+   "name": "Patient is taking their medication as prescribed.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "Patient is taking their medication as prescribed."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "medication"
+    ]
+   }
+  },
+  {
+   "id": "n0081",
+   "name": "Patient denies nausea, vomiting, and diarrhea.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0032",
+    "t0034"
+   ],
+   "mentions": [
+    "Patient denies nausea, vomiting, and diarrhea."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "nausea",
+     "vomiting",
+     "diarrhea"
+    ]
+   }
+  },
+  {
+   "id": "n0082",
+   "name": "Patient's vital signs are normal and there is no fever.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Patient's vital signs are normal and there is no fever."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "vital signs",
+     "fever"
+    ]
+   }
+  },
+  {
+   "id": "n0083",
+   "name": "Patient has scattered ronchi bilaterally on lung exam, which clears with cough.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "Patient has scattered ronchi bilaterally on lung exam, which clears with cough."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lungs"
+    ]
+   }
+  },
+  {
+   "id": "n0084",
+   "name": "Patient has bilateral edema of the lower extremities.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "Patient has bilateral edema of the lower extremities."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "edema"
+    ]
+   }
+  },
+  {
+   "id": "n0085",
+   "name": "Patient has pain to palpation of both elbows.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "Patient has pain to palpation of both elbows."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "elbows"
+    ]
+   }
+  },
+  {
+   "id": "n0086",
+   "name": "Chest x-ray shows no airspace disease or pneumonia.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "Chest x-ray shows no airspace disease or pneumonia."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chest x-ray"
+    ]
+   }
+  },
+  {
+   "id": "n0087",
+   "name": "Patient has an upper respiratory infection.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "Patient has an upper respiratory infection."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "upper respiratory infection"
+    ]
+   }
+  },
+  {
+   "id": "n0088",
+   "name": "Clinician believes the upper respiratory infection is due to a viral syndrome.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "Clinician believes the upper respiratory infection is due to a viral syndrome."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "upper respiratory infection"
+    ]
+   }
+  },
+  {
+   "id": "n0089",
+   "name": "Clinician orders a COVID test for the patient.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "Clinician orders a COVID test for the patient."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "covid test"
+    ]
+   }
+  },
+  {
+   "id": "n0090",
+   "name": "Patient does not have any exposures to COVID.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Patient does not have any exposures to COVID."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "covid test"
+    ]
+   }
+  },
+  {
+   "id": "n0091",
+   "name": "Clinician prescribes Robitussin for the patient's cough.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "Clinician prescribes Robitussin for the patient's cough."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "robitussin",
+     "cough"
+    ]
+   }
+  },
+  {
+   "id": "n0092",
+   "name": "Clinician advises the patient to take ibuprofen or Tylenol for fever.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0053"
+   ],
+   "mentions": [
+    "Clinician advises the patient to take ibuprofen or Tylenol for fever."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ibuprofen",
+     "tylenol",
+     "fever"
+    ]
+   }
+  },
+  {
+   "id": "n0093",
+   "name": "Patient's depression is currently well-managed.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "Patient's depression is currently well-managed."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "depression"
+    ]
+   }
+  },
+  {
+   "id": "n0094",
+   "name": "Clinician plans to increase the patient's metformin to 1000 mg twice daily.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "Clinician plans to increase the patient's metformin to 1000 mg twice daily."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "metformin",
+     "type two diabetes"
+    ]
+   }
+  },
+  {
+   "id": "n0095",
+   "name": "Clinician plans to recheck the patient's hemoglobin A1C in four months.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0063"
+   ],
+   "mentions": [
+    "Clinician plans to recheck the patient's hemoglobin A1C in four months."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hemoglobin a1c",
+     "type two diabetes"
+    ]
+   }
+  },
+  {
+   "id": "n0096",
+   "name": "Clinician orders a hemoglobin A1C test.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0065"
+   ],
+   "mentions": [
+    "Clinician orders a hemoglobin A1C test."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hemoglobin a1c"
+    ]
+   }
+  },
+  {
+   "id": "n0097",
+   "name": "Patient is currently taking lisinopril 20 mg daily for high blood pressure.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0065"
+   ],
+   "mentions": [
+    "Patient is currently taking lisinopril 20 mg daily for high blood pressure."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lisinopril",
+     "high blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0098",
+   "name": "Clinician orders a lipid panel.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0067"
+   ],
+   "mentions": [
+    "Clinician orders a lipid panel."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lipid panel"
+    ]
+   }
+  },
+  {
+   "id": "n0099",
+   "name": "Patient needs a refill of lisinopril.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0070"
+   ],
+   "mentions": [
+    "Patient needs a refill of lisinopril."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lisinopril"
+    ]
+   }
+  },
+  {
+   "id": "n0100",
+   "name": "Nurse will assist in scheduling a follow-up appointment in four months.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0071"
+   ],
+   "mentions": [
+    "Nurse will assist in scheduling a follow-up appointment in four months."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "follow-up appointment",
+     "four months",
+     "nurse"
+    ]
+   }
+  },
+  {
+   "id": "n0101",
+   "name": "Clinician advises to inform them if symptoms worsen.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0073"
+   ],
+   "mentions": [
+    "Clinician advises to inform them if symptoms worsen."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "symptoms"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "Andrew",
+   "target_name": "depression",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0005",
+   "source_name": "Andrew",
+   "target_name": "type two diabetes",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "Andrew",
+   "target_name": "high blood pressure",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0007",
+   "source_name": "Andrew",
+   "target_name": "upper respiratory infection",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0007",
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0008",
+   "source_name": "Andrew",
+   "target_name": "fatigue",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0009",
+   "source_name": "Andrew",
+   "target_name": "short of breath",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0008",
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0014",
+   "source_name": "Andrew",
+   "target_name": "work out",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0015",
+   "source_name": "Andrew",
+   "target_name": "landscaping",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0016",
+   "source_name": "Andrew",
+   "target_name": "exerting himself",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0017",
+   "source_name": "Andrew",
+   "target_name": "Dax",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0018",
+   "source_name": "Andrew",
+   "target_name": "nurse",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0022",
+   "source_name": "patient",
+   "target_name": "elbows",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0023",
+   "source_name": "patient",
+   "target_name": "knees",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0004",
+   "source_name": "patient",
+   "target_name": "depression",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0024",
+   "source_name": "patient",
+   "target_name": "barre classes",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0005",
+   "source_name": "patient",
+   "target_name": "type two diabetes",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0025",
+   "source_name": "patient",
+   "target_name": "diet",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0006",
+   "source_name": "patient",
+   "target_name": "high blood pressure",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0065"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0027",
+   "source_name": "patient",
+   "target_name": "work",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0024",
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0027",
+   "source_name": "patient",
+   "target_name": "work",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0024",
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0029",
+   "source_name": "patient",
+   "target_name": "house parties",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0030",
+   "source_name": "patient",
+   "target_name": "monitoring",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0031",
+   "source_name": "patient",
+   "target_name": "medication",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0009",
+   "source_name": "patient",
+   "target_name": "short of breath",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0013",
+   "source_name": "patient",
+   "target_name": "joint pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0035",
+   "source_name": "patient",
+   "target_name": "physical exam",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0011",
+   "source_name": "patient",
+   "target_name": "fever",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0038",
+   "source_name": "patient",
+   "target_name": "edema",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0022",
+   "source_name": "patient",
+   "target_name": "elbows",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0039",
+   "source_name": "patient",
+   "target_name": "chest x-ray",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0041"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0041",
+   "source_name": "dragon",
+   "target_name": "hemoglobin a1c",
+   "relation": "has_lab_test",
+   "evidence_turn_ids": [
+    "t0043"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0005",
+   "source_name": "dragon",
+   "target_name": "type two diabetes",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0010",
+   "source_name": "dragon",
+   "target_name": "cough",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0011",
+   "source_name": "dragon",
+   "target_name": "fever",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0007",
+   "source_name": "dragon",
+   "target_name": "upper respiratory infection",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0004",
+   "source_name": "dragon",
+   "target_name": "depression",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0046",
+   "target": "n0005",
+   "source_name": "metformin",
+   "target_name": "type two diabetes",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0041",
+   "source_name": "clinician",
+   "target_name": "hemoglobin a1c",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0065"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0051",
+   "source_name": "clinician",
+   "target_name": "lipid panel",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0067"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0050",
+   "source_name": "clinician",
+   "target_name": "lisinopril",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0065"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0050",
+   "source_name": "patient",
+   "target_name": "lisinopril",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0065"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0052",
+   "source_name": "clinician",
+   "target_name": "follow-up appointment",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0040",
+   "source_name": "clinician",
+   "target_name": "dragon",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0065",
+    "t0067",
+    "t0069",
+    "t0071"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0040",
+   "source_name": "clinician",
+   "target_name": "dragon",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0075"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0018",
+   "source_name": "clinician",
+   "target_name": "nurse",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0006",
+   "source_name": "clinician",
+   "target_name": "high blood pressure",
+   "relation": "monitors",
+   "evidence_turn_ids": [
+    "t0065"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0006",
+   "source_name": "clinician",
+   "target_name": "high blood pressure",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0065"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0053",
+   "source_name": "clinician",
+   "target_name": "symptoms",
+   "relation": "reported",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 5,
+  "n_entities_pre_merge": 61,
+  "n_nodes": 101,
+  "n_relations": 48,
+  "seconds": 204.1,
+  "n_findings": 46,
+  "n_findings_raw": 46,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0057",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0058",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0006",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0008",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0007",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0010",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0067",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0071",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0071",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0072",
+   "target": "n0005",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0074",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0076",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0077",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0078",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0079",
+   "target": "n0030",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0080",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0081",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0081",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0081",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0082",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0083",
+   "target": "n0037",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0084",
+   "target": "n0038",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0085",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0086",
+   "target": "n0039",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0041"
+   ]
+  },
+  {
+   "source": "n0087",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0088",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0089",
+   "target": "n0042",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0090",
+   "target": "n0042",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0091",
+   "target": "n0043",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "n0091",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "n0092",
+   "target": "n0044",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "n0092",
+   "target": "n0045",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "n0092",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0053"
+   ]
+  },
+  {
+   "source": "n0093",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0094",
+   "target": "n0046",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0094",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "n0095",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0063"
+   ]
+  },
+  {
+   "source": "n0095",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0096",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0065"
+   ]
+  },
+  {
+   "source": "n0097",
+   "target": "n0050",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0065"
+   ]
+  },
+  {
+   "source": "n0097",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0065"
+   ]
+  },
+  {
+   "source": "n0098",
+   "target": "n0051",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0067"
+   ]
+  },
+  {
+   "source": "n0099",
+   "target": "n0050",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0100",
+   "target": "n0052",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  },
+  {
+   "source": "n0100",
+   "target": "n0047",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  },
+  {
+   "source": "n0100",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0071"
+   ]
+  },
+  {
+   "source": "n0101",
+   "target": "n0053",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0073"
+   ]
+  }
+ ]
+}

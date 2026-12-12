@@ -1,0 +1,2127 @@
+{
+ "nodes": [
+  {
+   "id": "test1_35_n0001",
+   "name": "Tyler",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Tyler",
+    "age": "56 years",
+    "gender": "male",
+    "patient_agreement": "agrees with the recommended medical treatment plan",
+    "notes": "Patient has a past medical history of diabetes and high blood pressure."
+   },
+   "turn_ids": [
+    "t0001",
+    "t0007",
+    "t0009",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0027",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0033"
+   ],
+   "mentions": [
+    "56-year-old",
+    "Dr. Rafael Gomez",
+    "Tyler",
+    "difficulty swallowing",
+    "male",
+    "meat",
+    "patient",
+    "redness",
+    "throat"
+   ]
+  },
+  {
+   "id": "test1_35_n0002",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "primary care doctor"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0015",
+    "t0020",
+    "t0023",
+    "t0025",
+    "t0027",
+    "t0029",
+    "t0031",
+    "t0033"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez",
+    "clinician"
+   ]
+  },
+  {
+   "id": "test1_35_n0003",
+   "name": "difficulty swallowing",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "past few weeks",
+    "temporality": "persistent",
+    "body_site": "throat",
+    "impact": "stops Tyler from exercising, makes Tyler think about potentially choking"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033"
+   ],
+   "mentions": [
+    "belly exam",
+    "choking",
+    "diet",
+    "difficulty swallowing",
+    "four to five weeks",
+    "painful",
+    "stuck",
+    "stuck in Tyler's throat",
+    "symptoms",
+    "worsenings"
+   ]
+  },
+  {
+   "id": "test1_35_n0004",
+   "name": "metformin (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "500",
+    "dose_unit": "mg",
+    "dose_raw": "500 mg",
+    "frequency_text": "twice a day",
+    "route": "oral",
+    "medication_status": "currently taking",
+    "indication": "for diabetes"
+   },
+   "turn_ids": [
+    "t0015",
+    "t0021",
+    "t0027"
+   ],
+   "mentions": [
+    "five hundred milligrams",
+    "metformin",
+    "twice a day"
+   ]
+  },
+  {
+   "id": "test1_35_n0005",
+   "name": "norvasc (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "frequency_text": "once a week",
+    "medication_status": "currently taking",
+    "indication": "for high blood pressure"
+   },
+   "turn_ids": [
+    "t0023",
+    "t0029",
+    "t0030",
+    "t0031"
+   ],
+   "mentions": [
+    "norvasc",
+    "once a week"
+   ]
+  },
+  {
+   "id": "test1_35_n0006",
+   "name": "blood sugar numbers",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "blood sugar numbers",
+    "value_text": "looking okay, within the range",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0017",
+    "t0020"
+   ],
+   "mentions": [
+    "blood sugar numbers",
+    "blood sugars"
+   ]
+  },
+  {
+   "id": "test1_35_n0007",
+   "name": "neck exam",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "neck exam",
+    "value_text": "fine, no swelling, thyroid feels normal, no masses, no lymph nodes, no carotid bruit",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "carotid bruit",
+    "lymph nodes",
+    "masses",
+    "neck",
+    "swelling"
+   ]
+  },
+  {
+   "id": "test1_35_n0008",
+   "name": "respiratory exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "lung exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "lungs",
+    "procedure_outcome": "clear"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "lung exam",
+    "murmurs"
+   ]
+  },
+  {
+   "id": "test1_35_n0009",
+   "name": "abdominal exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "belly exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "abdomen",
+    "procedure_outcome": "some epigastric tenderness, no masses or significant swelling"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "belly exam",
+    "epigastric tenderness"
+   ]
+  },
+  {
+   "id": "test1_35_n0010",
+   "name": "gastrointestinal symptoms",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "resolved",
+    "body_site": "gastrointestinal tract",
+    "reaction": "nausea, vomiting, diarrhea",
+    "negation": "no"
+   },
+   "turn_ids": [
+    "t0021",
+    "t0025"
+   ],
+   "mentions": [
+    "diarrhea",
+    "nausea",
+    "reflux",
+    "side effects",
+    "vomiting"
+   ]
+  },
+  {
+   "id": "test1_35_n0011",
+   "name": "office visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "office visit",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_location": "outpatient clinic",
+    "procedure_date": "today",
+    "notes": "Dr. Rafael Gomez examined Tyler and recommended further actions including a referral for gastroenterology and starting prilosec."
+   },
+   "turn_ids": [
+    "t0025",
+    "t0027"
+   ],
+   "mentions": [
+    "er",
+    "office",
+    "order"
+   ]
+  },
+  {
+   "id": "test1_35_n0012",
+   "name": "diabetes",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "persistent",
+    "impact": "makes my blood sugar harder to control"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "diabetes"
+   ]
+  },
+  {
+   "id": "test1_35_n0013",
+   "name": "high blood pressure",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "persistent"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "high blood pressure"
+   ]
+  },
+  {
+   "id": "test1_35_n0014",
+   "name": "follow-up visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "follow-up visit",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "monitoring",
+    "procedure_location": "outpatient clinic",
+    "procedure_date": "about a month from now"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "follow-up visit"
+   ]
+  },
+  {
+   "id": "test1_35_n0015",
+   "name": "coughing",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "yes"
+   },
+   "turn_ids": [
+    "t0003"
+   ],
+   "mentions": [
+    "coughing"
+   ]
+  },
+  {
+   "id": "test1_35_n0016",
+   "name": "difficulty swallowing solids",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "difficulty swallowing",
+    "value_text": "solids",
+    "context": "during visit",
+    "notes": "Tyler needs a little help pushing solids down"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008"
+   ],
+   "mentions": [
+    "solids"
+   ]
+  },
+  {
+   "id": "test1_35_n0017",
+   "name": "blood in stools or vomiting",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "yes"
+   },
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "blood",
+    "stools",
+    "vomiting"
+   ]
+  },
+  {
+   "id": "test1_35_n0018",
+   "name": "vomiting blood",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "yes"
+   },
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "vomiting blood"
+   ]
+  },
+  {
+   "id": "test1_35_n0019",
+   "name": "coughing up blood",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "yes"
+   },
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "coughing up blood"
+   ]
+  },
+  {
+   "id": "test1_35_n0020",
+   "name": "weight loss",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "yes"
+   },
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "weight loss"
+   ]
+  },
+  {
+   "id": "test1_35_n0021",
+   "name": "chest pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "chest pain"
+   ]
+  },
+  {
+   "id": "test1_35_n0022",
+   "name": "shortness of breath",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "shortness of breath"
+   ]
+  },
+  {
+   "id": "test1_35_n0023",
+   "name": "specialist",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "specialist",
+    "name": "specialist"
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "specialist"
+   ]
+  },
+  {
+   "id": "test1_35_n0024",
+   "name": "Tyler (56-year-old male)",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Tyler",
+    "age": "56 years",
+    "gender": "male",
+    "patient_agreement": "agrees with the recommended medical treatment plan"
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "Tyler"
+   ]
+  },
+  {
+   "id": "test1_35_n0025",
+   "name": "diabetes",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "course": "stable",
+    "impact": "makes my blood sugar harder to control"
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "diabetes"
+   ]
+  },
+  {
+   "id": "test1_35_n0026",
+   "name": "hemoglobin a1c",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "result_value": "7.4",
+    "result_unit": "%",
+    "interpretation": "elevated",
+    "notes": "Tyler's diet and exercise were discussed to improve the result."
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "hemoglobin a1c",
+    "seven . four"
+   ]
+  },
+  {
+   "id": "test1_35_n0027",
+   "name": "medications",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "medications"
+   ]
+  },
+  {
+   "id": "test1_35_n0028",
+   "name": "hemoglobin a1c",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "notes": "Dr. Rafael Gomez plans to repeat the test due to Tyler's improved diet and adherence to regimen."
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "hemoglobin a1c"
+   ]
+  },
+  {
+   "id": "test1_35_n0029",
+   "name": "medication regimen",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "medication regimen",
+    "procedure_status": "completed",
+    "procedure_intent": "therapeutic",
+    "procedure_outcome": "tolerated well"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "medication",
+    "regimen"
+   ]
+  },
+  {
+   "id": "test1_35_n0030",
+   "name": "blood pressure (current)",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "intermittent",
+    "impact": "Tyler's blood pressure is usually within range but occasionally fluctuates."
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "blood pressure",
+    "one twenty over fifty"
+   ]
+  },
+  {
+   "id": "test1_35_n0031",
+   "name": "blood pressure reading",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "blood pressure reading",
+    "value_text": "elevated blood pressure",
+    "context": "at home"
+   },
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "higher",
+    "lower numbers"
+   ]
+  },
+  {
+   "id": "test1_35_n0032",
+   "name": "cardiovascular exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "heart exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_body_site": "heart",
+    "procedure_outcome": "normal"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "heart exam"
+   ]
+  },
+  {
+   "id": "test1_35_n0033",
+   "name": "back exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "back exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_body_site": "back",
+    "procedure_outcome": "normal"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "back exam"
+   ]
+  },
+  {
+   "id": "test1_35_n0034",
+   "name": "extremity exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "extremity exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_body_site": "extremities",
+    "procedure_outcome": "normal"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "extremity exam"
+   ]
+  },
+  {
+   "id": "test1_35_n0035",
+   "name": "neurological exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "neurological exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_outcome": "fine"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "neurological exam"
+   ]
+  },
+  {
+   "id": "test1_35_n0036",
+   "name": "narrowing",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "throat",
+    "impact": "difficulty swallowing",
+    "notes": "may require dilation procedure"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "narrowing"
+   ]
+  },
+  {
+   "id": "test1_35_n0037",
+   "name": "stricture",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "esophagus",
+    "impact": "difficulty swallowing",
+    "notes": "may require dilation procedure"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "stricture"
+   ]
+  },
+  {
+   "id": "test1_35_n0038",
+   "name": "esophagus",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "target of potential narrowing",
+    "context": "during visit",
+    "notes": "may require dilation procedure"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "esophagus"
+   ]
+  },
+  {
+   "id": "test1_35_n0039",
+   "name": "dilation procedure",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "dilation",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "esophagus",
+    "notes": "to address potential narrowing"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "dilate"
+   ]
+  },
+  {
+   "id": "test1_35_n0040",
+   "name": "gastroenterology referral",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "referral",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "esophagus",
+    "notes": "for further evaluation of difficulty swallowing"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "gastroenterology",
+    "referral"
+   ]
+  },
+  {
+   "id": "test1_35_n0041",
+   "name": "endoscopy",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "scope",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "throat",
+    "procedure_location": "gastroenterology",
+    "notes": "to take a look down there"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "scope"
+   ]
+  },
+  {
+   "id": "test1_35_n0042",
+   "name": "prilosec (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "20",
+    "dose_unit": "milligrams",
+    "dose_raw": "twenty milligrams",
+    "frequency_text": "once a day",
+    "route": "oral",
+    "indication": "for reflux",
+    "medication_status": "about to start"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "once a day",
+    "prilosec",
+    "twenty milligrams"
+   ]
+  },
+  {
+   "id": "test1_35_n0043",
+   "name": "chewing food activity",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "chew foods",
+    "activity_frequency": "frequently",
+    "activity_context": "especially if eating something hard like steak or meat",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "chew",
+    "foods",
+    "steak"
+   ]
+  },
+  {
+   "id": "test1_35_n0044",
+   "name": "emergency department",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "visit to emergency department",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "emergency",
+    "procedure_location": "emergency department",
+    "notes": "if things get stuck and don't go down"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "emergency department"
+   ]
+  },
+  {
+   "id": "test1_35_n0045",
+   "name": "diabetes",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "persistent",
+    "notes": "continuing metformin, monitoring through blood tests and eye referrals"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0015",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031"
+   ],
+   "mentions": [
+    "diabetes"
+   ]
+  },
+  {
+   "id": "test1_35_n0046",
+   "name": "hemoglobin a1c",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "planned",
+    "notes": "ordered for diabetes management"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "hemoglobin a1c"
+   ]
+  },
+  {
+   "id": "test1_35_n0047",
+   "name": "blood work",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_status": "planned",
+    "procedure_intent": "diagnostic",
+    "procedure_date": "today",
+    "notes": "includes checking kidney function"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "blood work"
+   ]
+  },
+  {
+   "id": "test1_35_n0048",
+   "name": "kidney function",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "planned",
+    "notes": "part of blood work ordered for diabetes management"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "kidney function"
+   ]
+  },
+  {
+   "id": "test1_35_n0049",
+   "name": "eye referral",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "eye referral",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "eyes",
+    "procedure_location": "ophthalmology",
+    "notes": "to check for any retinopathy"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "eye referral",
+    "eyes",
+    "ophthalmology"
+   ]
+  },
+  {
+   "id": "test1_35_n0050",
+   "name": "retinopathy",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "eyes",
+    "negation": "potential risk",
+    "notes": "being checked for as part of diabetes management"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "retinopathy"
+   ]
+  },
+  {
+   "id": "test1_35_n0051",
+   "name": "blood test",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "planned",
+    "notes": "Results will be available in about a month."
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "blood test"
+   ]
+  },
+  {
+   "id": "test1_35_n0052",
+   "name": "high blood pressure",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "severity": "mild",
+    "course": "stable",
+    "notes": "Tyler is doing great with the current treatment."
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "high blood pressure"
+   ]
+  },
+  {
+   "id": "test1_35_n0053",
+   "name": "refill",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "refill",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "none",
+    "procedure_approach": "none",
+    "procedure_performer": "primary care doctor",
+    "procedure_location": "none",
+    "procedure_date": "today",
+    "procedure_duration": "none",
+    "procedure_outcome": "none",
+    "notes": "Refill for norvasc will be sent to the pharmacy."
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "refill"
+   ]
+  },
+  {
+   "id": "test1_35_n0054",
+   "name": "pharmacy",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "medication refill destination",
+    "value_text": "pharmacy",
+    "context": "during visit",
+    "notes": "Norvasc refill will be sent to Tyler's pharmacy."
+   },
+   "turn_ids": [
+    "t0030",
+    "t0031"
+   ],
+   "mentions": [
+    "pharmacy"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0002",
+   "source_name": "Tyler",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "evaluated_by",
+   "explanation": "Dr. Rafael Gomez evaluated Tyler's difficulty swallowing and other conditions during the encounter.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0003",
+   "source_name": "Tyler",
+   "target_name": "difficulty swallowing",
+   "relation": "has_symptom",
+   "explanation": "Tyler reports difficulty swallowing as a symptom.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0002",
+    "t0008",
+    "t0013",
+    "t0015"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0004",
+   "source_name": "Tyler",
+   "target_name": "metformin (current)",
+   "relation": "has_medication",
+   "explanation": "Tyler is currently taking metformin.",
+   "evidence_turn_ids": [
+    "t0015",
+    "t0021",
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0005",
+   "source_name": "Tyler",
+   "target_name": "norvasc (current)",
+   "relation": "has_medication",
+   "explanation": "Tyler is currently taking norvasc.",
+   "evidence_turn_ids": [
+    "t0023",
+    "t0029",
+    "t0030",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0006",
+   "source_name": "Tyler",
+   "target_name": "blood sugar numbers",
+   "relation": "has_observation",
+   "explanation": "Tyler's blood sugar numbers are being observed and are within the target range.",
+   "evidence_turn_ids": [
+    "t0017",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0007",
+   "source_name": "Tyler",
+   "target_name": "neck exam",
+   "relation": "has_observation",
+   "explanation": "Tyler's neck exam was conducted and found to be fine with no abnormalities.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0012",
+   "source_name": "Tyler",
+   "target_name": "diabetes",
+   "relation": "has_condition",
+   "explanation": "Tyler has an active condition of high blood pressure.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0023",
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0014",
+   "source_name": "Tyler",
+   "target_name": "follow-up visit",
+   "relation": "has_procedure",
+   "explanation": "Dr. Rafael Gomez mentions scheduling a follow-up visit for Tyler in about a month.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0016",
+   "source_name": "Tyler",
+   "target_name": "difficulty swallowing solids",
+   "relation": "has_observation",
+   "explanation": "Tyler reports difficulty swallowing solids during the visit.",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0006",
+    "t0008"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0017",
+   "source_name": "Tyler",
+   "target_name": "blood in stools or vomiting",
+   "relation": "denies_condition",
+   "explanation": "Tyler denies having blood in stools or vomiting when asked by the clinician.",
+   "evidence_turn_ids": [
+    "t0009",
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0023",
+   "source_name": "Tyler",
+   "target_name": "specialist",
+   "relation": "has_provider",
+   "explanation": "Dr. Rafael Gomez is the clinician providing care to Tyler.",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0025",
+   "source_name": "Tyler",
+   "target_name": "diabetes",
+   "relation": "has_condition",
+   "explanation": "Tyler has a past medical history of diabetes, which is an active condition.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0026",
+   "source_name": "Tyler",
+   "target_name": "hemoglobin a1c",
+   "relation": "has_lab_test",
+   "explanation": "Dr. Rafael Gomez plans to repeat Tyler's hemoglobin a1c test.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0027",
+   "source_name": "Tyler",
+   "target_name": "medications",
+   "relation": "has_medication",
+   "explanation": "Tyler is currently taking medications as part of his regimen.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0028",
+   "source_name": "Tyler",
+   "target_name": "hemoglobin a1c",
+   "relation": "has_lab_test",
+   "explanation": "Dr. Rafael Gomez plans to repeat Tyler's hemoglobin a1c test.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0031",
+   "source_name": "Tyler",
+   "target_name": "blood pressure reading",
+   "relation": "has_observation",
+   "explanation": "Tyler reports that blood pressure readings at home are usually within range but occasionally fluctuate.",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0032",
+   "source_name": "Tyler",
+   "target_name": "cardiovascular exam",
+   "relation": "has_procedure",
+   "explanation": "Dr. Rafael Gomez examined Tyler's cardiovascular system, which included a heart exam.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0033",
+   "source_name": "Tyler",
+   "target_name": "back exam",
+   "relation": "has_procedure",
+   "explanation": "Dr. Rafael Gomez examined Tyler's back during the visit.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0034",
+   "source_name": "Tyler",
+   "target_name": "extremity exam",
+   "relation": "has_procedure",
+   "explanation": "Dr. Rafael Gomez examined Tyler's extremities during the visit.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0035",
+   "source_name": "Tyler",
+   "target_name": "neurological exam",
+   "relation": "has_procedure",
+   "explanation": "Dr. Rafael Gomez conducted a neurological exam on Tyler during the visit.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0036",
+   "source_name": "Tyler",
+   "target_name": "narrowing",
+   "relation": "has_condition",
+   "explanation": "Dr. Rafael Gomez suspects Tyler may have a narrowing in his throat.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0037",
+   "source_name": "Tyler",
+   "target_name": "stricture",
+   "relation": "has_condition",
+   "explanation": "Dr. Rafael Gomez mentions that Tyler may have a stricture in the esophagus.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0038",
+   "source_name": "Tyler",
+   "target_name": "esophagus",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez notes that Tyler's esophagus might require a dilation procedure.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0039",
+   "source_name": "Tyler",
+   "target_name": "dilation procedure",
+   "relation": "has_procedure",
+   "explanation": "Dr. Rafael Gomez plans to refer Tyler to gastroenterology for further evaluation.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0040",
+   "source_name": "Tyler",
+   "target_name": "gastroenterology referral",
+   "relation": "has_procedure",
+   "explanation": "Dr. Rafael Gomez plans to have Tyler undergo an endoscopy to examine the throat.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0045",
+   "source_name": "Tyler",
+   "target_name": "diabetes",
+   "relation": "has_condition",
+   "explanation": "The patient has an active condition of diabetes.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0046",
+   "source_name": "Tyler",
+   "target_name": "hemoglobin a1c",
+   "relation": "has_lab_test",
+   "explanation": "The patient is having a hemoglobin a1c test ordered for diabetes management.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0047",
+   "source_name": "Tyler",
+   "target_name": "blood work",
+   "relation": "has_procedure",
+   "explanation": "The patient is undergoing blood work which includes checking kidney function.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_35_n0003",
+   "target": "test1_35_n0002",
+   "source_name": "difficulty swallowing",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's difficulty swallowing.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0002",
+   "target": "test1_35_n0004",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "metformin (current)",
+   "relation": "prescribed",
+   "explanation": "The clinician prescribed metformin to the patient.",
+   "evidence_turn_ids": [
+    "t0015",
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_35_n0002",
+   "target": "test1_35_n0005",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "norvasc (current)",
+   "relation": "prescribed",
+   "explanation": "Dr. Rafael Gomez prescribed norvasc to Tyler.",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_35_n0002",
+   "target": "test1_35_n0006",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "blood sugar numbers",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez noted that Tyler's blood sugar numbers were looking okay and within the range.",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_35_n0002",
+   "target": "test1_35_n0007",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "neck exam",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez noted that Tyler's neck exam was fine, with no swelling, thyroid felt normal, no masses, no lymph nodes, and no carotid bruit.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0010",
+   "target": "test1_35_n0002",
+   "source_name": "gastrointestinal symptoms",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the office visit and its outcomes.",
+   "evidence_turn_ids": [
+    "t0025",
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_35_n0014",
+   "target": "test1_35_n0002",
+   "source_name": "follow-up visit",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the follow-up visit.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_35_n0002",
+   "target": "test1_35_n0026",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "hemoglobin a1c",
+   "relation": "ordered_test",
+   "explanation": "Dr. Rafael Gomez states that he will repeat Tyler's hemoglobin a1c test.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_35_n0027",
+   "target": "test1_35_n0002",
+   "source_name": "medications",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents that Tyler is currently taking medications.",
+   "evidence_turn_ids": [
+    "t0016",
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_35_n0002",
+   "target": "test1_35_n0028",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "hemoglobin a1c",
+   "relation": "ordered_test",
+   "explanation": "Dr. Rafael Gomez plans to repeat the hemoglobin a1c test.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_35_n0030",
+   "target": "test1_35_n0002",
+   "source_name": "blood pressure (current)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents the blood pressure readings taken at home.",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "test1_35_n0002",
+   "target": "test1_35_n0031",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "blood pressure reading",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez performs a cardiovascular exam and finds it to be normal.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0002",
+   "target": "test1_35_n0038",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "esophagus",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez examines the esophagus and notes observations about it.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0002",
+   "target": "test1_35_n0039",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "dilation procedure",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends a dilation procedure for the esophagus.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0002",
+   "target": "test1_35_n0040",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "gastroenterology referral",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends a gastroenterology referral for further evaluation.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0002",
+   "target": "test1_35_n0041",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "endoscopy",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends starting prilosec for reflux.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0002",
+   "target": "test1_35_n0042",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "prilosec (new)",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends chewing food frequently.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0002",
+   "target": "test1_35_n0043",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "chewing food activity",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends visiting the emergency department if things get stuck.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0002",
+   "target": "test1_35_n0046",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "hemoglobin a1c",
+   "relation": "ordered_test",
+   "explanation": "Dr. Rafael Gomez orders blood work for diabetes management.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_35_n0002",
+   "target": "test1_35_n0049",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "eye referral",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends an eye referral for the patient.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_35_n0002",
+   "target": "test1_35_n0051",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "blood test",
+   "relation": "ordered_test",
+   "explanation": "Dr. Rafael Gomez orders a blood test for the patient.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_35_n0036",
+   "target": "test1_35_n0003",
+   "source_name": "narrowing",
+   "target_name": "difficulty swallowing",
+   "relation": "causes",
+   "explanation": "The clinician suggests that the narrowing in the throat could be causing the difficulty swallowing.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0037",
+   "target": "test1_35_n0003",
+   "source_name": "stricture",
+   "target_name": "difficulty swallowing",
+   "relation": "causes",
+   "explanation": "The clinician suggests that the stricture in the esophagus could be causing the difficulty swallowing.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0005",
+   "target": "test1_35_n0052",
+   "source_name": "norvasc (current)",
+   "target_name": "high blood pressure",
+   "relation": "treats",
+   "explanation": "Norvasc is being used to treat Tyler's high blood pressure.",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0025",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "diabetes",
+   "relation": "has_condition",
+   "explanation": "The patient is documented as having diabetes.",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0026",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "hemoglobin a1c",
+   "relation": "has_lab_test",
+   "explanation": "The patient is documented as having had a hemoglobin A1C test.",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0027",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "medications",
+   "relation": "has_medication",
+   "explanation": "The patient is documented as currently taking medications.",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "test1_35_n0026",
+   "target": "test1_35_n0025",
+   "source_name": "hemoglobin a1c",
+   "target_name": "diabetes",
+   "relation": "monitors",
+   "explanation": "The hemoglobin A1C test is used to monitor the patient's diabetes.",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "test1_35_n0028",
+   "target": "test1_35_n0030",
+   "source_name": "hemoglobin a1c",
+   "target_name": "blood pressure (current)",
+   "relation": "monitors",
+   "explanation": "The hemoglobin a1c test is used to monitor Tyler's blood pressure at home.",
+   "evidence_turn_ids": [
+    "t0023",
+    "t0024"
+   ]
+  },
+  {
+   "source": "test1_35_n0036",
+   "target": "test1_35_n0037",
+   "source_name": "narrowing",
+   "target_name": "stricture",
+   "relation": "associated_with",
+   "explanation": "Narrowing in the throat is associated with stricture in the esophagus.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0015",
+   "source_name": "Tyler",
+   "target_name": "coughing",
+   "relation": "denies_condition",
+   "explanation": "The patient (Tyler) denies having coughing as indicated by the response to the clinician's question.",
+   "evidence_turn_ids": [
+    "t0011"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0018",
+   "source_name": "Tyler",
+   "target_name": "vomiting blood",
+   "relation": "denies_condition",
+   "explanation": "The patient (Tyler) denies having vomiting blood as indicated by the response to the clinician's question.",
+   "evidence_turn_ids": [
+    "t0011"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0020",
+   "source_name": "Tyler",
+   "target_name": "weight loss",
+   "relation": "denies_condition",
+   "explanation": "The patient (Tyler) denies having shortness of breath as indicated by the response to the clinician's question.",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0021",
+   "source_name": "Tyler",
+   "target_name": "chest pain",
+   "relation": "denies_condition",
+   "explanation": "The patient (Tyler) denies having chest pain as indicated by the response to the clinician's question.",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "test1_35_n0001",
+   "target": "test1_35_n0053",
+   "source_name": "Tyler",
+   "target_name": "refill",
+   "relation": "has_procedure",
+   "explanation": "The patient (Tyler) is getting a refill for norvasc.",
+   "evidence_turn_ids": [
+    "t0030",
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_35_n0002",
+   "target": "test1_35_n0016",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "difficulty swallowing solids",
+   "relation": "has_observation",
+   "explanation": "The clinician (Dr. Rafael Gomez) notes that the patient (Tyler) has difficulty swallowing solids.",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0006",
+    "t0008"
+   ]
+  },
+  {
+   "source": "test1_35_n0053",
+   "target": "test1_35_n0002",
+   "source_name": "refill",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "The clinician documents the observation of sending the refill to the pharmacy.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0005",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "norvasc (current)",
+   "relation": "has_medication",
+   "explanation": "Tyler is currently taking norvasc for high blood pressure.",
+   "evidence_turn_ids": [
+    "t0023",
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0006",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "blood sugar numbers",
+   "relation": "has_observation",
+   "explanation": "Tyler's blood sugar numbers are being monitored and are within the target range.",
+   "evidence_turn_ids": [
+    "t0017",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0007",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "neck exam",
+   "relation": "has_observation",
+   "explanation": "Tyler's neck exam was completed and found to be fine with no abnormalities.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0013",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "high blood pressure",
+   "relation": "has_condition",
+   "explanation": "The patient has a past medical history of high blood pressure.",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0015",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "coughing",
+   "relation": "denies_condition",
+   "explanation": "Patient denies having blood in stools or vomiting.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0016",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "difficulty swallowing solids",
+   "relation": "has_observation",
+   "explanation": "Patient reports difficulty swallowing solids.",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0006",
+    "t0008"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0017",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "blood in stools or vomiting",
+   "relation": "denies_condition",
+   "explanation": "Patient denies vomiting blood.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0018",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "vomiting blood",
+   "relation": "denies_condition",
+   "explanation": "Patient denies coughing up blood.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0019",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "coughing up blood",
+   "relation": "denies_condition",
+   "explanation": "Patient denies weight loss.",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0020",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "weight loss",
+   "relation": "denies_condition",
+   "explanation": "Patient denies chest pain.",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0021",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "chest pain",
+   "relation": "denies_condition",
+   "explanation": "Patient denies shortness of breath.",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0028",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "hemoglobin a1c",
+   "relation": "has_lab_test",
+   "explanation": "Clinician mentions repeating Tyler's hemoglobin A1C test.",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0030",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "blood pressure (current)",
+   "relation": "has_condition",
+   "explanation": "Tyler has an active condition of blood pressure that is usually within range but occasionally fluctuates.",
+   "evidence_turn_ids": [
+    "t0023",
+    "t0024"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0031",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "blood pressure reading",
+   "relation": "has_observation",
+   "explanation": "Tyler's blood pressure readings at home show occasional fluctuations.",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0032",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "cardiovascular exam",
+   "relation": "has_procedure",
+   "explanation": "Tyler underwent a cardiovascular exam which included a heart exam.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0033",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "back exam",
+   "relation": "has_procedure",
+   "explanation": "Tyler underwent a back exam.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0034",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "extremity exam",
+   "relation": "has_procedure",
+   "explanation": "Tyler underwent an extremity exam.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0037",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "stricture",
+   "relation": "has_condition",
+   "explanation": "Tyler may have a stricture in the esophagus causing difficulty swallowing.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0039",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "dilation procedure",
+   "relation": "has_procedure",
+   "explanation": "Tyler is getting a referral for gastroenterology for further evaluation.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0040",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "gastroenterology referral",
+   "relation": "has_procedure",
+   "explanation": "Tyler is scheduled for an endoscopy to evaluate the throat.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0042",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "prilosec (new)",
+   "relation": "has_medication",
+   "explanation": "Dr. Rafael Gomez recommends that Tyler start taking prilosec.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0043",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "chewing food activity",
+   "relation": "has_activity",
+   "explanation": "Dr. Rafael Gomez recommends that Tyler chew foods frequently.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0044",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "emergency department",
+   "relation": "has_procedure",
+   "explanation": "Dr. Rafael Gomez mentions that Tyler should go to the emergency department if things get stuck and don't go down.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0045",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "diabetes",
+   "relation": "has_condition",
+   "explanation": "The conversation confirms that Tyler has diabetes.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0046",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "hemoglobin a1c",
+   "relation": "has_lab_test",
+   "explanation": "Dr. Rafael Gomez orders a hemoglobin a1c test for Tyler.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0050",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "retinopathy",
+   "relation": "has_condition",
+   "explanation": "The conversation confirms that Tyler has high blood pressure.",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_35_n0024",
+   "target": "test1_35_n0054",
+   "source_name": "Tyler (56-year-old male)",
+   "target_name": "pharmacy",
+   "relation": "has_observation",
+   "explanation": "The clinician mentions sending a refill for Norvasc to Tyler's pharmacy, which can be considered an observation associated with Tyler.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  }
+ ]
+}

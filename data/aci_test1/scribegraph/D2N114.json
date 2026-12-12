@@ -1,0 +1,2180 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "Julie",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "Julie"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "headaches",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "onset": "since i was a teenager",
+    "duration": "years",
+    "frequency": "more frequently",
+    "severity": "more severe",
+    "location": "right side, behind my eye",
+    "note": "ringing in ears, blurred vision"
+   },
+   "turn_ids": [
+    "t0003",
+    "t0005",
+    "t0007",
+    "t0009",
+    "t0010",
+    "t0028",
+    "t0030"
+   ],
+   "mentions": [
+    "headaches"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "menstrual",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "related to menstrual periods"
+   },
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "menstrual"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "stress",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "can trigger headaches"
+   },
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "stress"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "exercise",
+   "type": "ACTIVITY",
+   "attributes": {
+    "note": "makes headaches worse",
+    "activity_type": "exercise"
+   },
+   "turn_ids": [
+    "t0009",
+    "t0030"
+   ],
+   "mentions": [
+    "exercise",
+    "exercising"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "jog",
+   "type": "ACTIVITY",
+   "attributes": {
+    "note": "triggers headaches",
+    "activity_type": "running",
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0009",
+    "t0014",
+    "t0020"
+   ],
+   "mentions": [
+    "jog",
+    "run"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "pcp",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "sent patient to current clinician"
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "pcp"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "right side",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "right",
+    "note": "location of headache"
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "right side"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "behind my eye",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "location of headache"
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "behind my eye"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "pulsing sensation",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "description of headache"
+   },
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "pulsing sensation"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "weight loss",
+   "type": "ACTIVITY",
+   "attributes": {
+    "note": "goal of exercise",
+    "activity_type": "weight loss"
+   },
+   "turn_ids": [
+    "t0009",
+    "t0030"
+   ],
+   "mentions": [
+    "weight loss"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "ringing in my ears",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "duration": "few months",
+    "note": "associated with headaches"
+   },
+   "turn_ids": [
+    "t0010",
+    "t0028"
+   ],
+   "mentions": [
+    "ringing in my ears",
+    "ringing in the ears"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "blurred vision",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "new",
+    "onset": "recently",
+    "frequency": "intermittent",
+    "note": "side of vision"
+   },
+   "turn_ids": [
+    "t0010",
+    "t0011"
+   ],
+   "mentions": [
+    "blurred vision"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "numbness",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "not experienced"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "numbness"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "tingling",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "not experienced"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "tingling"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "new balance",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "running",
+    "note": "shoe brand"
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "new balance"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "asics",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "running",
+    "note": "shoe brand"
+   },
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "asics"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "nike",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "running",
+    "note": "shoe brand"
+   },
+   "turn_ids": [
+    "t0016",
+    "t0018"
+   ],
+   "mentions": [
+    "nike"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "mri",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "mri",
+    "body_site": "brain",
+    "status": "planned",
+    "note": "urgent, not called yet",
+    "intent": "confirm diagnosis"
+   },
+   "turn_ids": [
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0028",
+    "t0032"
+   ],
+   "mentions": [
+    "mri"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "doctor white",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "recommended mri"
+   },
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "doctor white"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "you",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "wanted to put one in"
+   },
+   "turn_ids": [
+    "t0023",
+    "t0029",
+    "t0030",
+    "t0032"
+   ],
+   "mentions": [
+    "she",
+    "you"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "assistant",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "collected vitals"
+   },
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "assistant"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "blood pressure",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "blood pressure",
+    "note": "looks good"
+   },
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "blood pressure"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "heart exam",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "heart exam",
+    "note": "normal sinus rhythm"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "heart exam"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "sinus rhythm",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "heart rhythm",
+    "value": "normal",
+    "note": "no abnormalities"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "sinus rhythm"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "murmurs",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "heart sound",
+    "value": "absent",
+    "note": "no murmurs"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "murmurs"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "rubs",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "heart sound",
+    "value": "absent",
+    "note": "no rubs"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "rubs"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "gallops",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "heart sound",
+    "value": "absent",
+    "note": "no gallops"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "gallops"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "eyes",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "both",
+    "note": "funduscopic exam",
+    "measured_item": "cranial nerve function",
+    "value": "intact",
+    "procedure_type": "eye exam",
+    "status": "planned",
+    "performer": "neuro-ophthalmologist"
+   },
+   "turn_ids": [
+    "t0026",
+    "t0028"
+   ],
+   "mentions": [
+    "cranial nerves one through twelve",
+    "eye exam",
+    "eyes"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "papilledema",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "eye",
+    "note": "swelling behind eye"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "papilledema"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "neurological exam",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "neurological exam",
+    "note": "includes cranial nerves"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "neurological exam"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "normal cranial reflex",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "cranial reflex",
+    "value": "normal",
+    "note": "intact"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "normal cranial reflex"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "walk across the room",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "walking",
+    "context": "exam room",
+    "note": "observed"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "walk across the room"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "musculoskeletal exam",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "musculoskeletal exam",
+    "note": "includes gait assessment"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "musculoskeletal exam"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "gait",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "gait",
+    "value": "normal",
+    "note": "assessed"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "gait"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "idiopathic intracranial hypertension",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "increased pressure in the head without known cause"
+   },
+   "turn_ids": [
+    "t0028",
+    "t0030"
+   ],
+   "mentions": [
+    "idiopathic intracranial hypertension"
+   ]
+  },
+  {
+   "id": "n0037",
+   "name": "changes in your vision",
+   "type": "PROBLEM",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "changes in your vision"
+   ]
+  },
+  {
+   "id": "n0038",
+   "name": "spinal tap",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "spinal tap",
+    "status": "planned",
+    "intent": "evaluate pressure in the brain",
+    "note": "can help decrease pressure"
+   },
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "spinal tap"
+   ]
+  },
+  {
+   "id": "n0039",
+   "name": "neuro-ophthalmologist",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "complete eye exam"
+   },
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "neuro-ophthalmologist"
+   ]
+  },
+  {
+   "id": "n0040",
+   "name": "surgery",
+   "type": "PROCEDURE",
+   "attributes": {
+    "status": "planned",
+    "note": "if confirmed"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "surgery"
+   ]
+  },
+  {
+   "id": "n0041",
+   "name": "D",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0029",
+    "t0031",
+    "t0033"
+   ],
+   "mentions": [
+    "D"
+   ]
+  },
+  {
+   "id": "n0042",
+   "name": "test",
+   "type": "LAB_TEST",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "test"
+   ]
+  },
+  {
+   "id": "n0043",
+   "name": "medications",
+   "type": "MEDICATION",
+   "attributes": {
+    "note": "to decrease pressure in brain"
+   },
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "medications"
+   ]
+  },
+  {
+   "id": "n0044",
+   "name": "pressure in your brain",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "intracranial pressure"
+   },
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "pressure in your brain"
+   ]
+  },
+  {
+   "id": "n0045",
+   "name": "insurance company",
+   "type": "OTHER",
+   "attributes": {
+    "note": "needs preapproval for MRI"
+   },
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "insurance company"
+   ]
+  },
+  {
+   "id": "n0046",
+   "name": "this week",
+   "type": "TIME",
+   "attributes": {
+    "note": "when activities might be scheduled"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "this week"
+   ]
+  },
+  {
+   "id": "n0047",
+   "name": "Patient has had headaches for years, starting in their teenage years.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "Patient has had headaches for years, starting in their teenage years."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "headaches"
+    ]
+   }
+  },
+  {
+   "id": "n0048",
+   "name": "Headaches were initially associated with menstrual cycles.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "Headaches were initially associated with menstrual cycles."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "headaches",
+     "menstrual"
+    ]
+   }
+  },
+  {
+   "id": "n0049",
+   "name": "Headaches have also been triggered by stress.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "Headaches have also been triggered by stress."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "headaches",
+     "stress"
+    ]
+   }
+  },
+  {
+   "id": "n0050",
+   "name": "Recently, headaches have become more frequent and severe.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "Recently, headaches have become more frequent and severe."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "headaches"
+    ]
+   }
+  },
+  {
+   "id": "n0051",
+   "name": "Headaches predominantly occur on the right side, behind the eye.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "Headaches predominantly occur on the right side, behind the eye."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "headaches",
+     "right side",
+     "behind my eye"
+    ]
+   }
+  },
+  {
+   "id": "n0052",
+   "name": "Headaches are described as a pulsing sensation.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0007"
+   ],
+   "mentions": [
+    "Headaches are described as a pulsing sensation."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pulsing sensation"
+    ]
+   }
+  },
+  {
+   "id": "n0053",
+   "name": "Exercising, particularly jogging, exacerbates the headaches.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "Exercising, particularly jogging, exacerbates the headaches."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "headaches",
+     "exercising",
+     "jog"
+    ]
+   }
+  },
+  {
+   "id": "n0054",
+   "name": "Patient experiences headaches that worsen during jogging.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "Patient experiences headaches that worsen during jogging."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "headaches"
+    ]
+   }
+  },
+  {
+   "id": "n0055",
+   "name": "Patient has had ringing in the ears for a few months.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient has had ringing in the ears for a few months."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ringing in my ears"
+    ]
+   }
+  },
+  {
+   "id": "n0056",
+   "name": "Patient experiences intermittent blurred vision, particularly on the side of their vision.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010",
+    "t0011"
+   ],
+   "mentions": [
+    "Patient experiences intermittent blurred vision, particularly on the side of their vision."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blurred vision"
+    ]
+   }
+  },
+  {
+   "id": "n0057",
+   "name": "Patient denies experiencing any numbness or tingling in hands, feet, or face.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "Patient denies experiencing any numbness or tingling in hands, feet, or face."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "numbness",
+     "tingling"
+    ]
+   }
+  },
+  {
+   "id": "n0058",
+   "name": "Patient uses Asics shoes for running.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0015"
+   ],
+   "mentions": [
+    "Patient uses Asics shoes for running."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "run",
+     "asics"
+    ]
+   }
+  },
+  {
+   "id": "n0059",
+   "name": "Doctor White recommended a recent MRI of the brain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022",
+    "t0023"
+   ],
+   "mentions": [
+    "Doctor White recommended a recent MRI of the brain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "mri",
+     "doctor white"
+    ]
+   }
+  },
+  {
+   "id": "n0060",
+   "name": "Patient has not yet had an MRI scheduled.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Patient has not yet had an MRI scheduled."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "mri"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "Vitals, including blood pressure, are within normal limits.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Vitals, including blood pressure, are within normal limits."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "vitals",
+     "blood pressure"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "Heart exam reveals normal sinus rhythm with no murmurs, rubs, or gallops.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Heart exam reveals normal sinus rhythm with no murmurs, rubs, or gallops."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart exam",
+     "sinus rhythm",
+     "murmurs",
+     "rubs",
+     "gallops"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "Funduscopic exam shows papilledema.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Funduscopic exam shows papilledema."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "papilledema"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Neurological exam shows intact cranial nerves one through twelve and normal cranial reflexes.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "Neurological exam shows intact cranial nerves one through twelve and normal cranial reflexes."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neurological exam",
+     "cranial nerves one through twelve",
+     "normal cranial reflex"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "Gait is normal during the musculoskeletal exam.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Gait is normal during the musculoskeletal exam."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "gait",
+     "musculoskeletal exam"
+    ]
+   }
+  },
+  {
+   "id": "n0066",
+   "name": "Patient's gait is normal on musculoskeletal exam.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Patient's gait is normal on musculoskeletal exam."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "gait"
+    ]
+   }
+  },
+  {
+   "id": "n0067",
+   "name": "Patient's symptoms are concerning for idiopathic intracranial hypertension.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "Patient's symptoms are concerning for idiopathic intracranial hypertension."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "headaches",
+     "idiopathic intracranial hypertension"
+    ]
+   }
+  },
+  {
+   "id": "n0068",
+   "name": "Idiopathic intracranial hypertension can present with worsening headaches with activity, ringing in the ears, and changes in vision.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "Idiopathic intracranial hypertension can present with worsening headaches with activity, ringing in the ears, and changes in vision."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "idiopathic intracranial hypertension",
+     "ringing in the ears",
+     "changes in your vision"
+    ]
+   }
+  },
+  {
+   "id": "n0069",
+   "name": "Further testing including MRI, spinal tap, and consultation with a neuro-ophthalmologist is recommended.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "Further testing including MRI, spinal tap, and consultation with a neuro-ophthalmologist is recommended."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "mri",
+     "spinal tap",
+     "neuro-ophthalmologist",
+     "eye exam"
+    ]
+   }
+  },
+  {
+   "id": "n0070",
+   "name": "Patient mentions that they may need surgery if tests confirm idiopathic intracranial hypertension.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "Patient mentions that they may need surgery if tests confirm idiopathic intracranial hypertension."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "surgery",
+     "idiopathic intracranial hypertension"
+    ]
+   }
+  },
+  {
+   "id": "n0071",
+   "name": "Medications can be tried to decrease pressure in the brain for idiopathic intracranial hypertension.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "Medications can be tried to decrease pressure in the brain for idiopathic intracranial hypertension."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "medications",
+     "pressure in your brain",
+     "idiopathic intracranial hypertension"
+    ]
+   }
+  },
+  {
+   "id": "n0072",
+   "name": "Exercise and weight loss are part of the treatment plan for idiopathic intracranial hypertension.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "Exercise and weight loss are part of the treatment plan for idiopathic intracranial hypertension."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "exercise",
+     "weight loss",
+     "idiopathic intracranial hypertension"
+    ]
+   }
+  },
+  {
+   "id": "n0073",
+   "name": "An MRI is required to diagnose idiopathic intracranial hypertension.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "An MRI is required to diagnose idiopathic intracranial hypertension."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "mri",
+     "idiopathic intracranial hypertension"
+    ]
+   }
+  },
+  {
+   "id": "n0074",
+   "name": "Preapproval from the insurance company is needed before scheduling the MRI.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "Preapproval from the insurance company is needed before scheduling the MRI."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "insurance company",
+     "mri"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0041",
+   "target": "n0002",
+   "source_name": "D",
+   "target_name": "headaches",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0003",
+    "t0005",
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0003",
+   "source_name": "D",
+   "target_name": "menstrual",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0004",
+   "source_name": "D",
+   "target_name": "stress",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0005",
+   "source_name": "D",
+   "target_name": "exercise",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0006",
+   "source_name": "D",
+   "target_name": "jog",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0009",
+    "t0010",
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0002",
+   "source_name": "D",
+   "target_name": "headaches",
+   "relation": "worsens",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0010",
+   "source_name": "D",
+   "target_name": "pulsing sensation",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0011",
+   "source_name": "D",
+   "target_name": "weight loss",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0012",
+   "source_name": "D",
+   "target_name": "ringing in my ears",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0013",
+   "source_name": "D",
+   "target_name": "blurred vision",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0016",
+   "source_name": "D",
+   "target_name": "new balance",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0017",
+   "source_name": "D",
+   "target_name": "asics",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0019",
+   "source_name": "D",
+   "target_name": "mri",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0020",
+   "source_name": "D",
+   "target_name": "doctor white",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0021",
+   "target": "n0019",
+   "source_name": "you",
+   "target_name": "mri",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0023",
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0023",
+   "source_name": "assistant",
+   "target_name": "blood pressure",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0021",
+   "target": "n0025",
+   "source_name": "you",
+   "target_name": "sinus rhythm",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0021",
+   "target": "n0026",
+   "source_name": "you",
+   "target_name": "murmurs",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0021",
+   "target": "n0027",
+   "source_name": "you",
+   "target_name": "rubs",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0021",
+   "target": "n0028",
+   "source_name": "you",
+   "target_name": "gallops",
+   "relation": "denies_observation",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0021",
+   "target": "n0030",
+   "source_name": "you",
+   "target_name": "papilledema",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0021",
+   "target": "n0032",
+   "source_name": "you",
+   "target_name": "normal cranial reflex",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0021",
+   "target": "n0033",
+   "source_name": "you",
+   "target_name": "walk across the room",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0021",
+   "target": "n0035",
+   "source_name": "you",
+   "target_name": "gait",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0021",
+   "target": "n0002",
+   "source_name": "you",
+   "target_name": "headaches",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0021",
+   "target": "n0012",
+   "source_name": "you",
+   "target_name": "ringing in my ears",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0021",
+   "target": "n0037",
+   "source_name": "you",
+   "target_name": "changes in your vision",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0021",
+   "target": "n0036",
+   "source_name": "you",
+   "target_name": "idiopathic intracranial hypertension",
+   "relation": "has_diagnosis",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0019",
+   "source_name": "D",
+   "target_name": "mri",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0038",
+   "source_name": "D",
+   "target_name": "spinal tap",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0029",
+   "source_name": "D",
+   "target_name": "eyes",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0029",
+   "target": "n0039",
+   "source_name": "eyes",
+   "target_name": "neuro-ophthalmologist",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0019",
+   "target": "n0036",
+   "source_name": "mri",
+   "target_name": "idiopathic intracranial hypertension",
+   "relation": "monitors",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0036",
+   "source_name": "spinal tap",
+   "target_name": "idiopathic intracranial hypertension",
+   "relation": "monitors"
+  },
+  {
+   "source": "n0029",
+   "target": "n0036",
+   "source_name": "eyes",
+   "target_name": "idiopathic intracranial hypertension",
+   "relation": "monitors",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0021",
+   "target": "n0040",
+   "source_name": "you",
+   "target_name": "surgery",
+   "relation": "denies_condition",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0021",
+   "target": "n0036",
+   "source_name": "you",
+   "target_name": "idiopathic intracranial hypertension",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0042",
+   "source_name": "D",
+   "target_name": "test",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0043",
+   "target": "n0036",
+   "source_name": "medications",
+   "target_name": "idiopathic intracranial hypertension",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0043",
+   "target": "n0002",
+   "source_name": "medications",
+   "target_name": "headaches",
+   "relation": "improves",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0005",
+   "target": "n0021",
+   "source_name": "exercise",
+   "target_name": "you",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0011",
+   "target": "n0021",
+   "source_name": "weight loss",
+   "target_name": "you",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0019",
+   "source_name": "D",
+   "target_name": "mri",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 5,
+  "n_entities_pre_merge": 53,
+  "n_nodes": 74,
+  "n_relations": 43,
+  "seconds": 170.0,
+  "n_findings": 28,
+  "n_findings_raw": 28,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0047",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0048",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0048",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0007"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0005",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0055",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0013",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010",
+    "t0011"
+   ]
+  },
+  {
+   "source": "n0057",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0057",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0058",
+   "target": "n0006",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0058",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0015"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0022",
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0059",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0063",
+   "target": "n0030",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0031",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0029",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0067",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0067",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0012",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0037",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0038",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0039",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0029",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0070",
+   "target": "n0040",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0070",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0071",
+   "target": "n0043",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0071",
+   "target": "n0044",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0071",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0072",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0072",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0072",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0074",
+   "target": "n0045",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  }
+ ]
+}

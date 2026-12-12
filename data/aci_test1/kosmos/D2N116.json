@@ -1,0 +1,1362 @@
+{
+ "nodes": [
+  {
+   "id": "test1_28_n0001",
+   "name": "Bobby",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Bobby",
+    "hobbies": "playing baseball",
+    "location": "backyard",
+    "patient_agreement": "agrees with the recommended medical treatment plan",
+    "notes": "dominant hand is right hand"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0012",
+    "t0013",
+    "t0017",
+    "t0018",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0033",
+    "t0034",
+    "t0035"
+   ],
+   "mentions": [
+    "Bobby",
+    "acromioclavicular joints",
+    "sternoclavicular"
+   ]
+  },
+  {
+   "id": "test1_28_n0002",
+   "name": "right shoulder pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "few weeks now",
+    "temporality": "intermittent",
+    "body_site": "right shoulder",
+    "duration": "few weeks",
+    "impact": "stops Bobby from exercising"
+   },
+   "turn_ids": [
+    "t0003",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0008",
+    "t0010",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0018",
+    "t0020",
+    "t0027",
+    "t0033"
+   ],
+   "mentions": [
+    "issues",
+    "right shoulder",
+    "rotator cuff",
+    "rotator cuff tendinopathy",
+    "shoulder pain"
+   ]
+  },
+  {
+   "id": "test1_28_n0003",
+   "name": "Advil (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking",
+    "indication": "for shoulder pain",
+    "notes": "Advil helps dull the shoulder pain a little bit"
+   },
+   "turn_ids": [
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020"
+   ],
+   "mentions": [
+    "Advil"
+   ]
+  },
+  {
+   "id": "test1_28_n0004",
+   "name": "yard work",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "notes": "Bobby's wife put Bobby to work on various yard projects",
+    "name": "yard work"
+   },
+   "turn_ids": [
+    "t0022",
+    "t0027"
+   ],
+   "mentions": [
+    "Bobby",
+    "wife"
+   ]
+  },
+  {
+   "id": "test1_28_n0005",
+   "name": "physical exam of right shoulder",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "physical exam",
+    "procedure_subject": "Bobby",
+    "procedure_status": "completed",
+    "procedure_body_site": "right shoulder",
+    "procedure_outcome": "limited active and passive range of motion, no tenderness at the sternoclavicular or acromioclavicular joints, good hand grip, capillary refill less than three seconds, sensation to touch intact"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "capillary refill",
+    "hand grip",
+    "intact",
+    "limited active and passive range of motion",
+    "neurovascular exam",
+    "sensation to touch"
+   ]
+  },
+  {
+   "id": "test1_28_n0006",
+   "name": "feet soreness",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "about a month ago",
+    "severity": "severe",
+    "temporality": "persistent",
+    "body_site": "feet",
+    "course": "stable",
+    "impact": "stops me from exercising",
+    "notes": "Elevating and icing the feet seem to be helping slightly."
+   },
+   "turn_ids": [
+    "t0034",
+    "t0035"
+   ],
+   "mentions": [
+    "sore",
+    "soreness",
+    "stiff"
+   ]
+  },
+  {
+   "id": "test1_28_n0007",
+   "name": "Bobby's wife",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "role": "family member",
+    "notes": "Suggested that Bobby does not drink enough water which could be causing the soreness in his feet.",
+    "name": "Bobby's wife"
+   },
+   "turn_ids": [
+    "t0022",
+    "t0034"
+   ],
+   "mentions": [
+    "Bobby's wife",
+    "wife"
+   ]
+  },
+  {
+   "id": "test1_28_n0008",
+   "name": "backyard",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "context": "during work"
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "backyard"
+   ]
+  },
+  {
+   "id": "test1_28_n0009",
+   "name": "baseball",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "playing baseball",
+    "activity_status": "former",
+    "activity_context": "when Bobby was younger"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "baseball"
+   ]
+  },
+  {
+   "id": "test1_28_n0010",
+   "name": "right hand",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "dominant hand",
+    "notes": "Associated with shoulder injury due to playing baseball."
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "right hand"
+   ]
+  },
+  {
+   "id": "test1_28_n0011",
+   "name": "arm movement",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "ability to move arm",
+    "value_text": "no restriction",
+    "context": "during visit",
+    "notes": "patient feels pain on the outside of the arm"
+   },
+   "turn_ids": [
+    "t0009",
+    "t0010"
+   ],
+   "mentions": [
+    "Bobby's arm",
+    "arm"
+   ]
+  },
+  {
+   "id": "test1_28_n0012",
+   "name": "outside shoulder tenderness",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "shoulder tenderness",
+    "value_text": "present",
+    "context": "during visit",
+    "notes": "tenderness felt on the outside of the shoulder"
+   },
+   "turn_ids": [
+    "t0008",
+    "t0010"
+   ],
+   "mentions": [
+    "outside"
+   ]
+  },
+  {
+   "id": "test1_28_n0013",
+   "name": "physical exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "Dr. may miss"
+   ]
+  },
+  {
+   "id": "test1_28_n0014",
+   "name": "icing",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "icing",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "pain relief",
+    "procedure_body_site": "shoulder",
+    "procedure_approach": "self-administered",
+    "procedure_outcome": "tolerated well"
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "icing"
+   ]
+  },
+  {
+   "id": "test1_28_n0015",
+   "name": "yard work",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "yard work",
+    "activity_context": "at home",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0021",
+    "t0022"
+   ],
+   "mentions": [
+    "flower beds",
+    "flower boxes",
+    "laundry lift",
+    "outdoor shower",
+    "patio",
+    "stone",
+    "yard"
+   ]
+  },
+  {
+   "id": "test1_28_n0016",
+   "name": "shoulder pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "shoulder",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "shoulder pain"
+   ]
+  },
+  {
+   "id": "test1_28_n0017",
+   "name": "numbness",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0025",
+    "t0026"
+   ],
+   "mentions": [
+    "numbness"
+   ]
+  },
+  {
+   "id": "test1_28_n0018",
+   "name": "stone",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "putting down stone",
+    "context": "during outdoor projects"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "stone"
+   ]
+  },
+  {
+   "id": "test1_28_n0019",
+   "name": "arm",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "numbness in arm"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "arm"
+   ]
+  },
+  {
+   "id": "test1_28_n0020",
+   "name": "hands",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "numbness in hands"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "hands"
+   ]
+  },
+  {
+   "id": "test1_28_n0021",
+   "name": "Dr.",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "primary care doctor",
+    "name": "Dr."
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Dr."
+   ]
+  },
+  {
+   "id": "test1_28_n0022",
+   "name": "vitals",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "temperature",
+    "value_text": "ninety seven . eight",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "blood pressure",
+    "fever",
+    "heart rate",
+    "ninety nine percent",
+    "ninety seven . eight",
+    "one sixteen over eighty four",
+    "oxygen saturation",
+    "respirations",
+    "sixteen",
+    "sixty two"
+   ]
+  },
+  {
+   "id": "test1_28_n0023",
+   "name": "rotator cuff tendinopathy",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "right shoulder",
+    "impact": "limits active and passive range of motion"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "tenderness"
+   ]
+  },
+  {
+   "id": "test1_28_n0024",
+   "name": "shoulder x-ray",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "interpretation": "normal",
+    "notes": "no fracture found"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "shoulder"
+   ]
+  },
+  {
+   "id": "test1_28_n0025",
+   "name": "great tuberosity of humerus",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "anatomical site",
+    "value_text": "some tenderness",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "great tuberosity",
+    "humerus"
+   ]
+  },
+  {
+   "id": "test1_28_n0026",
+   "name": "capillary refill time",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "value_text": "less than three seconds",
+    "context": "on neurovascular exam of Bobby's right arm"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "less than three seconds"
+   ]
+  },
+  {
+   "id": "test1_28_n0027",
+   "name": "shoulder x-ray",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "interpretation": "normal",
+    "notes": "there is no fracture"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "fracture",
+    "x-ray"
+   ]
+  },
+  {
+   "id": "test1_28_n0028",
+   "name": "MRI",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "planned",
+    "notes": "to make sure there's nothing else going on with the shoulder pain"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "MRI"
+   ],
+   "cui": "C0024485"
+  },
+  {
+   "id": "test1_28_n0029",
+   "name": "shoulder pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "shoulder",
+    "status": "active",
+    "temporality": "persistent",
+    "severity": "moderate",
+    "course": "stable",
+    "impact": "limits active and passive range of motion"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "shoulder pain"
+   ]
+  },
+  {
+   "id": "test1_28_n0030",
+   "name": "physical therapy",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "physical therapy",
+    "procedure_subject": "Bobby",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "shoulder",
+    "procedure_duration": "six to eight weeks"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "physical therapy"
+   ]
+  },
+  {
+   "id": "test1_28_n0031",
+   "name": "Tylenol (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Tylenol"
+   ]
+  },
+  {
+   "id": "test1_28_n0032",
+   "name": "steroid injection",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "steroid injection",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "pain relief",
+    "procedure_body_site": "shoulder"
+   },
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "steroid injection"
+   ]
+  },
+  {
+   "id": "test1_28_n0033",
+   "name": "yard work",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "yard work",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "yard work"
+   ]
+  },
+  {
+   "id": "test1_28_n0034",
+   "name": "drinking enough water",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "drinking water",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "drink enough water"
+   ]
+  },
+  {
+   "id": "test1_28_n0035",
+   "name": "ankle joints",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "ankle joints",
+    "value_text": "stiff and sore",
+    "context": "during yard work"
+   },
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "ankle joints"
+   ]
+  },
+  {
+   "id": "test1_28_n0036",
+   "name": "ice application",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "ice application",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "pain relief",
+    "procedure_body_site": "feet",
+    "procedure_outcome": "it seems to be helping out a little bit"
+   },
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "put ice on"
+   ]
+  },
+  {
+   "id": "test1_28_n0037",
+   "name": "elevation",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "elevation",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "pain relief",
+    "procedure_body_site": "feet",
+    "procedure_outcome": "it seems to be helping out a little bit"
+   },
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "elevated"
+   ]
+  },
+  {
+   "id": "test1_28_n0038",
+   "name": "injury",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "feet",
+    "negation": "true",
+    "notes": "Bobby does not feel that he did anything to injure his feet."
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "injure"
+   ]
+  },
+  {
+   "id": "test1_28_n0039",
+   "name": "Epsom salts (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "route": "topical",
+    "indication": "to relax muscles and reduce soreness",
+    "medication_status": "planned"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "Epsom salts"
+   ]
+  },
+  {
+   "id": "test1_28_n0040",
+   "name": "soaking",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "soaking",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "pain relief",
+    "procedure_body_site": "feet",
+    "procedure_approach": "using Epsom salts"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "soaking"
+   ]
+  },
+  {
+   "id": "test1_28_n0041",
+   "name": "foot muscle relaxation",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "muscles to relax",
+    "context": "during visit",
+    "notes": "Epsom salts soak recommended to help relax muscles and reduce soreness"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "muscles to relax"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_28_n0001",
+   "target": "test1_28_n0002",
+   "source_name": "Bobby",
+   "target_name": "right shoulder pain",
+   "relation": "has_symptom",
+   "explanation": "Bobby reports having right shoulder pain.",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0006",
+    "t0008",
+    "t0010",
+    "t0012",
+    "t0013",
+    "t0018",
+    "t0020",
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_28_n0001",
+   "target": "test1_28_n0003",
+   "source_name": "Bobby",
+   "target_name": "Advil (current)",
+   "relation": "has_medication",
+   "explanation": "Bobby is currently taking Advil for shoulder pain.",
+   "evidence_turn_ids": [
+    "t0017",
+    "t0018",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_28_n0001",
+   "target": "test1_28_n0005",
+   "source_name": "Bobby",
+   "target_name": "physical exam of right shoulder",
+   "relation": "has_procedure",
+   "explanation": "Bobby underwent a physical exam of the right shoulder.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_28_n0001",
+   "target": "test1_28_n0006",
+   "source_name": "Bobby",
+   "target_name": "feet soreness",
+   "relation": "has_condition",
+   "explanation": "Bobby reports having soreness in his feet.",
+   "evidence_turn_ids": [
+    "t0034",
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_28_n0001",
+   "target": "test1_28_n0009",
+   "source_name": "Bobby",
+   "target_name": "baseball",
+   "relation": "has_activity",
+   "explanation": "Bobby played baseball in the past.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_28_n0001",
+   "target": "test1_28_n0010",
+   "source_name": "Bobby",
+   "target_name": "right hand",
+   "relation": "has_observation",
+   "explanation": "Bobby's ability to move his arm was observed to be unrestricted.",
+   "evidence_turn_ids": [
+    "t0009",
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_28_n0001",
+   "target": "test1_28_n0011",
+   "source_name": "Bobby",
+   "target_name": "arm movement",
+   "relation": "has_observation",
+   "explanation": "Bobby's tenderness on the outside of the shoulder was observed.",
+   "evidence_turn_ids": [
+    "t0008",
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_28_n0001",
+   "target": "test1_28_n0014",
+   "source_name": "Bobby",
+   "target_name": "icing",
+   "relation": "has_procedure",
+   "explanation": "Bobby has been icing his shoulder as part of self-administered treatment.",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "test1_28_n0001",
+   "target": "test1_28_n0015",
+   "source_name": "Bobby",
+   "target_name": "yard work",
+   "relation": "has_activity",
+   "explanation": "Bobby has been doing yard work.",
+   "evidence_turn_ids": [
+    "t0021",
+    "t0022"
+   ]
+  },
+  {
+   "source": "test1_28_n0001",
+   "target": "test1_28_n0016",
+   "source_name": "Bobby",
+   "target_name": "shoulder pain",
+   "relation": "has_symptom",
+   "explanation": "Bobby has shoulder pain.",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0008",
+    "t0023"
+   ]
+  },
+  {
+   "source": "test1_28_n0001",
+   "target": "test1_28_n0017",
+   "source_name": "Bobby",
+   "target_name": "numbness",
+   "relation": "denies_condition",
+   "explanation": "Bobby denies having numbness in his arm or hands.",
+   "evidence_turn_ids": [
+    "t0025",
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_28_n0001",
+   "target": "test1_28_n0023",
+   "source_name": "Bobby",
+   "target_name": "rotator cuff tendinopathy",
+   "relation": "has_condition",
+   "explanation": "Bobby has rotator cuff tendinopathy.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_28_n0001",
+   "target": "test1_28_n0024",
+   "source_name": "Bobby",
+   "target_name": "shoulder x-ray",
+   "relation": "has_lab_test",
+   "explanation": "Bobby had a shoulder x-ray.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_28_n0001",
+   "target": "test1_28_n0025",
+   "source_name": "Bobby",
+   "target_name": "great tuberosity of humerus",
+   "relation": "has_observation",
+   "explanation": "Bobby has some tenderness at the great tuberosity of the humerus.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_28_n0001",
+   "target": "test1_28_n0026",
+   "source_name": "Bobby",
+   "target_name": "capillary refill time",
+   "relation": "has_observation",
+   "explanation": "Dr. mentions that Bobby's capillary refill time is less than three seconds during the physical exam.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_28_n0001",
+   "target": "test1_28_n0027",
+   "source_name": "Bobby",
+   "target_name": "shoulder x-ray",
+   "relation": "has_lab_test",
+   "explanation": "Bobby's shoulder x-ray was reviewed and found to be normal (no fracture).",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_28_n0001",
+   "target": "test1_28_n0028",
+   "source_name": "Bobby",
+   "target_name": "MRI",
+   "relation": "has_lab_test",
+   "explanation": "Dr. plans to order an MRI for Bobby's shoulder pain.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_28_n0001",
+   "target": "test1_28_n0033",
+   "source_name": "Bobby",
+   "target_name": "yard work",
+   "relation": "denies_activity",
+   "explanation": "Bobby's wife thinks he does not drink enough water, but Bobby does not explicitly agree or deny this.",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "test1_28_n0001",
+   "target": "test1_28_n0036",
+   "source_name": "Bobby",
+   "target_name": "ice application",
+   "relation": "has_procedure",
+   "explanation": "Bobby has been elevating his feet to relieve soreness.",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "test1_28_n0001",
+   "target": "test1_28_n0038",
+   "source_name": "Bobby",
+   "target_name": "injury",
+   "relation": "denies_condition",
+   "explanation": "Bobby explicitly states that he does not feel that he did anything to injure his feet.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_28_n0001",
+   "target": "test1_28_n0040",
+   "source_name": "Bobby",
+   "target_name": "soaking",
+   "relation": "has_procedure",
+   "explanation": "Bobby underwent a physical exam of his right shoulder.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_28_n0001",
+   "target": "test1_28_n0041",
+   "source_name": "Bobby",
+   "target_name": "foot muscle relaxation",
+   "relation": "has_observation",
+   "explanation": "Bobby reports that his feet are sore and stiff.",
+   "evidence_turn_ids": [
+    "t0034",
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_28_n0024",
+   "target": "test1_28_n0002",
+   "source_name": "shoulder x-ray",
+   "target_name": "right shoulder pain",
+   "relation": "supports_diagnosis_of",
+   "explanation": "The shoulder x-ray supports the diagnosis of shoulder pain.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_28_n0028",
+   "target": "test1_28_n0002",
+   "source_name": "MRI",
+   "target_name": "right shoulder pain",
+   "relation": "supports_diagnosis_of",
+   "explanation": "The MRI is ordered to support the diagnosis of the shoulder pain, indicating further investigation into the condition.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_28_n0004",
+   "target": "test1_28_n0015",
+   "source_name": "yard work",
+   "target_name": "yard work",
+   "relation": "has_activity",
+   "explanation": "Bobby is performing yard work.",
+   "evidence_turn_ids": [
+    "t0021",
+    "t0022"
+   ]
+  },
+  {
+   "source": "test1_28_n0007",
+   "target": "test1_28_n0034",
+   "source_name": "Bobby's wife",
+   "target_name": "drinking enough water",
+   "relation": "denies_activity",
+   "explanation": "Bobby's wife suggested that Bobby does not drink enough water, implying denial of the activity.",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "test1_28_n0007",
+   "target": "test1_28_n0038",
+   "source_name": "Bobby's wife",
+   "target_name": "injury",
+   "relation": "denies_condition",
+   "explanation": "Bobby's wife suggests that Bobby does not drink enough water, which could be causing the soreness in his feet, implying that the soreness is not due to an injury.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_28_n0024",
+   "target": "test1_28_n0021",
+   "source_name": "shoulder x-ray",
+   "target_name": "Dr.",
+   "relation": "documented_by",
+   "explanation": "Dr. documented the results of the shoulder x-ray, which showed no fracture.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_28_n0025",
+   "target": "test1_28_n0021",
+   "source_name": "great tuberosity of humerus",
+   "target_name": "Dr.",
+   "relation": "documented_by",
+   "explanation": "Dr. documented the absence of a fracture in the shoulder x-ray.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_28_n0026",
+   "target": "test1_28_n0021",
+   "source_name": "capillary refill time",
+   "target_name": "Dr.",
+   "relation": "documented_by",
+   "explanation": "Dr. documented the capillary refill time during the neurovascular exam.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_28_n0021",
+   "target": "test1_28_n0027",
+   "source_name": "Dr.",
+   "target_name": "shoulder x-ray",
+   "relation": "ordered_test",
+   "explanation": "Dr. ordered an MRI to further investigate the shoulder pain.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_28_n0021",
+   "target": "test1_28_n0030",
+   "source_name": "Dr.",
+   "target_name": "physical therapy",
+   "relation": "recommended",
+   "explanation": "Dr. recommends physical therapy for Bobby's shoulder pain.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_28_n0021",
+   "target": "test1_28_n0031",
+   "source_name": "Dr.",
+   "target_name": "Tylenol (current)",
+   "relation": "prescribed",
+   "explanation": "Dr. recommends continuing Tylenol for Bobby's shoulder pain.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_28_n0021",
+   "target": "test1_28_n0032",
+   "source_name": "Dr.",
+   "target_name": "steroid injection",
+   "relation": "recommended",
+   "explanation": "Dr. considers recommending a steroid injection if Bobby's symptoms do not improve.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_28_n0024",
+   "target": "test1_28_n0029",
+   "source_name": "shoulder x-ray",
+   "target_name": "shoulder pain",
+   "relation": "monitors",
+   "explanation": "The shoulder x-ray is used to monitor the shoulder pain.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_28_n0027",
+   "target": "test1_28_n0029",
+   "source_name": "shoulder x-ray",
+   "target_name": "shoulder pain",
+   "relation": "rules_out",
+   "explanation": "The shoulder x-ray ruled out a fracture, which is consistent with the absence of a fracture contributing to the shoulder pain.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_28_n0028",
+   "target": "test1_28_n0029",
+   "source_name": "MRI",
+   "target_name": "shoulder pain",
+   "relation": "monitors",
+   "explanation": "The MRI is planned to monitor the shoulder pain and ensure there are no underlying issues.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_28_n0004",
+   "target": "test1_28_n0033",
+   "source_name": "yard work",
+   "target_name": "yard work",
+   "relation": "has_activity",
+   "explanation": "Bobby is currently performing yard work.",
+   "evidence_turn_ids": [
+    "t0022",
+    "t0034"
+   ]
+  },
+  {
+   "source": "test1_28_n0004",
+   "target": "test1_28_n0034",
+   "source_name": "yard work",
+   "target_name": "drinking enough water",
+   "relation": "denies_activity",
+   "explanation": "Bobby denies drinking enough water.",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "test1_28_n0007",
+   "target": "test1_28_n0017",
+   "source_name": "Bobby's wife",
+   "target_name": "numbness",
+   "relation": "denies_condition",
+   "explanation": "Bobby's wife denies numbness in the arms and hands.",
+   "evidence_turn_ids": [
+    "t0025",
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_28_n0003",
+   "target": "test1_28_n0021",
+   "source_name": "Advil (current)",
+   "target_name": "Dr.",
+   "relation": "documented_by",
+   "explanation": "Dr. documented that Bobby is currently taking Advil for shoulder pain.",
+   "evidence_turn_ids": [
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_28_n0021",
+   "target": "test1_28_n0011",
+   "source_name": "Dr.",
+   "target_name": "arm movement",
+   "relation": "has_observation",
+   "explanation": "Dr. noted that Bobby has no restriction with arm movement during the visit.",
+   "evidence_turn_ids": [
+    "t0009",
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_28_n0021",
+   "target": "test1_28_n0012",
+   "source_name": "Dr.",
+   "target_name": "outside shoulder tenderness",
+   "relation": "has_observation",
+   "explanation": "Dr. performed a physical exam and noted the outside shoulder tenderness.",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "test1_28_n0021",
+   "target": "test1_28_n0018",
+   "source_name": "Dr.",
+   "target_name": "stone",
+   "relation": "denies_observation",
+   "explanation": "Dr. asked about numbness in the arm and the patient denied it.",
+   "evidence_turn_ids": [
+    "t0025",
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_28_n0021",
+   "target": "test1_28_n0019",
+   "source_name": "Dr.",
+   "target_name": "arm",
+   "relation": "denies_observation",
+   "explanation": "Dr. asked about numbness in the hands and the patient denied it.",
+   "evidence_turn_ids": [
+    "t0025",
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_28_n0021",
+   "target": "test1_28_n0035",
+   "source_name": "Dr.",
+   "target_name": "ankle joints",
+   "relation": "has_observation",
+   "explanation": "Dr. noted the patient's ankle joints were stiff and sore.",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "test1_28_n0037",
+   "target": "test1_28_n0021",
+   "source_name": "elevation",
+   "target_name": "Dr.",
+   "relation": "documented_by",
+   "explanation": "Dr. documented the elevation procedure that Bobby has been doing to help with foot soreness.",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "test1_28_n0021",
+   "target": "test1_28_n0039",
+   "source_name": "Dr.",
+   "target_name": "Epsom salts (current)",
+   "relation": "recommended",
+   "explanation": "Dr. recommended that Bobby try soaking his feet in Epsom salts.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_28_n0040",
+   "target": "test1_28_n0021",
+   "source_name": "soaking",
+   "target_name": "Dr.",
+   "relation": "documented_by",
+   "explanation": "Dr. documented the recommendation for soaking feet in Epsom salts.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_28_n0041",
+   "target": "test1_28_n0021",
+   "source_name": "foot muscle relaxation",
+   "target_name": "Dr.",
+   "relation": "documented_by",
+   "explanation": "Dr. documented the expected outcome of relaxing muscles through Epsom salts soaking.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  }
+ ]
+}

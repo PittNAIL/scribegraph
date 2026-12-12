@@ -1,0 +1,2127 @@
+{
+ "nodes": [
+  {
+   "id": "test1_7_n0001",
+   "name": "Cheryl",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Cheryl",
+    "age": "34 years",
+    "gender": "female",
+    "patient_agreement": "agrees with the recommended medical treatment plan",
+    "notes": "Cheryl has a boyfriend who supports her diet."
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0038",
+    "t0039",
+    "t0040",
+    "t0041",
+    "t0042",
+    "t0043",
+    "t0044",
+    "t0045",
+    "t0046",
+    "t0047"
+   ],
+   "mentions": [
+    "34-year-old",
+    "Cheryl",
+    "boyfriend",
+    "female",
+    "legs",
+    "patient"
+   ]
+  },
+  {
+   "id": "test1_7_n0002",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "primary care doctor"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0017",
+    "t0029",
+    "t0035",
+    "t0037",
+    "t0039"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez",
+    "back",
+    "clinician",
+    "congestion",
+    "lower back",
+    "review of systems sheet"
+   ]
+  },
+  {
+   "id": "test1_7_n0003",
+   "name": "hypertension",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "body_site": "general",
+    "course": "stable",
+    "duration": "long-term",
+    "impact": "wakes me up at night",
+    "notes": "Patient is taking lisinopril for hypertension."
+   },
+   "turn_ids": [
+    "t0005",
+    "t0025",
+    "t0026",
+    "t0029",
+    "t0041",
+    "t0045"
+   ],
+   "mentions": [
+    "blood pressure readings",
+    "fever",
+    "high blood pressure",
+    "hypertension"
+   ]
+  },
+  {
+   "id": "test1_7_n0004",
+   "name": "back pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "six days ago",
+    "body_site": "lower back",
+    "course": "stable",
+    "duration": "recent",
+    "impact": "stops me from exercising",
+    "notes": "Patient has been applying heat and taking ibuprofen for pain."
+   },
+   "turn_ids": [
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0038",
+    "t0039",
+    "t0040",
+    "t0041",
+    "t0042",
+    "t0043",
+    "t0044",
+    "t0045",
+    "t0046",
+    "t0047"
+   ],
+   "mentions": [
+    "Cheryl's back",
+    "back",
+    "back pain",
+    "lower back"
+   ]
+  },
+  {
+   "id": "test1_7_n0005",
+   "name": "application of heat",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "application of heat",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "pain relief",
+    "procedure_body_site": "back",
+    "procedure_outcome": "tolerated well"
+   },
+   "turn_ids": [
+    "t0012",
+    "t0039"
+   ],
+   "mentions": [
+    "heat"
+   ]
+  },
+  {
+   "id": "test1_7_n0006",
+   "name": "blood pressure",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "persistent",
+    "impact": "worsens my asthma"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0033",
+    "t0035",
+    "t0037",
+    "t0039",
+    "t0041",
+    "t0043"
+   ],
+   "mentions": [
+    "blood pressure"
+   ]
+  },
+  {
+   "id": "test1_7_n0007",
+   "name": "lisinopril (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "10",
+    "dose_unit": "milligrams",
+    "dose_raw": "10 milligrams",
+    "frequency_text": "daily",
+    "route": "oral",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0041",
+    "t0043",
+    "t0044",
+    "t0045"
+   ],
+   "mentions": [
+    "10 milligrams",
+    "daily",
+    "lisinopril",
+    "po"
+   ]
+  },
+  {
+   "id": "test1_7_n0008",
+   "name": "nurse",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "nurse",
+    "name": "nurse"
+   },
+   "turn_ids": [
+    "t0003",
+    "t0029",
+    "t0035",
+    "t0045",
+    "t0047"
+   ],
+   "mentions": [
+    "nurse"
+   ]
+  },
+  {
+   "id": "test1_7_n0009",
+   "name": "follow-up visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "follow-up visit",
+    "procedure_status": "completed",
+    "procedure_subject": "the patient",
+    "procedure_date": "today"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "follow-up visit"
+   ]
+  },
+  {
+   "id": "test1_7_n0010",
+   "name": "Dax",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "Dax",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0003"
+   ],
+   "mentions": [
+    "Dax"
+   ]
+  },
+  {
+   "id": "test1_7_n0011",
+   "name": "ibuprofen",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "ibuprofen"
+   ]
+  },
+  {
+   "id": "test1_7_n0012",
+   "name": "trauma",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "trauma"
+   ]
+  },
+  {
+   "id": "test1_7_n0013",
+   "name": "crossfit",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "crossfit"
+   ]
+  },
+  {
+   "id": "test1_7_n0014",
+   "name": "lifting boxes",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "lifting boxes"
+   ]
+  },
+  {
+   "id": "test1_7_n0015",
+   "name": "deadlifts",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_frequency": "three times a week"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "deadlifts"
+   ]
+  },
+  {
+   "id": "test1_7_n0016",
+   "name": "Cheryl",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Cheryl",
+    "role": "patient",
+    "notes": "Cheryl has been experiencing back pain and has been monitoring blood pressure at home."
+   },
+   "turn_ids": [
+    "t0017",
+    "t0021"
+   ],
+   "mentions": [
+    "Cheryl"
+   ]
+  },
+  {
+   "id": "test1_7_n0017",
+   "name": "neurological exam",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "numbing or tingling in legs or feet",
+    "value_text": "no numbing or tingling",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0021"
+   ],
+   "mentions": [
+    "feet",
+    "legs",
+    "numbing",
+    "tingling"
+   ]
+  },
+  {
+   "id": "test1_7_n0018",
+   "name": "diet",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "watching diet",
+    "activity_status": "current",
+    "activity_context": "at home"
+   },
+   "turn_ids": [
+    "t0026"
+   ],
+   "mentions": [
+    "diet"
+   ]
+  },
+  {
+   "id": "test1_7_n0019",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "primary care doctor"
+   },
+   "turn_ids": [
+    "t0003",
+    "t0026",
+    "t0033",
+    "t0035",
+    "t0037",
+    "t0039",
+    "t0041",
+    "t0043",
+    "t0047"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez"
+   ]
+  },
+  {
+   "id": "test1_7_n0020",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "primary care doctor"
+   },
+   "turn_ids": [
+    "t0003",
+    "t0027",
+    "t0029",
+    "t0033",
+    "t0035",
+    "t0037",
+    "t0039",
+    "t0041",
+    "t0045",
+    "t0047"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez"
+   ]
+  },
+  {
+   "id": "test1_7_n0021",
+   "name": "chills",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "chills"
+   ]
+  },
+  {
+   "id": "test1_7_n0022",
+   "name": "cough",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "cough"
+   ]
+  },
+  {
+   "id": "test1_7_n0023",
+   "name": "chest pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "chest pain"
+   ]
+  },
+  {
+   "id": "test1_7_n0024",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "primary care doctor"
+   },
+   "turn_ids": [
+    "t0003",
+    "t0005",
+    "t0026",
+    "t0031",
+    "t0033",
+    "t0037",
+    "t0039",
+    "t0041",
+    "t0043",
+    "t0047"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez"
+   ]
+  },
+  {
+   "id": "test1_7_n0025",
+   "name": "physical exam",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "physical exam",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "diagnostic",
+    "procedure_performer": "primary care doctor",
+    "procedure_location": "outpatient clinic"
+   },
+   "turn_ids": [
+    "t0031",
+    "t0033"
+   ],
+   "mentions": [
+    "physical exam"
+   ]
+  },
+  {
+   "id": "test1_7_n0026",
+   "name": "shortness of breath",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "shortness of breath"
+   ]
+  },
+  {
+   "id": "test1_7_n0027",
+   "name": "nasal congestion",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "severity": "mild",
+    "temporality": "intermittent",
+    "body_site": "head",
+    "notes": "due to seasonal allergies"
+   },
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "nasal congestion"
+   ]
+  },
+  {
+   "id": "test1_7_n0028",
+   "name": "seasonal allergies",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "severity": "mild",
+    "temporality": "intermittent",
+    "body_site": "head",
+    "reaction": "nasal congestion"
+   },
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "seasonal allergies"
+   ]
+  },
+  {
+   "id": "test1_7_n0029",
+   "name": "systolic ejection murmur",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "severity": "mild",
+    "temporality": "persistent",
+    "body_site": "chest",
+    "course": "stable"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "systolic ejection murmur"
+   ]
+  },
+  {
+   "id": "test1_7_n0030",
+   "name": "lumbar spine exam",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "lumbar spine exam",
+    "value_text": "pain to palpation on the right lateral aspect, pain with flexion and extension, negative straight leg raise",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0035",
+    "t0037"
+   ],
+   "mentions": [
+    "lumbar spine"
+   ]
+  },
+  {
+   "id": "test1_7_n0031",
+   "name": "physical exam procedures",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "palpation, flexion, extension",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "lumbar spine",
+    "procedure_location": "outpatient clinic",
+    "procedure_outcome": "tolerated well"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "extension",
+    "flexion",
+    "palpation"
+   ]
+  },
+  {
+   "id": "test1_7_n0032",
+   "name": "x-ray of lumbar spine",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "completed",
+    "collection_time": "before the patient saw Dr. Rafael Gomez"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "x-ray"
+   ]
+  },
+  {
+   "id": "test1_7_n0033",
+   "name": "fracture",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no obvious fracture",
+    "body_site": "lumbar spine"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "fracture"
+   ]
+  },
+  {
+   "id": "test1_7_n0034",
+   "name": "Cheryl",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Cheryl",
+    "role": "patient",
+    "patient_agreement": "will follow up in 2 weeks or sooner if symptoms worsen"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "Cheryl"
+   ]
+  },
+  {
+   "id": "test1_7_n0035",
+   "name": "white blood cell count",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "white blood cell count",
+    "value_text": "not elevated",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "white blood cell count"
+   ]
+  },
+  {
+   "id": "test1_7_n0036",
+   "name": "signs of infection",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no",
+    "temporality": "persistent"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "signs of infection"
+   ]
+  },
+  {
+   "id": "test1_7_n0037",
+   "name": "lumbar strain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "back",
+    "onset": "lifting something or exercising",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "lumbar strain"
+   ]
+  },
+  {
+   "id": "test1_7_n0038",
+   "name": "meloxicam (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "15",
+    "dose_unit": "milligrams",
+    "dose_raw": "15 milligrams",
+    "frequency_text": "once a day",
+    "route": "oral",
+    "medication_status": "about to start"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "15 milligrams",
+    "meloxicam",
+    "once a day"
+   ]
+  },
+  {
+   "id": "test1_7_n0039",
+   "name": "ice",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "ice",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "pain relief",
+    "procedure_body_site": "area"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "ice"
+   ]
+  },
+  {
+   "id": "test1_7_n0040",
+   "name": "refer to physical therapy",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "refer to physical therapy",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "back",
+    "procedure_approach": "strengthening exercises"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "physical therapy",
+    "refer"
+   ]
+  },
+  {
+   "id": "test1_7_n0041",
+   "name": "Cheryl",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Cheryl",
+    "notes": "Has hypertension and is being prescribed lisinopril."
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0038",
+    "t0039",
+    "t0040",
+    "t0041",
+    "t0042",
+    "t0043",
+    "t0044",
+    "t0045",
+    "t0046"
+   ],
+   "mentions": [
+    "Cheryl"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_7_n0001",
+   "target": "test1_7_n0002",
+   "source_name": "Cheryl",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "has_provider",
+   "explanation": "Dr. Rafael Gomez is the clinician providing care to Cheryl.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0002"
+   ]
+  },
+  {
+   "source": "test1_7_n0001",
+   "target": "test1_7_n0003",
+   "source_name": "Cheryl",
+   "target_name": "hypertension",
+   "relation": "has_condition",
+   "explanation": "Cheryl is documented as having hypertension.",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "test1_7_n0001",
+   "target": "test1_7_n0004",
+   "source_name": "Cheryl",
+   "target_name": "back pain",
+   "relation": "has_symptom",
+   "explanation": "Cheryl reports back pain.",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0006",
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_7_n0001",
+   "target": "test1_7_n0005",
+   "source_name": "Cheryl",
+   "target_name": "application of heat",
+   "relation": "has_procedure",
+   "explanation": "Cheryl has applied heat to her back.",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_7_n0001",
+   "target": "test1_7_n0006",
+   "source_name": "Cheryl",
+   "target_name": "blood pressure",
+   "relation": "has_condition",
+   "explanation": "Cheryl is documented as having high blood pressure.",
+   "evidence_turn_ids": [
+    "t0025",
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_7_n0001",
+   "target": "test1_7_n0007",
+   "source_name": "Cheryl",
+   "target_name": "lisinopril (current)",
+   "relation": "has_medication",
+   "explanation": "Cheryl is currently taking lisinopril.",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0041",
+    "t0043",
+    "t0044",
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_7_n0001",
+   "target": "test1_7_n0012",
+   "source_name": "Cheryl",
+   "target_name": "trauma",
+   "relation": "denies_activity",
+   "explanation": "Cheryl denies doing crossfit.",
+   "evidence_turn_ids": [
+    "t0013",
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_7_n0001",
+   "target": "test1_7_n0015",
+   "source_name": "Cheryl",
+   "target_name": "deadlifts",
+   "relation": "has_activity",
+   "explanation": "Cheryl is currently performing deadlifts three times a week.",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_7_n0001",
+   "target": "test1_7_n0017",
+   "source_name": "Cheryl",
+   "target_name": "neurological exam",
+   "relation": "denies_observation",
+   "explanation": "Cheryl denies having any numbing or tingling in her legs or feet.",
+   "evidence_turn_ids": [
+    "t0021",
+    "t0022"
+   ]
+  },
+  {
+   "source": "test1_7_n0001",
+   "target": "test1_7_n0018",
+   "source_name": "Cheryl",
+   "target_name": "diet",
+   "relation": "has_activity",
+   "explanation": "Cheryl is currently watching her diet.",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_7_n0001",
+   "target": "test1_7_n0021",
+   "source_name": "Cheryl",
+   "target_name": "chills",
+   "relation": "denies_condition",
+   "explanation": "Cheryl denies having chest pain.",
+   "evidence_turn_ids": [
+    "t0029",
+    "t0030"
+   ]
+  },
+  {
+   "source": "test1_7_n0001",
+   "target": "test1_7_n0026",
+   "source_name": "Cheryl",
+   "target_name": "shortness of breath",
+   "relation": "denies_condition",
+   "explanation": "In t0029, the clinician asks about several symptoms including shortness of breath, and the patient only endorses nasal congestion due to seasonal allergies. This implies denial of shortness of breath.",
+   "evidence_turn_ids": [
+    "t0029",
+    "t0030"
+   ]
+  },
+  {
+   "source": "test1_7_n0001",
+   "target": "test1_7_n0027",
+   "source_name": "Cheryl",
+   "target_name": "nasal congestion",
+   "relation": "has_symptom",
+   "explanation": "In t0030, the patient mentions having nasal congestion due to seasonal allergies.",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "test1_7_n0001",
+   "target": "test1_7_n0028",
+   "source_name": "Cheryl",
+   "target_name": "seasonal allergies",
+   "relation": "has_condition",
+   "explanation": "In t0030, the patient mentions having seasonal allergies, which cause nasal congestion.",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "test1_7_n0001",
+   "target": "test1_7_n0031",
+   "source_name": "Cheryl",
+   "target_name": "physical exam procedures",
+   "relation": "has_procedure",
+   "explanation": "In t0035, the patient undergoes a lumbar spine exam as part of the physical exam.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_7_n0001",
+   "target": "test1_7_n0032",
+   "source_name": "Cheryl",
+   "target_name": "x-ray of lumbar spine",
+   "relation": "has_lab_test",
+   "explanation": "In t0037, the patient had an x-ray of the lumbar spine before seeing the clinician.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_7_n0003",
+   "target": "test1_7_n0002",
+   "source_name": "hypertension",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "In t0005, the patient's hypertension is documented by the clinician.",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "test1_7_n0004",
+   "target": "test1_7_n0002",
+   "source_name": "back pain",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "In t0005, the patient's back pain is documented by the clinician.",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "test1_7_n0005",
+   "target": "test1_7_n0002",
+   "source_name": "application of heat",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "In t0012, the patient's application of heat for back pain is documented by the clinician.",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "test1_7_n0002",
+   "target": "test1_7_n0030",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "lumbar spine exam",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez performed a lumbar spine exam on Cheryl.",
+   "evidence_turn_ids": [
+    "t0035",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_7_n0031",
+   "target": "test1_7_n0002",
+   "source_name": "physical exam procedures",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez performed the physical exam procedures on Cheryl.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_7_n0002",
+   "target": "test1_7_n0032",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "x-ray of lumbar spine",
+   "relation": "ordered_test",
+   "explanation": "Dr. Rafael Gomez ordered the x-ray of Cheryl's lumbar spine.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_7_n0036",
+   "target": "test1_7_n0002",
+   "source_name": "signs of infection",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the absence of signs of infection based on Cheryl's lab results.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_7_n0037",
+   "target": "test1_7_n0002",
+   "source_name": "lumbar strain",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the referral to physical therapy.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_7_n0019",
+   "target": "test1_7_n0007",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "lisinopril (current)",
+   "relation": "prescribed",
+   "explanation": "Dr. Rafael Gomez prescribed lisinopril to Cheryl.",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_7_n0016",
+   "target": "test1_7_n0017",
+   "source_name": "Cheryl",
+   "target_name": "neurological exam",
+   "relation": "denies_observation",
+   "explanation": "Cheryl denies having numbing or tingling in her legs or feet.",
+   "evidence_turn_ids": [
+    "t0021",
+    "t0022"
+   ]
+  },
+  {
+   "source": "test1_7_n0027",
+   "target": "test1_7_n0024",
+   "source_name": "nasal congestion",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "reported_by",
+   "explanation": "Dr. Rafael Gomez documents the patient's nasal congestion.",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "test1_7_n0028",
+   "target": "test1_7_n0024",
+   "source_name": "seasonal allergies",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "reported_by",
+   "explanation": "Dr. Rafael Gomez documents the patient's seasonal allergies.",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "test1_7_n0032",
+   "target": "test1_7_n0033",
+   "source_name": "x-ray of lumbar spine",
+   "target_name": "fracture",
+   "relation": "rules_out",
+   "explanation": "The x-ray of the lumbar spine ruled out the presence of a fracture.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_7_n0034",
+   "target": "test1_7_n0036",
+   "source_name": "Cheryl",
+   "target_name": "signs of infection",
+   "relation": "has_condition",
+   "explanation": "Cheryl is diagnosed with lumbar strain.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_7_n0034",
+   "target": "test1_7_n0039",
+   "source_name": "Cheryl",
+   "target_name": "ice",
+   "relation": "has_procedure",
+   "explanation": "The clinician plans for Cheryl to use ice for pain relief.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_7_n0034",
+   "target": "test1_7_n0040",
+   "source_name": "Cheryl",
+   "target_name": "refer to physical therapy",
+   "relation": "has_procedure",
+   "explanation": "The clinician plans to refer Cheryl to physical therapy.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_7_n0038",
+   "target": "test1_7_n0037",
+   "source_name": "meloxicam (new)",
+   "target_name": "lumbar strain",
+   "relation": "indicated_for",
+   "explanation": "Meloxicam is indicated for treating lumbar strain.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_7_n0001",
+   "target": "test1_7_n0035",
+   "source_name": "Cheryl",
+   "target_name": "white blood cell count",
+   "relation": "has_observation",
+   "explanation": "Cheryl has a white blood cell count that is not elevated.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_7_n0001",
+   "target": "test1_7_n0036",
+   "source_name": "Cheryl",
+   "target_name": "signs of infection",
+   "relation": "denies_condition",
+   "explanation": "Cheryl denies having signs of infection.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_7_n0001",
+   "target": "test1_7_n0037",
+   "source_name": "Cheryl",
+   "target_name": "lumbar strain",
+   "relation": "has_condition",
+   "explanation": "Cheryl has a lumbar strain.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_7_n0001",
+   "target": "test1_7_n0038",
+   "source_name": "Cheryl",
+   "target_name": "meloxicam (new)",
+   "relation": "has_medication",
+   "explanation": "Cheryl is about to start taking meloxicam.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_7_n0001",
+   "target": "test1_7_n0039",
+   "source_name": "Cheryl",
+   "target_name": "ice",
+   "relation": "has_procedure",
+   "explanation": "Cheryl is advised to use ice for pain relief.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_7_n0001",
+   "target": "test1_7_n0040",
+   "source_name": "Cheryl",
+   "target_name": "refer to physical therapy",
+   "relation": "has_procedure",
+   "explanation": "Cheryl is referred to physical therapy for therapeutic purposes.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_7_n0006",
+   "target": "test1_7_n0002",
+   "source_name": "blood pressure",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez (clinician) documented Cheryl's blood pressure status.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_7_n0002",
+   "target": "test1_7_n0007",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "lisinopril (current)",
+   "relation": "prescribed",
+   "explanation": "Dr. Rafael Gomez prescribed lisinopril to Cheryl.",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_7_n0002",
+   "target": "test1_7_n0017",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "neurological exam",
+   "relation": "denies_observation",
+   "explanation": "Dr. Rafael Gomez asked about numbing or tingling in Cheryl's legs or feet, and Cheryl denied it.",
+   "evidence_turn_ids": [
+    "t0021",
+    "t0022"
+   ]
+  },
+  {
+   "source": "test1_7_n0030",
+   "target": "test1_7_n0008",
+   "source_name": "lumbar spine exam",
+   "target_name": "nurse",
+   "relation": "documented_by",
+   "explanation": "The nurse is mentioned as having conducted the x-ray of the lumbar spine.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_7_n0016",
+   "target": "test1_7_n0003",
+   "source_name": "Cheryl",
+   "target_name": "hypertension",
+   "relation": "has_condition",
+   "explanation": "Cheryl has hypertension as part of her past medical history.",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "test1_7_n0016",
+   "target": "test1_7_n0013",
+   "source_name": "Cheryl",
+   "target_name": "crossfit",
+   "relation": "denies_activity",
+   "explanation": "The patient Cheryl denies engaging in crossfit based on the clinician's question and the patient's response.",
+   "evidence_turn_ids": [
+    "t0013",
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_7_n0016",
+   "target": "test1_7_n0014",
+   "source_name": "Cheryl",
+   "target_name": "lifting boxes",
+   "relation": "denies_activity",
+   "explanation": "The patient Cheryl denies engaging in lifting boxes based on the clinician's question and the patient's response.",
+   "evidence_turn_ids": [
+    "t0013",
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_7_n0016",
+   "target": "test1_7_n0015",
+   "source_name": "Cheryl",
+   "target_name": "deadlifts",
+   "relation": "has_activity",
+   "explanation": "The patient Cheryl has been performing deadlifts three times a week.",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_7_n0016",
+   "target": "test1_7_n0021",
+   "source_name": "Cheryl",
+   "target_name": "chills",
+   "relation": "denies_condition",
+   "explanation": "Based on the screening question and Cheryl's response, she denies having chest pain.",
+   "evidence_turn_ids": [
+    "t0029",
+    "t0030"
+   ]
+  },
+  {
+   "source": "test1_7_n0016",
+   "target": "test1_7_n0027",
+   "source_name": "Cheryl",
+   "target_name": "nasal congestion",
+   "relation": "has_symptom",
+   "explanation": "Cheryl reports having nasal congestion due to seasonal allergies.",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "test1_7_n0016",
+   "target": "test1_7_n0028",
+   "source_name": "Cheryl",
+   "target_name": "seasonal allergies",
+   "relation": "has_condition",
+   "explanation": "Cheryl has seasonal allergies.",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "test1_7_n0016",
+   "target": "test1_7_n0039",
+   "source_name": "Cheryl",
+   "target_name": "ice",
+   "relation": "has_procedure",
+   "explanation": "Cheryl is planning to use ice for pain relief.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_7_n0016",
+   "target": "test1_7_n0040",
+   "source_name": "Cheryl",
+   "target_name": "refer to physical therapy",
+   "relation": "has_procedure",
+   "explanation": "Cheryl is referred to physical therapy for her back pain.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_7_n0003",
+   "target": "test1_7_n0019",
+   "source_name": "hypertension",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented Cheryl's hypertension.",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0026",
+    "t0041"
+   ]
+  },
+  {
+   "source": "test1_7_n0004",
+   "target": "test1_7_n0019",
+   "source_name": "back pain",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented Cheryl's back pain.",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_7_n0026",
+   "target": "test1_7_n0019",
+   "source_name": "shortness of breath",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the presence of a systolic ejection murmur during the physical exam.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_7_n0019",
+   "target": "test1_7_n0030",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "lumbar spine exam",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez performed the lumbar spine exam and noted the observations.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_7_n0032",
+   "target": "test1_7_n0019",
+   "source_name": "x-ray of lumbar spine",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the x-ray of Cheryl's lumbar spine.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_7_n0019",
+   "target": "test1_7_n0038",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "meloxicam (new)",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommended referring Cheryl to physical therapy.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_7_n0039",
+   "target": "test1_7_n0019",
+   "source_name": "ice",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented Cheryl's condition and treatment plan.",
+   "evidence_turn_ids": [
+    "t0039",
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_7_n0006",
+   "target": "test1_7_n0020",
+   "source_name": "blood pressure",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented Cheryl's blood pressure status during the visit.",
+   "evidence_turn_ids": [
+    "t0025",
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_7_n0020",
+   "target": "test1_7_n0007",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "lisinopril (current)",
+   "relation": "prescribed",
+   "explanation": "Dr. Rafael Gomez prescribed lisinopril to Cheryl.",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0041",
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_7_n0025",
+   "target": "test1_7_n0020",
+   "source_name": "physical exam",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the physical exam findings.",
+   "evidence_turn_ids": [
+    "t0031",
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_7_n0029",
+   "target": "test1_7_n0020",
+   "source_name": "systolic ejection murmur",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the systolic ejection murmur.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_7_n0030",
+   "target": "test1_7_n0020",
+   "source_name": "lumbar spine exam",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the lumbar spine exam findings.",
+   "evidence_turn_ids": [
+    "t0035",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_7_n0031",
+   "target": "test1_7_n0020",
+   "source_name": "physical exam procedures",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the physical exam procedures.",
+   "evidence_turn_ids": [
+    "t0035",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_7_n0032",
+   "target": "test1_7_n0020",
+   "source_name": "x-ray of lumbar spine",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the absence of a fracture in the x-ray.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_7_n0035",
+   "target": "test1_7_n0020",
+   "source_name": "white blood cell count",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the absence of signs of infection.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_7_n0036",
+   "target": "test1_7_n0020",
+   "source_name": "signs of infection",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the lumbar strain diagnosis.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_7_n0020",
+   "target": "test1_7_n0039",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "ice",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends that Cheryl applies ice to her back.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_7_n0020",
+   "target": "test1_7_n0040",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "refer to physical therapy",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends that Cheryl be referred to physical therapy.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_7_n0041",
+   "target": "test1_7_n0020",
+   "source_name": "Cheryl",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "has_provider",
+   "explanation": "Cheryl is the patient and Dr. Rafael Gomez is her provider.",
+   "evidence_turn_ids": [
+    "t0029",
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_7_n0024",
+   "target": "test1_7_n0004",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "back pain",
+   "relation": "diagnosed",
+   "explanation": "Dr. Rafael Gomez assesses Cheryl's back pain as a lumbar strain.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_7_n0024",
+   "target": "test1_7_n0007",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "lisinopril (current)",
+   "relation": "prescribed",
+   "explanation": "Dr. Rafael Gomez prescribes lisinopril for Cheryl.",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "test1_7_n0024",
+   "target": "test1_7_n0017",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "neurological exam",
+   "relation": "denies_observation",
+   "explanation": "Dr. Rafael Gomez asked about numbing or tingling in Cheryl's legs or feet, and Cheryl denied these symptoms.",
+   "evidence_turn_ids": [
+    "t0021",
+    "t0022"
+   ]
+  },
+  {
+   "source": "test1_7_n0024",
+   "target": "test1_7_n0030",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "lumbar spine exam",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez noted that Cheryl has pain to palpation on the right lateral aspect of her lumbar spine, pain with flexion and extension, and a negative straight leg raise during the physical exam.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_7_n0024",
+   "target": "test1_7_n0032",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "x-ray of lumbar spine",
+   "relation": "ordered_test",
+   "explanation": "Dr. Rafael Gomez ordered an x-ray of Cheryl's lumbar spine before she saw him.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_7_n0034",
+   "target": "test1_7_n0024",
+   "source_name": "Cheryl",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "evaluated_by",
+   "explanation": "Dr. Rafael Gomez evaluates Cheryl during the encounter.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_7_n0024",
+   "target": "test1_7_n0038",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "meloxicam (new)",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommends physical therapy to Cheryl.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_7_n0040",
+   "target": "test1_7_n0024",
+   "source_name": "refer to physical therapy",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documents Cheryl's condition and treatment plan.",
+   "evidence_turn_ids": [
+    "t0039",
+    "t0041"
+   ]
+  },
+  {
+   "source": "test1_7_n0034",
+   "target": "test1_7_n0003",
+   "source_name": "Cheryl",
+   "target_name": "hypertension",
+   "relation": "has_condition",
+   "explanation": "Cheryl is documented as having hypertension.",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0026",
+    "t0041"
+   ]
+  },
+  {
+   "source": "test1_7_n0034",
+   "target": "test1_7_n0004",
+   "source_name": "Cheryl",
+   "target_name": "back pain",
+   "relation": "has_symptom",
+   "explanation": "Cheryl reports back pain.",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0006",
+    "t0012",
+    "t0016",
+    "t0017",
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_7_n0034",
+   "target": "test1_7_n0007",
+   "source_name": "Cheryl",
+   "target_name": "lisinopril (current)",
+   "relation": "has_medication",
+   "explanation": "Cheryl is currently taking lisinopril as indicated in the conversation.",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0041"
+   ]
+  },
+  {
+   "source": "test1_7_n0034",
+   "target": "test1_7_n0012",
+   "source_name": "Cheryl",
+   "target_name": "trauma",
+   "relation": "denies_activity",
+   "explanation": "Cheryl denies engaging in lifting boxes based on the screening question and her response.",
+   "evidence_turn_ids": [
+    "t0013",
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_7_n0034",
+   "target": "test1_7_n0014",
+   "source_name": "Cheryl",
+   "target_name": "lifting boxes",
+   "relation": "has_activity",
+   "explanation": "Cheryl is currently performing deadlifts three times a week.",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_7_n0034",
+   "target": "test1_7_n0015",
+   "source_name": "Cheryl",
+   "target_name": "deadlifts",
+   "relation": "has_activity",
+   "explanation": "Cheryl is currently watching her diet at home.",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_7_n0034",
+   "target": "test1_7_n0023",
+   "source_name": "Cheryl",
+   "target_name": "chest pain",
+   "relation": "denies_condition",
+   "explanation": "Cheryl denied having chest pain when asked by the clinician in a complete response.",
+   "evidence_turn_ids": [
+    "t0029",
+    "t0030"
+   ]
+  },
+  {
+   "source": "test1_7_n0034",
+   "target": "test1_7_n0025",
+   "source_name": "Cheryl",
+   "target_name": "physical exam",
+   "relation": "has_procedure",
+   "explanation": "Cheryl underwent a physical exam.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_7_n0034",
+   "target": "test1_7_n0026",
+   "source_name": "Cheryl",
+   "target_name": "shortness of breath",
+   "relation": "has_symptom",
+   "explanation": "Cheryl has nasal congestion due to seasonal allergies.",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "test1_7_n0034",
+   "target": "test1_7_n0027",
+   "source_name": "Cheryl",
+   "target_name": "nasal congestion",
+   "relation": "has_condition",
+   "explanation": "Cheryl has seasonal allergies.",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "test1_7_n0034",
+   "target": "test1_7_n0030",
+   "source_name": "Cheryl",
+   "target_name": "lumbar spine exam",
+   "relation": "has_observation",
+   "explanation": "Cheryl's lumbar spine exam showed pain to palpation on the right lateral aspect, pain with flexion and extension, and a negative straight leg raise.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_7_n0034",
+   "target": "test1_7_n0031",
+   "source_name": "Cheryl",
+   "target_name": "physical exam procedures",
+   "relation": "has_procedure",
+   "explanation": "Cheryl underwent physical exam procedures including palpation, flexion, and extension of the lumbar spine.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_7_n0041",
+   "target": "test1_7_n0003",
+   "source_name": "Cheryl",
+   "target_name": "hypertension",
+   "relation": "has_condition",
+   "explanation": "Cheryl has hypertension.",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0041"
+   ]
+  },
+  {
+   "source": "test1_7_n0041",
+   "target": "test1_7_n0004",
+   "source_name": "Cheryl",
+   "target_name": "back pain",
+   "relation": "has_symptom",
+   "explanation": "Cheryl reports experiencing back pain.",
+   "evidence_turn_ids": [
+    "t0005",
+    "t0006",
+    "t0012",
+    "t0016",
+    "t0017",
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_7_n0041",
+   "target": "test1_7_n0005",
+   "source_name": "Cheryl",
+   "target_name": "application of heat",
+   "relation": "has_procedure",
+   "explanation": "Cheryl has applied heat to her back for pain relief.",
+   "evidence_turn_ids": [
+    "t0012",
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_7_n0041",
+   "target": "test1_7_n0012",
+   "source_name": "Cheryl",
+   "target_name": "trauma",
+   "relation": "denies_activity",
+   "explanation": "Cheryl denies engaging in crossfit.",
+   "evidence_turn_ids": [
+    "t0013"
+   ]
+  },
+  {
+   "source": "test1_7_n0041",
+   "target": "test1_7_n0014",
+   "source_name": "Cheryl",
+   "target_name": "lifting boxes",
+   "relation": "has_activity",
+   "explanation": "Cheryl is performing deadlifts three times a week.",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_7_n0041",
+   "target": "test1_7_n0017",
+   "source_name": "Cheryl",
+   "target_name": "neurological exam",
+   "relation": "denies_observation",
+   "explanation": "Cheryl denies having numbing or tingling in legs or feet.",
+   "evidence_turn_ids": [
+    "t0021",
+    "t0022"
+   ]
+  },
+  {
+   "source": "test1_7_n0041",
+   "target": "test1_7_n0018",
+   "source_name": "Cheryl",
+   "target_name": "diet",
+   "relation": "has_activity",
+   "explanation": "Cheryl is currently watching her diet at home.",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "test1_7_n0041",
+   "target": "test1_7_n0021",
+   "source_name": "Cheryl",
+   "target_name": "chills",
+   "relation": "denies_condition",
+   "explanation": "Cheryl denied having chills when asked about a list of symptoms.",
+   "evidence_turn_ids": [
+    "t0029",
+    "t0030"
+   ]
+  },
+  {
+   "source": "test1_7_n0041",
+   "target": "test1_7_n0022",
+   "source_name": "Cheryl",
+   "target_name": "cough",
+   "relation": "denies_condition",
+   "explanation": "Cheryl denied having a cough when asked about a list of symptoms.",
+   "evidence_turn_ids": [
+    "t0029",
+    "t0030"
+   ]
+  },
+  {
+   "source": "test1_7_n0041",
+   "target": "test1_7_n0023",
+   "source_name": "Cheryl",
+   "target_name": "chest pain",
+   "relation": "denies_condition",
+   "explanation": "Cheryl denied having chest pain when asked about a list of symptoms.",
+   "evidence_turn_ids": [
+    "t0029",
+    "t0030"
+   ]
+  },
+  {
+   "source": "test1_7_n0041",
+   "target": "test1_7_n0026",
+   "source_name": "Cheryl",
+   "target_name": "shortness of breath",
+   "relation": "has_symptom",
+   "explanation": "Cheryl has a little bit of nasal congestion due to seasonal allergies.",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "test1_7_n0041",
+   "target": "test1_7_n0027",
+   "source_name": "Cheryl",
+   "target_name": "nasal congestion",
+   "relation": "has_condition",
+   "explanation": "Cheryl has active seasonal allergies.",
+   "evidence_turn_ids": [
+    "t0030"
+   ]
+  },
+  {
+   "source": "test1_7_n0041",
+   "target": "test1_7_n0035",
+   "source_name": "Cheryl",
+   "target_name": "white blood cell count",
+   "relation": "denies_observation",
+   "explanation": "Clinician states there is no elevated white blood cell count, implying Cheryl denies having an elevated white blood cell count.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_7_n0041",
+   "target": "test1_7_n0036",
+   "source_name": "Cheryl",
+   "target_name": "signs of infection",
+   "relation": "denies_condition",
+   "explanation": "Clinician states there are no signs of infection, implying Cheryl denies having signs of infection.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "test1_7_n0041",
+   "target": "test1_7_n0040",
+   "source_name": "Cheryl",
+   "target_name": "refer to physical therapy",
+   "relation": "has_procedure",
+   "explanation": "Clinician plans to refer Cheryl to physical therapy for strengthening exercises of her back.",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  }
+ ]
+}

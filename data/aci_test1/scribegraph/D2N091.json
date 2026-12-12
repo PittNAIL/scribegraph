@@ -1,0 +1,1297 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "Jerry",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0011",
+    "t0013",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0021",
+    "t0022",
+    "t0025",
+    "t0027",
+    "t0031",
+    "t0033",
+    "t0037",
+    "t0038",
+    "t0039"
+   ],
+   "mentions": [
+    "Jerry"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0002",
+    "t0005"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "54 year old",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "54 year old"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "male",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "male"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "osteoporosis",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "taking fosamax"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0009",
+    "t0011",
+    "t0013",
+    "t0019"
+   ],
+   "mentions": [
+    "osteoporosis"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "multiple sclerosis",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "seen neurologist 6 months ago, taking medication"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0021",
+    "t0022",
+    "t0039"
+   ],
+   "mentions": [
+    "multiple sclerosis"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "annual exam",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "annual exam",
+    "status": "planned",
+    "note": "examined heart, lungs, lower extremities"
+   },
+   "turn_ids": [
+    "t0005",
+    "t0029",
+    "t0033"
+   ],
+   "mentions": [
+    "annual exam",
+    "physical exam"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "insomnia",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "lack of sleep due to travel"
+   },
+   "turn_ids": [
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0027"
+   ],
+   "mentions": [
+    "insomnia",
+    "lack of sleep"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "fosamax",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "past",
+    "note": "tried for insomnia",
+    "dose": "1 tab",
+    "frequency": "per week",
+    "route": "oral"
+   },
+   "turn_ids": [
+    "t0008",
+    "t0009",
+    "t0037",
+    "t0038",
+    "t0039"
+   ],
+   "mentions": [
+    "1 tab",
+    "11 refills",
+    "fosamax",
+    "medications",
+    "melatonin",
+    "per week"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "meditation",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "meditation",
+    "status": "past",
+    "note": "tried for insomnia"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "meditation"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "stretching",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "stretching",
+    "status": "past",
+    "note": "morning routine for insomnia"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "stretching"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "joints",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "no issues reported",
+    "status": "past",
+    "location": "right knee"
+   },
+   "turn_ids": [
+    "t0009",
+    "t0011",
+    "t0033"
+   ],
+   "mentions": [
+    "arthritic changes",
+    "broken bones",
+    "joints"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "neurologist",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "last seen 6 months ago"
+   },
+   "turn_ids": [
+    "t0015",
+    "t0039"
+   ],
+   "mentions": [
+    "neurologist"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "right leg",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "right",
+    "note": "weakness issue"
+   },
+   "turn_ids": [
+    "t0021",
+    "t0037"
+   ],
+   "mentions": [
+    "right knee x-ray",
+    "right leg"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "knee surgery",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "knee surgery",
+    "status": "past",
+    "note": "lingering issue",
+    "body_site": "right knee"
+   },
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "knee surgery"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "travel",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "travel",
+    "status": "current",
+    "note": "stressful summer"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "travel"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "six months ago",
+   "type": "TIME",
+   "attributes": {
+    "note": "last visit to neurologist"
+   },
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "six months ago"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "heart",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "relevant negative",
+    "note": "sounds good"
+   },
+   "turn_ids": [
+    "t0027",
+    "t0031",
+    "t0033"
+   ],
+   "mentions": [
+    "chest pain",
+    "heart",
+    "shortness of breath"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "lungs",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "nice and clear"
+   },
+   "turn_ids": [
+    "t0031",
+    "t0033"
+   ],
+   "mentions": [
+    "lungs"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "lower extremities",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "right",
+    "value": "4 out of 5",
+    "unit": "strength",
+    "note": "weakness"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "lower extremities"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "reflexes",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "reflexes",
+    "note": "really good"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "reflexes"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "Dragon",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0039",
+    "t0043"
+   ],
+   "mentions": [
+    "Dragon"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "Patient is a 54-year-old male.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "Patient is a 54-year-old male."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "age",
+     "gender"
+    ]
+   }
+  },
+  {
+   "id": "n0024",
+   "name": "Patient has a history of osteoporosis.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "Patient has a history of osteoporosis."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "osteoporosis"
+    ]
+   }
+  },
+  {
+   "id": "n0025",
+   "name": "Patient has a history of multiple sclerosis.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0005"
+   ],
+   "mentions": [
+    "Patient has a history of multiple sclerosis."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "multiple sclerosis"
+    ]
+   }
+  },
+  {
+   "id": "n0026",
+   "name": "Patient is currently taking fosamax for osteoporosis.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "Patient is currently taking fosamax for osteoporosis."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fosamax",
+     "osteoporosis"
+    ]
+   }
+  },
+  {
+   "id": "n0027",
+   "name": "Patient has no issues with joints or broken bones.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010",
+    "t0012"
+   ],
+   "mentions": [
+    "Patient has no issues with joints or broken bones."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "joints",
+     "broken bones"
+    ]
+   }
+  },
+  {
+   "id": "n0028",
+   "name": "Patient's last visit to the neurologist was six months ago.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "Patient's last visit to the neurologist was six months ago."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "neurologist"
+    ]
+   }
+  },
+  {
+   "id": "n0029",
+   "name": "Patient is taking medication for multiple sclerosis without any issues.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Patient is taking medication for multiple sclerosis without any issues."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "medication",
+     "multiple sclerosis"
+    ]
+   }
+  },
+  {
+   "id": "n0030",
+   "name": "Patient has experienced insomnia due to lack of sleep and travel stress.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Patient has experienced insomnia due to lack of sleep and travel stress."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "insomnia",
+     "travel",
+     "lack of sleep"
+    ]
+   }
+  },
+  {
+   "id": "n0031",
+   "name": "Patient has tried melatonin, meditation, and stretching for insomnia.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "Patient has tried melatonin, meditation, and stretching for insomnia."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "melatonin",
+     "meditation",
+     "stretching",
+     "insomnia"
+    ]
+   }
+  },
+  {
+   "id": "n0032",
+   "name": "Patient has a lingering issue with knee surgery.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "Patient has a lingering issue with knee surgery."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "knee surgery"
+    ]
+   }
+  },
+  {
+   "id": "n0033",
+   "name": "Patient reports lingering issue with Jerry's knee surgery.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0022"
+   ],
+   "mentions": [
+    "Patient reports lingering issue with Jerry's knee surgery."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "knee surgery"
+    ]
+   }
+  },
+  {
+   "id": "n0034",
+   "name": "Patient denies any other issues such as chest pain or shortness of breath.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "Patient denies any other issues such as chest pain or shortness of breath."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chest pain",
+     "shortness of breath"
+    ]
+   }
+  },
+  {
+   "id": "n0035",
+   "name": "Patient has endorsed insomnia.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027"
+   ],
+   "mentions": [
+    "Patient has endorsed insomnia."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "insomnia"
+    ]
+   }
+  },
+  {
+   "id": "n0036",
+   "name": "Physical examination of Jerry's heart and lungs shows normal findings.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Physical examination of Jerry's heart and lungs shows normal findings."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "heart",
+     "lungs"
+    ]
+   }
+  },
+  {
+   "id": "n0037",
+   "name": "Jerry has weakness in lower extremities, with the right side at 4/5 and the left side at 3/5.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Jerry has weakness in lower extremities, with the right side at 4/5 and the left side at 3/5."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "lower extremities"
+    ]
+   }
+  },
+  {
+   "id": "n0038",
+   "name": "Jerry's reflexes are good.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Jerry's reflexes are good."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "reflexes"
+    ]
+   }
+  },
+  {
+   "id": "n0039",
+   "name": "Jerry has arthritic changes in the right knee.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Jerry has arthritic changes in the right knee."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "arthritic changes"
+    ]
+   }
+  },
+  {
+   "id": "n0040",
+   "name": "Right knee x-ray shows changes consistent with arthritis.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Right knee x-ray shows changes consistent with arthritis."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "right knee x-ray"
+    ]
+   }
+  },
+  {
+   "id": "n0041",
+   "name": "Plan includes continuing on fosamax for osteoporosis.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Plan includes continuing on fosamax for osteoporosis."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fosamax"
+    ]
+   }
+  },
+  {
+   "id": "n0042",
+   "name": "Patient requests a refill of fosamax.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "Patient requests a refill of fosamax."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fosamax"
+    ]
+   }
+  },
+  {
+   "id": "n0043",
+   "name": "Jerry is being prescribed fosamax 1 tab per week, with 11 refills.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "Jerry is being prescribed fosamax 1 tab per week, with 11 refills."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fosamax"
+    ]
+   }
+  },
+  {
+   "id": "n0044",
+   "name": "Jerry has multiple sclerosis and is under the care of a neurologist.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "Jerry has multiple sclerosis and is under the care of a neurologist."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "multiple sclerosis",
+     "neurologist"
+    ]
+   }
+  },
+  {
+   "id": "n0045",
+   "name": "Jerry is instructed to continue seeing the neurologist and taking the prescribed medications for multiple sclerosis.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "Jerry is instructed to continue seeing the neurologist and taking the prescribed medications for multiple sclerosis."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "multiple sclerosis",
+     "medications"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0005",
+   "source_name": "Jerry",
+   "target_name": "osteoporosis",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "Jerry",
+   "target_name": "multiple sclerosis",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0007",
+   "source_name": "Jerry",
+   "target_name": "annual exam",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0008",
+   "source_name": "Jerry",
+   "target_name": "insomnia",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0006",
+    "t0007",
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0016",
+   "source_name": "Jerry",
+   "target_name": "travel",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0009",
+   "source_name": "Jerry",
+   "target_name": "fosamax",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0010",
+   "source_name": "Jerry",
+   "target_name": "meditation",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0011",
+   "source_name": "Jerry",
+   "target_name": "stretching",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0009",
+   "source_name": "Jerry",
+   "target_name": "fosamax",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0009",
+    "t0037",
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0012",
+   "source_name": "Jerry",
+   "target_name": "joints",
+   "relation": "denies_condition",
+   "evidence_turn_ids": [
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "Jerry",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "Jerry",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0013",
+   "source_name": "Jerry",
+   "target_name": "neurologist",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0015",
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0015",
+   "source_name": "Jerry",
+   "target_name": "knee surgery",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0007",
+   "source_name": "Jerry",
+   "target_name": "annual exam",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0012",
+   "source_name": "Jerry",
+   "target_name": "joints",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0014",
+   "source_name": "Jerry",
+   "target_name": "right leg",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "Jerry",
+   "target_name": "multiple sclerosis",
+   "relation": "has_diagnosis",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0009",
+   "source_name": "Dragon",
+   "target_name": "fosamax",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0022",
+   "target": "n0009",
+   "source_name": "Dragon",
+   "target_name": "fosamax",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0009",
+   "target": "n0006",
+   "source_name": "fosamax",
+   "target_name": "multiple sclerosis",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 3,
+  "n_entities_pre_merge": 34,
+  "n_nodes": 45,
+  "n_relations": 21,
+  "seconds": 130.4,
+  "n_findings": 23,
+  "n_findings_raw": 23,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0024",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0025",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0026",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0026",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0027",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0028",
+   "target": "n0013",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0029",
+   "target": "n0009",
+   "relation": "about",
+   "match": "fuzzy",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0029",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0030",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0030",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0031",
+   "target": "n0009",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0031",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0031",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0031",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0033",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0034",
+   "target": "n0018",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0035",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027"
+   ]
+  },
+  {
+   "source": "n0036",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0036",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0012",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0014",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0042",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0043",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0013",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0045",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0045",
+   "target": "n0009",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  }
+ ]
+}

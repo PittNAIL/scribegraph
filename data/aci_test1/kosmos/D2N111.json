@@ -1,0 +1,1119 @@
+{
+ "nodes": [
+  {
+   "id": "test1_23_n0001",
+   "name": "William",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "William",
+    "role": "patient",
+    "patient_agreement": "agrees with the recommended medical treatment plan",
+    "notes": "Does not like to come to the doctors."
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0017",
+    "t0021",
+    "t0022",
+    "t0026",
+    "t0027",
+    "t0029",
+    "t0031",
+    "t0034",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0038",
+    "t0039",
+    "t0041",
+    "t0045",
+    "t0046",
+    "t0047",
+    "t0048",
+    "t0049",
+    "t0050",
+    "t0057",
+    "t0059",
+    "t0061"
+   ],
+   "mentions": [
+    "William",
+    "patient"
+   ]
+  },
+  {
+   "id": "test1_23_n0002",
+   "name": "right knee pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "about a week ago",
+    "severity": "moderate",
+    "temporality": "persistent",
+    "body_site": "right knee",
+    "impact": "stops William from exercising, causes a limp"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0021",
+    "t0022",
+    "t0027",
+    "t0061"
+   ],
+   "mentions": [
+    "knee",
+    "lateral aspect",
+    "outside",
+    "pain",
+    "pop",
+    "right",
+    "right knee pain"
+   ]
+  },
+  {
+   "id": "test1_23_n0003",
+   "name": "hypertension",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "persistent",
+    "impact": "makes William's blood pressure harder to control"
+   },
+   "turn_ids": [
+    "t0027",
+    "t0061"
+   ],
+   "mentions": [
+    "hypertension"
+   ]
+  },
+  {
+   "id": "test1_23_n0004",
+   "name": "lisinopril (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "20",
+    "dose_unit": "milligrams",
+    "dose_raw": "twenty milligrams",
+    "frequency_text": "daily",
+    "route": "oral",
+    "medication_status": "currently taking",
+    "indication": "for hypertension"
+   },
+   "turn_ids": [
+    "t0027",
+    "t0031",
+    "t0039",
+    "t0061"
+   ],
+   "mentions": [
+    "lisinopril",
+    "metformin",
+    "twenty milligrams"
+   ]
+  },
+  {
+   "id": "test1_23_n0005",
+   "name": "blood pressure",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "blood pressure reading",
+    "value_text": "elevated blood pressure",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0029",
+    "t0034",
+    "t0061"
+   ],
+   "mentions": [
+    "a hundred and eighty over eighty",
+    "blood pressure"
+   ]
+  },
+  {
+   "id": "test1_23_n0006",
+   "name": "ecchymosis and edema",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "bruising and swelling",
+    "value_text": "along the lateral aspect of William's knee",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "bruising",
+    "ecchymosis",
+    "edema",
+    "swelling"
+   ]
+  },
+  {
+   "id": "test1_23_n0007",
+   "name": "wife",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "role": "accompanying patient",
+    "relationship": "spouse",
+    "name": "wife"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "wife"
+   ]
+  },
+  {
+   "id": "test1_23_n0008",
+   "name": "follow-up visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "follow-up visit",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "knee",
+    "procedure_location": "outpatient clinic"
+   },
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "follow-up visit"
+   ]
+  },
+  {
+   "id": "test1_23_n0009",
+   "name": "trampoline",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "using trampoline",
+    "activity_context": "at trampoline park",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "trampoline"
+   ]
+  },
+  {
+   "id": "test1_23_n0010",
+   "name": "trampoline park",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "visiting trampoline park",
+    "activity_context": "recreational activity"
+   },
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "trampoline park"
+   ]
+  },
+  {
+   "id": "test1_23_n0011",
+   "name": "Tylenol",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0018",
+    "t0020"
+   ],
+   "mentions": [
+    "Tylenol"
+   ]
+  },
+  {
+   "id": "test1_23_n0012",
+   "name": "Doctor",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Doctor"
+   },
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "Doctor"
+   ]
+  },
+  {
+   "id": "test1_23_n0013",
+   "name": "vitals",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "blood pressure reading",
+    "value_text": "elevated blood pressure",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "vitals"
+   ]
+  },
+  {
+   "id": "test1_23_n0014",
+   "name": "diabetes",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "impact": "makes my blood sugar harder to control"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "diabetes"
+   ]
+  },
+  {
+   "id": "test1_23_n0015",
+   "name": "carbs",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "watching carbs",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0050"
+   ],
+   "mentions": [
+    "carbs"
+   ]
+  },
+  {
+   "id": "test1_23_n0016",
+   "name": "walking",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_status": "current",
+    "activity_context": "during visit",
+    "notes": "William has a slight limp while walking."
+   },
+   "turn_ids": [
+    "t0059"
+   ],
+   "mentions": [
+    "walking"
+   ]
+  },
+  {
+   "id": "test1_23_n0017",
+   "name": "limp",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "severity": "mild",
+    "temporality": "intermittent",
+    "body_site": "knee",
+    "impact": "stops William from exercising",
+    "notes": "Associated with pain during movement."
+   },
+   "turn_ids": [
+    "t0059",
+    "t0061"
+   ],
+   "mentions": [
+    "limp"
+   ]
+  },
+  {
+   "id": "test1_23_n0018",
+   "name": "William's knee",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "range of motion assessment",
+    "value_text": "decent range of motion",
+    "context": "during visit",
+    "notes": "William can bend and straighten the knee."
+   },
+   "turn_ids": [
+    "t0057"
+   ],
+   "mentions": [
+    "William's knee"
+   ]
+  },
+  {
+   "id": "test1_23_n0019",
+   "name": "lateral ligament strain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "body_site": "knee",
+    "course": "improving",
+    "notes": "Tends to heal on its own."
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "lateral ligament strain"
+   ]
+  },
+  {
+   "id": "test1_23_n0020",
+   "name": "x-ray",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "interpretation": "normal",
+    "status": "resolved",
+    "notes": "No evidence of fracture or bony abnormality."
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "x-ray"
+   ]
+  },
+  {
+   "id": "test1_23_n0021",
+   "name": "meloxicam (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "15",
+    "dose_unit": "milligrams",
+    "dose_raw": "fifteen milligrams",
+    "frequency_text": "daily",
+    "route": "oral",
+    "indication": "for pain and swelling",
+    "medication_status": "about to start"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "fifteen milligrams",
+    "meloxicam"
+   ]
+  },
+  {
+   "id": "test1_23_n0022",
+   "name": "lateral aspect",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "anatomical location",
+    "value_text": "bruising and swelling",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "lateral aspect"
+   ]
+  },
+  {
+   "id": "test1_23_n0023",
+   "name": "range of motion",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "functional assessment",
+    "value_text": "decent",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "range of motion"
+   ]
+  },
+  {
+   "id": "test1_23_n0024",
+   "name": "effusion",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "observation",
+    "value_text": "no effusion",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "effusion"
+   ]
+  },
+  {
+   "id": "test1_23_n0025",
+   "name": "fracture",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no evidence of",
+    "body_site": "right knee"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "fracture"
+   ]
+  },
+  {
+   "id": "test1_23_n0026",
+   "name": "bony abnormality",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "yes",
+    "body_site": "right knee"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "bony abnormality"
+   ]
+  },
+  {
+   "id": "test1_23_n0027",
+   "name": "physical therapy (procedure)",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "physical therapy",
+    "procedure_subject": "the patient",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "right knee"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "physical therapy"
+   ]
+  },
+  {
+   "id": "test1_23_n0028",
+   "name": "echo (lab test)",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "echo"
+   ]
+  },
+  {
+   "id": "test1_23_n0029",
+   "name": "diabetes (problem)",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "impact": "makes my blood sugar harder to control"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "diabetes"
+   ]
+  },
+  {
+   "id": "test1_23_n0030",
+   "name": "a1c (lab test)",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "a1c"
+   ]
+  },
+  {
+   "id": "test1_23_n0031",
+   "name": "blood sugars (obs value)",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "measuring blood sugars",
+    "value_text": "measuring blood sugars",
+    "context": "long term",
+    "notes": "Patient has been measuring their own blood sugars."
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "blood sugars"
+   ]
+  },
+  {
+   "id": "test1_23_n0032",
+   "name": "lipid panel (lab test)",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "ordered",
+    "notes": "Ordered in case of needing to make adjustments to medication."
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "lipid panel"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_23_n0001",
+   "target": "test1_23_n0002",
+   "source_name": "William",
+   "target_name": "right knee pain",
+   "relation": "has_condition",
+   "explanation": "William has right knee pain as indicated by the context of the conversation.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0001",
+   "target": "test1_23_n0003",
+   "source_name": "William",
+   "target_name": "hypertension",
+   "relation": "has_condition",
+   "explanation": "William has hypertension as mentioned by the clinician.",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0001",
+   "target": "test1_23_n0004",
+   "source_name": "William",
+   "target_name": "lisinopril (current)",
+   "relation": "has_medication",
+   "explanation": "William is currently taking lisinopril for hypertension.",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0001",
+   "target": "test1_23_n0005",
+   "source_name": "William",
+   "target_name": "blood pressure",
+   "relation": "has_observation",
+   "explanation": "William has elevated blood pressure as observed during the visit.",
+   "evidence_turn_ids": [
+    "t0029",
+    "t0034",
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0001",
+   "target": "test1_23_n0006",
+   "source_name": "William",
+   "target_name": "ecchymosis and edema",
+   "relation": "has_observation",
+   "explanation": "William has ecchymosis and edema along the lateral aspect of the right knee as observed by the clinician.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0001",
+   "target": "test1_23_n0011",
+   "source_name": "William",
+   "target_name": "Tylenol",
+   "relation": "has_medication",
+   "explanation": "William is currently taking Tylenol for pain management.",
+   "evidence_turn_ids": [
+    "t0018",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_23_n0001",
+   "target": "test1_23_n0012",
+   "source_name": "William",
+   "target_name": "Doctor",
+   "relation": "has_provider",
+   "explanation": "William is being seen by Doctor (clinician).",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "test1_23_n0001",
+   "target": "test1_23_n0013",
+   "source_name": "William",
+   "target_name": "vitals",
+   "relation": "has_observation",
+   "explanation": "William's vitals were checked during the visit.",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "test1_23_n0001",
+   "target": "test1_23_n0014",
+   "source_name": "William",
+   "target_name": "diabetes",
+   "relation": "has_condition",
+   "explanation": "Doctor mentions that William has diabetes.",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "test1_23_n0001",
+   "target": "test1_23_n0015",
+   "source_name": "William",
+   "target_name": "carbs",
+   "relation": "has_activity",
+   "explanation": "William is watching his carb intake.",
+   "evidence_turn_ids": [
+    "t0050"
+   ]
+  },
+  {
+   "source": "test1_23_n0001",
+   "target": "test1_23_n0018",
+   "source_name": "William",
+   "target_name": "William's knee",
+   "relation": "has_observation",
+   "explanation": "Doctor observes that William's knee has bruising and swelling on the lateral aspect.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0001",
+   "target": "test1_23_n0019",
+   "source_name": "William",
+   "target_name": "lateral ligament strain",
+   "relation": "has_condition",
+   "explanation": "Doctor assesses that William has a lateral ligament strain.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0001",
+   "target": "test1_23_n0020",
+   "source_name": "William",
+   "target_name": "x-ray",
+   "relation": "has_lab_test",
+   "explanation": "Doctor orders an x-ray for William's knee.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0001",
+   "target": "test1_23_n0021",
+   "source_name": "William",
+   "target_name": "meloxicam (new)",
+   "relation": "has_medication",
+   "explanation": "Doctor prescribes meloxicam for William.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0001",
+   "target": "test1_23_n0022",
+   "source_name": "William",
+   "target_name": "lateral aspect",
+   "relation": "has_observation",
+   "explanation": "Doctor observes that William's knee has bruising and swelling on the lateral aspect.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0001",
+   "target": "test1_23_n0023",
+   "source_name": "William",
+   "target_name": "range of motion",
+   "relation": "has_observation",
+   "explanation": "Doctor observes that William's knee has decent range of motion.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0001",
+   "target": "test1_23_n0024",
+   "source_name": "William",
+   "target_name": "effusion",
+   "relation": "denies_observation",
+   "explanation": "Doctor observes that there is no effusion in William's knee.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0001",
+   "target": "test1_23_n0025",
+   "source_name": "William",
+   "target_name": "fracture",
+   "relation": "denies_condition",
+   "explanation": "X-ray shows no evidence of fracture in William's knee.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0001",
+   "target": "test1_23_n0026",
+   "source_name": "William",
+   "target_name": "bony abnormality",
+   "relation": "denies_condition",
+   "explanation": "The clinician mentions that the x-ray showed no evidence of bony abnormality, implying that William does not have a bony abnormality.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0001",
+   "target": "test1_23_n0027",
+   "source_name": "William",
+   "target_name": "physical therapy (procedure)",
+   "relation": "has_procedure",
+   "explanation": "The clinician plans to refer William to physical therapy.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0001",
+   "target": "test1_23_n0028",
+   "source_name": "William",
+   "target_name": "echo (lab test)",
+   "relation": "has_lab_test",
+   "explanation": "The clinician plans to order an echo for William.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0001",
+   "target": "test1_23_n0029",
+   "source_name": "William",
+   "target_name": "diabetes (problem)",
+   "relation": "has_condition",
+   "explanation": "William has an active condition of diabetes.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0001",
+   "target": "test1_23_n0030",
+   "source_name": "William",
+   "target_name": "a1c (lab test)",
+   "relation": "has_lab_test",
+   "explanation": "The clinician plans to order an a1c test for William.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0001",
+   "target": "test1_23_n0031",
+   "source_name": "William",
+   "target_name": "blood sugars (obs value)",
+   "relation": "has_observation",
+   "explanation": "William has been measuring his own blood sugars.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0001",
+   "target": "test1_23_n0032",
+   "source_name": "William",
+   "target_name": "lipid panel (lab test)",
+   "relation": "has_lab_test",
+   "explanation": "The clinician plans to order a lipid panel for William.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0002",
+   "target": "test1_23_n0006",
+   "source_name": "right knee pain",
+   "target_name": "ecchymosis and edema",
+   "relation": "causes",
+   "explanation": "Right knee pain is associated with ecchymosis and edema (bruising and swelling) along the lateral aspect of the knee.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0013",
+   "target": "test1_23_n0012",
+   "source_name": "vitals",
+   "target_name": "Doctor",
+   "relation": "documented_by",
+   "explanation": "The clinician documented the patient's vitals during the visit.",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "test1_23_n0017",
+   "target": "test1_23_n0019",
+   "source_name": "limp",
+   "target_name": "lateral ligament strain",
+   "relation": "associated_with",
+   "explanation": "The patient's limp is associated with the lateral ligament strain.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0020",
+   "target": "test1_23_n0019",
+   "source_name": "x-ray",
+   "target_name": "lateral ligament strain",
+   "relation": "supports_diagnosis_of",
+   "explanation": "The x-ray test supports the diagnosis of lateral ligament strain.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0021",
+   "target": "test1_23_n0019",
+   "source_name": "meloxicam (new)",
+   "target_name": "lateral ligament strain",
+   "relation": "treats",
+   "explanation": "Meloxicam is prescribed to treat the lateral ligament strain.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0020",
+   "target": "test1_23_n0025",
+   "source_name": "x-ray",
+   "target_name": "fracture",
+   "relation": "rules_out",
+   "explanation": "The x-ray shows no evidence of fracture.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0020",
+   "target": "test1_23_n0026",
+   "source_name": "x-ray",
+   "target_name": "bony abnormality",
+   "relation": "rules_out",
+   "explanation": "The x-ray shows no evidence of bony abnormality.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0030",
+   "target": "test1_23_n0029",
+   "source_name": "a1c (lab test)",
+   "target_name": "diabetes (problem)",
+   "relation": "monitors",
+   "explanation": "The 'a1c' test is used to monitor 'diabetes'.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0004",
+   "target": "test1_23_n0012",
+   "source_name": "lisinopril (current)",
+   "target_name": "Doctor",
+   "relation": "documented_by",
+   "explanation": "Doctor documented that William is currently taking lisinopril.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_23_n0012",
+   "target": "test1_23_n0006",
+   "source_name": "Doctor",
+   "target_name": "ecchymosis and edema",
+   "relation": "has_observation",
+   "explanation": "Doctor noted that William has ecchymosis and edema along the lateral aspect of William's knee.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0011",
+   "target": "test1_23_n0012",
+   "source_name": "Tylenol",
+   "target_name": "Doctor",
+   "relation": "documented_by",
+   "explanation": "Doctor documented that William is watching carbs.",
+   "evidence_turn_ids": [
+    "t0050"
+   ]
+  },
+  {
+   "source": "test1_23_n0015",
+   "target": "test1_23_n0012",
+   "source_name": "carbs",
+   "target_name": "Doctor",
+   "relation": "documented_by",
+   "explanation": "Doctor documented that William is watching carbs.",
+   "evidence_turn_ids": [
+    "t0050"
+   ]
+  },
+  {
+   "source": "test1_23_n0017",
+   "target": "test1_23_n0012",
+   "source_name": "limp",
+   "target_name": "Doctor",
+   "relation": "documented_by",
+   "explanation": "Doctor documented that William has a slight limp.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0012",
+   "target": "test1_23_n0018",
+   "source_name": "Doctor",
+   "target_name": "William's knee",
+   "relation": "has_observation",
+   "explanation": "Doctor noted that William has a decent range of motion in the knee.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0012",
+   "target": "test1_23_n0019",
+   "source_name": "Doctor",
+   "target_name": "lateral ligament strain",
+   "relation": "diagnosed",
+   "explanation": "Doctor diagnosed William with a lateral ligament strain.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0012",
+   "target": "test1_23_n0020",
+   "source_name": "Doctor",
+   "target_name": "x-ray",
+   "relation": "ordered_test",
+   "explanation": "Doctor ordered an x-ray for William's right knee pain.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0012",
+   "target": "test1_23_n0021",
+   "source_name": "Doctor",
+   "target_name": "meloxicam (new)",
+   "relation": "prescribed",
+   "explanation": "Doctor prescribed meloxicam for William's pain and swelling.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0012",
+   "target": "test1_23_n0022",
+   "source_name": "Doctor",
+   "target_name": "lateral aspect",
+   "relation": "denies_observation",
+   "explanation": "Doctor noted that there was no effusion during the examination.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0012",
+   "target": "test1_23_n0028",
+   "source_name": "Doctor",
+   "target_name": "echo (lab test)",
+   "relation": "ordered_test",
+   "explanation": "Doctor ordered an a1c test for William's diabetes.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_23_n0012",
+   "target": "test1_23_n0032",
+   "source_name": "Doctor",
+   "target_name": "lipid panel (lab test)",
+   "relation": "ordered_test",
+   "explanation": "The clinician (Doctor) ordered a lipid panel for the patient.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  }
+ ]
+}

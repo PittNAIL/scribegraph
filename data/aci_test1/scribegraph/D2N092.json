@@ -1,0 +1,1385 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "Mrs. Martinez",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0003",
+    "t0004",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0016",
+    "t0023",
+    "t0025",
+    "t0027",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0036",
+    "t0037"
+   ],
+   "mentions": [
+    "Mrs. Martinez"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "Dr. Gomez",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "Dr. Gomez"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "Dragon",
+   "type": "PERSON_CLINICIAN",
+   "turn_ids": [
+    "t0003",
+    "t0039"
+   ],
+   "mentions": [
+    "Dragon"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "43-year-old",
+   "type": "OTHER",
+   "attributes": {
+    "note": "age of Mrs. Martinez"
+   },
+   "turn_ids": [
+    "t0003"
+   ],
+   "mentions": [
+    "43-year-old"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "female",
+   "type": "OTHER",
+   "attributes": {
+    "note": "gender of Mrs. Martinez"
+   },
+   "turn_ids": [
+    "t0003"
+   ],
+   "mentions": [
+    "female"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "arm pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "onset": "recent",
+    "location": "distal radius",
+    "note": "hurts near wrist"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0005",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012"
+   ],
+   "mentions": [
+    "arm pain"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "wrist",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "pain location"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0005",
+    "t0011",
+    "t0012"
+   ],
+   "mentions": [
+    "wrist"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "swelling",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "arm",
+    "severity": "little",
+    "note": "not a lot"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "swelling"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "numbness",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "hand",
+    "status": "past",
+    "note": "no numbness"
+   },
+   "turn_ids": [
+    "t0011",
+    "t0012"
+   ],
+   "mentions": [
+    "numbness"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "Flonase",
+   "type": "MEDICATION",
+   "attributes": {
+    "note": "taken for allergies",
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0014",
+    "t0039"
+   ],
+   "mentions": [
+    "Flonase",
+    "medications"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "allergies",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "past medical history"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "allergies"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "tennis",
+   "type": "ACTIVITY",
+   "attributes": {
+    "note": "activity causing injury"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "tennis"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "backhand",
+   "type": "ACTIVITY",
+   "attributes": {
+    "note": "type of swing"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "backhand"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "net pole",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "note": "object hit during tennis"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "net pole"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "stabbing",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "past trauma"
+   },
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "stabbing"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "lawn work",
+   "type": "ACTIVITY",
+   "attributes": {
+    "note": "context of past trauma"
+   },
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "lawn work"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "rake",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "note": "equipment involved in past trauma"
+   },
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "rake"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "arm",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "not specified",
+    "note": "pain, tenderness, examined"
+   },
+   "turn_ids": [
+    "t0023",
+    "t0025",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0036",
+    "t0037"
+   ],
+   "mentions": [
+    "arm"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "x-ray",
+   "type": "LAB_TEST",
+   "attributes": {
+    "result": "normal",
+    "note": "examined Mrs. Martinez's arm"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "x-ray"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "fractures",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "no fractures seen"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "fractures"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "abnormalities",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "no abnormalities seen"
+   },
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "abnormalities"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "tenderness",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "distal radius",
+    "note": "over Mrs. Martinez's arm"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "tenderness"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "strain",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "following hitting arm on net"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "strain"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "contusion",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "to that muscle"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "contusion"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "ice",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "for pain and swelling"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "ice"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "Motrin",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "planned",
+    "dose": "800 milligrams",
+    "unit": "milligrams",
+    "frequency": "three times a day",
+    "route": "oral",
+    "note": "with food"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Motrin",
+    "anti-inflammatory"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "week",
+   "type": "TIME",
+   "attributes": {
+    "note": "if it doesn't get better in the next week"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "week"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "order",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "order"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "order"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "procedures",
+   "type": "PROCEDURE",
+   "attributes": {
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "procedures"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "finalize the note",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "finalize the note"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "finalize the note"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "Patient reports arm pain near the wrist.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "Patient reports arm pain near the wrist."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "arm pain"
+    ]
+   }
+  },
+  {
+   "id": "n0032",
+   "name": "Patient's arm pain is located in the distal radius.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0005",
+    "t0006"
+   ],
+   "mentions": [
+    "Patient's arm pain is located in the distal radius."
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "arm pain"
+    ]
+   }
+  },
+  {
+   "id": "n0033",
+   "name": "The arm pain occurred after playing tennis and hitting the net pole during a backhand swing.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "The arm pain occurred after playing tennis and hitting the net pole during a backhand swing."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "arm pain",
+     "tennis",
+     "backhand",
+     "net pole"
+    ]
+   }
+  },
+  {
+   "id": "n0034",
+   "name": "There is a little bit of swelling in Patient's arm.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "There is a little bit of swelling in Patient's arm."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "swelling"
+    ]
+   }
+  },
+  {
+   "id": "n0035",
+   "name": "Patient does not have numbness in the hand.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Patient does not have numbness in the hand."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "numbness"
+    ]
+   }
+  },
+  {
+   "id": "n0036",
+   "name": "Patient experiences pain when moving the wrist.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "Patient experiences pain when moving the wrist."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "wrist"
+    ]
+   }
+  },
+  {
+   "id": "n0037",
+   "name": "Patient has a history of allergies and takes Flonase.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient has a history of allergies and takes Flonase."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "allergies",
+     "Flonase"
+    ]
+   }
+  },
+  {
+   "id": "n0038",
+   "name": "Patient had a previous injury involving a stabbing incident while doing lawn work with a rake.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016",
+    "t0018"
+   ],
+   "mentions": [
+    "Patient had a previous injury involving a stabbing incident while doing lawn work with a rake."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "stabbing",
+     "lawn work",
+     "rake"
+    ]
+   }
+  },
+  {
+   "id": "n0039",
+   "name": "Patient's x-ray of the arm does not show any fractures.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Patient's x-ray of the arm does not show any fractures."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "x-ray",
+     "fractures"
+    ]
+   }
+  },
+  {
+   "id": "n0040",
+   "name": "Patient's x-ray of the arm does not show any abnormalities.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0023"
+   ],
+   "mentions": [
+    "Patient's x-ray of the arm does not show any abnormalities."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "x-ray",
+     "abnormalities"
+    ]
+   }
+  },
+  {
+   "id": "n0041",
+   "name": "Patient's arm hurts when pressed on by the clinician.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0025",
+    "t0026"
+   ],
+   "mentions": [
+    "Patient's arm hurts when pressed on by the clinician."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "arm"
+    ]
+   }
+  },
+  {
+   "id": "n0042",
+   "name": "Patient's arm hurts when bent by the clinician.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0027",
+    "t0028"
+   ],
+   "mentions": [
+    "Patient's arm hurts when bent by the clinician."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "arm"
+    ]
+   }
+  },
+  {
+   "id": "n0043",
+   "name": "Patient's arm is tender over the distal radius.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Patient's arm is tender over the distal radius."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "tenderness",
+     "distal radius"
+    ]
+   }
+  },
+  {
+   "id": "n0044",
+   "name": "Patient's thumb hurts when stressed and flexed by the clinician.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Patient's thumb hurts when stressed and flexed by the clinician."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "thumb"
+    ]
+   }
+  },
+  {
+   "id": "n0045",
+   "name": "Patient's arm pain is due to a strain and possible contusion from hitting the arm on a net.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Patient's arm pain is due to a strain and possible contusion from hitting the arm on a net."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "strain",
+     "contusion"
+    ]
+   }
+  },
+  {
+   "id": "n0046",
+   "name": "No fracture is present in Patient's arm.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "No fracture is present in Patient's arm."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fracture"
+    ]
+   }
+  },
+  {
+   "id": "n0047",
+   "name": "Patient is prescribed Motrin 800 milligrams three times a day with food.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Patient is prescribed Motrin 800 milligrams three times a day with food."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Motrin"
+    ]
+   }
+  },
+  {
+   "id": "n0048",
+   "name": "Patient is advised to use ice for pain and swelling.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Patient is advised to use ice for pain and swelling."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ice"
+    ]
+   }
+  },
+  {
+   "id": "n0049",
+   "name": "If there is no improvement in a week, Patient should return for re-evaluation.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "If there is no improvement in a week, Patient should return for re-evaluation."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "week"
+    ]
+   }
+  },
+  {
+   "id": "n0050",
+   "name": "Clinician instructs Dragon to order procedures and medications as discussed.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "Clinician instructs Dragon to order procedures and medications as discussed."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Dragon",
+     "order",
+     "procedures",
+     "medications"
+    ]
+   }
+  },
+  {
+   "id": "n0051",
+   "name": "Clinician instructs Dragon to finalize the note.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "Clinician instructs Dragon to finalize the note."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Dragon",
+     "finalize the note"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "Mrs. Martinez",
+   "target_name": "arm pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0008",
+   "source_name": "Mrs. Martinez",
+   "target_name": "swelling",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0010",
+   "source_name": "Mrs. Martinez",
+   "target_name": "Flonase",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0014",
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0010",
+   "target": "n0011",
+   "source_name": "Flonase",
+   "target_name": "allergies",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0012",
+   "source_name": "Mrs. Martinez",
+   "target_name": "tennis",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0013",
+   "source_name": "Mrs. Martinez",
+   "target_name": "backhand",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0016",
+   "source_name": "Mrs. Martinez",
+   "target_name": "lawn work",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0015",
+   "source_name": "Mrs. Martinez",
+   "target_name": "stabbing",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0001",
+   "source_name": "Dragon",
+   "target_name": "Mrs. Martinez",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0003"
+   ]
+  },
+  {
+   "source": "n0002",
+   "target": "n0001",
+   "source_name": "Dr. Gomez",
+   "target_name": "Mrs. Martinez",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0003"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0022",
+   "source_name": "Mrs. Martinez",
+   "target_name": "tenderness",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0023",
+   "source_name": "Mrs. Martinez",
+   "target_name": "strain",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0024",
+   "source_name": "Mrs. Martinez",
+   "target_name": "contusion",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0026",
+   "source_name": "Mrs. Martinez",
+   "target_name": "Motrin",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0026",
+   "target": "n0008",
+   "source_name": "Motrin",
+   "target_name": "swelling",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0019",
+   "target": "n0020",
+   "source_name": "x-ray",
+   "target_name": "fractures",
+   "relation": "rules_out",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0019",
+   "target": "n0021",
+   "source_name": "x-ray",
+   "target_name": "abnormalities",
+   "relation": "rules_out",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0028",
+   "source_name": "Dragon",
+   "target_name": "order",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0003",
+   "target": "n0030",
+   "source_name": "Dragon",
+   "target_name": "finalize the note",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0028",
+   "source_name": "Mrs. Martinez",
+   "target_name": "order",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0030",
+   "source_name": "Mrs. Martinez",
+   "target_name": "finalize the note",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0029",
+   "source_name": "Mrs. Martinez",
+   "target_name": "procedures",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 3,
+  "n_entities_pre_merge": 33,
+  "n_nodes": 51,
+  "n_relations": 22,
+  "seconds": 110.7,
+  "n_findings": 21,
+  "n_findings_raw": 21,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0031",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0005"
+   ]
+  },
+  {
+   "source": "n0033",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0033",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0033",
+   "target": "n0013",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0033",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0034",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0035",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0036",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0010",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0039",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0023"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "n0042",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0027",
+    "t0028"
+   ]
+  },
+  {
+   "source": "n0043",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0045",
+   "target": "n0023",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0045",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0046",
+   "target": "n0020",
+   "relation": "about",
+   "match": "fuzzy",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0047",
+   "target": "n0026",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0048",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0027",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0028",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0029",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0010",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0030",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  }
+ ]
+}

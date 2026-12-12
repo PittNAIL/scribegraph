@@ -1,0 +1,3 @@
+fastapi
+uvicorn
+openai>=1.40      # Try your own (live mode); unused when no model is configured

@@ -1,0 +1,1317 @@
+{
+ "nodes": [
+  {
+   "id": "test1_18_n0001",
+   "name": "Charles",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Charles",
+    "role": "patient",
+    "hobbies": "hunting",
+    "patient_agreement": "will follow up in 2 weeks or sooner if symptoms worsen"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0003",
+    "t0004",
+    "t0010",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0027",
+    "t0029",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0035",
+    "t0037",
+    "t0038",
+    "t0041",
+    "t0043",
+    "t0045",
+    "t0046",
+    "t0049",
+    "t0051",
+    "t0055",
+    "t0057",
+    "t0059",
+    "t0061",
+    "t0062"
+   ],
+   "mentions": [
+    "Charles",
+    "cat",
+    "eyeboogers",
+    "patient"
+   ]
+  },
+  {
+   "id": "test1_18_n0002",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Rafael Gomez",
+    "role": "clinician"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0055",
+    "t0059",
+    "t0061"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez",
+    "clinician",
+    "doctor"
+   ]
+  },
+  {
+   "id": "test1_18_n0003",
+   "name": "shortness of breath",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "temporality": "intermittent",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0014",
+    "t0017",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0031"
+   ],
+   "mentions": [
+    "shortness of breath",
+    "yes"
+   ]
+  },
+  {
+   "id": "test1_18_n0004",
+   "name": "allergies",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no",
+    "duration": "not present"
+   },
+   "turn_ids": [
+    "t0023",
+    "t0043"
+   ],
+   "mentions": [
+    "allergies"
+   ]
+  },
+  {
+   "id": "test1_18_n0005",
+   "name": "lip and throat swelling",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no",
+    "body_site": "lips",
+    "reaction": "swelling"
+   },
+   "turn_ids": [
+    "t0041",
+    "t0055"
+   ],
+   "mentions": [
+    "angioedema",
+    "lip",
+    "lips",
+    "swelling",
+    "throat swelling"
+   ]
+  },
+  {
+   "id": "test1_18_n0006",
+   "name": "allergic asthma",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "newly diagnosed",
+    "temporality": "intermittent",
+    "severity": "mild",
+    "duration": "recent",
+    "impact": "stops me from exercising",
+    "notes": "faint expiratory wheezing bilaterally in all lung fields"
+   },
+   "turn_ids": [
+    "t0055",
+    "t0057"
+   ],
+   "mentions": [
+    "allergic asthma",
+    "asthma",
+    "distress"
+   ]
+  },
+  {
+   "id": "test1_18_n0007",
+   "name": "Charles",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Charles",
+    "role": "patient",
+    "notes": "not a big cat person, newly diagnosed with allergic asthma"
+   },
+   "turn_ids": [
+    "t0049",
+    "t0051",
+    "t0055",
+    "t0059",
+    "t0061"
+   ],
+   "mentions": [
+    "Charles",
+    "allergy test",
+    "allergy testing",
+    "skin testing"
+   ]
+  },
+  {
+   "id": "test1_18_n0008",
+   "name": "follow-up visit",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "follow-up visit"
+   ]
+  },
+  {
+   "id": "test1_18_n0009",
+   "name": "hunting",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "hunting",
+    "activity_status": "current",
+    "notes": "Charles loves hunting and has a refrigerator full of venison at home"
+   },
+   "turn_ids": [
+    "t0009"
+   ],
+   "mentions": [
+    "hunter"
+   ]
+  },
+  {
+   "id": "test1_18_n0010",
+   "name": "venison",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "venison",
+    "context": "at home",
+    "notes": "Charles has a refrigerator full of venison at home"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "venison"
+   ]
+  },
+  {
+   "id": "test1_18_n0011",
+   "name": "dog",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "dog"
+   ]
+  },
+  {
+   "id": "test1_18_n0012",
+   "name": "eyeboogers",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "dog always gets eyeboogers",
+    "context": "when the dog's eyes water"
+   },
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "eyeboogers"
+   ]
+  },
+  {
+   "id": "test1_18_n0013",
+   "name": "urgent care",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "visit to urgent care",
+    "procedure_subject": "Charles",
+    "procedure_status": "completed",
+    "procedure_intent": "therapeutic",
+    "procedure_location": "urgent care",
+    "procedure_date": "last time shortness of breath happened",
+    "procedure_outcome": "helped with nebulizer treatment"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "urgent care"
+   ]
+  },
+  {
+   "id": "test1_18_n0014",
+   "name": "nebulizer",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "nebulizer treatment",
+    "procedure_subject": "Charles",
+    "procedure_status": "completed",
+    "procedure_intent": "therapeutic",
+    "procedure_body_site": "lungs",
+    "procedure_outcome": "helped"
+   },
+   "turn_ids": [
+    "t0031"
+   ],
+   "mentions": [
+    "nebulizer"
+   ]
+  },
+  {
+   "id": "test1_18_n0015",
+   "name": "inhaler (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "route": "inhalation",
+    "medication_status": "currently taking",
+    "indication": "shortness of breath symptoms"
+   },
+   "turn_ids": [
+    "t0032"
+   ],
+   "mentions": [
+    "inhaler"
+   ]
+  },
+  {
+   "id": "test1_18_n0016",
+   "name": "rash",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "yes"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "rash"
+   ]
+  },
+  {
+   "id": "test1_18_n0017",
+   "name": "nausea and vomiting",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "yes"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "nausea",
+    "vomiting"
+   ]
+  },
+  {
+   "id": "test1_18_n0018",
+   "name": "diarrhea",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "diarrhea"
+   ]
+  },
+  {
+   "id": "test1_18_n0019",
+   "name": "heavy drinking",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "heavy drinking",
+    "activity_context": "when Charles go out",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0037",
+    "t0038"
+   ],
+   "mentions": [
+    "heavy drinking"
+   ]
+  },
+  {
+   "id": "test1_18_n0020",
+   "name": "cat exposure",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "exposure to cat",
+    "activity_context": "near Charles' cat"
+   },
+   "turn_ids": [
+    "t0045",
+    "t0046"
+   ],
+   "mentions": [
+    "cat"
+   ]
+  },
+  {
+   "id": "test1_18_n0021",
+   "name": "outside activity",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_context": "outside the house"
+   },
+   "turn_ids": [
+    "t0046"
+   ],
+   "mentions": [
+    "outside"
+   ]
+  },
+  {
+   "id": "test1_18_n0022",
+   "name": "vital signs",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "vital signs",
+    "value_text": "look good"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "vital signs"
+   ]
+  },
+  {
+   "id": "test1_18_n0023",
+   "name": "pulse",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "pulse",
+    "value_text": "okay"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "pulse"
+   ]
+  },
+  {
+   "id": "test1_18_n0024",
+   "name": "pulse ox",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "pulse ox",
+    "value_text": "normal"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "pulse ox"
+   ]
+  },
+  {
+   "id": "test1_18_n0025",
+   "name": "symptoms",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "no",
+    "temporality": "intermittent"
+   },
+   "turn_ids": [
+    "t0051",
+    "t0053"
+   ],
+   "mentions": [
+    "symptoms"
+   ]
+  },
+  {
+   "id": "test1_18_n0026",
+   "name": "rash",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "yes"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "rash"
+   ]
+  },
+  {
+   "id": "test1_18_n0027",
+   "name": "stridor",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "yes"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "stridor"
+   ]
+  },
+  {
+   "id": "test1_18_n0028",
+   "name": "wheezing",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "severity": "mild",
+    "body_site": "chest",
+    "temporality": "intermittent",
+    "notes": "faint expiratory wheezing bilaterally in all lung fields"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "wheezing"
+   ]
+  },
+  {
+   "id": "test1_18_n0029",
+   "name": "chest x-ray",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "interpretation": "normal",
+    "collection_time": "when Charles came in"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "chest x-ray"
+   ]
+  },
+  {
+   "id": "test1_18_n0030",
+   "name": "pulmonary function test",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "interpretation": "normal",
+    "collection_time": "when Charles came in"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "pulmonary function test"
+   ]
+  },
+  {
+   "id": "test1_18_n0031",
+   "name": "albuterol inhaler (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "indication": "allergic asthma",
+    "medication_status": "currently taking",
+    "notes": "take it as soon as symptoms start"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "albuterol inhaler"
+   ]
+  },
+  {
+   "id": "test1_18_n0032",
+   "name": "Singulair (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "10",
+    "dose_unit": "milligrams",
+    "dose_raw": "ten milligrams",
+    "medication_status": "about to start",
+    "indication": "allergic asthma"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "Singulair",
+    "ten milligrams"
+   ]
+  },
+  {
+   "id": "test1_18_n0033",
+   "name": "immunotherapy",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "immunotherapy",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic",
+    "notes": "will be considered if skin testing doesn't identify triggers"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "immunotherapy"
+   ]
+  },
+  {
+   "id": "test1_18_n0034",
+   "name": "triggers",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "triggers",
+    "activity_context": "allergic asthma",
+    "notes": "skin testing will be done to identify"
+   },
+   "turn_ids": [
+    "t0061"
+   ],
+   "mentions": [
+    "triggers"
+   ]
+  },
+  {
+   "id": "test1_18_n0035",
+   "name": "cats",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "cats",
+    "activity_context": "potential allergen",
+    "notes": "Charles asked if he should bring his cats"
+   },
+   "turn_ids": [
+    "t0062"
+   ],
+   "mentions": [
+    "cats"
+   ]
+  },
+  {
+   "id": "test1_18_n0036",
+   "name": "yes",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "response to question about Charles coming to see his cats",
+    "value_text": "affirmative response",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0063"
+   ],
+   "mentions": [
+    "yes"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_18_n0001",
+   "target": "test1_18_n0002",
+   "source_name": "Charles",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "has_provider",
+   "explanation": "Dr. Rafael Gomez is the clinician providing care to Charles.",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0001",
+   "target": "test1_18_n0003",
+   "source_name": "Charles",
+   "target_name": "shortness of breath",
+   "relation": "has_symptom",
+   "explanation": "Charles reports experiencing shortness of breath.",
+   "evidence_turn_ids": [
+    "t0014",
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_18_n0001",
+   "target": "test1_18_n0004",
+   "source_name": "Charles",
+   "target_name": "allergies",
+   "relation": "denies_condition",
+   "explanation": "Charles denies having allergies.",
+   "evidence_turn_ids": [
+    "t0044"
+   ]
+  },
+  {
+   "source": "test1_18_n0001",
+   "target": "test1_18_n0005",
+   "source_name": "Charles",
+   "target_name": "lip and throat swelling",
+   "relation": "denies_condition",
+   "explanation": "Charles denies having lip and throat swelling.",
+   "evidence_turn_ids": [
+    "t0042"
+   ]
+  },
+  {
+   "source": "test1_18_n0001",
+   "target": "test1_18_n0006",
+   "source_name": "Charles",
+   "target_name": "allergic asthma",
+   "relation": "has_condition",
+   "explanation": "Charles has newly diagnosed allergic asthma.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0001",
+   "target": "test1_18_n0009",
+   "source_name": "Charles",
+   "target_name": "hunting",
+   "relation": "has_activity",
+   "explanation": "Charles hunts as a hobby.",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "test1_18_n0001",
+   "target": "test1_18_n0014",
+   "source_name": "Charles",
+   "target_name": "nebulizer",
+   "relation": "has_procedure",
+   "explanation": "Charles received a nebulizer treatment in the past.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_18_n0001",
+   "target": "test1_18_n0015",
+   "source_name": "Charles",
+   "target_name": "inhaler (current)",
+   "relation": "has_medication",
+   "explanation": "Charles is currently taking an inhaler.",
+   "evidence_turn_ids": [
+    "t0032"
+   ]
+  },
+  {
+   "source": "test1_18_n0001",
+   "target": "test1_18_n0016",
+   "source_name": "Charles",
+   "target_name": "rash",
+   "relation": "denies_condition",
+   "explanation": "Charles denies having a rash.",
+   "evidence_turn_ids": [
+    "t0033",
+    "t0034"
+   ]
+  },
+  {
+   "source": "test1_18_n0001",
+   "target": "test1_18_n0017",
+   "source_name": "Charles",
+   "target_name": "nausea and vomiting",
+   "relation": "denies_condition",
+   "explanation": "Charles denies having nausea and vomiting.",
+   "evidence_turn_ids": [
+    "t0035",
+    "t0036"
+   ]
+  },
+  {
+   "source": "test1_18_n0001",
+   "target": "test1_18_n0018",
+   "source_name": "Charles",
+   "target_name": "diarrhea",
+   "relation": "has_symptom",
+   "explanation": "Charles experiences diarrhea after heavy drinking.",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "test1_18_n0001",
+   "target": "test1_18_n0019",
+   "source_name": "Charles",
+   "target_name": "heavy drinking",
+   "relation": "has_activity",
+   "explanation": "Charles engages in heavy drinking.",
+   "evidence_turn_ids": [
+    "t0037",
+    "t0038"
+   ]
+  },
+  {
+   "source": "test1_18_n0001",
+   "target": "test1_18_n0020",
+   "source_name": "Charles",
+   "target_name": "cat exposure",
+   "relation": "has_activity",
+   "explanation": "Charles experiences symptoms outside the house.",
+   "evidence_turn_ids": [
+    "t0046"
+   ]
+  },
+  {
+   "source": "test1_18_n0001",
+   "target": "test1_18_n0022",
+   "source_name": "Charles",
+   "target_name": "vital signs",
+   "relation": "has_observation",
+   "explanation": "Charles' pulse is okay.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0001",
+   "target": "test1_18_n0023",
+   "source_name": "Charles",
+   "target_name": "pulse",
+   "relation": "has_observation",
+   "explanation": "Charles' pulse ox is normal.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0001",
+   "target": "test1_18_n0026",
+   "source_name": "Charles",
+   "target_name": "rash",
+   "relation": "denies_condition",
+   "explanation": "Charles denied having a rash when asked by the clinician.",
+   "evidence_turn_ids": [
+    "t0033",
+    "t0034"
+   ]
+  },
+  {
+   "source": "test1_18_n0001",
+   "target": "test1_18_n0027",
+   "source_name": "Charles",
+   "target_name": "stridor",
+   "relation": "denies_condition",
+   "explanation": "Charles denied having stridor when asked by the clinician.",
+   "evidence_turn_ids": [
+    "t0041",
+    "t0042"
+   ]
+  },
+  {
+   "source": "test1_18_n0001",
+   "target": "test1_18_n0028",
+   "source_name": "Charles",
+   "target_name": "wheezing",
+   "relation": "has_symptom",
+   "explanation": "Charles has active wheezing as noted by the clinician during the exam.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0001",
+   "target": "test1_18_n0029",
+   "source_name": "Charles",
+   "target_name": "chest x-ray",
+   "relation": "has_lab_test",
+   "explanation": "Charles had a chest x-ray when he came in.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0001",
+   "target": "test1_18_n0030",
+   "source_name": "Charles",
+   "target_name": "pulmonary function test",
+   "relation": "has_lab_test",
+   "explanation": "Charles had a pulmonary function test when he came in.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0001",
+   "target": "test1_18_n0031",
+   "source_name": "Charles",
+   "target_name": "albuterol inhaler (current)",
+   "relation": "has_medication",
+   "explanation": "Charles is currently taking albuterol inhaler.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0001",
+   "target": "test1_18_n0032",
+   "source_name": "Charles",
+   "target_name": "Singulair (new)",
+   "relation": "has_medication",
+   "explanation": "Charles is about to start taking Singulair.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0001",
+   "target": "test1_18_n0033",
+   "source_name": "Charles",
+   "target_name": "immunotherapy",
+   "relation": "has_procedure",
+   "explanation": "Charles will undergo immunotherapy if skin testing doesn't identify triggers.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_18_n0001",
+   "target": "test1_18_n0035",
+   "source_name": "Charles",
+   "target_name": "cats",
+   "relation": "has_activity",
+   "explanation": "Charles has cats, which are potential allergens.",
+   "evidence_turn_ids": [
+    "t0062",
+    "t0063"
+   ]
+  },
+  {
+   "source": "test1_18_n0001",
+   "target": "test1_18_n0036",
+   "source_name": "Charles",
+   "target_name": "yes",
+   "relation": "denies_observation",
+   "explanation": "Charles denied having lip and throat swelling when asked by the clinician.",
+   "evidence_turn_ids": [
+    "t0041",
+    "t0042"
+   ]
+  },
+  {
+   "source": "test1_18_n0007",
+   "target": "test1_18_n0002",
+   "source_name": "Charles",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "evaluated_by",
+   "explanation": "Dr. Rafael Gomez evaluated Charles during the encounter.",
+   "evidence_turn_ids": [
+    "t0055",
+    "t0059",
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_18_n0002",
+   "target": "test1_18_n0022",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "vital signs",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez noted that Charles' vital signs look good.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0002",
+   "target": "test1_18_n0023",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "pulse",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez noted that Charles does not have a rash.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0002",
+   "target": "test1_18_n0024",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "pulse ox",
+   "relation": "has_observation",
+   "explanation": "Dr. Rafael Gomez noted that Charles does not have stridor.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0029",
+   "target": "test1_18_n0002",
+   "source_name": "chest x-ray",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that Charles' chest x-ray was normal.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0030",
+   "target": "test1_18_n0002",
+   "source_name": "pulmonary function test",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that Charles' pulmonary function test was normal.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0031",
+   "target": "test1_18_n0002",
+   "source_name": "albuterol inhaler (current)",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented that Charles is currently taking an albuterol inhaler.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0002",
+   "target": "test1_18_n0032",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "Singulair (new)",
+   "relation": "prescribed",
+   "explanation": "Dr. Rafael Gomez prescribed Singulair to Charles.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0002",
+   "target": "test1_18_n0033",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "immunotherapy",
+   "relation": "recommended",
+   "explanation": "Dr. Rafael Gomez recommended immunotherapy if skin testing doesn't identify triggers.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_18_n0034",
+   "target": "test1_18_n0002",
+   "source_name": "triggers",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "Dr. Rafael Gomez documented the need to identify triggers for Charles' allergic asthma.",
+   "evidence_turn_ids": [
+    "t0061"
+   ]
+  },
+  {
+   "source": "test1_18_n0007",
+   "target": "test1_18_n0006",
+   "source_name": "Charles",
+   "target_name": "allergic asthma",
+   "relation": "has_condition",
+   "explanation": "Charles has newly diagnosed allergic asthma.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0029",
+   "target": "test1_18_n0006",
+   "source_name": "chest x-ray",
+   "target_name": "allergic asthma",
+   "relation": "monitors",
+   "explanation": "The chest x-ray is used to monitor the condition of allergic asthma.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0007",
+   "target": "test1_18_n0022",
+   "source_name": "Charles",
+   "target_name": "vital signs",
+   "relation": "has_observation",
+   "explanation": "Charles' vital signs were checked and found to be good.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0007",
+   "target": "test1_18_n0023",
+   "source_name": "Charles",
+   "target_name": "pulse",
+   "relation": "has_observation",
+   "explanation": "Charles' pulse was checked and found to be okay.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0007",
+   "target": "test1_18_n0024",
+   "source_name": "Charles",
+   "target_name": "pulse ox",
+   "relation": "has_observation",
+   "explanation": "Charles' pulse ox was checked and found to be normal.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0007",
+   "target": "test1_18_n0025",
+   "source_name": "Charles",
+   "target_name": "symptoms",
+   "relation": "denies_condition",
+   "explanation": "The clinician mentions that there is no rash on Charles' body.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0007",
+   "target": "test1_18_n0026",
+   "source_name": "Charles",
+   "target_name": "rash",
+   "relation": "denies_condition",
+   "explanation": "The clinician mentions that there is no stridor in Charles' airway.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0007",
+   "target": "test1_18_n0028",
+   "source_name": "Charles",
+   "target_name": "wheezing",
+   "relation": "has_symptom",
+   "explanation": "Charles has faint expiratory wheezing bilaterally in all lung fields.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0007",
+   "target": "test1_18_n0029",
+   "source_name": "Charles",
+   "target_name": "chest x-ray",
+   "relation": "has_lab_test",
+   "explanation": "Charles had a chest x-ray when he came in.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0007",
+   "target": "test1_18_n0030",
+   "source_name": "Charles",
+   "target_name": "pulmonary function test",
+   "relation": "has_lab_test",
+   "explanation": "Charles had a pulmonary function test when he came in.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0007",
+   "target": "test1_18_n0031",
+   "source_name": "Charles",
+   "target_name": "albuterol inhaler (current)",
+   "relation": "has_medication",
+   "explanation": "Charles is currently taking an albuterol inhaler.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0007",
+   "target": "test1_18_n0032",
+   "source_name": "Charles",
+   "target_name": "Singulair (new)",
+   "relation": "has_medication",
+   "explanation": "Charles is about to start taking Singulair 10 milligrams.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0031",
+   "target": "test1_18_n0028",
+   "source_name": "albuterol inhaler (current)",
+   "target_name": "wheezing",
+   "relation": "treats",
+   "explanation": "Albuterol inhaler is prescribed to treat wheezing, which is a symptom of allergic asthma.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0032",
+   "target": "test1_18_n0028",
+   "source_name": "Singulair (new)",
+   "target_name": "wheezing",
+   "relation": "treats",
+   "explanation": "Singulair is prescribed to treat wheezing, which is a symptom of allergic asthma.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0014",
+   "target": "test1_18_n0002",
+   "source_name": "nebulizer",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "documented_by",
+   "explanation": "The clinician documents that Charles received a nebulizer treatment previously.",
+   "evidence_turn_ids": [
+    "t0031"
+   ]
+  },
+  {
+   "source": "test1_18_n0002",
+   "target": "test1_18_n0015",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "inhaler (current)",
+   "relation": "prescribed",
+   "explanation": "The clinician prescribed Singulair to Charles.",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "test1_18_n0007",
+   "target": "test1_18_n0003",
+   "source_name": "Charles",
+   "target_name": "shortness of breath",
+   "relation": "has_symptom",
+   "explanation": "Charles reports experiencing shortness of breath.",
+   "evidence_turn_ids": [
+    "t0020"
+   ]
+  },
+  {
+   "source": "test1_18_n0007",
+   "target": "test1_18_n0004",
+   "source_name": "Charles",
+   "target_name": "allergies",
+   "relation": "denies_condition",
+   "explanation": "Charles denies having allergies.",
+   "evidence_turn_ids": [
+    "t0044"
+   ]
+  },
+  {
+   "source": "test1_18_n0007",
+   "target": "test1_18_n0009",
+   "source_name": "Charles",
+   "target_name": "hunting",
+   "relation": "has_activity",
+   "explanation": "Charles loves hunting and has a refrigerator full of venison at home.",
+   "evidence_turn_ids": [
+    "t0009",
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_18_n0007",
+   "target": "test1_18_n0016",
+   "source_name": "Charles",
+   "target_name": "rash",
+   "relation": "has_symptom",
+   "explanation": "Charles experiences diarrhea after heavy drinking.",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "test1_18_n0007",
+   "target": "test1_18_n0020",
+   "source_name": "Charles",
+   "target_name": "cat exposure",
+   "relation": "has_activity",
+   "explanation": "Charles reports noticing symptoms in all three situations, including near his cat.",
+   "evidence_turn_ids": [
+    "t0046",
+    "t0048"
+   ]
+  },
+  {
+   "source": "test1_18_n0007",
+   "target": "test1_18_n0021",
+   "source_name": "Charles",
+   "target_name": "outside activity",
+   "relation": "has_activity",
+   "explanation": "Charles reports noticing symptoms outside the house.",
+   "evidence_turn_ids": [
+    "t0046"
+   ]
+  },
+  {
+   "source": "test1_18_n0007",
+   "target": "test1_18_n0036",
+   "source_name": "Charles",
+   "target_name": "yes",
+   "relation": "has_observation",
+   "explanation": "Charles' affirmative response is recorded as an observation.",
+   "evidence_turn_ids": [
+    "t0063"
+   ]
+  }
+ ]
+}

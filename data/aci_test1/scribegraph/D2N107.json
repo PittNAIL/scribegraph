@@ -1,0 +1,1517 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "Bryan",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0016",
+    "t0018",
+    "t0019",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0037",
+    "t0040",
+    "t0041",
+    "t0043"
+   ],
+   "mentions": [
+    "Bryan"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "back pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "onset": "yesterday",
+    "duration": "about a day",
+    "status": "current",
+    "note": "started after raking leaves",
+    "severity": "high",
+    "location": "back"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0016",
+    "t0018",
+    "t0021",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0035",
+    "t0040",
+    "t0041"
+   ],
+   "mentions": [
+    "back pain"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "pins and needles",
+   "type": "PROBLEM",
+   "attributes": {
+    "location": "right foot",
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0002",
+    "t0033",
+    "t0034"
+   ],
+   "mentions": [
+    "pins and needles",
+    "tingling sensation"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "Advil",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "past",
+    "note": "did not help"
+   },
+   "turn_ids": [
+    "t0006",
+    "t0035",
+    "t0036",
+    "t0037"
+   ],
+   "mentions": [
+    "Advil",
+    "meloxicam"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "hot shower",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "shower",
+    "status": "past",
+    "note": "helped with back pain"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "hot shower"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "yard work",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "raking leaves",
+    "status": "past",
+    "note": "Bryan doesn't usually do it"
+   },
+   "turn_ids": [
+    "t0009",
+    "t0010"
+   ],
+   "mentions": [
+    "yard work"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "husband",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "note": "does yard work"
+   },
+   "turn_ids": [
+    "t0011"
+   ],
+   "mentions": [
+    "husband"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "L5",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "pain to palpation",
+    "side": "left"
+   },
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "L5"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "yesterday",
+   "type": "TIME",
+   "attributes": {
+    "note": "onset of back pain"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "yesterday"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "three years ago",
+   "type": "TIME",
+   "attributes": {
+    "note": "previous episode of back pain"
+   },
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "three years ago"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "Dr. Rafael Gomez",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "examining Bryan"
+   },
+   "turn_ids": [
+    "t0011",
+    "t0015",
+    "t0017",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0033",
+    "t0035",
+    "t0037",
+    "t0041"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "Bryan's partner",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "note": "observes Bryan's back pain"
+   },
+   "turn_ids": [
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0028"
+   ],
+   "mentions": [
+    "Bryan's partner"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "raking leaves",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "raking leaves",
+    "status": "planned",
+    "context": "thought about but did not actually do"
+   },
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "raking leaves"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "last week",
+   "type": "TIME",
+   "attributes": {
+    "note": "when Bryan thought about raking leaves"
+   },
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "last week"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "push down on both Bryan's feet",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "push down on feet",
+    "status": "planned",
+    "performer": "Dr. Rafael Gomez",
+    "body_site": "feet"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "push down on both Bryan's feet"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "dorsiflexion",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "dorsiflexion",
+    "value": "normal"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "dorsiflexion"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "pulses",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "pulses",
+    "value": "equal",
+    "body_site": "all extremities"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "pulses"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "X-ray",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "X-ray",
+    "body_site": "low back",
+    "result": "normal"
+   },
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "X-ray"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "PT",
+   "type": "PROCEDURE",
+   "attributes": {
+    "status": "planned",
+    "note": "prescribed by Dr. Rafael Gomez"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "PT",
+    "physical therapy"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "stretches",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "stretching",
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "stretches"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "exercises",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "exercise",
+    "status": "planned"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "exercises"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "MRI",
+   "type": "PROCEDURE",
+   "attributes": {
+    "status": "potential",
+    "note": "if not improving",
+    "procedure_type": "imaging"
+   },
+   "turn_ids": [
+    "t0037",
+    "t0040",
+    "t0041"
+   ],
+   "mentions": [
+    "MRI"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "partner",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "note": "reported Bryan's lack of activity"
+   },
+   "turn_ids": [
+    "t0037",
+    "t0040"
+   ],
+   "mentions": [
+    "partner"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "surgery",
+   "type": "PROCEDURE",
+   "attributes": {
+    "status": "past",
+    "note": "yesterday"
+   },
+   "turn_ids": [
+    "t0040"
+   ],
+   "mentions": [
+    "surgery"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "two weeks",
+   "type": "TIME",
+   "attributes": {
+    "note": "wait period before calling"
+   },
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "two weeks"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "Patient experienced onset of back pain two hours after raking leaves yesterday.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "Patient experienced onset of back pain two hours after raking leaves yesterday."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0027",
+   "name": "Patient had similar back pain episode three years ago which resolved within a day.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "Patient had similar back pain episode three years ago which resolved within a day."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0028",
+   "name": "Patient experienced pins and needles sensation in the right foot.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "Patient experienced pins and needles sensation in the right foot."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pins and needles"
+    ]
+   }
+  },
+  {
+   "id": "n0029",
+   "name": "Patient applied ice to the back and took two Advils, which did not alleviate the pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "Patient applied ice to the back and took two Advils, which did not alleviate the pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ice",
+     "Advil"
+    ]
+   }
+  },
+  {
+   "id": "n0030",
+   "name": "Patient found relief with a hot shower and sitting.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "Patient found relief with a hot shower and sitting."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hot shower",
+     "sitting"
+    ]
+   }
+  },
+  {
+   "id": "n0031",
+   "name": "Patient does not typically engage in physical activity.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient does not typically engage in physical activity."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "physical activity"
+    ]
+   }
+  },
+  {
+   "id": "n0032",
+   "name": "Patient experiences pain when bending over but no pain when standing up.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012",
+    "t0014"
+   ],
+   "mentions": [
+    "Patient experiences pain when bending over but no pain when standing up."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "bending over",
+     "standing up"
+    ]
+   }
+  },
+  {
+   "id": "n0033",
+   "name": "Patient experiences pain upon palpation at the L5 level.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "Patient experiences pain upon palpation at the L5 level."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "L5"
+    ]
+   }
+  },
+  {
+   "id": "n0034",
+   "name": "Patient reports pain to palpation around the L5 region.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0017"
+   ],
+   "mentions": [
+    "Patient reports pain to palpation around the L5 region."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "L5",
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0035",
+   "name": "Bryan's partner reports that Bryan's back pain worsens when standing up.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018",
+    "t0021"
+   ],
+   "mentions": [
+    "Bryan's partner reports that Bryan's back pain worsens when standing up."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0036",
+   "name": "Bryan's partner is concerned about the back pain due to Bryan's high pain tolerance.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Bryan's partner is concerned about the back pain due to Bryan's high pain tolerance."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0037",
+   "name": "Bryan's back pain is more severe compared to last week when Bryan thought about raking leaves but did not actually do it.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0024"
+   ],
+   "mentions": [
+    "Bryan's back pain is more severe compared to last week when Bryan thought about raking leaves but did not actually do it."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain",
+     "last week"
+    ]
+   }
+  },
+  {
+   "id": "n0038",
+   "name": "Bryan denies prior pain with the back.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0028"
+   ],
+   "mentions": [
+    "Bryan denies prior pain with the back."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0039",
+   "name": "Bryan's dorsiflexion is normal",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Bryan's dorsiflexion is normal"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "dorsiflexion"
+    ]
+   }
+  },
+  {
+   "id": "n0040",
+   "name": "Pulses are equal in all extremities",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "Pulses are equal in all extremities"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pulses"
+    ]
+   }
+  },
+  {
+   "id": "n0041",
+   "name": "Bryan has a tingling sensation in the right leg",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "Bryan has a tingling sensation in the right leg"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "tingling sensation"
+    ]
+   }
+  },
+  {
+   "id": "n0042",
+   "name": "Bryan had an X-ray of the low back which showed normal results",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "Bryan had an X-ray of the low back which showed normal results"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "X-ray",
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0043",
+   "name": "Bryan's back pain is likely due to a sprain",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0035"
+   ],
+   "mentions": [
+    "Bryan's back pain is likely due to a sprain"
+   ],
+   "finding": {
+    "basis": "inferred",
+    "about": [
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0044",
+   "name": "Dr. Rafael Gomez will prescribe meloxicam for Bryan",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0035",
+    "t0036"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez will prescribe meloxicam for Bryan"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "meloxicam"
+    ]
+   }
+  },
+  {
+   "id": "n0045",
+   "name": "Dr. Rafael Gomez will refer Bryan to physical therapy",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Dr. Rafael Gomez will refer Bryan to physical therapy"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "physical therapy"
+    ]
+   }
+  },
+  {
+   "id": "n0046",
+   "name": "Bryan has not been overly active recently",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "Bryan has not been overly active recently"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "activity level"
+    ]
+   }
+  },
+  {
+   "id": "n0047",
+   "name": "If Bryan's condition does not improve, further imaging such as an MRI may be considered",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "If Bryan's condition does not improve, further imaging such as an MRI may be considered"
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "MRI"
+    ]
+   }
+  },
+  {
+   "id": "n0048",
+   "name": "Bryan's partner believes Bryan should have an MRI now.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0040"
+   ],
+   "mentions": [
+    "Bryan's partner believes Bryan should have an MRI now."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "MRI"
+    ]
+   }
+  },
+  {
+   "id": "n0049",
+   "name": "Bryan had surgery yesterday.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0040"
+   ],
+   "mentions": [
+    "Bryan had surgery yesterday."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "surgery"
+    ]
+   }
+  },
+  {
+   "id": "n0050",
+   "name": "Bryan's partner believes Bryan should have an MRI due to recent back pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0040"
+   ],
+   "mentions": [
+    "Bryan's partner believes Bryan should have an MRI due to recent back pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "MRI",
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0051",
+   "name": "Bryan's back pain has been present for six hours.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0040"
+   ],
+   "mentions": [
+    "Bryan's back pain has been present for six hours."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "back pain"
+    ]
+   }
+  },
+  {
+   "id": "n0052",
+   "name": "The clinician plans to wait two weeks before considering an MRI for Bryan.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "The clinician plans to wait two weeks before considering an MRI for Bryan."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "MRI",
+     "two weeks"
+    ]
+   }
+  },
+  {
+   "id": "n0053",
+   "name": "If Bryan's condition does not improve in two weeks, Dr. Rafael Gomez will arrange an MRI.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "If Bryan's condition does not improve in two weeks, Dr. Rafael Gomez will arrange an MRI."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Dr. Rafael Gomez",
+     "MRI",
+     "two weeks"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "Bryan",
+   "target_name": "back pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0012",
+    "t0021",
+    "t0035",
+    "t0040"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0003",
+   "source_name": "Bryan",
+   "target_name": "pins and needles",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "Bryan",
+   "target_name": "yard work",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0009"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "Bryan",
+   "target_name": "yard work",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0005",
+   "source_name": "Bryan",
+   "target_name": "hot shower",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0004",
+   "source_name": "Bryan",
+   "target_name": "Advil",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0002",
+   "source_name": "Bryan",
+   "target_name": "back pain",
+   "relation": "causes_adverse_effect",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0011",
+   "source_name": "Bryan",
+   "target_name": "Dr. Rafael Gomez",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0011"
+   ]
+  },
+  {
+   "source": "n0011",
+   "target": "n0002",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "back pain",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0011"
+   ]
+  },
+  {
+   "source": "n0011",
+   "target": "n0003",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "pins and needles",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0011"
+   ]
+  },
+  {
+   "source": "n0011",
+   "target": "n0008",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "L5",
+   "relation": "documented_by",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0012",
+   "target": "n0002",
+   "source_name": "Bryan's partner",
+   "target_name": "back pain",
+   "relation": "reported",
+   "evidence_turn_ids": [
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0013",
+   "source_name": "Bryan",
+   "target_name": "raking leaves",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0011",
+   "target": "n0001",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "Bryan",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0033",
+    "t0035",
+    "t0037",
+    "t0041"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0015",
+   "source_name": "Bryan",
+   "target_name": "push down on both Bryan's feet",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0011",
+   "target": "n0001",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "Bryan",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0017",
+    "t0029"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0016",
+   "source_name": "Bryan",
+   "target_name": "dorsiflexion",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0017",
+   "source_name": "Bryan",
+   "target_name": "pulses",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0018",
+   "source_name": "Bryan",
+   "target_name": "X-ray",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0011",
+   "target": "n0004",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "Advil",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0035",
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0011",
+   "target": "n0019",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "PT",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0011",
+   "target": "n0020",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "stretches",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0011",
+   "target": "n0021",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "exercises",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0011",
+   "target": "n0022",
+   "source_name": "Dr. Rafael Gomez",
+   "target_name": "MRI",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0037",
+    "t0041"
+   ]
+  },
+  {
+   "source": "n0023",
+   "target": "n0024",
+   "source_name": "partner",
+   "target_name": "surgery",
+   "relation": "reported",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "n0023",
+   "target": "n0022",
+   "source_name": "partner",
+   "target_name": "MRI",
+   "relation": "reported",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 4,
+  "n_entities_pre_merge": 28,
+  "n_nodes": 53,
+  "n_relations": 26,
+  "seconds": 137.6,
+  "n_findings": 28,
+  "n_findings_raw": 28,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0026",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0027",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0028",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0002"
+   ]
+  },
+  {
+   "source": "n0029",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0030",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "n0033",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0034",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0017"
+   ]
+  },
+  {
+   "source": "n0034",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0035",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018",
+    "t0021"
+   ]
+  },
+  {
+   "source": "n0036",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0024"
+   ]
+  },
+  {
+   "source": "n0038",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0039",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0040",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0041",
+   "target": "n0003",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "n0042",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0042",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0043",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0035"
+   ]
+  },
+  {
+   "source": "n0044",
+   "target": "n0004",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0035",
+    "t0036"
+   ]
+  },
+  {
+   "source": "n0045",
+   "target": "n0019",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0047",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "n0048",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "n0049",
+   "target": "n0024",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "n0050",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "n0051",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0041"
+   ]
+  },
+  {
+   "source": "n0052",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0041"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0041"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0041"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0025",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0041"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3240 @@
+{
+ "nodes": [
+  {
+   "id": "n0001",
+   "name": "patient",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0051",
+    "t0052"
+   ],
+   "mentions": [
+    "mister jackson",
+    "patient"
+   ]
+  },
+  {
+   "id": "n0002",
+   "name": "mark",
+   "type": "PERSON_PATIENT",
+   "turn_ids": [
+    "t0001",
+    "t0003"
+   ],
+   "mentions": [
+    "mark"
+   ]
+  },
+  {
+   "id": "n0003",
+   "name": "45-year-old",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "45-year-old"
+   ]
+  },
+  {
+   "id": "n0004",
+   "name": "male",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "male"
+   ]
+  },
+  {
+   "id": "n0005",
+   "name": "diabetes type two",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "blood sugar is a little bit out of control"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0019",
+    "t0033",
+    "t0051"
+   ],
+   "mentions": [
+    "diabetes",
+    "diabetes type two"
+   ]
+  },
+  {
+   "id": "n0006",
+   "name": "asthma",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0039",
+    "t0040"
+   ],
+   "mentions": [
+    "asthma",
+    "mild intermittent asthma"
+   ]
+  },
+  {
+   "id": "n0007",
+   "name": "tennis elbow",
+   "type": "PROBLEM",
+   "attributes": {
+    "onset": "three weeks ago",
+    "location": "right elbow",
+    "status": "current",
+    "note": "also known as tennis elbow"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0003",
+    "t0051",
+    "t0052"
+   ],
+   "mentions": [
+    "acute lateral epicondylitis",
+    "right elbow pain",
+    "tennis elbow"
+   ]
+  },
+  {
+   "id": "n0008",
+   "name": "outside part",
+   "type": "BODY_PART",
+   "attributes": {
+    "note": "of the elbow"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "outside part"
+   ]
+  },
+  {
+   "id": "n0009",
+   "name": "tennis",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "playing tennis",
+    "status": "current",
+    "note": "used to play, state champ in high school"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0013",
+    "t0019",
+    "t0022"
+   ],
+   "mentions": [
+    "tennis"
+   ]
+  },
+  {
+   "id": "n0010",
+   "name": "country club",
+   "type": "OTHER",
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "country club"
+   ]
+  },
+  {
+   "id": "n0011",
+   "name": "three weeks",
+   "type": "TIME",
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "three weeks"
+   ]
+  },
+  {
+   "id": "n0012",
+   "name": "eight",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "pain",
+    "unit": "scale of zero to ten"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "eight"
+   ]
+  },
+  {
+   "id": "n0013",
+   "name": "three",
+   "type": "OBS_VALUE",
+   "attributes": {
+    "measured_item": "pain",
+    "unit": "scale of zero to ten"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "three"
+   ]
+  },
+  {
+   "id": "n0014",
+   "name": "sharp pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "describing the pain"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "sharp pain"
+   ]
+  },
+  {
+   "id": "n0015",
+   "name": "stabbing pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "describing the pain"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "stabbing pain"
+   ]
+  },
+  {
+   "id": "n0016",
+   "name": "shooting pain",
+   "type": "PROBLEM",
+   "attributes": {
+    "note": "describing the pain"
+   },
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "shooting pain"
+   ]
+  },
+  {
+   "id": "n0017",
+   "name": "trauma",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "no recent trauma"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "trauma"
+   ]
+  },
+  {
+   "id": "n0018",
+   "name": "falling",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "no recent falling"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "falling"
+   ]
+  },
+  {
+   "id": "n0019",
+   "name": "pop",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "no recent popping sensation"
+   },
+   "turn_ids": [
+    "t0013"
+   ],
+   "mentions": [
+    "pop"
+   ]
+  },
+  {
+   "id": "n0020",
+   "name": "ultram",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "does not really help",
+    "dose": "fifty milligrams",
+    "unit": "once per day"
+   },
+   "turn_ids": [
+    "t0016",
+    "t0051"
+   ],
+   "mentions": [
+    "tylenol",
+    "ultram"
+   ]
+  },
+  {
+   "id": "n0021",
+   "name": "ibuprofen",
+   "type": "MEDICATION",
+   "attributes": {
+    "status": "current",
+    "note": "does not really help"
+   },
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "ibuprofen"
+   ]
+  },
+  {
+   "id": "n0022",
+   "name": "ice",
+   "type": "ACTIVITY",
+   "attributes": {
+    "status": "past",
+    "note": "did not notice it helping much",
+    "activity_type": "ice",
+    "duration": "twenty minutes",
+    "repetitions": "three times per day",
+    "body_site": "right elbow",
+    "context": "right elbow"
+   },
+   "turn_ids": [
+    "t0018",
+    "t0051"
+   ],
+   "mentions": [
+    "ice"
+   ]
+  },
+  {
+   "id": "n0023",
+   "name": "exercise",
+   "type": "ACTIVITY",
+   "attributes": {
+    "status": "current",
+    "note": "good for diabetes"
+   },
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "exercise"
+   ]
+  },
+  {
+   "id": "n0024",
+   "name": "masters",
+   "type": "ACTIVITY",
+   "attributes": {
+    "status": "current",
+    "note": "golf tournament"
+   },
+   "turn_ids": [
+    "t0024",
+    "t0025"
+   ],
+   "mentions": [
+    "masters"
+   ]
+  },
+  {
+   "id": "n0025",
+   "name": "tiger",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "note": "refers to Tiger Woods"
+   },
+   "turn_ids": [
+    "t0030"
+   ],
+   "mentions": [
+    "tiger"
+   ]
+  },
+  {
+   "id": "n0026",
+   "name": "australia open",
+   "type": "ACTIVITY",
+   "attributes": {
+    "status": "current",
+    "note": "tennis tournament"
+   },
+   "turn_ids": [
+    "t0022",
+    "t0023"
+   ],
+   "mentions": [
+    "australia open"
+   ]
+  },
+  {
+   "id": "n0027",
+   "name": "court",
+   "type": "ACTIVITY",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "court"
+   ]
+  },
+  {
+   "id": "n0028",
+   "name": "course",
+   "type": "ACTIVITY",
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "course"
+   ]
+  },
+  {
+   "id": "n0029",
+   "name": "check blood sugar",
+   "type": "ACTIVITY",
+   "attributes": {
+    "measured_item": "blood sugar",
+    "value": "one fifty one sixty",
+    "unit": "mg/dL",
+    "activity_type": "check blood sugar",
+    "status": "planned",
+    "repetitions": "twice daily",
+    "duration": "two weeks"
+   },
+   "turn_ids": [
+    "t0033",
+    "t0034",
+    "t0037",
+    "t0051"
+   ],
+   "mentions": [
+    "blood sugars",
+    "check blood sugar"
+   ]
+  },
+  {
+   "id": "n0030",
+   "name": "kids",
+   "type": "PERSON_PATIENT",
+   "attributes": {
+    "note": "received candies during Easter"
+   },
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "kids"
+   ]
+  },
+  {
+   "id": "n0031",
+   "name": "candies",
+   "type": "SOCIAL_OR_EXPOSURE",
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "candies"
+   ]
+  },
+  {
+   "id": "n0032",
+   "name": "metformin",
+   "type": "MEDICATION",
+   "attributes": {
+    "dose": "five hundred milligrams",
+    "frequency": "twice a day",
+    "status": "current",
+    "unit": "twice per day",
+    "note": "increase dose"
+   },
+   "turn_ids": [
+    "t0037",
+    "t0038",
+    "t0051"
+   ],
+   "mentions": [
+    "metformin"
+   ]
+  },
+  {
+   "id": "n0033",
+   "name": "flovent",
+   "type": "MEDICATION",
+   "attributes": {
+    "frequency": "twice a day",
+    "status": "current",
+    "note": "no changes"
+   },
+   "turn_ids": [
+    "t0039",
+    "t0051"
+   ],
+   "mentions": [
+    "flovent"
+   ]
+  },
+  {
+   "id": "n0034",
+   "name": "albuterol",
+   "type": "MEDICATION",
+   "attributes": {
+    "frequency": "as needed",
+    "status": "current",
+    "note": "refill needed"
+   },
+   "turn_ids": [
+    "t0039",
+    "t0051"
+   ],
+   "mentions": [
+    "albuterol"
+   ]
+  },
+  {
+   "id": "n0035",
+   "name": "penicillin",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "allergy"
+   },
+   "turn_ids": [
+    "t0041"
+   ],
+   "mentions": [
+    "penicillin"
+   ]
+  },
+  {
+   "id": "n0036",
+   "name": "gallbladder out",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "cholecystectomy",
+    "status": "past",
+    "body_site": "gallbladder",
+    "duration": "ten years ago"
+   },
+   "turn_ids": [
+    "t0043"
+   ],
+   "mentions": [
+    "gallbladder out"
+   ]
+  },
+  {
+   "id": "n0037",
+   "name": "nurse",
+   "type": "PERSON_CLINICIAN",
+   "attributes": {
+    "note": "performed gallbladder surgery"
+   },
+   "turn_ids": [
+    "t0043",
+    "t0051"
+   ],
+   "mentions": [
+    "clinician",
+    "doctor nelson",
+    "nurse"
+   ]
+  },
+  {
+   "id": "n0038",
+   "name": "exam",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "physical exam",
+    "status": "current",
+    "note": "pretty much normal with a few exceptions"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "exam"
+   ]
+  },
+  {
+   "id": "n0039",
+   "name": "heart exam",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "cardiovascular exam",
+    "status": "current",
+    "note": "normal except for systolic ejection murmur"
+   },
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "heart exam"
+   ]
+  },
+  {
+   "id": "n0040",
+   "name": "problems",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "onset": "unchanged from prior exam",
+    "severity": "grade three out of six",
+    "location": "heart",
+    "note": "not concerning"
+   },
+   "turn_ids": [
+    "t0045",
+    "t0055"
+   ],
+   "mentions": [
+    "grade three out of six systolic ejection murmur",
+    "problems"
+   ]
+  },
+  {
+   "id": "n0041",
+   "name": "right elbow",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "right",
+    "note": "moderate lateral epicondylar tenderness"
+   },
+   "turn_ids": [
+    "t0045",
+    "t0047",
+    "t0051"
+   ],
+   "mentions": [
+    "right arm",
+    "right elbow",
+    "right forearm"
+   ]
+  },
+  {
+   "id": "n0042",
+   "name": "passive range of motion",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "range of motion",
+    "status": "current",
+    "assistance_level": "passive",
+    "body_site": "right elbow",
+    "note": "causes moderate pain"
+   },
+   "turn_ids": [
+    "t0047"
+   ],
+   "mentions": [
+    "passive range of motion"
+   ]
+  },
+  {
+   "id": "n0043",
+   "name": "wrist",
+   "type": "BODY_PART",
+   "attributes": {
+    "side": "right",
+    "note": "mild pain with resisted extension"
+   },
+   "turn_ids": [
+    "t0048",
+    "t0049"
+   ],
+   "mentions": [
+    "wrist"
+   ]
+  },
+  {
+   "id": "n0044",
+   "name": "resisted extension",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "extension",
+    "status": "current",
+    "assistance_level": "resisted",
+    "body_site": "right wrist",
+    "note": "causes mild pain"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "resisted extension"
+   ]
+  },
+  {
+   "id": "n0045",
+   "name": "right elbow x-ray",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "x-ray",
+    "status": "current",
+    "body_site": "right elbow",
+    "note": "no acute fracture or other bony abnormality"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "right elbow x-ray"
+   ]
+  },
+  {
+   "id": "n0046",
+   "name": "fever",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "past",
+    "note": "asked about recent history"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "fever"
+   ]
+  },
+  {
+   "id": "n0047",
+   "name": "rest",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "rest",
+    "status": "planned",
+    "context": "right arm",
+    "note": "as much as you can"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "rest"
+   ]
+  },
+  {
+   "id": "n0048",
+   "name": "stop tennis",
+   "type": "ACTIVITY",
+   "attributes": {
+    "activity_type": "stop tennis",
+    "status": "planned",
+    "duration": "four to six weeks"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "stop tennis"
+   ]
+  },
+  {
+   "id": "n0049",
+   "name": "brace",
+   "type": "EQUIPMENT",
+   "attributes": {
+    "purpose": "help with discomfort",
+    "status": "planned",
+    "body_site": "right forearm",
+    "note": "given by nurse"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "brace"
+   ]
+  },
+  {
+   "id": "n0050",
+   "name": "follow-up",
+   "type": "TIME",
+   "attributes": {
+    "note": "in four weeks"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "follow-up"
+   ]
+  },
+  {
+   "id": "n0051",
+   "name": "additional imaging",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "imaging",
+    "status": "planned",
+    "intent": "if needed"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "additional imaging"
+   ]
+  },
+  {
+   "id": "n0052",
+   "name": "physical therapy referral",
+   "type": "PROCEDURE",
+   "attributes": {
+    "procedure_type": "physical therapy referral",
+    "status": "planned",
+    "intent": "depending on how you're doing"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "physical therapy referral"
+   ]
+  },
+  {
+   "id": "n0053",
+   "name": "hemoglobin a1c",
+   "type": "LAB_TEST",
+   "attributes": {
+    "status": "planned",
+    "note": "order today"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "hemoglobin a1c"
+   ]
+  },
+  {
+   "id": "n0054",
+   "name": "cbc",
+   "type": "LAB_TEST",
+   "attributes": {
+    "status": "planned",
+    "note": "order today"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "cbc"
+   ]
+  },
+  {
+   "id": "n0055",
+   "name": "chem-12",
+   "type": "LAB_TEST",
+   "attributes": {
+    "status": "planned",
+    "note": "order today"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "chem-12"
+   ]
+  },
+  {
+   "id": "n0056",
+   "name": "mild acute intermittent asthma",
+   "type": "PROBLEM",
+   "attributes": {
+    "status": "current",
+    "note": "under good control"
+   },
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "mild acute intermittent asthma"
+   ]
+  },
+  {
+   "id": "n0057",
+   "name": "young",
+   "type": "OTHER",
+   "attributes": {
+    "note": "not feeling young anymore"
+   },
+   "turn_ids": [
+    "t0054"
+   ],
+   "mentions": [
+    "young"
+   ]
+  },
+  {
+   "id": "n0058",
+   "name": "active",
+   "type": "ACTIVITY",
+   "attributes": {
+    "status": "planned",
+    "note": "keep active but take a break"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "active"
+   ]
+  },
+  {
+   "id": "n0059",
+   "name": "four weeks",
+   "type": "TIME",
+   "attributes": {
+    "note": "follow-up in four weeks"
+   },
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "four weeks"
+   ]
+  },
+  {
+   "id": "n0060",
+   "name": "Patient is a 45-year-old male with a history of diabetes type two and mild intermittent asthma.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0001"
+   ],
+   "mentions": [
+    "Patient is a 45-year-old male with a history of diabetes type two and mild intermittent asthma."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "mister jackson",
+     "mark",
+     "45-year-old",
+     "male",
+     "diabetes type two",
+     "mild intermittent asthma"
+    ]
+   }
+  },
+  {
+   "id": "n0061",
+   "name": "Patient reports right elbow pain for the past three weeks.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0004"
+   ],
+   "mentions": [
+    "Patient reports right elbow pain for the past three weeks."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "right elbow pain",
+     "three weeks"
+    ]
+   }
+  },
+  {
+   "id": "n0062",
+   "name": "The pain is located on the outside part of the right elbow.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "The pain is located on the outside part of the right elbow."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "outside part"
+    ]
+   }
+  },
+  {
+   "id": "n0063",
+   "name": "Pain does not radiate to other parts of the body.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "Pain does not radiate to other parts of the body."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "pain"
+    ]
+   }
+  },
+  {
+   "id": "n0064",
+   "name": "Patient rates the pain as an 8 out of 10 when using the elbow and a 3 out of 10 when resting.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "Patient rates the pain as an 8 out of 10 when using the elbow and a 3 out of 10 when resting."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "eight",
+     "three"
+    ]
+   }
+  },
+  {
+   "id": "n0065",
+   "name": "The pain is described as sharp, stabbing, and shooting.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0012"
+   ],
+   "mentions": [
+    "The pain is described as sharp, stabbing, and shooting."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "sharp pain",
+     "stabbing pain",
+     "shooting pain"
+    ]
+   }
+  },
+  {
+   "id": "n0066",
+   "name": "Patient has increased his tennis activity recently without any reported trauma or popping sensation.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Patient has increased his tennis activity recently without any reported trauma or popping sensation."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "tennis",
+     "trauma",
+     "falling",
+     "pop"
+    ]
+   }
+  },
+  {
+   "id": "n0067",
+   "name": "Patient has tried Tylenol and Ibuprofen for their pain but they do not provide lasting relief.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0016"
+   ],
+   "mentions": [
+    "Patient has tried Tylenol and Ibuprofen for their pain but they do not provide lasting relief."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "Tylenol",
+     "Ibuprofen"
+    ]
+   }
+  },
+  {
+   "id": "n0068",
+   "name": "Patient has attempted to use ice for their pain but did not find it helpful.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0018"
+   ],
+   "mentions": [
+    "Patient has attempted to use ice for their pain but did not find it helpful."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ice"
+    ]
+   }
+  },
+  {
+   "id": "n0069",
+   "name": "Patient has a history of diabetes.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019"
+   ],
+   "mentions": [
+    "Patient has a history of diabetes."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "diabetes"
+    ]
+   }
+  },
+  {
+   "id": "n0070",
+   "name": "Patient used to play tennis at a competitive level.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0019",
+    "t0020"
+   ],
+   "mentions": [
+    "Patient used to play tennis at a competitive level."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "tennis"
+    ]
+   }
+  },
+  {
+   "id": "n0071",
+   "name": "Patient's blood sugars are running between one hundred fifty and one hundred sixty.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0034"
+   ],
+   "mentions": [
+    "Patient's blood sugars are running between one hundred fifty and one hundred sixty."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "blood sugars"
+    ]
+   }
+  },
+  {
+   "id": "n0072",
+   "name": "Patient is currently taking metformin 500 mg twice a day.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0037",
+    "t0038"
+   ],
+   "mentions": [
+    "Patient is currently taking metformin 500 mg twice a day."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "metformin"
+    ]
+   }
+  },
+  {
+   "id": "n0073",
+   "name": "Patient's asthma is under control without recent attacks.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0040"
+   ],
+   "mentions": [
+    "Patient's asthma is under control without recent attacks."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "asthma"
+    ]
+   }
+  },
+  {
+   "id": "n0074",
+   "name": "Patient takes flovent twice a day and uses albuterol as needed.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0039",
+    "t0040"
+   ],
+   "mentions": [
+    "Patient takes flovent twice a day and uses albuterol as needed."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "flovent",
+     "albuterol"
+    ]
+   }
+  },
+  {
+   "id": "n0075",
+   "name": "Patient has an allergy to penicillin.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0041",
+    "t0042"
+   ],
+   "mentions": [
+    "Patient has an allergy to penicillin."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "penicillin"
+    ]
+   }
+  },
+  {
+   "id": "n0076",
+   "name": "Patient had a cholecystectomy approximately ten years ago performed by Doctor Nelson.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0043",
+    "t0044"
+   ],
+   "mentions": [
+    "Patient had a cholecystectomy approximately ten years ago performed by Doctor Nelson."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "gallbladder out",
+     "doctor nelson"
+    ]
+   }
+  },
+  {
+   "id": "n0077",
+   "name": "Patient has a grade three out of six systolic ejection murmur on heart exam.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "Patient has a grade three out of six systolic ejection murmur on heart exam."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "grade three out of six systolic ejection murmur"
+    ]
+   }
+  },
+  {
+   "id": "n0078",
+   "name": "Grade three out of six systolic ejection murmur is unchanged from prior exam.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "Grade three out of six systolic ejection murmur is unchanged from prior exam."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "grade three out of six systolic ejection murmur"
+    ]
+   }
+  },
+  {
+   "id": "n0079",
+   "name": "Patient has moderate lateral epicondylar tenderness on the right elbow.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0045"
+   ],
+   "mentions": [
+    "Patient has moderate lateral epicondylar tenderness on the right elbow."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "right elbow"
+    ]
+   }
+  },
+  {
+   "id": "n0080",
+   "name": "Patient experiences severe pain during passive range of motion of the right elbow.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0046"
+   ],
+   "mentions": [
+    "Patient experiences severe pain during passive range of motion of the right elbow."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "passive range of motion"
+    ]
+   }
+  },
+  {
+   "id": "n0081",
+   "name": "Patient has mild pain with resisted extension of the right wrist.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0048"
+   ],
+   "mentions": [
+    "Patient has mild pain with resisted extension of the right wrist."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "resisted extension"
+    ]
+   }
+  },
+  {
+   "id": "n0082",
+   "name": "Right elbow x-ray shows no acute fracture or other bony abnormalities.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "Right elbow x-ray shows no acute fracture or other bony abnormalities."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "right elbow x-ray"
+    ]
+   }
+  },
+  {
+   "id": "n0083",
+   "name": "No signs of fever in conjunction with elbow pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0050"
+   ],
+   "mentions": [
+    "No signs of fever in conjunction with elbow pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "fever"
+    ]
+   }
+  },
+  {
+   "id": "n0084",
+   "name": "Patient has acute lateral epicondylitis of the right elbow.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Patient has acute lateral epicondylitis of the right elbow."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "acute lateral epicondylitis"
+    ]
+   }
+  },
+  {
+   "id": "n0085",
+   "name": "Acute lateral epicondylitis is due to overuse, likely increased tennis activity.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Acute lateral epicondylitis is due to overuse, likely increased tennis activity."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "acute lateral epicondylitis"
+    ]
+   }
+  },
+  {
+   "id": "n0086",
+   "name": "Patient is advised to rest the right arm as much as possible.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Patient is advised to rest the right arm as much as possible."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "rest"
+    ]
+   }
+  },
+  {
+   "id": "n0087",
+   "name": "Patient is advised to stop playing tennis for the next four to six weeks.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Patient is advised to stop playing tennis for the next four to six weeks."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "stop tennis"
+    ]
+   }
+  },
+  {
+   "id": "n0088",
+   "name": "Patient is advised to avoid repetitive stress in the right arm.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Patient is advised to avoid repetitive stress in the right arm."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "avoid repetitive stress"
+    ]
+   }
+  },
+  {
+   "id": "n0089",
+   "name": "Patient is advised to ice the right elbow for twenty minutes at least three times per day.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Patient is advised to ice the right elbow for twenty minutes at least three times per day."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ice"
+    ]
+   }
+  },
+  {
+   "id": "n0090",
+   "name": "Patient will be given a brace for the right forearm.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Patient will be given a brace for the right forearm."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "brace"
+    ]
+   }
+  },
+  {
+   "id": "n0091",
+   "name": "Patient is prescribed ultram fifty milligrams once per day for elbow pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Patient is prescribed ultram fifty milligrams once per day for elbow pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ultram"
+    ]
+   }
+  },
+  {
+   "id": "n0092",
+   "name": "Patient is scheduled for a follow-up appointment in four weeks.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Patient is scheduled for a follow-up appointment in four weeks."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "follow-up"
+    ]
+   }
+  },
+  {
+   "id": "n0093",
+   "name": "Patient's blood sugar is out of control.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Patient's blood sugar is out of control."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "diabetes type two"
+    ]
+   }
+  },
+  {
+   "id": "n0094",
+   "name": "Metformin dosage is increased to one thousand milligrams twice per day.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Metformin dosage is increased to one thousand milligrams twice per day."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "metformin"
+    ]
+   }
+  },
+  {
+   "id": "n0095",
+   "name": "Patient is instructed to check blood sugar twice daily for the next two weeks.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Patient is instructed to check blood sugar twice daily for the next two weeks."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "check blood sugar"
+    ]
+   }
+  },
+  {
+   "id": "n0096",
+   "name": "Hemoglobin A1C level will be ordered.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Hemoglobin A1C level will be ordered."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hemoglobin a1c"
+    ]
+   }
+  },
+  {
+   "id": "n0097",
+   "name": "CBC blood test will be ordered.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "CBC blood test will be ordered."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "cbc"
+    ]
+   }
+  },
+  {
+   "id": "n0098",
+   "name": "Chem-12 blood test will be ordered.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Chem-12 blood test will be ordered."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chem-12"
+    ]
+   }
+  },
+  {
+   "id": "n0099",
+   "name": "Mild acute intermittent asthma is under good control.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Mild acute intermittent asthma is under good control."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "mild acute intermittent asthma"
+    ]
+   }
+  },
+  {
+   "id": "n0100",
+   "name": "Flovent and albuterol will continue to be used as tolerated.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Flovent and albuterol will continue to be used as tolerated."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "flovent",
+     "albuterol"
+    ]
+   }
+  },
+  {
+   "id": "n0101",
+   "name": "A prescription for a refill of albuterol will be written.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "A prescription for a refill of albuterol will be written."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "albuterol"
+    ]
+   }
+  },
+  {
+   "id": "n0102",
+   "name": "Clinician recommends resting the right arm as much as possible.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Clinician recommends resting the right arm as much as possible."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "rest"
+    ]
+   }
+  },
+  {
+   "id": "n0103",
+   "name": "Clinician advises stopping tennis for the next four to six weeks.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Clinician advises stopping tennis for the next four to six weeks."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "stop tennis"
+    ]
+   }
+  },
+  {
+   "id": "n0104",
+   "name": "Clinician recommends avoiding repetitive stress in the right arm.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Clinician recommends avoiding repetitive stress in the right arm."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "right arm"
+    ]
+   }
+  },
+  {
+   "id": "n0105",
+   "name": "Clinician recommends icing the right elbow for twenty minutes at least three times per day.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Clinician recommends icing the right elbow for twenty minutes at least three times per day."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ice"
+    ]
+   }
+  },
+  {
+   "id": "n0106",
+   "name": "Clinician will provide a brace for the right forearm.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Clinician will provide a brace for the right forearm."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "brace"
+    ]
+   }
+  },
+  {
+   "id": "n0107",
+   "name": "Clinician prescribes ultram fifty milligrams once per day for elbow pain.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Clinician prescribes ultram fifty milligrams once per day for elbow pain."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "ultram"
+    ]
+   }
+  },
+  {
+   "id": "n0108",
+   "name": "Clinician plans to see Patient in follow-up in four weeks.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Clinician plans to see Patient in follow-up in four weeks."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "follow-up"
+    ]
+   }
+  },
+  {
+   "id": "n0109",
+   "name": "Patient's diabetes type two is slightly out of control.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Patient's diabetes type two is slightly out of control."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "diabetes type two"
+    ]
+   }
+  },
+  {
+   "id": "n0110",
+   "name": "Clinician increases metformin to one thousand milligrams twice per day.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Clinician increases metformin to one thousand milligrams twice per day."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "metformin"
+    ]
+   }
+  },
+  {
+   "id": "n0111",
+   "name": "Clinician orders a hemoglobin a1c level test.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Clinician orders a hemoglobin a1c level test."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "hemoglobin a1c"
+    ]
+   }
+  },
+  {
+   "id": "n0112",
+   "name": "Clinician orders a cbc blood test.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Clinician orders a cbc blood test."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "cbc"
+    ]
+   }
+  },
+  {
+   "id": "n0113",
+   "name": "Clinician orders a chem-12 blood test.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Clinician orders a chem-12 blood test."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "chem-12"
+    ]
+   }
+  },
+  {
+   "id": "n0114",
+   "name": "Clinician prescribes a refill of albuterol.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0051"
+   ],
+   "mentions": [
+    "Clinician prescribes a refill of albuterol."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "albuterol"
+    ]
+   }
+  },
+  {
+   "id": "n0115",
+   "name": "Patient feels like they are getting better with their tennis elbow.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0052"
+   ],
+   "mentions": [
+    "Patient feels like they are getting better with their tennis elbow."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "tennis elbow"
+    ]
+   }
+  },
+  {
+   "id": "n0116",
+   "name": "Patient acknowledges they are not young anymore.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0054"
+   ],
+   "mentions": [
+    "Patient acknowledges they are not young anymore."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "young"
+    ]
+   }
+  },
+  {
+   "id": "n0117",
+   "name": "Clinician advises Patient to take a break and ease back into being active.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "Clinician advises Patient to take a break and ease back into being active."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "active"
+    ]
+   }
+  },
+  {
+   "id": "n0118",
+   "name": "Next follow-up appointment is scheduled for four weeks.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "Next follow-up appointment is scheduled for four weeks."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "four weeks"
+    ]
+   }
+  },
+  {
+   "id": "n0119",
+   "name": "Clinician instructs Patient to report any other problems in the meantime.",
+   "type": "FINDING",
+   "turn_ids": [
+    "t0055"
+   ],
+   "mentions": [
+    "Clinician instructs Patient to report any other problems in the meantime."
+   ],
+   "finding": {
+    "basis": "stated",
+    "about": [
+     "problems"
+    ]
+   }
+  }
+ ],
+ "relations": [
+  {
+   "source": "n0001",
+   "target": "n0005",
+   "source_name": "patient",
+   "target_name": "diabetes type two",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0019",
+    "t0033",
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0006",
+   "source_name": "patient",
+   "target_name": "asthma",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0007",
+   "source_name": "patient",
+   "target_name": "tennis elbow",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0001",
+    "t0052"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0009",
+   "source_name": "patient",
+   "target_name": "tennis",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0019",
+    "t0020"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0017",
+   "source_name": "patient",
+   "target_name": "trauma",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0018",
+   "source_name": "patient",
+   "target_name": "falling",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0019",
+   "source_name": "patient",
+   "target_name": "pop",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0012",
+   "source_name": "patient",
+   "target_name": "eight",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0013",
+   "source_name": "patient",
+   "target_name": "three",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0014",
+   "source_name": "patient",
+   "target_name": "sharp pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0015",
+   "source_name": "patient",
+   "target_name": "stabbing pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0016",
+   "source_name": "patient",
+   "target_name": "shooting pain",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0023",
+   "source_name": "patient",
+   "target_name": "exercise",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0023",
+   "source_name": "patient",
+   "target_name": "exercise",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0024",
+   "source_name": "patient",
+   "target_name": "masters",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0024",
+    "t0026"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0026",
+   "source_name": "patient",
+   "target_name": "australia open",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0022"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0020",
+   "source_name": "patient",
+   "target_name": "ultram",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0021",
+   "source_name": "patient",
+   "target_name": "ibuprofen",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0022",
+   "source_name": "patient",
+   "target_name": "ice",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0027",
+   "source_name": "patient",
+   "target_name": "court",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0028",
+   "source_name": "patient",
+   "target_name": "course",
+   "relation": "has_activity",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0029",
+   "source_name": "patient",
+   "target_name": "check blood sugar",
+   "relation": "has_observation",
+   "evidence_turn_ids": [
+    "t0033",
+    "t0034"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0032",
+   "source_name": "patient",
+   "target_name": "metformin",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0037",
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0033",
+   "source_name": "patient",
+   "target_name": "flovent",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0034",
+   "source_name": "patient",
+   "target_name": "albuterol",
+   "relation": "has_medication",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0036",
+   "source_name": "patient",
+   "target_name": "gallbladder out",
+   "relation": "has_procedure",
+   "evidence_turn_ids": [
+    "t0043",
+    "t0044"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0037",
+   "source_name": "patient",
+   "target_name": "nurse",
+   "relation": "has_provider",
+   "evidence_turn_ids": [
+    "t0043",
+    "t0044"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0007",
+   "source_name": "patient",
+   "target_name": "tennis elbow",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0056",
+   "source_name": "patient",
+   "target_name": "mild acute intermittent asthma",
+   "relation": "has_condition",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0020",
+   "target": "n0007",
+   "source_name": "ultram",
+   "target_name": "tennis elbow",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0032",
+   "target": "n0005",
+   "source_name": "metformin",
+   "target_name": "diabetes type two",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0029",
+   "target": "n0005",
+   "source_name": "check blood sugar",
+   "target_name": "diabetes type two",
+   "relation": "monitors",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0053",
+   "target": "n0005",
+   "source_name": "hemoglobin a1c",
+   "target_name": "diabetes type two",
+   "relation": "monitors",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0054",
+   "target": "n0005",
+   "source_name": "cbc",
+   "target_name": "diabetes type two",
+   "relation": "monitors"
+  },
+  {
+   "source": "n0055",
+   "target": "n0005",
+   "source_name": "chem-12",
+   "target_name": "diabetes type two",
+   "relation": "monitors",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0033",
+   "target": "n0056",
+   "source_name": "flovent",
+   "target_name": "mild acute intermittent asthma",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0034",
+   "target": "n0056",
+   "source_name": "albuterol",
+   "target_name": "mild acute intermittent asthma",
+   "relation": "treats",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0007",
+   "source_name": "nurse",
+   "target_name": "tennis elbow",
+   "relation": "diagnosed",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0007",
+   "target": "n0037",
+   "source_name": "tennis elbow",
+   "target_name": "nurse",
+   "relation": "reported",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0047",
+   "source_name": "nurse",
+   "target_name": "rest",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0048",
+   "source_name": "nurse",
+   "target_name": "stop tennis",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0022",
+   "source_name": "nurse",
+   "target_name": "ice",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0049",
+   "source_name": "nurse",
+   "target_name": "brace",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0020",
+   "source_name": "nurse",
+   "target_name": "ultram",
+   "relation": "prescribed",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0020",
+   "target": "n0007",
+   "source_name": "ultram",
+   "target_name": "tennis elbow",
+   "relation": "indicated_for",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0050",
+   "source_name": "nurse",
+   "target_name": "follow-up",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0005",
+   "source_name": "nurse",
+   "target_name": "diabetes type two",
+   "relation": "diagnosed",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0005",
+   "target": "n0037",
+   "source_name": "diabetes type two",
+   "target_name": "nurse",
+   "relation": "reported",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0029",
+   "source_name": "nurse",
+   "target_name": "check blood sugar",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0053",
+   "source_name": "nurse",
+   "target_name": "hemoglobin a1c",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0054",
+   "source_name": "nurse",
+   "target_name": "cbc",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0055",
+   "source_name": "nurse",
+   "target_name": "chem-12",
+   "relation": "ordered_test",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0056",
+   "source_name": "nurse",
+   "target_name": "mild acute intermittent asthma",
+   "relation": "diagnosed",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0056",
+   "target": "n0037",
+   "source_name": "mild acute intermittent asthma",
+   "target_name": "nurse",
+   "relation": "reported",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0052",
+   "source_name": "nurse",
+   "target_name": "physical therapy referral",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0001",
+   "source_name": "nurse",
+   "target_name": "patient",
+   "relation": "evaluated_by",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0058",
+   "source_name": "patient",
+   "target_name": "active",
+   "relation": "denies_activity",
+   "evidence_turn_ids": [
+    "t0054"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0058",
+   "source_name": "nurse",
+   "target_name": "active",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0037",
+   "target": "n0059",
+   "source_name": "nurse",
+   "target_name": "four weeks",
+   "relation": "recommended",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0001",
+   "target": "n0040",
+   "source_name": "patient",
+   "target_name": "problems",
+   "relation": "has_symptom",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  }
+ ],
+ "meta": {
+  "n_segments": 7,
+  "n_entities_pre_merge": 71,
+  "n_nodes": 119,
+  "n_relations": 60,
+  "seconds": 309.8,
+  "n_findings": 60,
+  "n_findings_raw": 63,
+  "findings_prompt": "general"
+ },
+ "statement_edges": [
+  {
+   "source": "n0060",
+   "target": "n0001",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0002",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0003",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0004",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0060",
+   "target": "n0006",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0001"
+   ]
+  },
+  {
+   "source": "n0061",
+   "target": "n0007",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0061",
+   "target": "n0011",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0004"
+   ]
+  },
+  {
+   "source": "n0062",
+   "target": "n0008",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0012",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0064",
+   "target": "n0013",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0014",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0015",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0065",
+   "target": "n0016",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0012"
+   ]
+  },
+  {
+   "source": "n0066",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0066",
+   "target": "n0017",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0066",
+   "target": "n0018",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0066",
+   "target": "n0019",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0067",
+   "target": "n0020",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0067",
+   "target": "n0021",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0016"
+   ]
+  },
+  {
+   "source": "n0068",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0018"
+   ]
+  },
+  {
+   "source": "n0069",
+   "target": "n0005",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0070",
+   "target": "n0009",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0019"
+   ]
+  },
+  {
+   "source": "n0071",
+   "target": "n0029",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0034"
+   ]
+  },
+  {
+   "source": "n0072",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0037",
+    "t0038"
+   ]
+  },
+  {
+   "source": "n0073",
+   "target": "n0006",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0040"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0074",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0039"
+   ]
+  },
+  {
+   "source": "n0075",
+   "target": "n0035",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0041"
+   ]
+  },
+  {
+   "source": "n0076",
+   "target": "n0036",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0043"
+   ]
+  },
+  {
+   "source": "n0076",
+   "target": "n0037",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0043"
+   ]
+  },
+  {
+   "source": "n0077",
+   "target": "n0040",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0078",
+   "target": "n0040",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0079",
+   "target": "n0041",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0045"
+   ]
+  },
+  {
+   "source": "n0080",
+   "target": "n0042",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0081",
+   "target": "n0044",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0082",
+   "target": "n0045",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "n0083",
+   "target": "n0046",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": []
+  },
+  {
+   "source": "n0084",
+   "target": "n0007",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0085",
+   "target": "n0007",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0086",
+   "target": "n0047",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0087",
+   "target": "n0048",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0089",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0090",
+   "target": "n0049",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0091",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0092",
+   "target": "n0050",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0093",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0094",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0095",
+   "target": "n0029",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0096",
+   "target": "n0053",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0097",
+   "target": "n0054",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0098",
+   "target": "n0055",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0099",
+   "target": "n0056",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0100",
+   "target": "n0033",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0100",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0101",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0102",
+   "target": "n0047",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0103",
+   "target": "n0048",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0104",
+   "target": "n0041",
+   "relation": "about",
+   "match": "alias",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0105",
+   "target": "n0022",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0106",
+   "target": "n0049",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0107",
+   "target": "n0020",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0108",
+   "target": "n0050",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0109",
+   "target": "n0005",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0110",
+   "target": "n0032",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0111",
+   "target": "n0053",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0112",
+   "target": "n0054",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0113",
+   "target": "n0055",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0114",
+   "target": "n0034",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0051"
+   ]
+  },
+  {
+   "source": "n0115",
+   "target": "n0007",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0052"
+   ]
+  },
+  {
+   "source": "n0116",
+   "target": "n0057",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0054"
+   ]
+  },
+  {
+   "source": "n0117",
+   "target": "n0058",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0118",
+   "target": "n0059",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  },
+  {
+   "source": "n0119",
+   "target": "n0040",
+   "relation": "about",
+   "match": "exact",
+   "evidence_turn_ids": [
+    "t0055"
+   ]
+  }
+ ]
+}

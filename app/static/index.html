@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ScribeGraph: Leveraging Enhanced Knowledge Graphs for Automated Clinical Documentation in Ambient AI</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+:root{
+  --bg:#f5f7fb; --surface:#fff; --fg:#14213d; --muted:#5b6780; --line:#d9deea;
+  --navy:#003594; --navy-soft:#e6edfb; --gold:#e0a100; --gold-soft:#fff3cf; --bad:#c92a2a; --bad-soft:#ffe3e3; --good:#2b8a3e;
+  --display:"Space Grotesk",system-ui,sans-serif; --body:"IBM Plex Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 var(--body);display:flex;flex-direction:column}
+header{display:flex;flex-wrap:nowrap;gap:14px;align-items:center;padding:10px 18px;background:var(--surface);border-bottom:1px solid var(--line)}
+.brand{font-family:var(--display);font-weight:600;font-size:19px;min-width:0;flex:0 1 auto;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand small{font-family:var(--body);font-weight:400;font-size:13px;color:var(--muted);margin-left:8px}
+.tabs{display:flex;gap:4px;margin-left:auto}
+.tabs button{font:inherit;font-size:13.5px;border:0;background:none;color:var(--muted);padding:6px 12px;border-radius:8px;cursor:pointer}
+.tabs button.on{background:var(--navy-soft);color:var(--navy);font-weight:600}
+.ptools{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;justify-content:center;padding:8px 10px;border-bottom:1px solid var(--line);background:var(--bg)}
+.ptools select{max-width:230px}
+.ptools .f{font-size:12.5px}
+.ptools.one{gap:6px}   /* one row when it fits; wraps to a second row when zoomed or narrow */
+.ptools.one .seg button{padding:5px 8px;font-size:12.5px;white-space:nowrap}
+.ptools.one select{padding:5px 4px;font-size:12.5px}
+.ptools.one #ds{width:92px}
+.ptools.one #item{width:122px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+label.f{font-size:13px;color:var(--muted);display:flex;gap:6px;align-items:center}
+select{font:inherit;font-size:13px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg);max-width:290px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{font:inherit;font-size:13px;border:0;background:var(--surface);color:var(--fg);padding:5px 11px;cursor:pointer}
+.seg button.on{background:var(--navy);color:#fff;font-weight:600}
+.seg button:disabled,.seg button[aria-disabled="true"]{color:#b6bccb;cursor:not-allowed}
+#tip{position:fixed;z-index:50;max-width:260px;padding:6px 9px;border-radius:6px;background:#14213d;color:#fff;font-size:12px;line-height:1.35;pointer-events:none;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.chk{font-size:13px;display:flex;gap:5px;align-items:center;color:var(--muted)}
+.tag{font-size:11.5px;padding:2px 8px;border-radius:99px;background:var(--gold-soft);border:1px solid var(--gold);white-space:nowrap}
+main{flex:1;min-height:0;display:grid;grid-template-columns:1fr 6px 1.3fr 6px 1.15fr}
+.pane{min-width:0;min-height:0;display:flex;flex-direction:column;background:var(--surface)}
+.gutter{background:var(--line);cursor:col-resize;position:relative;touch-action:none}
+.gutter.h{cursor:row-resize;height:6px;flex:0 0 auto}
+.gutter::after{content:"";position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);width:2px;height:28px;border-left:1px dotted var(--muted);border-right:1px dotted var(--muted)}
+.gutter.h::after{width:28px;height:2px;border:0;border-top:1px dotted var(--muted);border-bottom:1px dotted var(--muted)}
+.gutter:hover,.gutter.drag{background:var(--gold)}
+body.resizing{user-select:none}
+body.resizing .cy{pointer-events:none}
+.pane h3{margin:0;padding:9px 14px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:8px}
+.scroll{overflow:auto;padding:10px 14px;flex:1}
+.turn{padding:5px 8px;border-radius:6px;border-left:3px solid transparent;cursor:pointer;font-size:13.5px}
+.turn i{font-style:normal;font-family:var(--mono);font-size:11px;color:var(--muted);margin-right:6px}
+.turn.hl{background:var(--gold-soft);border-left-color:var(--gold)}
+.turn.bad{background:var(--bad-soft);border-left-color:var(--bad)}
+.stack{flex:1;min-height:0;display:flex;flex-direction:column}
+.blk{flex:1;min-height:0;display:flex;flex-direction:column}
+.blk+.blk{border-top:3px solid var(--line)}
+.bh{padding:5px 14px;font-size:12px;font-weight:600;color:var(--navy);background:var(--navy-soft);display:flex;justify-content:space-between;gap:8px}
+.bh span{font-weight:400;color:var(--muted)}
+.cy{flex:1;min-height:200px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 10px;padding:7px 14px;border-top:1px solid var(--line);font-size:11.5px;color:var(--muted)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}
+.check{border-top:1px solid var(--line);padding:7px 14px;font-size:12.5px}
+.check button{font:inherit;font-size:12px;border:1px solid var(--line);background:var(--surface);border-radius:6px;padding:2px 8px;cursor:pointer;margin-left:6px}
+.unsup{max-height:150px;overflow:auto;margin-top:6px;display:grid;gap:3px}
+.unsup div{font-size:12px;padding:3px 6px;border-radius:5px;background:var(--bad-soft);cursor:pointer}
+.unsup div em{font-style:normal;color:var(--muted);font-family:var(--mono);font-size:10.5px;margin-right:6px}
+.note h4{margin:12px 0 4px;font-family:var(--display);font-size:12.5px;letter-spacing:.04em;color:var(--navy)}
+.note h4:first-child{margin-top:0}
+.note p{margin:0 0 6px}
+.sent{border-radius:4px;padding:1px 2px;cursor:pointer}
+.sent:hover{background:var(--navy-soft)}
+.sent.hl{background:var(--gold-soft)}
+.sent.nolink{color:var(--muted)}
+.gold{white-space:pre-wrap;font-size:13px}
+footer{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));align-content:start;background:var(--surface);overflow:auto;flex:0 0 auto}
+.stat{padding:8px 14px;border-right:1px solid var(--line);border-top:1px solid var(--line)}
+.stat .k{font-size:11px;color:var(--muted)}
+.stat .v{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:13.5px}
+.stat .v b{color:var(--navy)}
+.stat .v em{font-style:normal;font-size:10.5px;color:var(--muted)}
+.hint{font-size:12px;color:var(--muted)}
+#results,#about{flex:1;overflow:auto;padding:22px 18px}
+#results .wrap,#about .wrap{max-width:1040px;margin:0 auto;display:grid;gap:26px}
+#results h2,#about h2{font-family:var(--display);font-size:19px;margin:0 0 4px}
+#results p{margin:0 0 10px;color:var(--muted)}
+#about .wrap{max-width:820px;gap:22px}
+#about h1{font-family:var(--display);font-size:26px;margin:0}
+#about p,#about li{max-width:75ch}
+#about p{margin:0 0 8px}
+#about ol,#about ul{margin:0;padding-left:20px;display:grid;gap:5px}
+#about .lede{font-size:15.5px;color:var(--fg)}
+#about .muted{color:var(--muted)}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links>span{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:6px 12px;font-size:13.5px}
+.tw{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:7px 12px;text-align:right;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums;white-space:nowrap}
+th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}
+th{font-size:11.5px;color:var(--muted);font-weight:600;background:var(--bg)}
+td.win{font-weight:600;color:var(--navy)}
+tr:last-child td{border-bottom:0}
+.t1{font-size:13px}
+.t1 td.muted{color:var(--muted);font-size:12px;text-align:left!important;white-space:nowrap}
+.t1 th,.t1 td{padding:6px 10px}
+.t1 thead th{text-align:center}
+.t1 td{text-align:right!important}
+.t1 th.lbl,.t1 td.lbl{text-align:left!important;white-space:nowrap}
+.t1 td.lbl{vertical-align:top;color:var(--fg)}
+.t1 th.grp{font-size:12px;color:var(--fg);letter-spacing:.02em}
+.t1 .gl{border-left:1px solid var(--line)}
+.t1 .sg{background:rgba(0,53,148,.045)}
+.t1 tr.dstart td{border-top:2px solid var(--line)}
+.t1 tbody tr:first-child td{border-top:0}
+.t1 td.win{color:var(--navy);font-weight:600}
+[hidden]{display:none!important}
+/* live mode */
+.liveform{display:grid;gap:10px;padding:12px 14px;align-content:start;overflow:auto;flex:1}
+.liveform textarea{width:100%;min-height:260px;flex:1;font:13px/1.45 var(--mono);padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg);resize:vertical}
+.liveform .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.src{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13px;color:var(--muted)}
+.src select{max-width:190px;padding:6px 8px}
+.liveform .filebtn{padding:6px 12px}
+.filebtn{display:inline-flex;align-items:center;gap:6px}
+.filebtn svg{width:15px;height:15px;flex:none}
+.chip{display:inline-flex;align-items:center;gap:4px;font-size:12px;background:var(--navy-soft);color:var(--navy);border-radius:99px;padding:2px 2px 2px 10px;max-width:220px}
+.chip span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.liveform .chip button{border:0;background:none;color:inherit;padding:0 7px;font-size:15px;line-height:1.2;border-radius:99px}
+.dropwrap{position:relative;display:flex;flex-direction:column}
+.dropover{position:absolute;inset:0;display:none;align-items:center;justify-content:center;gap:8px;border:2px dashed var(--navy);border-radius:8px;background:rgba(230,237,251,.92);color:var(--navy);font-weight:600;pointer-events:none}
+.dropwrap.drag .dropover{display:flex}
+.liveform .warn.info{background:var(--gold-soft);color:var(--fg)}
+.liveform input.code{font:inherit;font-size:13px;width:150px;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg)}
+.codeerr{color:var(--bad);font-size:12.5px;font-weight:600}
+.okmsg{color:#2b8a3e;font-size:12.5px;font-weight:600}
+.runwith{border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--surface);display:grid;gap:8px}
+.runwith .rwhead{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.runwith .rwhead .k{font-size:12.5px;font-weight:600}
+.owngrid{display:grid;gap:8px;margin-top:8px}
+.owngrid label.f{display:grid;grid-template-columns:72px 1fr;align-items:center;gap:6px}
+.owngrid input[type=text],.owngrid input[type=password],.owngrid select{font:inherit;font-size:13px;width:100%;min-width:0;padding:5px 8px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg)}
+.owngrid .chk{font-size:12.5px;display:flex;gap:5px;align-items:center}
+.quota{font-size:12.5px;color:var(--muted)}.quota b{color:var(--fg)}.quota.out b{color:var(--bad)}
+.liveform button,.livebar button{font:inherit;font-size:13px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg);padding:5px 12px;cursor:pointer}
+.liveform button.stop{border-color:var(--bad);color:var(--bad);font-weight:600}
+.liveform button.run{background:var(--navy);border-color:var(--navy);color:#fff;font-weight:600}
+.liveform button:disabled{opacity:.5;cursor:not-allowed}
+.warn{font-size:12.5px;color:var(--bad);background:var(--bad-soft);border-radius:6px;padding:6px 9px}
+.livebar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;padding:7px 14px;border-bottom:1px solid var(--line);background:var(--gold-soft);font-size:12.5px}
+.prog{padding:12px 14px;display:grid;gap:8px;font-size:13px;border-bottom:1px solid var(--line)}
+.prog .bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden}
+.prog .bar i{display:block;height:100%;background:var(--navy);transition:width .3s}
+.prog .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:6px}
+.prog .steps span{font-size:12px;color:var(--muted)}
+.prog .steps b{color:var(--fg);font-variant-numeric:tabular-nums}
+.prog pre{margin:0;max-height:110px;overflow:auto;font:11.5px/1.4 var(--mono);color:var(--muted);background:var(--bg);border-radius:6px;padding:6px 8px}
+.empty{padding:16px 14px;color:var(--muted);font-size:13.5px}
+/* figure mode (?shot=1): stronger contrast and larger text for screenshots; normal view unchanged */
+body.shot.nobar footer,body.shot.nobar #hgut,body.shot #view,body.shot .tag{display:none!important}
+body.shot .legend,body.shot footer .stat:last-child{display:none!important}
+body.shot footer{grid-template-columns:repeat(6,1fr)}body.shot .stat{padding:7px 10px}
+body.shot .stat .v{font-size:14px}body.shot .stat .k{font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body.shot{--gold-soft:#ffe38f;--gold:#c98a00}
+body.shot .ptools.one{flex-wrap:nowrap;gap:4px;padding:8px 6px}
+body.shot .ptools.one .seg button{padding:4px 6px;font-size:12px}
+body.shot .ptools.one select{font-size:12px;padding:4px 2px}
+body.shot .ptools.one #ds{width:80px}
+body.shot .ptools.one #item{width:98px}
+body.shot .turn{font-size:15px}
+body.shot .turn.hl{border-left-width:5px}
+body.shot .note p,body.shot .note{font-size:15px}
+body.shot .sent.hl{box-shadow:inset 0 -2px 0 var(--gold)}
+body.shot .sent.nolink{color:var(--fg)}
+body.shot .greynote{display:none}
+body.shot .bh,body.shot .legend{font-size:13px}
+@media (max-width:700px){.brand small{display:none}header{flex-wrap:wrap}}
+@media (max-width:980px){main{grid-template-columns:1fr!important;overflow:auto}.gutter:not(.h){display:none}.pane{border-bottom:1px solid var(--line);max-height:75vh}.cy{min-height:340px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">ScribeGraph <small title="Leveraging enhanced knowledge graphs for automated clinical documentation in ambient AI">Leveraging enhanced knowledge graphs for automated clinical documentation in ambient AI</small></div>
+  <span class="tag" id="badge">Paper results · Qwen2.5-32B</span>
+  <nav class="tabs"><button data-tab="explore" class="on">Explore</button><button data-tab="results">Results</button><button data-tab="about">About</button></nav>
+</header>
+
+<main id="explore">
+  <section class="pane"><h3>Transcript <span id="tcount"></span></h3>
+    <div class="ptools one">
+      <div class="seg" id="mode" role="group" aria-label="Data source" hidden>
+        <button data-v="precomputed" class="on">Paper results</button><button data-v="live">Try your own</button>
+      </div>
+      <label class="f" for="ds" title="Data"><span class="sr">Data</span><select id="ds"></select></label>
+      <label class="f" for="item" title="Session"><span class="sr">Session</span><select id="item"></select></label>
+    </div>
+    <div class="scroll" id="turns"></div></section>
+  <div class="gutter" data-g="0" title="Drag to resize · double-click to reset"></div>
+  <section class="pane"><h3>Graph <span id="gcount"></span></h3>
+    <div class="ptools"><div class="seg" id="sys" role="group" aria-label="System"></div></div>
+    <div class="stack" id="graphs"></div></section>
+  <div class="gutter" data-g="1" title="Drag to resize · double-click to reset"></div>
+  <section class="pane"><h3>Note <span id="ncount"></span></h3>
+    <div class="ptools">
+      <div class="seg" id="arm" role="group" aria-label="Graph text used for the note">
+        <button data-v="rels" class="on">Nodes + relations</button><button data-v="nodes">Nodes only</button>
+      </div>
+      <div class="seg" id="view" role="group" aria-label="Note">
+        <button data-v="gen" class="on">Generated note</button><button data-v="gold">Reference note</button>
+      </div>
+    </div>
+    <div class="stack" id="notes"></div></section>
+</main>
+<div class="gutter h" id="hgut" title="Drag to resize · double-click to reset"></div>
+<footer id="stats"></footer>
+
+<section id="results" hidden><div class="wrap" id="rwrap"></div></section>
+
+<section id="about" hidden><div class="wrap">
+  <div>
+    <h1>About ScribeGraph</h1>
+    <p class="lede">ScribeGraph builds a clinical knowledge graph from a doctor–patient or therapist–patient conversation,
+    one short segment at a time, and writes the clinical note from that graph. Every node keeps the turns it came from,
+    so each line of the note can be traced back to the graph and to what was actually said.</p>
+    <p class="muted">How it works: the transcript is split into short segments; three LLM calls per segment extract entities,
+    relations and clinical statements, each linked to its turns; the segments are then integrated, synonyms are merged in one
+    more call, and nodes are typed. An encounter of S segments needs at most 3S+2 LLM calls.</p>
+    <p class="muted">Compared with the KOSMOS graph, it needs 1.2–4.7× fewer LLM calls and 6–31× fewer tokens to build the graph.
+    Its graph holds 4–20 points more of the reference note and is more faithful to the conversation (76–85% of graph items
+    supported by their cited turns, against 49–68%). Notes written from it reach higher F1 in all 24 comparisons, mainly
+    through higher recall (up to +18 points) with little or no loss in precision (ACI-Bench and Pitt-Bench results are on
+    the Results page).</p>
+  </div>
+  <div><h2>How to use it</h2><ol>
+    <li>Choose the data (ACI-Bench or the made-up rehab sessions) and a session.</li>
+    <li>Click a <b>note sentence</b>, a <b>graph node</b> or a <b>transcript turn</b>. Everything linked to it is highlighted in the other panes.</li>
+    <li>Switch between <b>ScribeGraph</b> and <b>KOSMOS</b>, or choose <b>Compare</b> to see the two graphs and notes together.
+      Turn relations on or off with <b>Nodes + relations / Nodes only</b>. ScribeGraph graphs also contain clinical statements (gold squares): short facts, each linked to the entities it is about.</li>
+    <li>On ACI-Bench, <b>Show unsupported</b> lists the graph items a judge model could not find in the cited turns, and the bar at the bottom
+      gives this encounter's coverage, faithfulness, LLM calls, tokens and note F1 for both systems. <b>Reference note</b> shows the human-written note.</li>
+    <li>Drag the dividers to resize the panes; double-click a divider to reset it.</li>
+  </ol></div>
+  <div><h2>The data</h2><ul>
+    <li><b>ACI-Bench test1</b>: 40 public, simulated general-medicine doctor–patient visits with expert-written reference notes, from Yim et al. (2023), <i>Scientific Data</i> 10:586, used under CC BY 4.0. Graphs and notes were built
+      with Qwen2.5-32B; scores for Qwen2.5-72B and Qwen3-235B are on the Results page.</li>
+    <li><b>Synthetic rehab sessions</b>: 4 made-up physical, occupational and speech therapy sessions. They contain no patient data and have no
+      reference note, so they have no scores. Both ScribeGraph and KOSMOS graphs and notes are shown, built from the same turns.
+      The authors wrote them with LLM assistance; their content is consistent with each discipline's practice framework (APTA Guide 4.0, AOTA, ASHA) and, for the post-stroke session, strategy training.</li>
+    <li>No real patient data is shown anywhere in this demo.</li>
+  </ul></div>
+  <div><h2>Good to know</h2><ul>
+    <li><b>Privacy</b>: do not enter real patient data in <b>Try your own</b>. Transcripts are processed by a third-party inference API (Hugging Face, or the provider of your API key) and are not stored by this demo. For protected health information, <a href="https://github.com/PittNAIL/scribegraph#run-it-locally" target="_blank" rel="noopener">run ScribeGraph locally</a> with your own model.</li>
+    <li><b>Paper results</b> are the precomputed runs reported in the paper, so they need no GPU. In <b>Try your own</b>, paste a conversation, load a .txt or .json file, or pick a sample, and the graph and notes are built on the spot. Run it with an <b>access code</b> (reviewers and invited users: our hosted model, 20 runs a day) or with your own <b>API key</b> (choose a provider; billed to your account; the key is not stored).</li>
+    <li>Links between note sentences and nodes are found by matching node names in the sentence, not by citations from the model, so a few are missed.</li>
+    <li>In Explore, LLM calls and tokens are counted per encounter for both systems (as reported by the model server); the Results page gives the paper's totals per dataset.</li>
+    <li>The pipeline calls any OpenAI-compatible endpoint, so it can run on a local model (vLLM or Ollama) and patient data never has to leave your machine.</li>
+  </ul></div>
+  <div><h2>Links</h2><div class="links">
+    <span>Code (MIT licence): <a href="https://github.com/PittNAIL/scribegraph" target="_blank" rel="noopener">github.com/PittNAIL/scribegraph</a></span><span>Run it yourself: see the README in the code repository</span>
+  </div></div>
+</div></section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/cytoscape/3.28.1/cytoscape.min.js"></script>
+<script>
+const TYPE_COLOR={PROBLEM:"#d9480f",MEDICATION:"#2b8a3e",LAB_TEST:"#1971c2",TEST_OR_MEASUREMENT:"#1971c2",PROCEDURE:"#7048e8",
+  ACTIVITY:"#0c8599",EQUIPMENT:"#5c940d",BODY_PART:"#c2255c",OBS_VALUE:"#1864ab",TIME:"#868e96",CARE_PLAN_OR_TIME:"#868e96",
+  PERSON_PATIENT:"#003594",PERSON_CLINICIAN:"#003594",PERSON:"#003594",DEMOGRAPHIC:"#495057",SOCIAL_OR_EXPOSURE:"#e67700",
+  VACCINE:"#99a1ad",CLINICAL_STATEMENT:"#e0a100",OTHER:"#adb5bd"};
+const METRICS=[["medcon","MedCon"],["factehr_gptoss","FactEHR · gpt-oss"]];   /* the paper's Table 1 metrics */
+const S={meta:null,d:null,ds:"aci",sys:"scribegraph",arm:"rels",view:"gen",cys:{},showUnsup:{}};
+const resizeCys=()=>Object.values(S.cys).forEach(c=>c.resize());
+const $=id=>document.getElementById(id);
+const pct=x=>x==null?"–":(100*x).toFixed(1);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const shortModel=m=>String(m||"").split("/").pop().split(":")[0];
+const fmt=n=>n==null?"–":Math.round(n).toLocaleString();
+
+async function init(){
+  S.meta=await (await fetch("/api/meta")).json();
+  if(S.meta.live&&S.meta.live.enabled)
+    S.meta.datasets.live={label:"Try your own",items:[],systems:[{key:"scribegraph",label:"ScribeGraph"}]};
+  $("ds").innerHTML=Object.entries(S.meta.datasets).filter(([k])=>k!=="live").map(([k,v])=>`<option value="${k}">${v.label}</option>`).join("");
+  if(S.meta.live&&S.meta.live.enabled){
+    $("mode").hidden=false;
+    $("mode").querySelectorAll("button").forEach(b=>b.onclick=()=>setMode(b.dataset.v));
+    if(S.meta.default_view==="live") S.ds="live";
+  }
+  $("ds").onchange=()=>{S.ds=$("ds").value; setupDataset(); load();};
+  $("item").onchange=load;
+  for(const g of ["arm","view"]) bindSeg(g,()=>g==="view"?render():load());
+  document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{
+    document.querySelectorAll(".tabs button").forEach(x=>x.classList.toggle("on",x===b));
+    const t=b.dataset.tab, r=t!=="explore"; $("explore").hidden=r; $("stats").hidden=r; $("hgut").hidden=r; $("badge").hidden=r;
+    $("results").hidden=t!=="results"; $("about").hidden=t!=="about";
+    if(!r) resizeCys();});
+  setupResize(); setupDataset(); renderResults(); await applyParams();
+}
+/* ---- resizable panes: drag the gutters; double-click resets; sizes remembered per browser ---- */
+const DEF_COLS=[1,1.3,1.15], MIN_PANE=180, MIN_FOOT=48;
+function store(k,v){try{v===undefined?localStorage.removeItem(k):localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function recall(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
+function setCols(c){$("explore").style.gridTemplateColumns=`${c[0]}fr 6px ${c[1]}fr 6px ${c[2]}fr`; resizeCys();}
+function setupResize(){
+  const main=$("explore"), panes=[...main.querySelectorAll(".pane")], foot=$("stats");
+  const saved=recall("sg_cols"); if(Array.isArray(saved)&&saved.length===3) setCols(saved);
+  const fh=recall("sg_foot"); if(fh) foot.style.height=fh+"px";
+  main.querySelectorAll(".gutter").forEach(g=>{
+    const i=+g.dataset.g;
+    g.onpointerdown=e=>{
+      e.preventDefault(); g.setPointerCapture(e.pointerId); g.classList.add("drag"); document.body.classList.add("resizing");
+      const w=panes.map(p=>p.getBoundingClientRect().width), x0=e.clientX;
+      g.onpointermove=ev=>{
+        const dx=Math.max(MIN_PANE-w[i],Math.min(w[i+1]-MIN_PANE,ev.clientX-x0));
+        const c=[...w]; c[i]+=dx; c[i+1]-=dx; setCols(c); S.cols=c;};
+      g.onpointerup=()=>{g.onpointermove=null; g.classList.remove("drag"); document.body.classList.remove("resizing"); S.cols&&store("sg_cols",S.cols);};
+    };
+    g.ondblclick=()=>{setCols(DEF_COLS); store("sg_cols");};
+  });
+  const h=$("hgut");
+  h.onpointerdown=e=>{
+    e.preventDefault(); h.setPointerCapture(e.pointerId); h.classList.add("drag"); document.body.classList.add("resizing");
+    const h0=foot.getBoundingClientRect().height, y0=e.clientY, maxH=window.innerHeight*0.6;
+    h.onpointermove=ev=>{foot.style.height=Math.max(MIN_FOOT,Math.min(maxH,h0-(ev.clientY-y0)))+"px"; resizeCys();};
+    h.onpointerup=()=>{h.onpointermove=null; h.classList.remove("drag"); document.body.classList.remove("resizing");
+      store("sg_foot",Math.round(foot.getBoundingClientRect().height));};
+  };
+  h.ondblclick=()=>{foot.style.height=""; store("sg_foot"); resizeCys();};
+}
+/* Small page-drawn tooltip for any element with data-tip (browser tooltips do not show reliably on these buttons). */
+(()=>{const t=document.createElement("div"); t.id="tip"; t.hidden=true; document.body.appendChild(t);
+  document.addEventListener("mouseover",e=>{const el=e.target.closest&&e.target.closest("[data-tip]");
+    if(!el){t.hidden=true; return;}
+    t.textContent=el.dataset.tip; t.hidden=false; const r=el.getBoundingClientRect(), w=t.offsetWidth;
+    t.style.left=Math.max(8,Math.min(innerWidth-w-8,r.left+r.width/2-w/2))+"px"; t.style.top=(r.bottom+6)+"px";});
+  document.addEventListener("scroll",()=>t.hidden=true,true);})();
+function bindSeg(g,cb){$(g).querySelectorAll("button").forEach(b=>b.onclick=()=>{if(b.disabled||b.getAttribute("aria-disabled")==="true")return;
+  $(g).querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b)); S[g]=b.dataset.v; cb();});}
+function setupDataset(){
+  const ds=S.meta.datasets[S.ds];
+  $("item").innerHTML=ds.items.map(i=>`<option value="${i.eid}">${esc(i.label)}</option>`).join("");
+  $("sys").innerHTML=ds.systems.map((s,i)=>`<button data-v="${s.key}" class="${i?"":"on"}">${s.label}</button>`).join("");
+  if(ds.systems.length>1) $("sys").innerHTML+=`<button data-v="split">Compare</button>`;
+  S.sys=ds.systems[0].key; bindSeg("sys",render);
+  const g=$("view").querySelector('[data-v="gold"]'), noRef=S.ds!=="aci";
+  g.disabled=false; g.setAttribute("aria-disabled",noRef?"true":"false");   /* not `disabled`: Chrome hides tooltips on disabled buttons */
+  /* tooltip on the button and its group: some browsers show no tooltip on a disabled button */
+  if(noRef) g.dataset.tip="No reference note: Reference notes exist only for ACI-Bench"; else delete g.dataset.tip;
+  $("item").parentElement.hidden=S.ds==="live";
+  $("ds").parentElement.hidden=S.ds==="live";
+  $("mode").querySelectorAll("button").forEach(b=>b.classList.toggle("on",(b.dataset.v==="live")===(S.ds==="live")));
+  $("badge").textContent=S.ds==="live"?(S.meta.live.mock?"Replay of recorded runs":`Running on ${shortModel(S.meta.live.model)}`):"Paper results · Qwen2.5-32B";
+  if(S.ds!=="aci"){S.view="gen"; $("view").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x.dataset.v==="gen"));}
+}
+async function load(){
+  if(S.ds==="live"){ liveShow(); return; }
+  const q=`arm=${S.arm}`;
+  S.d=await (await fetch(`/api/item/${S.ds}/${$("item").value}?${q}`)).json(); S.showUnsup={}; render();
+}
+function views(){return S.sys==="split"?Object.keys(S.d.systems):[S.sys]}
+function render(){
+  const d=S.d, vs=views();
+  $("tcount").textContent=d.turns.length+" turns";
+  $("turns").innerHTML=d.turns.map(t=>`<div class="turn" data-t="${t.turn_id}"><i>${t.turn_id.replace(/^t0*/,"")} ${t.speaker==="D"?"DR":"PT"}</i>${esc(t.text)}</div>`).join("");
+  $("turns").querySelectorAll(".turn").forEach(el=>el.onclick=()=>pickTurn(el.dataset.t));
+  if(S.ds==="live") $("turns").insertAdjacentHTML("afterbegin",`<div class="livebar"><span>${d.mock?"Replay of a recorded run (no model connected)":`Your run · ${esc(shortModel(d.model))} (paper results use Qwen2.5-32B)`}<span id="lbquota">${d.mock?"":quotaShort()}</span>${d.cost&&d.cost.graph_seconds!=null&&!d.mock?` · graph ${d.cost.graph_seconds}s, notes ${d.cost.note_seconds}s`:""}</span><button type="button" id="newrun">${d.mock?"Pick another sample":"Edit text / new run"}</button></div>`),
+    $("newrun").onclick=()=>{S.live.result=null; liveShow();};
+  $("gcount").textContent=vs.length>1?"comparing":"";
+  Object.values(S.cys).forEach(c=>c.destroy()); S.cys={};
+  $("graphs").innerHTML=vs.map(k=>{const s=d.systems[k], nf=s.nodes.filter(n=>n.type==="CLINICAL_STATEMENT").length;
+    return `<div class="blk" data-k="${k}"><div class="bh">${s.label}<span>${s.nodes.length-nf} entities · ${nf} statements · ${s.relations.length} relations</span></div>
+      <div class="cy"></div><div class="check"></div><div class="legend"></div></div>`}).join("");
+  vs.forEach(k=>{const blk=$("graphs").querySelector(`[data-k="${k}"]`); drawGraph(k,blk); renderCheck(k,blk);});
+  if(S.view==="gold"){
+    $("ncount").textContent="reference note (gold)";
+    $("notes").innerHTML=`<div class="blk"><div class="scroll"><div class="gold">${esc(d.gold_note)}</div></div></div>`;
+  }else{
+    $("ncount").textContent="";
+    $("notes").innerHTML=vs.map(k=>{const s=d.systems[k], st=s.note.stats; let i=0;
+      return `<div class="blk" data-k="${k}"><div class="bh">${s.label}<span data-tip="A sentence is linked when it names a graph node (by name or mention). The note model does not cite nodes, so some sentences get no link even if their content is in the graph.">${st.sentences_linked}/${st.sentences} sentences linked<span class="greynote"> · grey = no link found</span></span></div><div class="scroll note">`+
+        s.note.sections.map(sec=>(sec.header?`<h4>${esc(sec.header)}</h4>`:"")+"<p>"+sec.sentences.map(x=>
+          `<span class="sent${x.nodes.length?"":" nolink"}"${x.nodes.length?"":' data-tip="No graph node found in this sentence"'} data-k="${k}" data-i="${i++}" tabindex="0">${esc(x.text)}</span>`).join(" ")+"</p>").join("")+"</div></div>";}).join("");
+    $("notes").querySelectorAll(".sent").forEach(el=>{const k=el.dataset.k, i=+el.dataset.i, x=flatSents(k)[i];
+      const go=()=>hl({[k]:{nodes:x.nodes,sents:[i]}},x.turns); el.onclick=go; el.onkeydown=e=>{if(e.key==="Enter")go()};});
+  }
+  stats();
+}
+function drawGraph(k,blk){
+  const sys=S.d.systems[k];
+  const nodes=sys.nodes, ids=new Set(nodes.map(n=>n.id));
+  const bad=new Set((sys.faith||[]).filter(f=>!f.cited&&f.node).map(f=>f.node));
+  const edges=[...sys.relations.map(r=>({...r,kind:"rel"})),...(sys.statement_edges||[])].filter(r=>ids.has(r.source)&&ids.has(r.target));
+  const els=[...nodes.map(n=>({data:{id:n.id,label:n.type==="CLINICAL_STATEMENT"?"":n.name,full:n.name,color:TYPE_COLOR[n.type]||"#adb5bd"},
+      classes:(n.type==="CLINICAL_STATEMENT"?"statement":"")+(bad.has(n.id)?" unsup":"")})),
+    ...edges.map((r,i)=>({data:{id:"e"+i,source:r.source,target:r.target,label:r.relation},classes:r.kind}))];
+  const F=S.shot?{fs:12,sz:18,st:12,ec:"#9aa3bd",ew:1.6,dim:.55,near:1}:{fs:9,sz:14,st:9,ec:"#c5cbe0",ew:1,dim:.15,near:.65};
+  const cy=cytoscape({container:blk.querySelector(".cy"),elements:els,wheelSensitivity:.3,
+    layout:{name:"cose",animate:false,nodeRepulsion:12000,idealEdgeLength:60,padding:24,componentSpacing:60},
+    style:[{selector:"node",style:{"background-color":"data(color)",label:"data(label)","font-size":F.fs,"text-wrap":"wrap","text-max-width":110,width:F.sz,height:F.sz,color:"#0b1530","font-weight":S.shot?500:400,"text-valign":"bottom","text-margin-y":3}},
+      {selector:"node.statement",style:{shape:"round-rectangle",width:F.st,height:F.st}},
+      {selector:"node.unsup",style:{"border-width":2,"border-color":"#c92a2a","border-style":"dashed"}},
+      {selector:"edge",style:{width:F.ew,"line-color":F.ec,"target-arrow-color":F.ec,"target-arrow-shape":"triangle","curve-style":"bezier","arrow-scale":.6}},
+      {selector:"edge.statement",style:{"line-style":"dotted","target-arrow-shape":"none","line-color":"#ecd9a6"}},
+      {selector:"edge.show",style:{label:"data(label)","font-size":8,color:"#5b6780","line-color":"#e0a100","target-arrow-color":"#e0a100",width:2}},
+      {selector:"node.hl",style:{"border-width":3,"border-color":"#e0a100","border-style":"solid",width:F.sz+8,height:F.sz+8,"font-weight":700,"font-size":F.fs+2,"z-index":10,label:"data(full)"}},
+      {selector:".dim",style:{opacity:F.dim}},{selector:".near",style:{opacity:F.near}}]});
+  cy.on("tap","node",e=>pickNode(k,e.target.id()));
+  cy.on("tap",e=>{if(e.target===cy)clearHL()});
+  S.cys[k]=cy;
+  const types=[...new Set(nodes.map(n=>n.type))];
+  blk.querySelector(".legend").innerHTML=types.map(t=>`<span><i style="background:${TYPE_COLOR[t]||"#adb5bd"};${t==="CLINICAL_STATEMENT"?"border-radius:2px":""}"></i>${t==="CLINICAL_STATEMENT"?"CLINICAL STATEMENT":t}</span>`).join("")+
+    (bad.size?`<span><i style="background:#fff;border:2px dashed #c92a2a"></i>not supported by cited turns</span>`:"");
+}
+function renderCheck(k,blk){
+  const f=S.d.systems[k].faith, box=blk.querySelector(".check");
+  if(!f||!f.length){ box.innerHTML=`<span class="hint">${S.ds==="aci"?"No faithfulness check for this graph.":S.ds==="live"?"Your run: no faithfulness check or scores (no reference note).":"Made-up session: no faithfulness check or scores (no reference note)."}</span>`; return; }
+  const ok=f.filter(x=>x.cited).length, any=f.filter(x=>x.any).length, bad=f.filter(x=>!x.cited), open=S.showUnsup[k];
+  box.innerHTML=`Faithfulness (Llama-3.3-70B judge): <b>${ok}/${f.length}</b> items supported by their cited turns, ${any}/${f.length} by the whole transcript.`+
+    `<button>${open?"Hide":"Show"} ${bad.length} unsupported</button>`+
+    (open?`<div class="unsup">${bad.map((x,i)=>`<div data-i="${i}"><em>${x.kind}</em>${esc(x.text)}</div>`).join("")}</div>`:"");
+  box.querySelector("button").onclick=()=>{S.showUnsup[k]=!open; renderCheck(k,blk);};
+  box.querySelectorAll(".unsup div").forEach(el=>el.onclick=()=>{const x=bad[+el.dataset.i];
+    hl({[k]:{nodes:x.node?[x.node]:[],sents:[]}},x.turns); x.turns.forEach(t=>{const e=document.querySelector(`.turn[data-t="${t}"]`); e&&e.classList.add("bad");});});
+}
+function clearHL(){
+  document.querySelectorAll(".hl,.bad").forEach(e=>e.classList.remove("hl","bad"));
+  Object.values(S.cys).forEach(c=>c.elements().removeClass("hl dim show near"));
+}
+/* spec: {systemKey: {nodes:[ids], sents:[sentence indexes]}}; turns: transcript turn ids */
+function hl(spec,turns){
+  clearHL();
+  for(const [k,v] of Object.entries(spec)){
+    const cy=S.cys[k]; if(!cy) continue;
+    const sel=cy.collection(v.nodes.map(id=>cy.getElementById(id)).filter(x=>x.length));
+    if(sel.length){cy.elements().addClass("dim"); sel.removeClass("dim").addClass("hl");
+      sel.connectedEdges().filter(e=>sel.contains(e.source())&&sel.contains(e.target())).removeClass("dim").addClass("show");
+      const view=sel.closedNeighborhood(); view.not(sel).removeClass("dim").addClass("near"); if(S.shot){cy.resize(); const comp=cy.elements().components().filter(c=>c.intersection(sel).length).reduce((acc,c)=>acc.union(c),cy.collection());
+        cy.fit(comp.nodes().length>60?view:comp, comp.nodes().length>60?80:24);
+        if(S.shotZoom){cy.zoom(S.shotZoom); cy.center(sel);}   /* ?zoom=1.4: fixed zoom on the selection (paper figure) */
+        /* the box grows once fonts and the page settle: refit a few times so the canvas fills it */
+        const refit=()=>{ cy.resize(); if(S.shotZoom){cy.zoom(S.shotZoom); cy.center(sel);} };
+        [600,1500,3000].forEach(t=>setTimeout(refit,t)); if(document.fonts) document.fonts.ready.then(()=>setTimeout(refit,100));
+        if(window.ResizeObserver) new ResizeObserver(refit).observe(cy.container());}
+      else cy.fit(view,50);
+      if(!S.shot&&cy.zoom()>1.3){cy.zoom(1.3); cy.center(view);}}
+    let firstS=null;
+    (v.sents||[]).forEach(i=>{const el=document.querySelector(`.sent[data-k="${k}"][data-i="${i}"]`); if(el){el.classList.add("hl"); firstS=firstS||el;}});
+    firstS&&firstS.scrollIntoView({block:"nearest",behavior:"smooth"});
+  }
+  let first=null;
+  turns.forEach(t=>{const el=document.querySelector(`.turn[data-t="${t}"]`); if(el){el.classList.add("hl"); first=first||el;}});
+  first&&first.scrollIntoView({block:"nearest",behavior:"smooth"});
+}
+function flatSents(k){return S.d.systems[k].note.sections.flatMap(s=>s.sentences)}
+function pickNode(k,id){
+  const sys=S.d.systems[k], n=sys.nodes.find(x=>x.id===id); if(!n) return;
+  const about=sys.statement_edges.filter(e=>e.source===id).map(e=>e.target);
+  const idx=flatSents(k).map((s,i)=>(s.nodes.includes(id)||about.some(a=>s.nodes.includes(a)))?i:-1).filter(i=>i>=0);
+  hl({[k]:{nodes:[id,...about],sents:idx}},n.turn_ids||[]);
+}
+function pickTurn(t){
+  const spec={};
+  for(const k of views()){const sys=S.d.systems[k];
+    spec[k]={nodes:sys.nodes.filter(n=>(n.turn_ids||[]).includes(t)).map(n=>n.id),
+             sents:flatSents(k).map((s,i)=>s.turns.includes(t)?i:-1).filter(i=>i>=0)};}
+  hl(spec,[t]);
+}
+/* link parameters, e.g. ?ds=synthetic&item=synth_PT_hip&sys=split&arm=nodes&view=gold&pick=node:n0005|turn:t0012&tab=results */
+async function applyParams(){
+  const p=new URLSearchParams(location.search);
+  if(p.get("shot")==="1"){S.shot=true; S.shotZoom=parseFloat(p.get("zoom"))||null; document.body.classList.add("shot"); if(p.get("ds")==="synthetic"||p.get("bar")==="0") document.body.classList.add("nobar");}
+  const seg=(g,v)=>{const b=$(g).querySelector(`[data-v="${v}"]`); if(b&&!b.disabled&&b.getAttribute("aria-disabled")!=="true"){$(g).querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b)); S[g]=v;}};
+  if(p.get("mode")==="precomputed"&&S.ds==="live"){S.ds="aci"; setupDataset();}
+  if(p.get("mode")==="live"&&S.meta.datasets.live){S.ds="live"; setupDataset();}
+  if(p.get("ds")&&S.meta.datasets[p.get("ds")]){S.ds=p.get("ds"); if(S.ds!=="live") $("ds").value=S.ds; setupDataset();}
+  if(p.get("item")) $("item").value=p.get("item");
+  for(const g of ["sys","arm","view"]) if(p.get(g)) seg(g,p.get(g));
+  await load();
+  const pick=p.get("pick");
+  if(pick){const [kind,id]=pick.split(":"); await new Promise(r=>setTimeout(r,60)); resizeCys();
+    kind==="turn"?pickTurn(id):pickNode(views()[0],id);}
+  if(S.ds==="live"&&p.get("job")){S.live.job=p.get("job"); liveShow(); livePoll();}
+  if(S.ds==="live"&&p.get("sample")!=null){const x=S.meta.live.samples[+p.get("sample")];
+    if(x){S.live.text=x.text; S.live.kind=x.kind; liveShow(); if(p.get("run")==="1") liveRun();}}
+  const tb=document.querySelector(`.tabs [data-tab="${p.get("tab")}"]`); if(tb) tb.click();
+}
+function stats(){
+  /* Figure 3's graph metrics (coverage, faithfulness, LLM calls, tokens) plus Table 1's note F1s, where available. */
+  const d=S.d, cell=(k,v)=>`<div class="stat"><div class="k">${k}</div><div class="v">${v}</div></div>`;
+  if(S.ds==="live"){
+    /* Graph and notes counted separately: the graph count is comparable to the paper (3 per segment + 1 merge; the
+       paper's extra turn-splitting call is skipped because pasted text already has turns). */
+    const c=d.cost||{}, gc=c.graph_calls??c.calls, gt=(c.graph_prompt_tokens??c.prompt_tokens??0)+(c.graph_completion_tokens??c.completion_tokens??0);
+    const nc=d.mock||c.calls==null||gc==null?null:c.calls-gc, nt=d.mock?null:(c.prompt_tokens||0)+(c.completion_tokens||0)-gt;
+    $("stats").innerHTML=cell("LLM calls ↓ (this run)",`<b>${gc??"–"}</b> graph${nc!=null?` + ${nc} notes`:""} <em>graph: 3 per segment + 1 merge</em>`)+
+      cell("Tokens ↓ (this run)",`<b>${fmt(gt)}</b> graph${nt!=null?` + ${fmt(nt)} notes`:""}`)+
+      (c.json_failures?cell("Invalid JSON",`<b style="color:var(--bad)">${c.json_failures}</b> of ${c.calls} calls <em>${c.json_failures/Math.max(1,c.calls)>0.2?"many failed: try an instruct model":"retried once each"}</em>`):"")+
+      cell("",d.mock?"<em>mock: replayed sample, recorded cost</em>":"<em>the paper's graph count (3S+2) also includes a turn-splitting call; it is skipped here because your text already has turns. Coverage, faithfulness and note scores need a reference note and a judge</em>");
+    return;
+  }
+  if(S.ds!=="aci"){
+    const u=(d.systems.scribegraph.meta||{}).usage||{};
+    $("stats").innerHTML=cell("LLM calls ↓",`<b>${u.calls??"–"}</b> / –`)+
+      cell("Tokens ↓",`<b>${fmt(u.calls?(u.prompt_tokens||0)+(u.completion_tokens||0):null)}</b> / –`)+
+      cell("","<em>ScribeGraph / KOSMOS (KOSMOS cost not logged here) · made-up session: no reference note or judge, so no coverage, faithfulness or scores</em>");
+    return;
+  }
+  const c=d.cost, gm=d.graph_metrics||{}, G=gm.scribegraph||{}, K=gm.kosmos||{}, sg=d.systems.scribegraph, ko=d.systems.kosmos, SG=c.ScribeGraph;
+  let h=cell("Coverage ↑",`<b>${pct(G.coverage)}</b> / ${pct(K.coverage)}`)+
+    cell("Faithfulness ↑",`<b>${pct(G.faithful)}</b> / ${pct(K.faithful)}`)+
+    cell("LLM calls ↓",`<b>${SG.calls+1}</b> / ${c.KOSMOS.llm_calls_logged}`)+   /* +1: the turn-splitting call shared with KOSMOS (3S+2) */
+    cell("Tokens ↓",`<b>${fmt(G.tokens)}</b> / ${fmt(K.tokens)}`);
+  for(const [k,l] of METRICS) h+=cell(l+" F1 ↑",`<b>${pct(sg.scores?.[k]?.f1)}</b> / ${pct(ko.scores?.[k]?.f1)}`);
+  $("stats").innerHTML=h+cell("","<em>ScribeGraph / KOSMOS · this encounter</em>");
+}
+function renderResults(){
+  const T=S.meta.table1, f=x=>x.toFixed(1);
+  /* Table 1 of the paper: Data and Model cells span their rows; ScribeGraph columns lightly tinted. */
+  const grp=(k,sg)=>{const kb=k[2]>sg[2], sb=sg[2]>k[2];
+    return k.map((v,i)=>`<td class="${i===0?"gl":""}${i===2&&kb?" win":""}">${f(v)}</td>`).join("")+
+           sg.map((v,i)=>`<td class="sg${i===2&&sb?" win":""}">${f(v)}</td>`).join("");};
+  const span={}; T.rows.forEach(r=>{span[r.data]=(span[r.data]||0)+1; span[r.data+r.model]=(span[r.data+r.model]||0)+1;});
+  let rows="", seenD=new Set(), seenM=new Set();
+  for(const r of T.rows){
+    const dK=r.data, mK=r.data+r.model, newD=!seenD.has(dK), newM=!seenM.has(mK); seenD.add(dK); seenM.add(mK);
+    rows+=`<tr class="${newD?"dstart":newM?"mstart":""}">`+
+      (newD?`<td rowspan="${span[dK]}" class="lbl">${r.data==="ACI"?"ACI-Bench":"Pitt-Bench"}</td>`:"")+
+      (newM?`<td rowspan="${span[mK]}" class="lbl">${r.model}</td>`:"")+
+      `<td class="lbl">${r.graph}</td>${grp(r.medcon.kosmos,r.medcon.scribegraph)}${grp(r.factehr.kosmos,r.factehr.scribegraph)}</tr>`;
+  }
+  const sys2=`<th colspan="3" class="gl">KOSMOS</th><th colspan="3" class="sg">ScribeGraph</th>`;
+  const prf=`<th class="gl">P</th><th>R</th><th>F1</th><th class="sg">P</th><th class="sg">R</th><th class="sg">F1</th>`;
+  $("rwrap").innerHTML=`
+  ${fig3Html()}
+  <div><h2>Note quality</h2>
+  <p>Table 1 of the paper. Notes written from the graph alone on ACI-Bench test 1 (40 encounters) and Pitt-Bench (45 private
+  therapy sessions; scores only). The same model (Qwen2.5-32B, Qwen2.5-72B or Qwen3-235B) builds the graph and writes the note. MedCon: UMLS concept overlap with
+  the reference note. FactEHR: fact-level overlap, gpt-oss-20B judge. Bold: higher F1 of the pair.</p>
+  <div class="tw"><table class="t1">
+    <thead>
+      <tr><th rowspan="3" class="lbl">Data</th><th rowspan="3" class="lbl">Model</th><th rowspan="3" class="lbl">Graph</th>
+          <th colspan="6" class="gl grp">MedCon</th><th colspan="6" class="gl grp">FactEHR (gpt-oss-20B)</th></tr>
+      <tr>${sys2}${sys2}</tr>
+      <tr>${prf}${prf}</tr>
+    </thead><tbody>${rows}</tbody></table></div></div>
+`;
+}
+/* Figure 3 of the paper as a table: graph quality and build cost, KOSMOS -> ScribeGraph, both datasets, three models. */
+function fig3Html(){
+  const F=S.meta.fig3; if(!F||!F.rows) return "";
+  const n=v=>v.toLocaleString(), pair=(k,s,fmtv,gain)=>`<td>${fmtv(k)}</td><td class="win">${fmtv(s)}</td><td class="muted">${gain}</td>`;
+  let last="";
+  const rows=F.rows.map(r=>{const d=r.data===last?"":r.data; last=r.data;
+    return `<tr><td class="lbl">${d}</td><td class="lbl">${r.model}</td>
+      ${pair(r.coverage.kosmos,r.coverage.scribegraph,v=>v.toFixed(1),`+${(r.coverage.scribegraph-r.coverage.kosmos).toFixed(1)}`)}
+      ${pair(r.faithfulness.kosmos,r.faithfulness.scribegraph,v=>v,`+${r.faithfulness.scribegraph-r.faithfulness.kosmos}`)}
+      ${pair(r.calls.kosmos,r.calls.scribegraph,n,`${(r.calls.kosmos/r.calls.scribegraph).toFixed(1)}× fewer`)}
+      ${pair(r.tokens_m.kosmos,r.tokens_m.scribegraph,v=>v<10?v.toFixed(2):v.toFixed(1),`${(r.tokens_m.kosmos/r.tokens_m.scribegraph).toFixed(1)}× fewer`)}</tr>`;}).join("");
+  const h=t=>`<th colspan="3" class="gl grp">${t}</th>`, sub=`<th class="gl">KOSMOS</th><th>ScribeGraph</th><th></th>`;
+  return `<div><h2>Graph quality and cost</h2>
+  <p>Figure 3 of the paper. Coverage: share of the reference note's concepts that the graph holds (MedCon recall of the graph text).
+  Faithfulness: share of graph items supported by the turns they cite (Llama-3.3-70B judge). LLM calls and tokens: totals to
+  build all graphs of the dataset (40 ACI-Bench and 45 Pitt-Bench encounters); the same model builds both systems' graphs.</p>
+  <div class="tw"><table class="t1"><thead>
+    <tr><th rowspan="2" class="lbl">Data</th><th rowspan="2" class="lbl">Model</th>${h("Coverage % ↑")}${h("Faithfulness % ↑")}${h("LLM calls ↓")}${h("Tokens, millions ↓")}</tr>
+    <tr>${sub}${sub}${sub}${sub}</tr></thead><tbody>${rows}</tbody></table></div></div>`;
+}
+/* ---------------- live mode ---------------- */
+function setMode(m){
+  if(m==="live"){ if(S.ds!=="live"){ S.lastDs=S.ds; S.ds="live"; } }
+  else { S.ds=S.lastDs&&S.lastDs!=="live"?S.lastDs:"aci"; $("ds").value=S.ds; }
+  setupDataset(); load();
+}
+function readFile(file){
+  /* .txt / .md: used as-is. .json: a list of turns [{speaker,text}], {"turns":[...]}, or {"dialogue":"..."} */
+  if(!file) return;
+  if(file.size>2e6){ S.live.error="That file is too large (over 2 MB)."; liveShow(); return; }
+  const r=new FileReader();
+  r.onload=()=>{
+    let t=String(r.result||"");
+    if(/\.json$/i.test(file.name)){
+      try{
+        const j=JSON.parse(t), turns=Array.isArray(j)?j:(j.turns||null);
+        if(turns) t=turns.map(x=>`[${/^p/i.test(x.speaker||x.role||"")?"patient":"doctor"}] ${x.text||x.content||""}`).join("\n");
+        else if(typeof j.dialogue==="string") t=j.dialogue;
+        else throw new Error("no turns");
+      }catch(e){ S.live.error="Could not read that JSON file: expected a list of turns with speaker and text."; liveShow(); return; }
+    }
+    S.live.text=t; S.live.error=null; S.live.runErr=null; S.live.fileName=file.name; liveShow();
+  };
+  r.onerror=()=>{ S.live.error="Could not read that file."; liveShow(); };
+  r.readAsText(file);
+}
+S.live={text:"",kind:"visit",job:null,timer:null,result:null,error:null,partialN:0,cy:null,quota:null};
+/* Per-viewer conveniences only (the server keeps the real counts): a random viewer id and the last access code. */
+const kv={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const CID=kv.get("sg_cid")||(()=>{const v=Math.random().toString(36).slice(2)+Date.now().toString(36); kv.set("sg_cid",v); return v;})();
+async function quotaLoad(){
+  try{ S.live.quota=await (await fetch(`/api/live/quota?cid=${encodeURIComponent(CID)}`)).json(); }catch(e){ return; }
+  const el=$("lquota"); if(el) el.outerHTML=quotaHtml();
+  const lb=$("lbquota"); if(lb) lb.textContent=quotaShort();
+}
+/* "Use my own model": provider, model and key are kept in the page; the key is saved in this browser only if the
+   viewer ticks "Remember", and is sent only with their own runs (never stored on the server). */
+S.live.own=(()=>{let o={}; try{o=JSON.parse(kv.get("sg_own")||"{}")||{}}catch(e){}
+  return {provider:o.provider||"",base_url:o.base_url??null,model:o.model??null,key:o.remember?(o.key||""):"",remember:!!o.remember,test:null};})();
+S.live.runWith=null;   /* "ours" (our model, access code) or "own" (visitor's API key); chosen on first show */
+function runWith(){
+  const L=S.live, info=S.meta.live||{};
+  if(!info.own_model) return "ours";
+  if(!L.runWith) L.runWith=kv.get("sg_code")?"ours":(info.default_run_with==="key"?"own":"ours");
+  return L.runWith;
+}
+function ownOn(){ return !!(S.meta.live&&S.meta.live.own_model&&runWith()==="own"); }
+function contactTxt(){ const c=(S.live.quota&&S.live.quota.contact)||""; return c?` at ${esc(c)}`:""; }
+function ownSave(){ const o=S.live.own; kv.set("sg_own",JSON.stringify({provider:o.provider,base_url:o.base_url,model:o.model,remember:o.remember,key:o.remember?o.key:""})); }
+function ownPreset(){ return (S.meta.live.providers||[]).find(p=>p.id===S.live.own.provider)||{}; }
+function ownHtml(){
+  const o=S.live.own, P=S.meta.live.providers||[], pr=ownPreset();
+  if(o.provider&&o.base_url==null) o.base_url=pr.base_url||""; if(o.provider&&o.model==null) o.model=pr.model||"";
+  const t=o.test;
+  const prov=`<label class="f">Provider <select id="oprov"><option value=""${o.provider?"":" selected"} disabled>Choose a provider…</option>${P.map(p=>`<option value="${p.id}"${p.id===o.provider?" selected":""}>${esc(p.label)}</option>`).join("")}</select></label>`;
+  if(!o.provider) return `<div class="owngrid" id="lown">${prov}<div class="hint">Use your own key with any of these providers; runs then have no daily limit.</div></div>`;
+  return `<div class="owngrid" id="lown">${prov}
+    ${o.provider==="custom"?`<label class="f">Address <input type="text" id="ourl" spellcheck="false" placeholder="https://…/v1" value="${esc(o.base_url)}"></label>`:""}
+    <label class="f">Model <input type="text" id="omodel" spellcheck="false" placeholder="model name" value="${esc(o.model)}"></label>
+    <label class="f">API key <input type="password" id="okey" autocomplete="off" spellcheck="false" placeholder="${pr.key_url?"your key":"your key (if needed)"}" value="${esc(o.key)}"></label>
+    <div class="row"><label class="chk"><input type="checkbox" id="orem"${o.remember?" checked":""}> Remember on this browser</label>
+      <button type="button" id="otest">Test</button>${t?`<span class="${t.ok?"okmsg":"codeerr"}">${esc(t.msg)}</span>`:""}
+      ${pr.key_url?`<a class="hint" href="${esc(pr.key_url)}" target="_blank" rel="noopener">Get a key</a>`:""}</div>
+    <div class="hint">Your key is sent only with your runs, over HTTPS, and is not stored on our server. Our prompts were tuned on Qwen2.5; other models may give weaker graphs.</div>
+  </div>`;
+}
+/* "Run with": our model (access code, daily limits) or the visitor's own API key. Same page for everyone. */
+function runWithHtml(){
+  const L=S.live, info=S.meta.live, q=L.quota, rw=runWith(), needCode=!!(q&&q.enabled&&q.code_required);
+  const tabs=info.own_model?`<div class="seg" id="lrw" role="group" aria-label="Run with">
+      <button type="button" data-v="ours" class="${rw==="ours"?"on":""}">${needCode?"Access code":"Hosted model"}</button><button type="button" data-v="own" class="${rw==="own"?"on":""}">API key</button></div>`:"";
+  const ours=needCode?`<div class="row"><label class="f" for="lcode">Access code <input class="code" id="lcode" type="password" autocomplete="off" spellcheck="false" placeholder="access code" value="${esc(L.code??kv.get("sg_code")??"")}"></label>${L.codeErr?`<span class="codeerr">${esc(L.codeErr)}</span>`:""}</div>
+      <div class="hint">For reviewers and invited users; runs on ${esc(shortModel(info.model))}. No code? Ask the authors${contactTxt()}${info.own_model?", or use an API key":""}.</div>`
+    :`<div class="hint">Runs on ${esc(shortModel(info.model))}.</div>`;
+  return `<div class="runwith"><div class="rwhead"><span class="k">Run with</span>${tabs}</div>
+    ${rw==="own"?ownHtml():ours}</div>`;
+}
+function ownBind(){
+  if($("lrw")) $("lrw").querySelectorAll("button").forEach(b=>b.onclick=()=>{ if(S.live.runWith===b.dataset.v) return; S.live.runWith=b.dataset.v; S.live.codeErr=null; S.live.error=null; liveShow(); });
+  if($("lbrowse")) $("lbrowse").onclick=e=>{ e.preventDefault(); setMode("precomputed"); };
+  const o=S.live.own, d=$("lown"); if(!d) return;
+  $("oprov").onchange=e=>{ o.provider=e.target.value; const pr=ownPreset(); o.base_url=pr.base_url||""; o.model=pr.model||""; o.test=null; ownSave(); liveShow(); };
+  if(!o.provider) return;
+  if($("ourl")) $("ourl").oninput=e=>{ o.base_url=e.target.value; ownSave(); };
+  $("omodel").oninput=e=>{ o.model=e.target.value; ownSave(); };
+  $("okey").oninput=e=>{ o.key=e.target.value; ownSave(); };
+  $("orem").onchange=e=>{ o.remember=e.target.checked; ownSave(); };
+  $("otest").onclick=async()=>{ o.test={ok:true,msg:"Testing…"}; liveShow();
+    try{ const r=await fetch("/api/live/test",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({own:{base_url:o.base_url,model:o.model,key:o.key}})});
+      const j=await r.json().catch(()=>({})); o.test=r.ok?{ok:true,msg:"Works"}:{ok:false,msg:j.detail||`Failed (${r.status})`};
+    }catch(e){ o.test={ok:false,msg:"Could not reach the server"}; }
+    if(S.ds==="live"&&!S.live.result) liveShow(); };
+}
+function quotaHtml(){
+  if(ownOn()) return `<div class="quota" id="lquota">No daily limit with your own key</div>`;
+  const q=S.live.quota; if(!q||!q.enabled) return `<div id="lquota"></div>`;
+  const you=q.left!=null?`Your runs today: <b>${q.used} of ${q.per_viewer}</b> used, <b>${q.left}</b> left`:"";
+  const all=q.day_left!=null?`All users: <b>${q.day_used} of ${q.per_day}</b> used today`:"";
+  const out=(q.left===0)||(q.day_left===0);
+  return `<div class="quota${out?" out":""}" id="lquota">${[you,all].filter(Boolean).join(" · ")}${out?` · limit reached${q.contact?` (please contact the authors at ${esc(q.contact)})`:""}; resets at midnight UTC`:""}</div>`;
+}
+function quotaShort(){ const q=S.live.quota; return q&&q.enabled&&q.left!=null?` · ${q.left} of ${q.per_viewer} runs left today`:""; }
+/* Try your own: the ScribeGraph button is greyed out (with a tooltip) until a run has produced a graph. */
+function liveSysState(){
+  const b=$("sys")&&$("sys").querySelector('[data-v="scribegraph"]'); if(!b) return;
+  const none=!S.live.result;
+  b.setAttribute("aria-disabled",none?"true":"false"); b.classList.toggle("on",!none);
+  if(none) b.dataset.tip="No graph yet: build one from your text first"; else delete b.dataset.tip;
+}
+function liveShow(){
+  const L=S.live; liveSysState();
+  if(L.result){ S.d=liveAdapt(L.result); render(); return; }
+  Object.values(S.cys).forEach(c=>c.destroy()); S.cys={};
+  const info=S.meta.live, running=!!L.job, mock=!!info.mock;
+  if(mock&&!L.text&&info.samples.length){ L.text=info.samples[0].text; L.kind=info.samples[0].kind; }
+  $("tcount").textContent=mock?"pick a sample":"paste a transcript";
+  $("turns").innerHTML=`<div class="liveform">
+    ${mock?`<div class="warn info">Replay mode: no model is connected, so this replays a recorded ScribeGraph run on one of the made-up sample sessions. Running your own text needs a model (see the README).</div>`
+      :`<div class="warn" data-tip="Transcripts are processed by a third-party inference API (Hugging Face, or the provider of your API key) and are not stored by this demo. For protected health information, run ScribeGraph locally with your own model.">Do not paste real patient data. Text is sent to the model shown below and is not stored.</div>
+        <div class="hint">Just browsing? <a href="#" id="lbrowse">Paper results</a> need no key.</div>`}
+    <div class="row"${mock?" hidden":""}><label class="f" for="lkind">Session type <select id="lkind">${info.kinds.map(k=>`<option value="${k.id}">${esc(k.label)}</option>`).join("")}</select></label></div>
+    <div class="src">
+      ${mock?"":`<button type="button" class="filebtn" id="lfilebtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>Upload a file</button>
+      <input type="file" id="lfile" accept=".txt,.md,.json,text/plain,application/json" hidden>`}
+      <select id="lsample" aria-label="${mock?"Sample session":"Try a sample"}">${mock?"":`<option value="">Try a sample…</option>`}${info.samples.map((x,i)=>`<option value="${i}"${mock&&x.text===L.text?" selected":""}>${esc(x.label)}</option>`).join("")}</select>
+      ${L.fileName?`<span class="chip" title="${esc(L.fileName)}"><span>${esc(L.fileName)}</span><button type="button" id="lclear" aria-label="Remove file">×</button></span>`:""}
+    </div>
+    <div class="dropwrap" id="ldrop">
+      <textarea id="ltext" spellcheck="false"${mock?" readonly":""} placeholder="[doctor] Good morning, how are you feeling today?&#10;[patient] My knee still hurts when I climb stairs.&#10;&#10;One turn per line, labelled [doctor] / [patient], Doctor: / Patient:, or D: / P:.">${esc(L.text)}</textarea>
+      <div class="dropover">Drop the file to load it</div>
+    </div>
+    ${!mock?runWithHtml():""}
+    <div class="row"><button class="run" id="lrun" type="button" ${running?"disabled":""}>${running?"Running…":mock?"Replay this sample":"Build graph and note"}</button>${running?`<button class="stop" id="lstop" type="button" ${L.stopping?"disabled":""}>${L.stopping?"Stopping…":"Stop"}</button>`:""}
+      <span class="hint" id="lcount"></span>${L.runErr?`<span class="codeerr" id="lrunerr">${esc(L.runErr)}</span>`:""}${L.stopped&&!running?`<span class="hint" id="lstopped">Stopped. Nothing was kept.</span>`:""}</div>
+    ${mock?"":quotaHtml()}
+    ${mock?"":`<div class="hint">Paste a transcript, upload a .txt or .json file, or drop one on the box. One turn per line, labelled [doctor] / [patient]. Model: ${esc(shortModel(ownOn()?(L.own.model||"your model"):info.model))}${ownOn()?" (your key)":""}${info.statements?"":" · clinical statements off"}</div>`}
+    ${L.error?`<div class="warn">${esc(L.error)}</div>`:""}
+  </div>`;
+  $("lkind").value=L.kind; $("lkind").onchange=e=>L.kind=e.target.value;
+  ownBind();
+  if(!mock) $("badge").textContent=ownOn()?`Running on ${shortModel(L.own.model)||"your model"} (your key)`:`Running on ${shortModel(info.model)}`;
+  const ta=$("ltext"), count=()=>{$("lcount").textContent=`${ta.value.length.toLocaleString()} / ${info.max_chars.toLocaleString()} characters`;};
+  ta.oninput=()=>{L.text=ta.value; count(); if(L.runErr){L.runErr=null; const x=$("lrunerr"); if(x) x.remove();}}; count();
+  if($("lcode")) $("lcode").oninput=e=>{L.code=e.target.value; if(L.codeErr){L.codeErr=null; const x=document.querySelector(".codeerr"); if(x) x.remove();}};
+  $("lsample").onchange=e=>{const x=info.samples[+e.target.value]; if(!x) return; L.text=x.text; L.kind=x.kind; L.fileName=null; L.error=null; L.runErr=null; L.stopped=false; liveShow();};
+  $("lrun").onclick=liveRun;
+  if($("lstop")) $("lstop").onclick=liveStop;
+  if(!mock){ $("lfilebtn").onclick=()=>$("lfile").click(); $("lfile").onchange=e=>readFile(e.target.files[0]); }
+  if($("lclear")) $("lclear").onclick=()=>{L.fileName=null; L.text=""; liveShow();};
+  const dz=$("ldrop"), on=e=>{e.preventDefault(); dz.classList.add("drag");}, off=()=>dz.classList.remove("drag");
+  if(!mock){ dz.ondragenter=on; dz.ondragover=on; dz.ondragleave=e=>{if(!dz.contains(e.relatedTarget)) off();};
+  dz.ondrop=e=>{e.preventDefault(); off(); if(e.dataTransfer.files.length) readFile(e.dataTransfer.files[0]);}; }
+  $("graphs").innerHTML=`<div class="blk"><div class="prog" id="lprog"${running?"":" hidden"}></div><div class="cy" id="lcy"></div>
+    ${running?"":`<div class="empty">The graph is built here, segment by segment, after you press <b>${mock?"Replay this sample":"Build graph and note"}</b>.</div>`}</div>`;
+  $("notes").innerHTML=`<div class="blk"><div class="empty">The notes (with and without relations) are written from the finished graph.</div></div>`;
+  $("gcount").textContent=""; $("ncount").textContent="";
+  $("stats").innerHTML=`<div class="stat"><div class="k">KOSMOS, mean on ACI-Bench</div><div class="v">${S.meta.cost_mean.kosmos.calls} calls · ${fmt(S.meta.cost_mean.kosmos.seconds)}s</div></div>
+    <div class="stat"><div class="k">ScribeGraph, mean on ACI-Bench</div><div class="v"><b>${S.meta.cost_mean.scribegraph.calls}</b> calls · <b>${fmt(S.meta.cost_mean.scribegraph.seconds)}s</b></div></div>`;
+  L.cy=null; L.partialN=0;
+  if(running) liveProgress(L.last||{});
+  if(!mock&&!S.live.quota) quotaLoad().then(()=>{ if(S.ds==="live"&&!S.live.result&&!S.live.job&&S.live.quota) liveShow(); });
+}
+async function liveRun(){
+  const L=S.live; L.error=null; L.text=$("ltext").value;
+  const code=$("lcode")?$("lcode").value.trim():""; L.code=code; L.codeErr=null; L.runErr=null; L.stopped=false; L.stopping=false;
+  if(!L.text.trim()){ L.runErr="Paste a transcript first"; liveShow(); return; }
+  const r=await fetch("/api/live",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text:L.text,kind:L.kind,code,client_id:CID,own:ownOn()?{base_url:L.own.base_url,model:L.own.model,key:L.own.key}:null})});
+  const j=await r.json().catch(()=>({}));
+  if(r.status===401){ L.codeErr=code?"Incorrect code":"Enter the code"; L.error=j.detail||null; liveShow(); return; }
+  if(r.status===400||r.status===413){ L.runErr=j.detail||"Check the transcript"; liveShow(); return; }
+  if(!r.ok){ L.error=j.detail||`Request failed (${r.status})`; await quotaLoad(); liveShow(); return; }
+  if(code) kv.set("sg_code",code);
+  L.job=j.job; L.last=null; liveShow(); livePoll(); quotaLoad();
+}
+async function liveStop(){
+  /* Stop at once in the page: stop polling and drop anything the run still produces. The server is told to make no
+     further model calls; calls already sent finish there but are discarded. */
+  const L=S.live, jid=L.job; if(!jid) return;
+  L.job=null; L.last=null; L.result=null; L.stopping=false; L.stopped=true; liveShow();
+  try{ await fetch(`/api/live/${jid}/cancel`,{method:"POST"}); }catch(e){}
+  quotaLoad();
+}
+async function livePoll(){
+  const L=S.live, jid=L.job; if(!jid) return;
+  let s; try{ s=await (await fetch(`/api/live/${jid}`)).json(); }catch(e){ s=null; }
+  if(L.job!==jid) return;                    /* stopped (or a new run started) while this poll was in flight */
+  if(!s||s.detail){ L.job=null; L.error=(s&&s.detail)||"Lost contact with the server."; if(S.ds==="live") liveShow(); return; }
+  L.last=s;
+  if(s.status==="done"){ L.job=null; L.result=s.result; if(S.ds==="live") liveShow(); return; }
+  if(s.status==="error"){ L.job=null; L.stopping=false; L.error=s.error; quotaLoad(); if(S.ds==="live") liveShow(); return; }
+  if(s.status==="cancelled"){ L.job=null; L.stopping=false; L.stopped=true; L.last=null; quotaLoad(); if(S.ds==="live") liveShow(); return; }
+  if(S.ds==="live") liveProgress(s);
+  setTimeout(livePoll,1000);
+}
+function liveProgress(s){
+  const box=$("lprog"); if(!box) return; box.hidden=false;
+  const N=s.segments||0, d=s.done||{}, u=s.usage||{};
+  const total=N*3+1+2, doneN=(d.entities||0)+(d.relations||0)+(d.statements||0)+(d.merge||0)+(d.notes||0);
+  const pct=total>3?Math.min(100,Math.round(100*doneN/total)):5;
+  const step=(k,l,n)=>`<span>${l} <b>${d[k]||0}${n?"/"+n:""}</b></span>`;
+  box.innerHTML=`<div><b>${s.stage==="notes"?"Writing the notes":"Building the graph"}</b> · ${s.elapsed??0}s${u.calls?` · ${u.calls} calls · ${fmt((u.prompt_tokens||0)+(u.completion_tokens||0))} tokens`:""}</div>
+    <div class="bar"><i style="width:${pct}%"></i></div>
+    <div class="steps">${step("entities","Entities",N)}${step("relations","Relations",N)}${S.meta.live.statements?step("statements","Statements",N):""}${step("merge","Merge",1)}${step("notes","Notes",2)}</div>
+    <pre>${esc((s.log||[]).slice(-8).join("\n"))}</pre>`;
+  const P=s.partial||[], L=S.live;
+  if(P.length>L.partialN){
+    if(!L.cy) L.cy=cytoscape({container:$("lcy"),elements:[],userZoomingEnabled:true,
+      style:[{selector:"node",style:{"background-color":"data(color)",label:"data(label)","font-size":10,"text-valign":"bottom","text-margin-y":3,width:14,height:14,color:"#14213d"}}]});
+    const seen=new Set(L.cy.nodes().map(n=>n.data("key")));
+    P.slice(L.partialN).forEach((p,i)=>{const key=(p.name||"").toLowerCase(); if(seen.has(key)) return; seen.add(key);
+      L.cy.add({data:{id:"p"+(L.partialN+i),key,label:p.name,color:TYPE_COLOR[p.type]||"#adb5bd"}});});
+    L.partialN=P.length;
+    L.cy.layout({name:"grid",avoidOverlap:true,avoidOverlapPadding:18,padding:24,condense:false}).run();
+  }
+}
+function liveAdapt(res){
+  const d=JSON.parse(JSON.stringify(res)), sg=d.systems.scribegraph;
+  sg.note=sg.notes[S.arm]||sg.notes.rels; return d;
+}
+
+init();
+</script>
+</body>
+</html>

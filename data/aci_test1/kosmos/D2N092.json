@@ -1,0 +1,597 @@
+{
+ "nodes": [
+  {
+   "id": "test1_4_n0001",
+   "name": "Mrs. Martinez",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Mrs. Martinez",
+    "age": "43 years",
+    "gender": "female",
+    "role": "patient",
+    "patient_agreement": "will follow up in 2 weeks or sooner if symptoms worsen"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0002",
+    "t0003",
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0007",
+    "t0008",
+    "t0009",
+    "t0010",
+    "t0011",
+    "t0012",
+    "t0013",
+    "t0014",
+    "t0015",
+    "t0016",
+    "t0017",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0021",
+    "t0022",
+    "t0023",
+    "t0024",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0036",
+    "t0037",
+    "t0038",
+    "t0039",
+    "t0040"
+   ],
+   "mentions": [
+    "43-year-old",
+    "Mrs. Martinez",
+    "female",
+    "patient"
+   ]
+  },
+  {
+   "id": "test1_4_n0002",
+   "name": "arm pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "status": "active",
+    "onset": "following hitting Mrs. Martinez's arm on the net",
+    "body_site": "distal radius",
+    "course": "stable",
+    "duration": "not specified",
+    "impact": "stops Mrs. Martinez from exercising"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0005",
+    "t0006",
+    "t0008",
+    "t0010",
+    "t0025",
+    "t0026",
+    "t0027",
+    "t0028",
+    "t0029",
+    "t0030",
+    "t0031",
+    "t0032",
+    "t0033",
+    "t0034",
+    "t0035",
+    "t0036",
+    "t0037"
+   ],
+   "mentions": [
+    "Mrs. Martinez's arm",
+    "arm",
+    "distal radius",
+    "pain"
+   ]
+  },
+  {
+   "id": "test1_4_n0003",
+   "name": "physical examination",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "physical examination",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_intent": "diagnostic",
+    "procedure_body_site": "arm",
+    "procedure_performer": "primary care doctor",
+    "procedure_location": "outpatient clinic",
+    "procedure_outcome": "tolerated well"
+   },
+   "turn_ids": [
+    "t0025",
+    "t0027",
+    "t0031",
+    "t0035",
+    "t0037"
+   ],
+   "mentions": [
+    "backwards",
+    "bend",
+    "exam",
+    "flex",
+    "motion",
+    "press",
+    "thumb"
+   ]
+  },
+  {
+   "id": "test1_4_n0004",
+   "name": "distal radius tenderness",
+   "type": "OBS_VALUE",
+   "class": "Observation",
+   "attributes": {
+    "description": "tenderness over distal radius",
+    "value_text": "definitely has some tenderness",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0029",
+    "t0037"
+   ],
+   "mentions": [
+    "distal radius",
+    "tender",
+    "tenderness"
+   ]
+  },
+  {
+   "id": "test1_4_n0005",
+   "name": "Dr. Gomez",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "name": "Dr. Gomez",
+    "role": "primary care doctor"
+   },
+   "turn_ids": [
+    "t0002"
+   ],
+   "mentions": [
+    "Dr. Gomez"
+   ]
+  },
+  {
+   "id": "test1_4_n0006",
+   "name": "tennis",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "playing tennis",
+    "activity_context": "during a game",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "tennis"
+   ]
+  },
+  {
+   "id": "test1_4_n0007",
+   "name": "backhand",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "executing a backhand",
+    "activity_context": "during a tennis game"
+   },
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "backhand"
+   ]
+  },
+  {
+   "id": "test1_4_n0008",
+   "name": "net",
+   "type": "OTHER",
+   "class": "Observation",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "net"
+   ]
+  },
+  {
+   "id": "test1_4_n0009",
+   "name": "pole",
+   "type": "OTHER",
+   "class": "Observation",
+   "turn_ids": [
+    "t0008"
+   ],
+   "mentions": [
+    "pole"
+   ]
+  },
+  {
+   "id": "test1_4_n0010",
+   "name": "swelling",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "arm",
+    "severity": "mild",
+    "status": "active"
+   },
+   "turn_ids": [
+    "t0010"
+   ],
+   "mentions": [
+    "swelling"
+   ]
+  },
+  {
+   "id": "test1_4_n0011",
+   "name": "numbness",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "yes",
+    "body_site": "hand"
+   },
+   "turn_ids": [
+    "t0011",
+    "t0012"
+   ],
+   "mentions": [
+    "numbness"
+   ]
+  },
+  {
+   "id": "test1_4_n0012",
+   "name": "allergies",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "allergies"
+   ]
+  },
+  {
+   "id": "test1_4_n0013",
+   "name": "Flonase (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0014"
+   ],
+   "mentions": [
+    "Flonase"
+   ]
+  },
+  {
+   "id": "test1_4_n0014",
+   "name": "strain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "distal radius",
+    "temporality": "intermittent",
+    "duration": "following hitting Mrs. Martinez's arm on the net"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "strain"
+   ]
+  },
+  {
+   "id": "test1_4_n0015",
+   "name": "contusion",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "muscle",
+    "temporality": "intermittent",
+    "duration": "following hitting Mrs. Martinez's arm on the net"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "contusion"
+   ]
+  },
+  {
+   "id": "test1_4_n0016",
+   "name": "fracture",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "negation": "true"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "fracture"
+   ]
+  },
+  {
+   "id": "test1_4_n0017",
+   "name": "ice",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "therapy discussion noted",
+    "context": "during visit"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "ice"
+   ]
+  },
+  {
+   "id": "test1_4_n0018",
+   "name": "Motrin (new)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "800",
+    "dose_unit": "milligrams",
+    "dose_raw": "800 milligrams",
+    "frequency_text": "three times a day",
+    "route": "oral",
+    "medication_status": "about to start"
+   },
+   "turn_ids": [
+    "t0037"
+   ],
+   "mentions": [
+    "800 milligrams",
+    "Motrin",
+    "anti-inflammatory",
+    "three times a day"
+   ]
+  },
+  {
+   "id": "test1_4_n0019",
+   "name": "order procedures and medications",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "order procedures and medications",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic"
+   },
+   "turn_ids": [
+    "t0039"
+   ],
+   "mentions": [
+    "medications",
+    "order",
+    "procedures"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_4_n0001",
+   "target": "test1_4_n0002",
+   "source_name": "Mrs. Martinez",
+   "target_name": "arm pain",
+   "relation": "has_symptom",
+   "explanation": "Mrs. Martinez reports pain in her arm following an injury while playing tennis.",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0005",
+    "t0008"
+   ]
+  },
+  {
+   "source": "test1_4_n0001",
+   "target": "test1_4_n0003",
+   "source_name": "Mrs. Martinez",
+   "target_name": "physical examination",
+   "relation": "has_procedure",
+   "explanation": "Mrs. Martinez underwent a physical examination during the visit.",
+   "evidence_turn_ids": [
+    "t0025",
+    "t0027",
+    "t0031",
+    "t0035",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_4_n0001",
+   "target": "test1_4_n0004",
+   "source_name": "Mrs. Martinez",
+   "target_name": "distal radius tenderness",
+   "relation": "has_observation",
+   "explanation": "During the visit, Mrs. Martinez was found to have tenderness over the distal radius.",
+   "evidence_turn_ids": [
+    "t0029",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_4_n0001",
+   "target": "test1_4_n0005",
+   "source_name": "Mrs. Martinez",
+   "target_name": "Dr. Gomez",
+   "relation": "has_provider",
+   "explanation": "Dr. Gomez is the primary care doctor seeing Mrs. Martinez.",
+   "evidence_turn_ids": [
+    "t0002",
+    "t0003"
+   ]
+  },
+  {
+   "source": "test1_4_n0001",
+   "target": "test1_4_n0014",
+   "source_name": "Mrs. Martinez",
+   "target_name": "strain",
+   "relation": "has_condition",
+   "explanation": "Mrs. Martinez has a strain following the injury to her arm.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_4_n0001",
+   "target": "test1_4_n0015",
+   "source_name": "Mrs. Martinez",
+   "target_name": "contusion",
+   "relation": "has_condition",
+   "explanation": "Mrs. Martinez has a contusion following the injury to her arm.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_4_n0002",
+   "target": "test1_4_n0014",
+   "source_name": "arm pain",
+   "target_name": "strain",
+   "relation": "causes",
+   "explanation": "The 'arm pain' is described as causing a 'strain' to the muscles.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_4_n0002",
+   "target": "test1_4_n0015",
+   "source_name": "arm pain",
+   "target_name": "contusion",
+   "relation": "causes",
+   "explanation": "The 'arm pain' is described as causing a 'contusion' to the muscles.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_4_n0018",
+   "target": "test1_4_n0014",
+   "source_name": "Motrin (new)",
+   "target_name": "strain",
+   "relation": "treats",
+   "explanation": "Motrin is prescribed to treat the strain.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_4_n0018",
+   "target": "test1_4_n0015",
+   "source_name": "Motrin (new)",
+   "target_name": "contusion",
+   "relation": "treats",
+   "explanation": "Motrin is prescribed to treat the contusion.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_4_n0001",
+   "target": "test1_4_n0006",
+   "source_name": "Mrs. Martinez",
+   "target_name": "tennis",
+   "relation": "has_activity",
+   "explanation": "Mrs. Martinez was playing tennis, which is an activity.",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "test1_4_n0001",
+   "target": "test1_4_n0007",
+   "source_name": "Mrs. Martinez",
+   "target_name": "backhand",
+   "relation": "has_activity",
+   "explanation": "Mrs. Martinez executed a backhand during a tennis game, which is an activity.",
+   "evidence_turn_ids": [
+    "t0008"
+   ]
+  },
+  {
+   "source": "test1_4_n0001",
+   "target": "test1_4_n0011",
+   "source_name": "Mrs. Martinez",
+   "target_name": "numbness",
+   "relation": "has_condition",
+   "explanation": "Mrs. Martinez has allergies.",
+   "evidence_turn_ids": [
+    "t0014"
+   ]
+  },
+  {
+   "source": "test1_4_n0005",
+   "target": "test1_4_n0004",
+   "source_name": "Dr. Gomez",
+   "target_name": "distal radius tenderness",
+   "relation": "has_observation",
+   "explanation": "Dr. Gomez notes that Mrs. Martinez has tenderness over her distal radius.",
+   "evidence_turn_ids": [
+    "t0029",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_4_n0005",
+   "target": "test1_4_n0008",
+   "source_name": "Dr. Gomez",
+   "target_name": "net",
+   "relation": "has_observation",
+   "explanation": "Dr. Gomez notes that Mrs. Martinez has swelling in her arm.",
+   "evidence_turn_ids": [
+    "t0010",
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_4_n0005",
+   "target": "test1_4_n0017",
+   "source_name": "Dr. Gomez",
+   "target_name": "ice",
+   "relation": "has_observation",
+   "explanation": "Dr. Gomez documents that Mrs. Martinez will use ice for pain and swelling.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  },
+  {
+   "source": "test1_4_n0005",
+   "target": "test1_4_n0018",
+   "source_name": "Dr. Gomez",
+   "target_name": "Motrin (new)",
+   "relation": "prescribed",
+   "explanation": "Dr. Gomez prescribes Motrin to Mrs. Martinez.",
+   "evidence_turn_ids": [
+    "t0037"
+   ]
+  }
+ ]
+}

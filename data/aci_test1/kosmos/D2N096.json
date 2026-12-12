@@ -1,0 +1,532 @@
+{
+ "nodes": [
+  {
+   "id": "test1_8_n0001",
+   "name": "left shoulder pain",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "onset": "lately",
+    "duration": "past week",
+    "temporality": "persistent",
+    "severity": "severe",
+    "body_site": "left shoulder",
+    "impact": "stops me from exercising"
+   },
+   "turn_ids": [
+    "t0004",
+    "t0005",
+    "t0018",
+    "t0019",
+    "t0020",
+    "t0022",
+    "t0024",
+    "t0078"
+   ],
+   "mentions": [
+    "hurts",
+    "left shoulder",
+    "left shoulder pain",
+    "pain"
+   ]
+  },
+  {
+   "id": "test1_8_n0002",
+   "name": "Mrs. Anderson (44-year-old female)",
+   "type": "PERSON_PATIENT",
+   "class": "Person",
+   "attributes": {
+    "name": "Mrs. Anderson",
+    "age": "44-years-old",
+    "gender": "female",
+    "role": "patient"
+   },
+   "turn_ids": [
+    "t0001",
+    "t0005"
+   ],
+   "mentions": [
+    "44-years-old",
+    "female",
+    "mrs. anderson",
+    "patient"
+   ]
+  },
+  {
+   "id": "test1_8_n0003",
+   "name": "tylenol (current)",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0006"
+   ],
+   "mentions": [
+    "tylenol"
+   ]
+  },
+  {
+   "id": "test1_8_n0004",
+   "name": "gymnastics class",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "gymnastics class",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0010",
+    "t0014",
+    "t0016"
+   ],
+   "mentions": [
+    "gymnastics class",
+    "move",
+    "went overboard"
+   ]
+  },
+  {
+   "id": "test1_8_n0005",
+   "name": "x-ray",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "attributes": {
+    "status": "active"
+   },
+   "turn_ids": [
+    "t0025"
+   ],
+   "mentions": [
+    "x-ray"
+   ]
+  },
+  {
+   "id": "test1_8_n0006",
+   "name": "ibuprofen",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "dose_value": "600",
+    "dose_unit": "milligram",
+    "dose_raw": "600 milligram",
+    "frequency_text": "three times a day",
+    "route": "oral",
+    "medication_status": "currently taking",
+    "start_date": "today",
+    "end_date": "in a week"
+   },
+   "turn_ids": [
+    "t0029"
+   ],
+   "mentions": [
+    "600 milligram",
+    "ibuprofen",
+    "pain reliever",
+    "three times a day"
+   ]
+  },
+  {
+   "id": "test1_8_n0007",
+   "name": "ice or heat pad",
+   "type": "OTHER",
+   "class": "Observation",
+   "attributes": {
+    "description": "therapy discussion noted",
+    "value_text": "use ice or heat pad",
+    "context": "if it's still painful"
+   },
+   "turn_ids": [
+    "t0033"
+   ],
+   "mentions": [
+    "heat pad",
+    "ice"
+   ]
+  },
+  {
+   "id": "test1_8_n0008",
+   "name": "past surgery on left arm",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "surgery",
+    "procedure_subject": "the patient",
+    "procedure_status": "completed",
+    "procedure_body_site": "left arm"
+   },
+   "turn_ids": [
+    "t0038"
+   ],
+   "mentions": [
+    "left arm",
+    "past surgery"
+   ]
+  },
+  {
+   "id": "test1_8_n0009",
+   "name": "rest left arm",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "rest",
+    "activity_context": "during recovery"
+   },
+   "turn_ids": [
+    "t0043"
+   ],
+   "mentions": [
+    "left arm",
+    "rest"
+   ]
+  },
+  {
+   "id": "test1_8_n0010",
+   "name": "avoid carrying heavy weights",
+   "type": "ACTIVITY",
+   "class": "Activity",
+   "attributes": {
+    "activity_type": "avoid carrying heavy weights",
+    "activity_status": "current"
+   },
+   "turn_ids": [
+    "t0049"
+   ],
+   "mentions": [
+    "carry",
+    "heavy weights"
+   ]
+  },
+  {
+   "id": "test1_8_n0011",
+   "name": "right hand",
+   "type": "OTHER",
+   "class": "Observation",
+   "turn_ids": [
+    "t0057"
+   ],
+   "mentions": [
+    "right hand"
+   ]
+  },
+  {
+   "id": "test1_8_n0012",
+   "name": "pain (left shoulder)",
+   "type": "PROBLEM",
+   "class": "Condition",
+   "attributes": {
+    "body_site": "left shoulder"
+   },
+   "turn_ids": [
+    "t0059",
+    "t0065"
+   ],
+   "mentions": [
+    "pain"
+   ]
+  },
+  {
+   "id": "test1_8_n0013",
+   "name": "x-ray",
+   "type": "LAB_TEST",
+   "class": "LabTest",
+   "turn_ids": [
+    "t0068"
+   ],
+   "mentions": [
+    "x-ray"
+   ]
+  },
+  {
+   "id": "test1_8_n0014",
+   "name": "order medications and procedures",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_type": "order medications and procedures",
+    "procedure_status": "planned",
+    "procedure_intent": "therapeutic"
+   },
+   "turn_ids": [
+    "t0071"
+   ],
+   "mentions": [
+    "medications",
+    "order",
+    "procedures"
+   ]
+  },
+  {
+   "id": "test1_8_n0015",
+   "name": "Dr. Anderson",
+   "type": "PERSON_CLINICIAN",
+   "class": "Person",
+   "attributes": {
+    "role": "doctor",
+    "name": "Dr. Anderson"
+   },
+   "turn_ids": [
+    "t0074"
+   ],
+   "mentions": [
+    "doctor"
+   ]
+  },
+  {
+   "id": "test1_8_n0016",
+   "name": "ibuprofen",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "indication": "for pain",
+    "medication_status": "currently taking"
+   },
+   "turn_ids": [
+    "t0076"
+   ],
+   "mentions": [
+    "ibuprofen",
+    "pain reliever"
+   ]
+  },
+  {
+   "id": "test1_8_n0017",
+   "name": "appointment",
+   "type": "PROCEDURE",
+   "class": "Procedure",
+   "attributes": {
+    "procedure_status": "planned",
+    "procedure_date": "three weeks from now"
+   },
+   "turn_ids": [
+    "t0078"
+   ],
+   "mentions": [
+    "appointment"
+   ]
+  },
+  {
+   "id": "test1_8_n0018",
+   "name": "Advil",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "about to start"
+   },
+   "turn_ids": [
+    "t0079"
+   ],
+   "mentions": [
+    "advil"
+   ]
+  },
+  {
+   "id": "test1_8_n0019",
+   "name": "Aleve",
+   "type": "MEDICATION",
+   "class": "MedicationStatement",
+   "attributes": {
+    "medication_status": "about to start"
+   },
+   "turn_ids": [
+    "t0083"
+   ],
+   "mentions": [
+    "aleve"
+   ]
+  }
+ ],
+ "relations": [
+  {
+   "source": "test1_8_n0002",
+   "target": "test1_8_n0003",
+   "source_name": "Mrs. Anderson (44-year-old female)",
+   "target_name": "tylenol (current)",
+   "relation": "has_medication",
+   "explanation": "Mrs. Anderson took Tylenol for her pain.",
+   "evidence_turn_ids": [
+    "t0006"
+   ]
+  },
+  {
+   "source": "test1_8_n0002",
+   "target": "test1_8_n0004",
+   "source_name": "Mrs. Anderson (44-year-old female)",
+   "target_name": "gymnastics class",
+   "relation": "denies_activity",
+   "explanation": "Mrs. Anderson mentions gymnastics class but does not indicate she is currently attending it.",
+   "evidence_turn_ids": [
+    "t0010"
+   ]
+  },
+  {
+   "source": "test1_8_n0002",
+   "target": "test1_8_n0005",
+   "source_name": "Mrs. Anderson (44-year-old female)",
+   "target_name": "x-ray",
+   "relation": "has_lab_test",
+   "explanation": "Mrs. Anderson had an x-ray taken.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_8_n0002",
+   "target": "test1_8_n0006",
+   "source_name": "Mrs. Anderson (44-year-old female)",
+   "target_name": "ibuprofen",
+   "relation": "has_medication",
+   "explanation": "Mrs. Anderson is advised to take ibuprofen.",
+   "evidence_turn_ids": [
+    "t0029"
+   ]
+  },
+  {
+   "source": "test1_8_n0002",
+   "target": "test1_8_n0007",
+   "source_name": "Mrs. Anderson (44-year-old female)",
+   "target_name": "ice or heat pad",
+   "relation": "has_observation",
+   "explanation": "Mrs. Anderson is advised to use ice or heat pad if the pain persists.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_8_n0002",
+   "target": "test1_8_n0008",
+   "source_name": "Mrs. Anderson (44-year-old female)",
+   "target_name": "past surgery on left arm",
+   "relation": "has_procedure",
+   "explanation": "Mrs. Anderson had a past surgery on her left arm.",
+   "evidence_turn_ids": [
+    "t0038"
+   ]
+  },
+  {
+   "source": "test1_8_n0002",
+   "target": "test1_8_n0009",
+   "source_name": "Mrs. Anderson (44-year-old female)",
+   "target_name": "rest left arm",
+   "relation": "has_activity",
+   "explanation": "Mrs. Anderson is advised to rest her left arm.",
+   "evidence_turn_ids": [
+    "t0043"
+   ]
+  },
+  {
+   "source": "test1_8_n0002",
+   "target": "test1_8_n0010",
+   "source_name": "Mrs. Anderson (44-year-old female)",
+   "target_name": "avoid carrying heavy weights",
+   "relation": "denies_activity",
+   "explanation": "The patient is instructed not to carry heavy weights, implying denial of this activity.",
+   "evidence_turn_ids": [
+    "t0048",
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_8_n0002",
+   "target": "test1_8_n0012",
+   "source_name": "Mrs. Anderson (44-year-old female)",
+   "target_name": "pain (left shoulder)",
+   "relation": "has_symptom",
+   "explanation": "Mrs. Anderson reports having pain in her left shoulder.",
+   "evidence_turn_ids": [
+    "t0004",
+    "t0059"
+   ]
+  },
+  {
+   "source": "test1_8_n0002",
+   "target": "test1_8_n0014",
+   "source_name": "Mrs. Anderson (44-year-old female)",
+   "target_name": "order medications and procedures",
+   "relation": "has_procedure",
+   "explanation": "Mrs. Anderson is scheduled for an appointment in three weeks.",
+   "evidence_turn_ids": [
+    "t0078"
+   ]
+  },
+  {
+   "source": "test1_8_n0002",
+   "target": "test1_8_n0016",
+   "source_name": "Mrs. Anderson (44-year-old female)",
+   "target_name": "ibuprofen",
+   "relation": "has_medication",
+   "explanation": "Mrs. Anderson is advised to try Aleve for pain.",
+   "evidence_turn_ids": [
+    "t0083"
+   ]
+  },
+  {
+   "source": "test1_8_n0005",
+   "target": "test1_8_n0015",
+   "source_name": "x-ray",
+   "target_name": "Dr. Anderson",
+   "relation": "documented_by",
+   "explanation": "Dr. Anderson reviewed the x-ray and concluded there was no broken bone or fracture.",
+   "evidence_turn_ids": [
+    "t0025"
+   ]
+  },
+  {
+   "source": "test1_8_n0015",
+   "target": "test1_8_n0006",
+   "source_name": "Dr. Anderson",
+   "target_name": "ibuprofen",
+   "relation": "recommended",
+   "explanation": "Dr. Anderson suggested using ice or a heat pad if the pain persists.",
+   "evidence_turn_ids": [
+    "t0033"
+   ]
+  },
+  {
+   "source": "test1_8_n0015",
+   "target": "test1_8_n0008",
+   "source_name": "Dr. Anderson",
+   "target_name": "past surgery on left arm",
+   "relation": "recommended",
+   "explanation": "Dr. Anderson advised the patient to avoid carrying heavy weights.",
+   "evidence_turn_ids": [
+    "t0049"
+   ]
+  },
+  {
+   "source": "test1_8_n0015",
+   "target": "test1_8_n0016",
+   "source_name": "Dr. Anderson",
+   "target_name": "ibuprofen",
+   "relation": "recommended",
+   "explanation": "Dr. Anderson recommended continuing to use ibuprofen for pain relief.",
+   "evidence_turn_ids": [
+    "t0029",
+    "t0076"
+   ]
+  },
+  {
+   "source": "test1_8_n0015",
+   "target": "test1_8_n0018",
+   "source_name": "Dr. Anderson",
+   "target_name": "Advil",
+   "relation": "prescribed",
+   "explanation": "Dr. Anderson suggests the patient try Advil, implying a recommendation or prescription.",
+   "evidence_turn_ids": [
+    "t0079"
+   ]
+  },
+  {
+   "source": "test1_8_n0015",
+   "target": "test1_8_n0019",
+   "source_name": "Dr. Anderson",
+   "target_name": "Aleve",
+   "relation": "prescribed",
+   "explanation": "Dr. Anderson suggests the patient try Aleve, implying a recommendation or prescription.",
+   "evidence_turn_ids": [
+    "t0083"
+   ]
+  }
+ ]
+}

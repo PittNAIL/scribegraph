@@ -1,0 +1,35 @@
+# Upload the repo to the Hugging Face Space after every push to main (and on demand from the Actions tab).
+# Needs a repository secret HF_TOKEN: a Hugging Face token with write access to the Space.
+# Files deleted from the repository are also deleted from the Space (the --delete patterns; .gitattributes is kept).
+# Space variables and secrets (LLM_BASE_URL, LLM_MODEL, LLM_API_KEY, ...) live in the Space settings and are not touched.
+name: Sync to Hugging Face Space
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: hf-space-sync
+  cancel-in-progress: true
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install the Hugging Face CLI
+        run: pip install "huggingface_hub==2.5.0"
+      - name: Upload to the Space
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: |
+          if [ -z "$HF_TOKEN" ]; then echo "::error::Add the HF_TOKEN repository secret (Settings > Secrets and variables > Actions)."; exit 1; fi
+          hf upload PittNAIL/scribegraph . . --repo-type space \
+            --commit-message "Sync from GitHub ${GITHUB_SHA::7}" \
+            --exclude ".git/*" --exclude ".github/*" --exclude ".venv/*" --exclude ".env" \
+            --exclude "__pycache__/*" --exclude "*.pyc" \
+            --delete "app/**" --delete "data/**" --delete "docs/**" --delete "scripts/**" --delete "*.py" --delete "*.md" --delete "*.txt"
